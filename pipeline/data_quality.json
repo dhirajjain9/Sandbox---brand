@@ -1,0 +1,8 @@
+{
+  "_note": "ASINs whose Helium 10 sales estimate is implausible; dropped from brand and category totals. Add with a reason.",
+  "exclude_asins": {
+    "B0FB8VRKBS": "Robustt rubber gloves 200-pair pack at Rs 13,699 shown selling ~15k units/month: family sales copied onto bulk pack",
+    "B0FB8QX39L": "Robustt rubber gloves 100-pair pack at Rs 7,299 shown selling ~14k units/month: same",
+    "B0FB8VCZ4X": "Robustt rubber gloves 50-pair pack at Rs 3,450 shown selling ~10k units/month: same"
+  }
+}

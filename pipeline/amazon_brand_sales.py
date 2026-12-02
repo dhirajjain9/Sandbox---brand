@@ -162,6 +162,9 @@ def asin_categories():
 
 def build():
     d = pd.read_csv(f"{RAW}/rows.csv.gz")
+    dq = os.path.join(os.path.dirname(__file__), "data_quality.json")
+    if os.path.exists(dq):  # implausible Helium 10 estimates
+        d = d[~d.asin.isin(json.load(open(dq))["exclude_asins"])]
     queries = json.load(open(f"{RAW}/queries.json"))
     al = aliases()
     asked = {al.get(slug(b), slug(b)) for q in queries for b in q["brands"]}

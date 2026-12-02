@@ -84,7 +84,7 @@ Blinkit,Appliances,Meditive,meditive,1.32,1.68,0.43,0.54,0.0083,0.0079,2.0,2.0,4
 Blinkit,Appliances,MetaShot,metashot,10.56,11.67,8.31,8.47,0.0666,0.0547,1.0,1.0,1763.0,104.75,6.0,False,found
 Blinkit,Appliances,Microtek,microtek,11.09,7.8,6.76,4.74,0.0699,0.0366,2.0,2.0,9414.0,322.76,83.0,False,found
 Blinkit,Appliances,Morphy Richards,morphyrichards,27.55,43.43,15.91,23.63,0.1737,0.2035,12.0,12.0,17953.0,746.33,89.0,False,found
-Blinkit,Appliances,MrRight,mrright,0.18,0.18,0.14,0.14,0.0012,0.0009,2.0,2.0,,,,,not queried
+Blinkit,Appliances,MrRight,mrright,0.18,0.18,0.14,0.14,0.0012,0.0009,2.0,2.0,,,,,no selling listing
 Blinkit,Appliances,NAFA,nafa,200.01,201.37,50.81,55.16,1.2611,0.9436,3.0,3.0,368.0,1.37,7.0,False,found
 Blinkit,Appliances,Nasher Miles,nashermiles,8.88,4.76,2.49,1.29,0.056,0.0223,1.0,1.0,2225.0,63.59,411.0,False,found
 Blinkit,Appliances,Native,native,0.7,0.26,0.5,0.2,0.0044,0.0012,1.0,1.0,,,,,not queried
@@ -112,7 +112,7 @@ Blinkit,Appliances,Proscenic,proscenic,0.0,0.4,0.0,0.11,0.0,0.0019,1.0,1.0,,,,,n
 Blinkit,Appliances,Protouch,protouch,7.99,8.83,3.42,3.78,0.0504,0.0414,1.0,1.0,6422.0,166.07,35.0,False,found
 Blinkit,Appliances,Qubo,qubo,27.44,17.19,15.51,10.01,0.173,0.0806,5.0,4.0,32488.0,2075.51,55.0,False,found
 Blinkit,Appliances,Razer,razer,7.93,5.56,3.88,2.82,0.05,0.0261,2.0,2.0,,,,,not queried
-Blinkit,Appliances,Robustt,robustt,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,237121.0,4608.44,500.0,True,found
+Blinkit,Appliances,Robustt,robustt,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,198195.0,1216.69,497.0,True,found
 Blinkit,Appliances,Rockstar Games,rockstargames,0.87,0.41,0.66,0.31,0.0055,0.0019,2.0,2.0,,,,,not queried
 Blinkit,Appliances,Scotch-Brite,scotchbrite,3.4,3.96,3.21,3.65,0.0214,0.0186,1.0,1.0,209545.0,625.86,228.0,False,found
 Blinkit,Appliances,Shakti Technology,shaktitechnology,0.04,0.12,0.03,0.08,0.0003,0.0006,1.0,1.0,9109.0,434.88,39.0,False,found
@@ -211,7 +211,7 @@ Blinkit,Bathroom Essentials,Boldfit,boldfit,5.7,2.61,2.28,1.04,0.2404,0.1076,2.0
 Blinkit,Bathroom Essentials,Cello,cello,204.2,198.65,119.04,109.51,8.616,8.1749,4.0,4.0,234321.0,1426.65,500.0,True,found
 Blinkit,Bathroom Essentials,Creative Space,creativespace,0.21,0.02,0.08,0.01,0.0088,0.001,1.0,1.0,,,,,no selling listing
 Blinkit,Bathroom Essentials,D'Decor,ddecor,2.32,4.49,1.97,1.88,0.0978,0.1848,6.0,6.0,,,,,no selling listing
-Blinkit,Bathroom Essentials,ECO Sense,ecosense,13.36,10.24,8.89,7.18,0.5637,0.4212,3.0,3.0,,,,,not queried
+Blinkit,Bathroom Essentials,ECO Sense,ecosense,13.36,10.24,8.89,7.18,0.5637,0.4212,3.0,3.0,68.0,0.33,22.0,False,found
 Blinkit,Bathroom Essentials,ExclusiveLane,exclusivelane,2.68,2.97,1.15,1.26,0.1131,0.1223,2.0,2.0,11434.0,133.0,500.0,True,found
 Blinkit,Bathroom Essentials,Fackelmann,fackelmann,11.5,14.06,6.32,7.33,0.4851,0.5786,2.0,1.0,17.0,0.18,9.0,False,found
 Blinkit,Bathroom Essentials,G.Fidel,gfidel,0.16,0.09,0.08,0.05,0.0068,0.0038,1.0,1.0,158.0,0.46,47.0,False,found
@@ -231,7 +231,7 @@ Blinkit,Bathroom Essentials,Lifelong,lifelong,5.14,5.92,2.49,2.97,0.2169,0.2437,
 Blinkit,Bathroom Essentials,Limetro,limetro,178.47,167.07,64.95,59.38,7.5305,6.8752,1.0,1.0,,,,,no selling listing
 Blinkit,Bathroom Essentials,Lorazzo,lorazzo,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,3688.0,56.94,95.0,False,found
 Blinkit,Bathroom Essentials,M-Seal,mseal,16.01,15.59,15.91,15.43,0.6756,0.6414,2.0,2.0,59.0,0.04,2.0,False,found
-Blinkit,Bathroom Essentials,MrRight,mrright,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,,,,,not queried
+Blinkit,Bathroom Essentials,MrRight,mrright,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,,,,,no selling listing
 Blinkit,Bathroom Essentials,Mush,mush,0.0,0.01,0.0,0.01,0.0002,0.0005,2.0,2.0,5625.0,55.7,283.0,False,found
 Blinkit,Bathroom Essentials,Nabaiji,nabaiji,30.84,34.14,21.36,23.79,1.3013,1.4051,1.0,1.0,,,,,no selling listing
 Blinkit,Bathroom Essentials,Nautica,nautica,7.05,8.29,4.6,3.45,0.2976,0.3411,3.0,3.0,2567.0,35.37,232.0,False,found
@@ -247,8 +247,8 @@ Blinkit,Bathroom Essentials,RiverSoft,riversoft,32.25,28.81,9.87,8.77,1.3608,1.1
 Blinkit,Bathroom Essentials,Royalkart,royalkart,3.29,2.23,1.65,1.11,0.139,0.0918,1.0,1.0,1710.0,9.52,74.0,False,found
 Blinkit,Bathroom Essentials,Sakoraware,sakoraware,0.96,1.0,0.29,0.3,0.0405,0.0412,1.0,1.0,,,,,not queried
 Blinkit,Bathroom Essentials,Scotch-Brite,scotchbrite,55.21,73.71,51.93,71.12,2.3296,3.0333,3.0,3.0,209545.0,625.86,228.0,False,found
-Blinkit,Bathroom Essentials,Sole Module,solemodule,0.02,0.0,0.01,0.0,0.0007,0.0,1.0,1.0,,,,,not queried
-Blinkit,Bathroom Essentials,Sophiya,sophiya,12.34,15.28,7.52,9.06,0.5206,0.6289,1.0,1.0,,,,,not queried
+Blinkit,Bathroom Essentials,Sole Module,solemodule,0.02,0.0,0.01,0.0,0.0007,0.0,1.0,1.0,32.0,0.68,6.0,False,found
+Blinkit,Bathroom Essentials,Sophiya,sophiya,12.34,15.28,7.52,9.06,0.5206,0.6289,1.0,1.0,,,,,no selling listing
 Blinkit,Bathroom Essentials,The Better Home,thebetterhome,12.19,8.8,6.65,5.21,0.5145,0.3622,7.0,7.0,21463.0,285.16,500.0,True,found
 Blinkit,Bathroom Essentials,Tinums,tinums,5.55,4.61,4.1,3.4,0.234,0.1897,1.0,1.0,,,,,no selling listing
 Blinkit,Bathroom Essentials,WaterScience,waterscience,86.05,124.21,60.37,83.88,3.631,5.1117,7.0,7.0,42199.0,561.3,77.0,False,found
@@ -260,32 +260,32 @@ Blinkit,Bathroom Essentials,fullhouz,fullhouz,65.18,66.37,33.93,32.95,2.7501,2.7
 Blinkit,Bathroom Essentials,indianshelf,indianshelf,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
 Blinkit,Bathroom Essentials,myTrident,mytrident,110.36,97.56,53.82,42.67,4.6564,4.0148,11.0,12.0,17729.0,131.31,500.0,True,found
 Blinkit,Cleaning Tools,Am Safe-X,amsafex,289.09,324.31,106.76,119.2,13.6362,12.2383,8.0,7.0,,,,,no selling listing
-Blinkit,Cleaning Tools,Anil,anil,0.0,,0.0,,0.0,,1.0,,,,,,not queried
+Blinkit,Cleaning Tools,Anil,anil,0.0,,0.0,,0.0,,1.0,,98.0,0.17,8.0,False,found
 Blinkit,Cleaning Tools,Aravi,aravi,40.83,33.89,16.33,13.44,1.9259,1.279,3.0,3.0,,,,,no selling listing
 Blinkit,Cleaning Tools,Big Blue,bigblue,0.0,,0.0,,0.0001,,1.0,,239.0,0.52,8.0,False,found
 Blinkit,Cleaning Tools,Bunsak,bunsak,42.51,45.0,20.92,20.4,2.0051,1.6982,6.0,6.0,,,,,no selling listing
-Blinkit,Cleaning Tools,Carbinic,carbinic,0.0,,0.0,,0.0,,1.0,,,,,,not queried
+Blinkit,Cleaning Tools,Carbinic,carbinic,0.0,,0.0,,0.0,,1.0,,,,,,no selling listing
 Blinkit,Cleaning Tools,Cello,cello,159.39,135.7,102.44,87.3,7.5183,5.1208,6.0,5.0,234321.0,1426.65,500.0,True,found
-Blinkit,Cleaning Tools,Cleno,cleno,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Blinkit,Cleaning Tools,Cleno,cleno,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,129.0,0.36,10.0,False,found
 Blinkit,Cleaning Tools,Creative Space,creativespace,27.77,37.72,11.06,14.91,1.3101,1.4232,1.0,1.0,,,,,no selling listing
-Blinkit,Cleaning Tools,DroliaFresh,droliafresh,17.23,20.07,12.92,14.78,0.8129,0.7573,5.0,5.0,,,,,not queried
-Blinkit,Cleaning Tools,Duzzit,duzzit,0.0,,0.0,,0.0001,,1.0,,,,,,not queried
+Blinkit,Cleaning Tools,DroliaFresh,droliafresh,17.23,20.07,12.92,14.78,0.8129,0.7573,5.0,5.0,1268.0,5.16,24.0,False,found
+Blinkit,Cleaning Tools,Duzzit,duzzit,0.0,,0.0,,0.0001,,1.0,,91.0,0.25,10.0,False,found
 Blinkit,Cleaning Tools,G.Fidel,gfidel,0.2,0.24,0.1,0.11,0.0095,0.0092,1.0,1.0,158.0,0.46,47.0,False,found
 Blinkit,Cleaning Tools,Gala,gala,800.92,1097.45,740.14,891.5,37.7792,41.413,26.0,26.0,137624.0,390.09,95.0,False,found
 Blinkit,Cleaning Tools,Gebi,gebi,0.0,0.0,0.0,0.0,0.0002,0.0,2.0,2.0,11.0,0.06,3.0,False,found
 Blinkit,Cleaning Tools,Gluman,gluman,4.59,3.35,4.59,3.34,0.2164,0.1262,1.0,1.0,3485.0,11.94,190.0,False,found
 Blinkit,Cleaning Tools,House of Quirk,houseofquirk,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,64036.0,743.18,500.0,True,found
 Blinkit,Cleaning Tools,Indigo,indigo,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
-Blinkit,Cleaning Tools,KLAP,klap,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Blinkit,Cleaning Tools,KLAP,klap,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Blinkit,Cleaning Tools,Kuber,kuber,,3.5,,1.01,,0.132,,3.0,,,,,no selling listing
-Blinkit,Cleaning Tools,MinuteToCleanIt,minutetocleanit,0.04,0.03,0.03,0.02,0.0019,0.0012,1.0,1.0,,,,,not queried
-Blinkit,Cleaning Tools,Mr Mop,mrmop,2.52,2.82,1.24,1.29,0.1191,0.1064,3.0,3.0,,,,,not queried
+Blinkit,Cleaning Tools,MinuteToCleanIt,minutetocleanit,0.04,0.03,0.03,0.02,0.0019,0.0012,1.0,1.0,1538.0,17.01,13.0,False,found
+Blinkit,Cleaning Tools,Mr Mop,mrmop,2.52,2.82,1.24,1.29,0.1191,0.1064,3.0,3.0,,,,,no selling listing
 Blinkit,Cleaning Tools,Nayasa,nayasa,77.47,63.44,54.25,44.92,3.6542,2.3938,4.0,5.0,46620.0,271.69,500.0,True,found
 Blinkit,Cleaning Tools,Ratan,ratan,106.3,112.75,90.78,95.14,5.0142,4.2548,2.0,2.0,6151.0,46.51,450.0,False,found
 Blinkit,Cleaning Tools,Royalkart,royalkart,24.03,23.7,7.19,7.12,1.1335,0.8942,1.0,1.0,1710.0,9.52,74.0,False,found
-Blinkit,Cleaning Tools,SVISH,svish,0.01,0.01,0.01,0.01,0.0005,0.0004,1.0,1.0,,,,,not queried
+Blinkit,Cleaning Tools,SVISH,svish,0.01,0.01,0.01,0.01,0.0005,0.0004,1.0,1.0,,,,,no selling listing
 Blinkit,Cleaning Tools,Scotch-Brite,scotchbrite,319.52,369.06,237.71,252.7,15.0718,13.927,18.0,18.0,209545.0,625.86,228.0,False,found
-Blinkit,Cleaning Tools,Spasht,spasht,12.43,10.44,8.24,6.93,0.5864,0.3939,1.0,1.0,,,,,not queried
+Blinkit,Cleaning Tools,Spasht,spasht,12.43,10.44,8.24,6.93,0.5864,0.3939,1.0,1.0,,,,,no selling listing
 Blinkit,Cleaning Tools,Spotzero,spotzero,85.91,248.84,51.25,121.97,4.0523,9.39,4.0,4.0,,,,,no selling listing
 Blinkit,Cleaning Tools,Upc,upc,76.2,71.42,38.1,35.68,3.5945,2.6953,4.0,4.0,,,,,no selling listing
 Blinkit,Cleaning Tools,WaterScience,waterscience,,0.01,,0.0,,0.0002,,1.0,42199.0,561.3,77.0,False,found
@@ -334,7 +334,7 @@ Blinkit,Decorative Lights,Adify,adify,3.81,5.98,1.92,3.19,0.0809,0.098,1.0,1.0,,
 Blinkit,Decorative Lights,Aganta,aganta,11.79,6.96,4.73,2.85,0.2503,0.1141,7.0,7.0,4.0,0.03,3.0,False,found
 Blinkit,Decorative Lights,Ant Esports,antesports,0.85,1.24,0.2,0.28,0.018,0.0203,5.0,5.0,82273.0,505.69,336.0,False,found
 Blinkit,Decorative Lights,Antson,antson,0.17,0.09,0.08,0.04,0.0037,0.0015,1.0,1.0,466.0,1.47,29.0,False,found
-Blinkit,Decorative Lights,AuraCam,auracam,5.59,4.94,3.54,3.13,0.1186,0.081,1.0,1.0,,,,,not queried
+Blinkit,Decorative Lights,AuraCam,auracam,5.59,4.94,3.54,3.13,0.1186,0.081,1.0,1.0,3131.0,14.8,68.0,False,found
 Blinkit,Decorative Lights,Beloxy,beloxy,3.6,2.15,1.53,0.82,0.0764,0.0352,2.0,2.0,5151.0,15.13,150.0,False,found
 Blinkit,Decorative Lights,Btag,btag,0.03,0.02,0.01,0.0,0.0007,0.0003,5.0,2.0,25725.0,96.58,276.0,False,found
 Blinkit,Decorative Lights,Bunsak,bunsak,1.8,2.81,0.65,1.05,0.0382,0.0461,2.0,2.0,,,,,no selling listing
@@ -450,7 +450,7 @@ Blinkit,Festive & Occasion Needs,Giva,giva,0.55,0.09,0.36,0.06,0.0343,0.005,2.0,
 Blinkit,Festive & Occasion Needs,Groovydudz,groovydudz,7.64,8.93,3.27,3.64,0.4748,0.4852,2.0,2.0,,,,,no selling listing
 Blinkit,Festive & Occasion Needs,Gudiya Toys,gudiyatoys,0.01,0.0,0.0,0.0,0.0004,0.0001,4.0,3.0,,,,,no selling listing
 Blinkit,Festive & Occasion Needs,HANKLEY,hankley,0.0,0.01,0.0,0.01,0.0002,0.0006,5.0,5.0,,,,,not queried
-Blinkit,Festive & Occasion Needs,Har Ghar Puja,hargharpuja,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Blinkit,Festive & Occasion Needs,Har Ghar Puja,hargharpuja,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,11.0,0.03,6.0,False,found
 Blinkit,Festive & Occasion Needs,Hari Darshan,haridarshan,20.16,14.48,19.4,13.87,1.2522,0.7867,7.0,7.0,6482.0,17.7,80.0,False,found
 Blinkit,Festive & Occasion Needs,Hemito,hemito,64.8,62.21,20.99,20.28,4.0246,3.3809,8.0,8.0,209.0,0.87,16.0,False,found
 Blinkit,Festive & Occasion Needs,Homelee Dekor,homeleedekor,3.16,4.15,1.35,1.76,0.1961,0.2254,2.0,2.0,266.0,1.16,8.0,False,found
@@ -484,7 +484,7 @@ Blinkit,Festive & Occasion Needs,Shri Ganesha,shriganesha,0.0,0.0,0.0,0.0,0.0,0.
 Blinkit,Festive & Occasion Needs,Shubh Kart,shubhkart,3.74,2.92,3.49,2.69,0.2324,0.1587,1.0,1.0,,,,,no selling listing
 Blinkit,Festive & Occasion Needs,Sleepsia,sleepsia,4.18,4.63,1.8,1.97,0.2598,0.2514,1.0,1.0,1939.0,20.47,139.0,False,found
 Blinkit,Festive & Occasion Needs,Sohum,sohum,45.87,51.67,15.18,17.05,2.8488,2.8084,10.0,10.0,958.0,5.26,31.0,False,found
-Blinkit,Festive & Occasion Needs,Soul,soul,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Blinkit,Festive & Occasion Needs,Soul,soul,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,24.0,0.07,11.0,False,found
 Blinkit,Festive & Occasion Needs,Standard,standard,0.15,0.25,0.11,0.19,0.009,0.0136,5.0,5.0,700.0,17.02,27.0,False,found
 Blinkit,Festive & Occasion Needs,Star Toys India,startoysindia,0.01,0.0,0.0,0.0,0.0005,0.0001,2.0,2.0,,,,,no selling listing
 Blinkit,Festive & Occasion Needs,Svasti,svasti,0.28,0.26,0.15,0.15,0.0172,0.0143,3.0,3.0,1398.0,5.64,19.0,False,found
@@ -496,10 +496,10 @@ Blinkit,Festive & Occasion Needs,Tota,tota,0.68,0.9,0.38,0.49,0.0419,0.049,15.0,
 Blinkit,Festive & Occasion Needs,Toyshine,toyshine,0.07,0.67,0.04,0.24,0.0041,0.0365,14.0,13.0,18119.0,93.85,500.0,True,found
 Blinkit,Festive & Occasion Needs,Triban,triban,0.0,0.0,0.0,0.0,0.0003,0.0,1.0,1.0,,,,,no selling listing
 Blinkit,Festive & Occasion Needs,Truly Tribal,trulytribal,0.0,0.0,0.0,0.0,0.0002,0.0002,2.0,2.0,,,,,no selling listing
-Blinkit,Festive & Occasion Needs,Ttyohar,ttyohar,0.01,0.0,0.01,0.0,0.0007,0.0,5.0,1.0,,,,,not queried
+Blinkit,Festive & Occasion Needs,Ttyohar,ttyohar,0.01,0.0,0.01,0.0,0.0007,0.0,5.0,1.0,,,,,no selling listing
 Blinkit,Festive & Occasion Needs,Unbranded,unbranded,0.11,0.02,0.08,0.02,0.007,0.0012,2.0,2.0,245.0,1.17,3.0,False,found
 Blinkit,Festive & Occasion Needs,Urban Fest,urbanfest,19.65,36.47,16.71,20.64,1.2206,1.9823,27.0,28.0,,,,,no selling listing
-Blinkit,Festive & Occasion Needs,Voylla,voylla,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Blinkit,Festive & Occasion Needs,Voylla,voylla,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,3694.0,12.83,362.0,False,found
 Blinkit,Festive & Occasion Needs,akaar,akaar,0.0,0.0,0.0,0.0,0.0,0.0001,1.0,2.0,1684.0,4.4,117.0,False,found
 Blinkit,Festive & Occasion Needs,axlon,axlon,6.16,12.37,6.03,12.3,0.3826,0.6722,3.0,3.0,3028.0,14.4,389.0,False,found
 Blinkit,Festive & Occasion Needs,fullhouz,fullhouz,0.15,0.19,0.07,0.07,0.0095,0.0103,9.0,8.0,,,,,no selling listing
@@ -576,8 +576,8 @@ Blinkit,Garbage Bags,Ezee,ezee,53.56,47.98,52.08,45.27,4.7401,3.8694,2.0,2.0,619
 Blinkit,Garbage Bags,GHH,ghh,0.0,0.0,0.0,0.0,0.0002,0.0001,3.0,3.0,,,,,no selling listing
 Blinkit,Garbage Bags,Kuber,kuber,0.0,0.05,0.0,0.02,0.0,0.0043,1.0,1.0,,,,,no selling listing
 Blinkit,Garbage Bags,Newtone,newtone,35.48,70.63,26.58,53.53,3.1394,5.6958,6.0,6.0,15901.0,35.97,36.0,False,found
-Blinkit,Garbage Bags,Petcrux,petcrux,8.3,7.1,3.39,2.91,0.7346,0.5727,1.0,1.0,,,,,not queried
-Blinkit,Garbage Bags,SaveMore,savemore,0.0,0.0,0.0,0.0,0.0003,0.0001,1.0,1.0,,,,,not queried
+Blinkit,Garbage Bags,Petcrux,petcrux,8.3,7.1,3.39,2.91,0.7346,0.5727,1.0,1.0,6773.0,37.87,58.0,False,found
+Blinkit,Garbage Bags,SaveMore,savemore,0.0,0.0,0.0,0.0,0.0003,0.0001,1.0,1.0,,,,,no selling listing
 Blinkit,Garbage Bags,Shalimar,shalimar,88.76,188.58,69.55,148.88,7.8549,15.2079,7.0,8.0,78350.0,300.98,123.0,False,found
 Blinkit,Garbage Bags,Urgo,urgo,83.17,84.44,76.59,75.38,7.36,6.8093,3.0,3.0,,,,,no selling listing
 Blinkit,Garbage Bags,averx,averx,5.55,9.73,2.89,4.99,0.4912,0.7844,4.0,4.0,1.0,0.0,1.0,False,found
@@ -679,7 +679,7 @@ Blinkit,Home Furnishing,Billebon,billebon,7.22,9.17,2.71,3.43,0.0965,0.1215,1.0,
 Blinkit,Home Furnishing,Birch & Co,birchco,8.25,6.89,3.85,3.22,0.1102,0.0912,1.0,1.0,,,,,no selling listing
 Blinkit,Home Furnishing,Birthday Popper,birthdaypopper,5.51,3.73,1.83,1.24,0.0736,0.0494,4.0,4.0,5397.0,32.38,185.0,False,found
 Blinkit,Home Furnishing,Boldfit,boldfit,26.43,25.19,15.48,14.7,0.3529,0.3336,4.0,4.0,525202.0,2673.28,500.0,True,found
-Blinkit,Home Furnishing,Careswipe,careswipe,0.1,0.05,0.06,0.03,0.0013,0.0006,1.0,1.0,,,,,not queried
+Blinkit,Home Furnishing,Careswipe,careswipe,0.1,0.05,0.06,0.03,0.0013,0.0006,1.0,1.0,28758.0,54.31,24.0,False,found
 Blinkit,Home Furnishing,Casa-Nest,casanest,0.0,0.51,0.0,0.26,0.0,0.0068,1.0,1.0,21413.0,65.92,44.0,False,found
 Blinkit,Home Furnishing,Chocozone,chocozone,0.16,0.47,0.09,0.25,0.0022,0.0062,2.0,2.0,13783.0,46.02,152.0,False,found
 Blinkit,Home Furnishing,Chumbak,chumbak,0.21,0.16,0.15,0.11,0.0028,0.0021,7.0,6.0,4706.0,39.44,315.0,False,found
@@ -705,7 +705,7 @@ Blinkit,Home Furnishing,Dr Trust,drtrust,30.21,13.76,6.89,3.45,0.4033,0.1822,2.0
 Blinkit,Home Furnishing,Drape My Home,drapemyhome,108.17,79.36,38.33,28.83,1.4442,1.0511,55.0,58.0,42.0,0.28,16.0,False,found
 Blinkit,Home Furnishing,Dream Care,dreamcare,59.53,57.87,19.71,19.22,0.7949,0.7665,5.0,5.0,1968.0,8.24,500.0,True,found
 Blinkit,Home Furnishing,Dream Living,dreamliving,680.04,751.88,367.11,369.87,9.0793,9.9586,128.0,127.0,773.0,4.52,69.0,False,found
-Blinkit,Home Furnishing,ECO Sense,ecosense,1.95,1.6,1.36,1.17,0.026,0.0212,1.0,1.0,,,,,not queried
+Blinkit,Home Furnishing,ECO Sense,ecosense,1.95,1.6,1.36,1.17,0.026,0.0212,1.0,1.0,68.0,0.33,22.0,False,found
 Blinkit,Home Furnishing,Elegant Weavers,elegantweavers,685.93,804.92,325.21,310.94,9.1579,10.6612,67.0,66.0,26.0,0.11,21.0,False,found
 Blinkit,Home Furnishing,Elowen,elowen,7.53,4.93,2.04,1.33,0.1005,0.0653,1.0,1.0,,,,,no selling listing
 Blinkit,Home Furnishing,Enchant Home,enchanthome,3.7,3.19,2.19,1.92,0.0494,0.0422,5.0,5.0,2685.0,32.69,107.0,False,found
@@ -746,7 +746,7 @@ Blinkit,Home Furnishing,Huesland,huesland,71.11,53.39,33.66,25.08,0.9494,0.7072,
 Blinkit,Home Furnishing,Humming Bird,hummingbird,10.79,12.1,5.77,6.3,0.1441,0.1602,6.0,6.0,4729.0,12.64,4.0,False,found
 Blinkit,Home Furnishing,Imeco,imeco,3.57,2.61,1.6,1.18,0.0477,0.0346,1.0,1.0,,,,,no selling listing
 Blinkit,Home Furnishing,Impressions,impressions,0.01,0.0,0.01,0.0,0.0001,0.0001,3.0,3.0,,,,,not queried
-Blinkit,Home Furnishing,Imvelo,imvelo,1.45,2.48,1.16,1.99,0.0193,0.0328,1.0,1.0,,,,,not queried
+Blinkit,Home Furnishing,Imvelo,imvelo,1.45,2.48,1.16,1.99,0.0193,0.0328,1.0,1.0,,,,,no selling listing
 Blinkit,Home Furnishing,JSB,jsb,2.08,1.53,0.36,0.31,0.0277,0.0203,2.0,2.0,368.0,18.77,29.0,False,found
 Blinkit,Home Furnishing,Jaipur Fabric,jaipurfabric,0.53,0.5,0.23,0.2,0.007,0.0066,11.0,10.0,130.0,1.64,49.0,False,found
 Blinkit,Home Furnishing,Jockey,jockey,29.45,22.72,29.46,22.73,0.3932,0.3009,9.0,9.0,237552.0,1454.57,500.0,False,found
@@ -800,8 +800,8 @@ Blinkit,Home Furnishing,Sapana,sapana,15.02,15.69,13.98,14.06,0.2005,0.2078,43.0
 Blinkit,Home Furnishing,Saral Home,saralhome,43.61,44.41,24.48,25.24,0.5823,0.5882,31.0,31.0,30.0,0.25,3.0,False,found
 Blinkit,Home Furnishing,Sashaa World,sashaaworld,0.12,0.16,0.08,0.12,0.0016,0.0022,11.0,11.0,1825.0,11.87,238.0,False,found
 Blinkit,Home Furnishing,Sassoon,sassoon,6.49,9.65,4.61,7.72,0.0866,0.1278,3.0,3.0,990.0,5.02,352.0,False,found
-Blinkit,Home Furnishing,SaveMore,savemore,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
-Blinkit,Home Furnishing,Shanya,shanya,0.14,0.0,0.04,0.0,0.0019,0.0001,1.0,1.0,,,,,not queried
+Blinkit,Home Furnishing,SaveMore,savemore,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
+Blinkit,Home Furnishing,Shanya,shanya,0.14,0.0,0.04,0.0,0.0019,0.0001,1.0,1.0,13.0,0.02,7.0,False,found
 Blinkit,Home Furnishing,Shimmers,shimmers,4.55,4.14,2.06,1.9,0.0607,0.0548,2.0,2.0,,,,,no selling listing
 Blinkit,Home Furnishing,Skuviz,skuviz,2.83,1.55,0.87,0.46,0.0377,0.0206,2.0,2.0,4.0,0.01,1.0,False,found
 Blinkit,Home Furnishing,SleepRabbit,sleeprabbit,43.26,35.37,19.89,15.26,0.5776,0.4685,4.0,4.0,,,,,no selling listing
@@ -869,7 +869,7 @@ Blinkit,Home Improvement,Freemans,freemans,29.87,27.68,21.74,20.22,3.356,2.5868,
 Blinkit,Home Improvement,FunBlast,funblast,0.47,0.42,0.24,0.21,0.0533,0.0397,2.0,2.0,42414.0,139.03,500.0,True,found
 Blinkit,Home Improvement,G.Fidel,gfidel,0.0,0.0,0.0,0.0,0.0002,0.0,1.0,1.0,158.0,0.46,47.0,False,found
 Blinkit,Home Improvement,Hemito,hemito,6.35,6.01,3.19,3.01,0.7132,0.5621,1.0,1.0,209.0,0.87,16.0,False,found
-Blinkit,Home Improvement,Hindson,hindson,7.15,5.77,2.9,2.33,0.8034,0.539,1.0,1.0,,,,,not queried
+Blinkit,Home Improvement,Hindson,hindson,7.15,5.77,2.9,2.33,0.8034,0.539,1.0,1.0,1055.0,5.81,42.0,False,found
 Blinkit,Home Improvement,Homestrap,homestrap,5.88,5.59,3.96,3.16,0.6608,0.5228,2.0,2.0,115024.0,676.0,500.0,True,found
 Blinkit,Home Improvement,House of Quirk,houseofquirk,0.65,0.69,0.45,0.48,0.0729,0.0647,2.0,2.0,64036.0,743.18,500.0,True,found
 Blinkit,Home Improvement,Konquer Times,konquertimes,29.62,23.38,16.1,12.55,3.3278,2.1849,1.0,1.0,17516.0,65.91,85.0,False,found
@@ -885,7 +885,7 @@ Blinkit,Home Improvement,PrettyKrafts,prettykrafts,4.84,7.82,2.14,3.09,0.544,0.7
 Blinkit,Home Improvement,Royalkart,royalkart,0.11,0.04,0.02,0.01,0.012,0.0041,3.0,3.0,1710.0,9.52,74.0,False,found
 Blinkit,Home Improvement,Shalimar,shalimar,27.53,32.92,24.68,29.66,3.0928,3.0763,7.0,7.0,78350.0,300.98,123.0,False,found
 Blinkit,Home Improvement,Solstice,solstice,7.81,6.37,5.74,4.66,0.8778,0.5954,1.0,1.0,35947.0,224.89,31.0,False,found
-Blinkit,Home Improvement,Spartan,spartan,0.0,0.0,0.0,0.0,0.0003,0.0002,1.0,1.0,,,,,not queried
+Blinkit,Home Improvement,Spartan,spartan,0.0,0.0,0.0,0.0,0.0003,0.0002,1.0,1.0,18612.0,58.2,113.0,False,found
 Blinkit,Home Improvement,Themisto,themisto,0.01,0.0,0.01,0.0,0.0011,0.0002,1.0,1.0,70111.0,253.16,70.0,False,found
 Blinkit,Home Improvement,Travel Blue,travelblue,41.53,37.18,35.24,31.52,4.6663,3.4749,9.0,9.0,314.0,4.16,86.0,False,found
 Blinkit,Home Improvement,WD-40,wd40,61.21,72.1,55.14,63.73,6.8781,6.7382,2.0,2.0,43253.0,670.54,29.0,False,found
@@ -964,7 +964,7 @@ Blinkit,Kitchen & Dining Needs,Hazel,hazel,362.34,442.6,171.92,196.02,4.5577,4.9
 Blinkit,Kitchen & Dining Needs,Home Focus,homefocus,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
 Blinkit,Kitchen & Dining Needs,HomeCloud,homecloud,15.96,17.63,4.61,5.07,0.2007,0.1986,6.0,6.0,25557.0,150.38,166.0,False,found
 Blinkit,Kitchen & Dining Needs,HomeEssentials,homeessentials,31.85,34.33,12.58,13.02,0.4007,0.3866,13.0,13.0,4947.0,53.74,245.0,False,found
-Blinkit,Kitchen & Dining Needs,HomeLane,homelane,0.09,0.2,0.06,0.13,0.0012,0.0022,1.0,1.0,,,,,not queried
+Blinkit,Kitchen & Dining Needs,HomeLane,homelane,0.09,0.2,0.06,0.13,0.0012,0.0022,1.0,1.0,,,,,no selling listing
 Blinkit,Kitchen & Dining Needs,HomeShastra,homeshastra,12.09,10.32,4.32,3.72,0.152,0.1162,2.0,2.0,2972.0,38.1,69.0,False,found
 Blinkit,Kitchen & Dining Needs,Homestrap,homestrap,244.8,382.88,101.25,142.61,3.0792,4.3118,6.0,6.0,115024.0,676.0,500.0,True,found
 Blinkit,Kitchen & Dining Needs,Homez it,homezit,6.27,5.01,5.19,4.15,0.0789,0.0564,5.0,6.0,,,,,no selling listing
@@ -1135,7 +1135,7 @@ Blinkit,Party Essentials,Rengvo,rengvo,0.95,0.78,0.62,0.51,0.0898,0.0726,1.0,1.0
 Blinkit,Party Essentials,Stash Pro,stashpro,1.03,1.84,1.02,1.82,0.0972,0.17,3.0,3.0,,,,,no selling listing
 Blinkit,Party Essentials,Triace,triace,0.0,0.0,0.0,0.0,0.0003,0.0004,1.0,1.0,33.0,0.18,11.0,False,found
 Blinkit,Party Essentials,Vibhuticrafts,vibhuticrafts,4.71,2.77,3.88,2.31,0.444,0.2561,2.0,2.0,121.0,0.28,2.0,False,found
-Blinkit,Pooja Needs,Aime,aime,4.21,4.47,4.2,4.47,0.1065,0.093,1.0,1.0,,,,,not queried
+Blinkit,Pooja Needs,Aime,aime,4.21,4.47,4.2,4.47,0.1065,0.093,1.0,1.0,,,,,no selling listing
 Blinkit,Pooja Needs,Amaya Decors,amayadecors,,0.04,,0.03,,0.0008,,1.0,142.0,1.32,41.0,False,found
 Blinkit,Pooja Needs,Amogha,amogha,,0.0,,0.0,,0.0,,2.0,1617.0,7.9,8.0,False,found
 Blinkit,Pooja Needs,Amul,amul,15.27,7.36,15.26,7.36,0.3865,0.1534,1.0,1.0,,,,,not queried
@@ -1143,38 +1143,38 @@ Blinkit,Pooja Needs,Anandadeepaa,anandadeepaa,39.64,43.9,39.62,43.91,1.0036,0.91
 Blinkit,Pooja Needs,Aravi,aravi,0.58,2.39,0.21,0.69,0.0147,0.0499,8.0,8.0,,,,,no selling listing
 Blinkit,Pooja Needs,Archies,archies,0.02,0.04,0.01,0.02,0.0005,0.0008,2.0,2.0,,,,,not queried
 Blinkit,Pooja Needs,Artisyn,artisyn,0.0,,0.0,,0.0,,1.0,,,,,,no selling listing
-Blinkit,Pooja Needs,AuraCam,auracam,5.94,5.6,5.15,4.86,0.1503,0.1166,1.0,1.0,,,,,not queried
+Blinkit,Pooja Needs,AuraCam,auracam,5.94,5.6,5.15,4.86,0.1503,0.1166,1.0,1.0,3131.0,14.8,68.0,False,found
 Blinkit,Pooja Needs,Auradecor,auradecor,0.14,0.06,0.06,0.03,0.0036,0.0013,1.0,1.0,21826.0,68.14,297.0,False,found
-Blinkit,Pooja Needs,BENGALEN,bengalen,0.03,0.0,0.01,0.0,0.0007,0.0,4.0,1.0,,,,,not queried
+Blinkit,Pooja Needs,BENGALEN,bengalen,0.03,0.0,0.01,0.0,0.0007,0.0,4.0,1.0,47.0,0.41,3.0,False,found
 Blinkit,Pooja Needs,Borosil,borosil,12.84,11.94,9.95,9.27,0.325,0.2487,2.0,2.0,148240.0,1568.6,500.0,True,found
 Blinkit,Pooja Needs,Bunsak,bunsak,0.53,0.39,0.5,0.37,0.0135,0.0082,1.0,1.0,,,,,no selling listing
 Blinkit,Pooja Needs,Chandar,chandar,64.58,110.01,43.67,71.72,1.635,2.292,27.0,27.0,,,,,no selling listing
 Blinkit,Pooja Needs,Corepac,corepac,0.54,0.29,0.54,0.29,0.0137,0.006,5.0,4.0,,,,,no selling listing
 Blinkit,Pooja Needs,Cycle,cycle,85.3,96.96,73.79,89.18,2.1596,2.02,10.0,10.0,50639.0,139.9,219.0,False,found
-Blinkit,Pooja Needs,Dashakarma,dashakarma,0.01,0.03,0.01,0.02,0.0003,0.0007,1.0,1.0,,,,,not queried
-Blinkit,Pooja Needs,Dazzle,dazzle,2.9,4.81,2.84,4.72,0.0734,0.1003,1.0,1.0,,,,,not queried
-Blinkit,Pooja Needs,Dehati Pushtak,dehatipushtak,5.92,26.35,4.04,16.01,0.1499,0.5489,3.0,3.0,,,,,not queried
+Blinkit,Pooja Needs,Dashakarma,dashakarma,0.01,0.03,0.01,0.02,0.0003,0.0007,1.0,1.0,,,,,no selling listing
+Blinkit,Pooja Needs,Dazzle,dazzle,2.9,4.81,2.84,4.72,0.0734,0.1003,1.0,1.0,14.0,0.12,11.0,False,found
+Blinkit,Pooja Needs,Dehati Pushtak,dehatipushtak,5.92,26.35,4.04,16.01,0.1499,0.5489,3.0,3.0,,,,,no selling listing
 Blinkit,Pooja Needs,DiaCraft,diacraft,1.21,7.57,0.4,3.73,0.0306,0.1577,11.0,11.0,729.0,1.47,56.0,False,found
 Blinkit,Pooja Needs,Doms,doms,0.01,0.0,0.0,0.0,0.0001,0.0001,1.0,1.0,,,,,not queried
 Blinkit,Pooja Needs,Ekhasa,ekhasa,0.0,0.19,0.0,0.07,0.0001,0.0039,5.0,6.0,27659.0,174.04,398.0,False,found
 Blinkit,Pooja Needs,ExclusiveLane,exclusivelane,1.69,2.23,1.21,1.61,0.0428,0.0464,1.0,1.0,11434.0,133.0,500.0,True,found
 Blinkit,Pooja Needs,Fevicryl,fevicryl,0.01,0.0,0.01,0.0,0.0004,0.0,1.0,1.0,,,,,not queried
-Blinkit,Pooja Needs,GG Copper,ggcopper,2.97,10.63,0.59,2.14,0.0751,0.2214,1.0,1.0,,,,,not queried
-Blinkit,Pooja Needs,Har Ghar Puja,hargharpuja,0.22,0.24,0.2,0.22,0.0056,0.005,1.0,1.0,,,,,not queried
+Blinkit,Pooja Needs,GG Copper,ggcopper,2.97,10.63,0.59,2.14,0.0751,0.2214,1.0,1.0,,,,,no selling listing
+Blinkit,Pooja Needs,Har Ghar Puja,hargharpuja,0.22,0.24,0.2,0.22,0.0056,0.005,1.0,1.0,11.0,0.03,6.0,False,found
 Blinkit,Pooja Needs,Hari Darshan,haridarshan,206.12,271.32,184.6,239.57,5.2182,5.6525,11.0,11.0,6482.0,17.7,80.0,False,found
 Blinkit,Pooja Needs,Hem,hem,14.82,9.65,8.43,5.64,0.3751,0.2011,24.0,23.0,32205.0,72.43,42.0,False,found
 Blinkit,Pooja Needs,Homelites,homelites,76.77,77.22,76.74,77.23,1.9437,1.6088,2.0,2.0,,,,,no selling listing
 Blinkit,Pooja Needs,House Of Wemy,houseofwemy,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,,,,,not queried
 Blinkit,Pooja Needs,IGP,igp,0.0,0.0,0.0,0.0,0.0001,0.0001,2.0,2.0,1993.0,10.17,151.0,False,found
-Blinkit,Pooja Needs,Japam,japam,0.26,0.34,0.13,0.16,0.0065,0.007,1.0,2.0,,,,,not queried
+Blinkit,Pooja Needs,Japam,japam,0.26,0.34,0.13,0.16,0.0065,0.007,1.0,2.0,1681.0,9.51,101.0,False,found
 Blinkit,Pooja Needs,Jeevan Jyoti,jeevanjyoti,21.85,32.04,13.2,19.13,0.5532,0.6675,37.0,33.0,,,,,no selling listing
 Blinkit,Pooja Needs,Kritilife,kritilife,0.33,0.52,0.33,0.52,0.0083,0.0108,1.0,1.0,977.0,8.74,47.0,False,found
 Blinkit,Pooja Needs,Kuber,kuber,,0.34,,0.1,,0.007,,2.0,,,,,no selling listing
 Blinkit,Pooja Needs,Majik,majik,2.08,1.86,0.85,0.85,0.0526,0.0388,1.0,1.0,,,,,not queried
 Blinkit,Pooja Needs,Mangalam,mangalam,304.5,339.16,288.85,325.58,7.7089,7.0658,4.0,4.0,26789.0,87.38,20.0,False,found
 Blinkit,Pooja Needs,Mangaldeep,mangaldeep,598.12,676.66,557.59,636.77,15.1424,14.0971,38.0,38.0,39989.0,43.75,31.0,False,found
-Blinkit,Pooja Needs,Moksh,moksh,0.03,0.01,0.02,0.01,0.0007,0.0003,1.0,1.0,,,,,not queried
-Blinkit,Pooja Needs,MyRoyals,myroyals,0.42,0.36,0.18,0.18,0.0106,0.0076,4.0,5.0,,,,,not queried
+Blinkit,Pooja Needs,Moksh,moksh,0.03,0.01,0.02,0.01,0.0007,0.0003,1.0,1.0,224.0,0.87,9.0,False,found
+Blinkit,Pooja Needs,MyRoyals,myroyals,0.42,0.36,0.18,0.18,0.0106,0.0076,4.0,5.0,,,,,no selling listing
 Blinkit,Pooja Needs,Navum,navum,0.05,0.04,0.01,0.01,0.0012,0.0007,2.0,2.0,,,,,no selling listing
 Blinkit,Pooja Needs,Nirmalaya,nirmalaya,44.67,50.32,41.03,46.38,1.1309,1.0483,4.0,4.0,14153.0,37.53,155.0,False,found
 Blinkit,Pooja Needs,Om Shanthi,omshanthi,29.14,35.23,27.57,33.54,0.7377,0.7339,2.0,2.0,,,,,no selling listing
@@ -1183,33 +1183,33 @@ Blinkit,Pooja Needs,Patanjali,patanjali,30.2,39.29,30.18,39.29,0.7645,0.8184,7.0
 Blinkit,Pooja Needs,Phool,phool,119.35,123.75,105.34,107.97,3.0214,2.5782,19.0,19.0,,,,,no selling listing
 Blinkit,Pooja Needs,Pranah,pranah,2.67,3.05,2.67,2.98,0.0676,0.0635,4.0,4.0,,,,,not queried
 Blinkit,Pooja Needs,Prosperro Lumo,prosperrolumo,0.0,0.01,0.0,0.0,0.0001,0.0002,1.0,1.0,11346.0,42.08,22.0,False,found
-Blinkit,Pooja Needs,Sacredheart Crafts,sacredheartcrafts,2.52,2.52,1.5,1.46,0.0637,0.0525,8.0,8.0,,,,,not queried
+Blinkit,Pooja Needs,Sacredheart Crafts,sacredheartcrafts,2.52,2.52,1.5,1.46,0.0637,0.0525,8.0,8.0,,,,,no selling listing
 Blinkit,Pooja Needs,Satvik,satvik,53.38,18.32,30.93,10.08,1.3513,0.3816,37.0,32.0,504.0,2.06,68.0,False,found
 Blinkit,Pooja Needs,Satyam Kraft,satyamkraft,5.38,12.83,0.94,2.32,0.1361,0.2673,3.0,3.0,100459.0,400.96,500.0,True,found
 Blinkit,Pooja Needs,Servdharm,servdharm,515.61,562.01,329.23,363.19,13.0535,11.7085,87.0,86.0,12903.0,46.25,103.0,False,found
 Blinkit,Pooja Needs,Shubh Kart,shubhkart,599.03,763.97,539.01,678.75,15.1653,15.9161,39.0,39.0,,,,,no selling listing
-Blinkit,Pooja Needs,Shubh Sanskaar,shubhsanskaar,0.56,39.99,0.27,20.05,0.0142,0.8332,6.0,6.0,,,,,not queried
-Blinkit,Pooja Needs,Shubhika,shubhika,0.07,7.55,0.06,5.99,0.0017,0.1574,3.0,3.0,,,,,not queried
-Blinkit,Pooja Needs,Smizzy,smizzy,0.44,0.46,0.18,0.18,0.0113,0.0097,1.0,1.0,,,,,not queried
+Blinkit,Pooja Needs,Shubh Sanskaar,shubhsanskaar,0.56,39.99,0.27,20.05,0.0142,0.8332,6.0,6.0,,,,,no selling listing
+Blinkit,Pooja Needs,Shubhika,shubhika,0.07,7.55,0.06,5.99,0.0017,0.1574,3.0,3.0,,,,,no selling listing
+Blinkit,Pooja Needs,Smizzy,smizzy,0.44,0.46,0.18,0.18,0.0113,0.0097,1.0,1.0,,,,,no selling listing
 Blinkit,Pooja Needs,Sohum,sohum,678.11,1015.01,320.43,492.64,17.1673,21.146,51.0,51.0,958.0,5.26,31.0,False,found
-Blinkit,Pooja Needs,Soul,soul,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Blinkit,Pooja Needs,Soul,soul,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,24.0,0.07,11.0,False,found
 Blinkit,Pooja Needs,Soulflower,soulflower,0.0,0.01,0.0,0.01,0.0001,0.0002,1.0,1.0,47755.0,147.97,153.0,False,found
-Blinkit,Pooja Needs,Sri Mandir,srimandir,0.17,0.01,0.11,0.01,0.0043,0.0003,3.0,3.0,,,,,not queried
-Blinkit,Pooja Needs,Ssse Panchami,sssepanchami,0.99,1.75,0.89,1.58,0.025,0.0364,7.0,7.0,,,,,not queried
+Blinkit,Pooja Needs,Sri Mandir,srimandir,0.17,0.01,0.11,0.01,0.0043,0.0003,3.0,3.0,1440.0,12.3,30.0,False,found
+Blinkit,Pooja Needs,Ssse Panchami,sssepanchami,0.99,1.75,0.89,1.58,0.025,0.0364,7.0,7.0,,,,,no selling listing
 Blinkit,Pooja Needs,Svasti,svasti,108.5,128.92,80.66,94.15,2.7467,2.6857,87.0,86.0,1398.0,5.64,19.0,False,found
 Blinkit,Pooja Needs,Swarajya,swarajya,2.06,0.5,1.35,0.34,0.0522,0.0104,2.0,2.0,,,,,no selling listing
 Blinkit,Pooja Needs,Swastika,swastika,0.0,0.0,0.0,0.0,0.0001,0.0,3.0,2.0,,,,,no selling listing
-Blinkit,Pooja Needs,The Happiness Story,thehappinessstory,0.03,0.03,0.02,0.02,0.0007,0.0007,3.0,3.0,,,,,not queried
+Blinkit,Pooja Needs,The Happiness Story,thehappinessstory,0.03,0.03,0.02,0.02,0.0007,0.0007,3.0,3.0,12.0,0.03,5.0,False,found
 Blinkit,Pooja Needs,Tied Ribbons,tiedribbons,0.39,1.1,0.2,0.57,0.0099,0.0229,1.0,1.0,86844.0,367.14,500.0,True,found
 Blinkit,Pooja Needs,Tota,tota,0.03,0.02,0.03,0.02,0.0007,0.0004,1.0,1.0,35642.0,64.5,82.0,False,found
-Blinkit,Pooja Needs,Ttyohar,ttyohar,0.5,0.58,0.22,0.26,0.0127,0.012,7.0,7.0,,,,,not queried
-Blinkit,Pooja Needs,Twohands,twohands,0.72,0.44,0.57,0.36,0.0182,0.0092,2.0,2.0,,,,,not queried
+Blinkit,Pooja Needs,Ttyohar,ttyohar,0.5,0.58,0.22,0.26,0.0127,0.012,7.0,7.0,,,,,no selling listing
+Blinkit,Pooja Needs,Twohands,twohands,0.72,0.44,0.57,0.36,0.0182,0.0092,2.0,2.0,1017.0,3.53,21.0,False,found
 Blinkit,Pooja Needs,Unbranded,unbranded,40.35,28.81,33.19,23.98,1.0215,0.6002,6.0,7.0,245.0,1.17,3.0,False,found
 Blinkit,Pooja Needs,Urban Fest,urbanfest,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Blinkit,Pooja Needs,VVV,vvv,136.43,152.36,123.26,138.33,3.4538,3.1742,1.0,1.0,,,,,no selling listing
 Blinkit,Pooja Needs,Vibhuticrafts,vibhuticrafts,0.33,0.19,0.22,0.13,0.0085,0.0041,1.0,1.0,121.0,0.28,2.0,False,found
-Blinkit,Pooja Needs,Voylla,voylla,0.05,0.0,0.05,0.0,0.0012,0.0,1.0,1.0,,,,,not queried
-Blinkit,Pooja Needs,Waaho,waaho,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Blinkit,Pooja Needs,Voylla,voylla,0.05,0.0,0.05,0.0,0.0012,0.0,1.0,1.0,3694.0,12.83,362.0,False,found
+Blinkit,Pooja Needs,Waaho,waaho,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Blinkit,Pooja Needs,fullhouz,fullhouz,0.03,0.02,0.03,0.02,0.0007,0.0005,3.0,2.0,,,,,no selling listing
 Blinkit,Sports & Fitness,ARROW max,arrowmax,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
 Blinkit,Sports & Fitness,Aegon,aegon,1.7,1.55,0.68,0.62,0.051,0.0489,1.0,1.0,9549.0,24.47,38.0,False,found
@@ -1247,7 +1247,7 @@ Blinkit,Sports & Fitness,Quechua,quechua,4.22,3.94,3.8,3.44,0.1264,0.124,5.0,5.0
 Blinkit,Sports & Fitness,Reach,reach,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
 Blinkit,Sports & Fitness,SG,sg,23.16,26.44,22.04,25.24,0.6934,0.8314,15.0,15.0,18386.0,179.63,500.0,True,found
 Blinkit,Sports & Fitness,Slovic,slovic,517.29,626.38,207.78,236.35,15.4877,19.6975,42.0,42.0,103229.0,659.15,312.0,False,found
-Blinkit,Sports & Fitness,Spartan,spartan,0.02,0.01,0.02,0.01,0.0007,0.0003,1.0,1.0,,,,,not queried
+Blinkit,Sports & Fitness,Spartan,spartan,0.02,0.01,0.02,0.01,0.0007,0.0003,1.0,1.0,18612.0,58.2,113.0,False,found
 Blinkit,Sports & Fitness,Speedo,speedo,17.24,26.59,16.85,25.84,0.5162,0.836,26.0,26.0,3496.0,49.28,500.0,True,found
 Blinkit,Sports & Fitness,Stag,stag,7.45,9.68,6.45,8.21,0.2229,0.3045,6.0,6.0,,,,,not queried
 Blinkit,Sports & Fitness,Stiga,stiga,2.17,2.22,1.91,1.93,0.0651,0.0698,2.0,2.0,,,,,not queried
@@ -1329,32 +1329,32 @@ Blinkit,Tissues & Disposables,Anomeo,anomeo,0.04,0.03,0.03,0.01,0.0007,0.0004,1.
 Blinkit,Tissues & Disposables,Beco,beco,493.46,491.71,387.58,378.18,8.5374,7.4728,9.0,9.0,459947.0,1215.79,67.0,False,found
 Blinkit,Tissues & Disposables,Biogreen,biogreen,0.0,0.0,0.0,0.0,0.0,0.0001,3.0,3.0,216.0,1.73,27.0,False,found
 Blinkit,Tissues & Disposables,Bulfyss,bulfyss,7.29,5.73,3.9,3.17,0.1261,0.0871,1.0,1.0,681.0,1.89,24.0,False,found
-Blinkit,Tissues & Disposables,Careswipe,careswipe,0.31,0.14,0.24,0.11,0.0054,0.0021,2.0,2.0,,,,,not queried
+Blinkit,Tissues & Disposables,Careswipe,careswipe,0.31,0.14,0.24,0.11,0.0054,0.0021,2.0,2.0,28758.0,54.31,24.0,False,found
 Blinkit,Tissues & Disposables,Chuk,chuk,77.25,94.01,62.63,71.94,1.3365,1.4287,5.0,6.0,,,,,no selling listing
 Blinkit,Tissues & Disposables,Classi Bio,classibio,153.57,188.48,84.65,99.78,2.6569,2.8645,6.0,6.0,,,,,no selling listing
 Blinkit,Tissues & Disposables,Corepac,corepac,577.09,708.74,332.99,400.69,9.9842,10.7712,18.0,18.0,,,,,no selling listing
 Blinkit,Tissues & Disposables,Crystal,crystal,10.05,11.01,8.07,8.19,0.1739,0.1674,4.0,4.0,30625.0,72.44,361.0,False,found
 Blinkit,Tissues & Disposables,Easysip,easysip,60.82,68.41,26.86,30.49,1.0523,1.0396,2.0,2.0,,,,,no selling listing
 Blinkit,Tissues & Disposables,Eco Soul,ecosoul,192.14,293.02,145.06,198.08,3.3243,4.4533,8.0,8.0,8134.0,22.57,55.0,False,found
-Blinkit,Tissues & Disposables,Everyday,everyday,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,,,,,not queried
+Blinkit,Tissues & Disposables,Everyday,everyday,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,32995.0,146.44,5.0,False,found
 Blinkit,Tissues & Disposables,Ezee,ezee,3.39,3.4,2.33,2.33,0.0587,0.0517,3.0,3.0,619.0,1.53,21.0,False,found
 Blinkit,Tissues & Disposables,Ezypac,ezypac,213.27,337.27,135.01,215.97,3.6897,5.1257,17.0,17.0,199.0,0.38,13.0,False,found
-Blinkit,Tissues & Disposables,Fresh Ones,freshones,0.0,0.02,0.0,0.01,0.0,0.0002,4.0,4.0,,,,,not queried
-Blinkit,Tissues & Disposables,Freshee,freshee,0.02,0.01,0.01,0.01,0.0004,0.0002,4.0,4.0,,,,,not queried
+Blinkit,Tissues & Disposables,Fresh Ones,freshones,0.0,0.02,0.0,0.01,0.0,0.0002,4.0,4.0,,,,,no selling listing
+Blinkit,Tissues & Disposables,Freshee,freshee,0.02,0.01,0.01,0.01,0.0004,0.0002,4.0,4.0,2036.0,7.49,109.0,False,found
 Blinkit,Tissues & Disposables,Freshwrapp,freshwrapp,153.88,135.78,136.71,119.74,2.6623,2.0635,4.0,4.0,1256.0,7.29,20.0,False,found
 Blinkit,Tissues & Disposables,G.Fidel,gfidel,0.11,0.13,0.04,0.04,0.0018,0.002,1.0,1.0,158.0,0.46,47.0,False,found
 Blinkit,Tissues & Disposables,Greenvale,greenvale,264.42,353.19,151.13,180.97,4.5747,5.3676,5.0,5.0,,,,,no selling listing
 Blinkit,Tissues & Disposables,Hazel,hazel,36.87,36.39,12.66,12.57,0.638,0.5531,1.0,1.0,21333.0,140.34,500.0,True,found
 Blinkit,Tissues & Disposables,Homefresh,homefresh,196.69,265.83,102.83,129.9,3.403,4.0399,4.0,4.0,70.0,0.37,19.0,False,found
 Blinkit,Tissues & Disposables,House of Quirk,houseofquirk,0.0,,0.0,,0.0001,,1.0,,64036.0,743.18,500.0,True,found
-Blinkit,Tissues & Disposables,Imvelo,imvelo,19.06,16.12,10.64,8.69,0.3297,0.245,1.0,1.0,,,,,not queried
+Blinkit,Tissues & Disposables,Imvelo,imvelo,19.06,16.12,10.64,8.69,0.3297,0.245,1.0,1.0,,,,,no selling listing
 Blinkit,Tissues & Disposables,JK Paper,jkpaper,8.19,13.47,4.67,4.15,0.1418,0.2047,1.0,1.0,6876.0,14.82,24.0,False,found
-Blinkit,Tissues & Disposables,KLAP,klap,0.02,0.01,0.01,0.01,0.0004,0.0002,1.0,1.0,,,,,not queried
-Blinkit,Tissues & Disposables,Kitchenette,kitchenette,0.0,0.01,0.0,0.01,0.0,0.0001,3.0,3.0,,,,,not queried
-Blinkit,Tissues & Disposables,Kleenex,kleenex,0.09,0.08,0.09,0.08,0.0016,0.0013,1.0,1.0,,,,,not queried
+Blinkit,Tissues & Disposables,KLAP,klap,0.02,0.01,0.01,0.01,0.0004,0.0002,1.0,1.0,,,,,no selling listing
+Blinkit,Tissues & Disposables,Kitchenette,kitchenette,0.0,0.01,0.0,0.01,0.0,0.0001,3.0,3.0,1872.0,4.42,13.0,False,found
+Blinkit,Tissues & Disposables,Kleenex,kleenex,0.09,0.08,0.09,0.08,0.0016,0.0013,1.0,1.0,2805.0,14.95,26.0,False,found
 Blinkit,Tissues & Disposables,Kressa,kressa,74.42,109.88,42.92,64.55,1.2876,1.6699,8.0,8.0,1466.0,6.8,104.0,False,found
 Blinkit,Tissues & Disposables,Majik,majik,2.3,1.5,1.85,1.2,0.0398,0.0228,2.0,2.0,,,,,not queried
-Blinkit,Tissues & Disposables,Masking,masking,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Blinkit,Tissues & Disposables,Masking,masking,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,115.0,0.34,33.0,False,found
 Blinkit,Tissues & Disposables,Melii,melii,0.05,0.05,0.03,0.03,0.0009,0.0007,1.0,1.0,88.0,0.43,22.0,False,found
 Blinkit,Tissues & Disposables,Nature's Solutions,naturessolutions,72.94,74.94,52.0,53.97,1.262,1.139,4.0,4.0,,,,,no selling listing
 Blinkit,Tissues & Disposables,Oddy,oddy,18.03,16.89,17.24,16.73,0.312,0.2567,2.0,2.0,11474.0,23.17,12.0,False,found
@@ -1362,27 +1362,27 @@ Blinkit,Tissues & Disposables,Origami,origami,1258.17,1285.62,1029.81,1027.6,21.
 Blinkit,Tissues & Disposables,Pack N Wrap,packnwrap,50.38,57.57,34.33,39.23,0.8715,0.8749,6.0,6.0,,,,,no selling listing
 Blinkit,Tissues & Disposables,Party Propz,partypropz,1.33,1.94,0.6,1.28,0.023,0.0295,2.0,2.0,44902.0,119.9,450.0,False,found
 Blinkit,Tissues & Disposables,Paseo,paseo,137.54,205.17,86.68,100.17,2.3795,3.1181,10.0,10.0,2820.0,12.86,55.0,False,found
-Blinkit,Tissues & Disposables,Prakritii,prakritii,0.02,0.01,0.01,0.01,0.0003,0.0001,1.0,1.0,,,,,not queried
+Blinkit,Tissues & Disposables,Prakritii,prakritii,0.02,0.01,0.01,0.01,0.0003,0.0001,1.0,1.0,,,,,no selling listing
 Blinkit,Tissues & Disposables,Premier,premier,193.19,209.88,135.26,143.76,3.3424,3.1896,7.0,7.0,26460.0,78.02,200.0,False,found
-Blinkit,Tissues & Disposables,Pyramid,pyramid,0.25,0.34,0.24,0.33,0.0043,0.0052,1.0,1.0,,,,,not queried
-Blinkit,Tissues & Disposables,Qudrat,qudrat,0.01,0.02,0.01,0.02,0.0002,0.0003,3.0,3.0,,,,,not queried
-Blinkit,Tissues & Disposables,Ronsher,ronsher,0.01,0.0,0.0,0.0,0.0001,0.0,1.0,1.0,,,,,not queried
+Blinkit,Tissues & Disposables,Pyramid,pyramid,0.25,0.34,0.24,0.33,0.0043,0.0052,1.0,1.0,9.0,0.13,6.0,False,found
+Blinkit,Tissues & Disposables,Qudrat,qudrat,0.01,0.02,0.01,0.02,0.0002,0.0003,3.0,3.0,13.0,0.06,2.0,False,found
+Blinkit,Tissues & Disposables,Ronsher,ronsher,0.01,0.0,0.0,0.0,0.0001,0.0,1.0,1.0,11.0,0.03,5.0,False,found
 Blinkit,Tissues & Disposables,Rush,rush,80.28,100.26,22.33,27.1,1.3889,1.5237,1.0,1.0,,,,,no selling listing
 Blinkit,Tissues & Disposables,Scotch-Brite,scotchbrite,17.19,14.85,17.04,14.86,0.2974,0.2257,1.0,1.0,209545.0,625.86,228.0,False,found
 Blinkit,Tissues & Disposables,Selpak,selpak,48.1,44.75,44.55,41.58,0.8321,0.6801,2.0,2.0,15398.0,111.15,77.0,False,found
 Blinkit,Tissues & Disposables,Shalimar,shalimar,20.6,16.61,16.73,13.99,0.3564,0.2524,6.0,6.0,78350.0,300.98,123.0,False,found
-Blinkit,Tissues & Disposables,Sirona,sirona,16.93,15.35,16.63,15.07,0.2929,0.2333,2.0,2.0,,,,,not queried
+Blinkit,Tissues & Disposables,Sirona,sirona,16.93,15.35,16.63,15.07,0.2929,0.2333,2.0,2.0,7976.0,20.11,65.0,False,found
 Blinkit,Tissues & Disposables,Softouch,softouch,1.23,1.56,0.86,1.04,0.0212,0.0237,5.0,5.0,144726.0,395.62,75.0,False,found
-Blinkit,Tissues & Disposables,Star,star,0.0,0.01,0.0,0.01,0.0,0.0001,3.0,3.0,,,,,not queried
+Blinkit,Tissues & Disposables,Star,star,0.0,0.01,0.0,0.01,0.0,0.0001,3.0,3.0,70.0,0.97,8.0,False,found
 Blinkit,Tissues & Disposables,The Honest Home Company,thehonesthomecompany,312.65,300.17,214.57,202.73,5.4091,4.5618,10.0,10.0,9283.0,20.14,43.0,False,found
-Blinkit,Tissues & Disposables,Tulips,tulips,22.6,19.9,18.65,16.52,0.391,0.3024,1.0,1.0,,,,,not queried
+Blinkit,Tissues & Disposables,Tulips,tulips,22.6,19.9,18.65,16.52,0.391,0.3024,1.0,1.0,9593.0,19.49,170.0,False,found
 Blinkit,Tissues & Disposables,Ultra Wrap,ultrawrap,0.14,0.06,0.11,0.04,0.0024,0.0008,3.0,3.0,,,,,not queried
 Blinkit,Tissues & Disposables,Unbranded,unbranded,11.58,7.15,4.0,2.48,0.2003,0.1087,1.0,1.0,245.0,1.17,3.0,False,found
 Blinkit,Tissues & Disposables,Urgo,urgo,177.07,234.47,141.88,187.0,3.0635,3.5633,8.0,8.0,,,,,no selling listing
 Blinkit,Tissues & Disposables,Warmfinity,warmfinity,12.76,12.56,6.64,6.55,0.2207,0.1909,1.0,1.0,6139.0,8.8,29.0,False,found
-Blinkit,Tissues & Disposables,Wholesome,wholesome,3.24,4.06,1.86,2.36,0.056,0.0618,3.0,3.0,,,,,not queried
+Blinkit,Tissues & Disposables,Wholesome,wholesome,3.24,4.06,1.86,2.36,0.056,0.0618,3.0,3.0,6.0,0.15,1.0,False,found
 Blinkit,Tissues & Disposables,Wintex,wintex,380.67,435.87,302.9,351.87,6.586,6.6242,23.0,23.0,159.0,1.03,31.0,False,found
-Blinkit,Tissues & Disposables,WypAll,wypall,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Blinkit,Tissues & Disposables,WypAll,wypall,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,75.0,1.29,5.0,False,found
 Blinkit,Tissues & Disposables,averx,averx,29.95,32.71,10.9,11.86,0.5182,0.4972,2.0,2.0,1.0,0.0,1.0,False,found
 Blinkit,Tissues & Disposables,paperwrap,paperwrap,189.39,182.42,108.18,102.13,3.2767,2.7723,2.0,2.0,,,,,no selling listing
 Instamart,Bakeware & Bbq,Agaro,agaro,2.53,2.66,1.64,1.57,1.3339,1.2112,3.0,3.0,489484.0,7374.62,500.0,True,found
@@ -1396,12 +1396,12 @@ Instamart,Bakeware & Bbq,Celsera,celsera,0.2,0.2,0.11,0.11,0.1028,0.0916,1.0,1.0
 Instamart,Bakeware & Bbq,Chefman,chefman,0.07,0.03,0.03,0.01,0.036,0.0156,5.0,5.0,,,,,not queried
 Instamart,Bakeware & Bbq,Clazkit,clazkit,62.2,73.27,35.75,40.95,32.7356,33.3063,17.0,17.0,147482.0,303.39,150.0,False,found
 Instamart,Bakeware & Bbq,Dynore,dynore,3.82,4.96,1.94,1.57,2.011,2.256,5.0,5.0,12665.0,35.66,500.0,True,found
-Instamart,Bakeware & Bbq,Elephant,elephant,0.01,0.01,0.01,0.0,0.0052,0.0048,2.0,2.0,,,,,not queried
+Instamart,Bakeware & Bbq,Elephant,elephant,0.01,0.01,0.01,0.0,0.0052,0.0048,2.0,2.0,874.0,28.61,109.0,False,found
 Instamart,Bakeware & Bbq,Ellementry,ellementry,0.11,0.33,0.09,0.24,0.0604,0.1488,2.0,2.0,1407.0,21.99,152.0,False,found
 Instamart,Bakeware & Bbq,Fackelmann,fackelmann,0.01,0.0,0.0,0.0,0.0029,0.002,1.0,1.0,17.0,0.18,9.0,False,found
 Instamart,Bakeware & Bbq,Femora,femora,0.11,0.3,0.09,0.12,0.0605,0.1374,7.0,7.0,9198.0,76.45,313.0,False,found
 Instamart,Bakeware & Bbq,Frenchware,frenchware,1.52,1.33,0.94,0.83,0.7993,0.6041,4.0,4.0,16758.0,54.15,99.0,False,found
-Instamart,Bakeware & Bbq,Freshee,freshee,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Bakeware & Bbq,Freshee,freshee,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,2036.0,7.49,109.0,False,found
 Instamart,Bakeware & Bbq,Godrej Cartini,godrejcartini,0.04,0.05,0.02,0.02,0.0191,0.0224,1.0,1.0,,,,,no selling listing
 Instamart,Bakeware & Bbq,Happy Tyohaar,happytyohaar,0.0,0.0,0.0,0.0,0.0,0.0,4.0,4.0,,,,,not queried
 Instamart,Bakeware & Bbq,Hazel,hazel,1.4,1.88,0.67,0.93,0.7349,0.8545,5.0,5.0,21333.0,140.34,500.0,True,found
@@ -1422,7 +1422,7 @@ Instamart,Bakeware & Bbq,Soham Housewares,sohamhousewares,37.54,43.29,16.37,17.4
 Instamart,Bakeware & Bbq,Star Ever White,stareverwhite,0.66,1.5,0.4,0.82,0.3451,0.6837,2.0,2.0,,,,,no selling listing
 Instamart,Bakeware & Bbq,Swastik Housewares,swastikhousewares,4.67,4.88,3.41,3.47,2.457,2.2192,1.0,1.0,,,,,no selling listing
 Instamart,Bakeware & Bbq,The Honest Home Company,thehonesthomecompany,4.37,5.93,2.92,3.61,2.3015,2.6975,1.0,1.0,9283.0,20.14,43.0,False,found
-Instamart,Bakeware & Bbq,Timberluxe,timberluxe,0.01,0.01,0.01,0.01,0.0065,0.0047,2.0,2.0,,,,,not queried
+Instamart,Bakeware & Bbq,Timberluxe,timberluxe,0.01,0.01,0.01,0.01,0.0065,0.0047,2.0,2.0,,,,,no selling listing
 Instamart,Bakeware & Bbq,Tramontina,tramontina,2.68,3.43,2.13,2.66,1.4118,1.5589,3.0,3.0,8773.0,234.03,306.0,False,found
 Instamart,Bakeware & Bbq,TrustBasket,trustbasket,7.07,6.74,2.9,2.56,3.7224,3.0636,6.0,6.0,52137.0,203.27,484.0,False,found
 Instamart,Bakeware & Bbq,Unbranded,unbranded,0.0,0.0,0.0,0.0,0.0008,0.0,3.0,3.0,245.0,1.17,3.0,False,found
@@ -1471,7 +1471,7 @@ Instamart,Barware,Pasabahce,pasabahce,0.02,0.07,0.01,0.04,0.0148,0.052,19.0,18.0
 Instamart,Barware,Perch,perch,4.92,9.5,1.4,1.75,4.4698,6.7862,13.0,13.0,,,,,not queried
 Instamart,Barware,Picfest,picfest,0.89,1.6,0.53,0.61,0.8061,1.1409,19.0,19.0,928.0,5.62,43.0,False,found
 Instamart,Barware,Pure Home + Living,purehomeliving,0.08,0.09,0.06,0.04,0.075,0.0635,1.0,1.0,770.0,10.59,172.0,False,found
-Instamart,Barware,Robustt,robustt,0.11,0.12,0.05,0.05,0.102,0.0873,1.0,1.0,237121.0,4608.44,500.0,True,found
+Instamart,Barware,Robustt,robustt,0.11,0.12,0.05,0.05,0.102,0.0873,1.0,1.0,198195.0,1216.69,497.0,True,found
 Instamart,Barware,Saffron,saffron,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,23.0,0.47,12.0,False,found
 Instamart,Barware,Sanjeev Kapoor,sanjeevkapoor,0.0,0.0,0.0,0.0,0.0,0.0,6.0,6.0,142.0,1.03,32.0,False,found
 Instamart,Barware,Se7en,se7en,0.02,0.04,0.01,0.01,0.0178,0.0271,1.0,1.0,1280.0,2.57,1.0,False,found
@@ -1495,27 +1495,27 @@ Instamart,Bathware & Laundry,Bianca,bianca,0.12,0.21,0.04,0.08,0.0088,0.0136,4.0
 Instamart,Bathware & Laundry,Buildskill,buildskill,0.01,0.0,0.01,0.0,0.0007,0.0001,1.0,1.0,31613.0,496.92,140.0,False,found
 Instamart,Bathware & Laundry,Bulfyss,bulfyss,1.36,1.33,1.06,1.01,0.1034,0.086,3.0,3.0,681.0,1.89,24.0,False,found
 Instamart,Bathware & Laundry,Cello,cello,43.27,59.85,20.09,27.51,3.2777,3.8612,11.0,11.0,234321.0,1426.65,500.0,True,found
-Instamart,Bathware & Laundry,Cheston,cheston,0.0,0.01,0.0,0.0,0.0,0.0008,4.0,4.0,,,,,not queried
-Instamart,Bathware & Laundry,Clipking,clipking,0.02,0.06,0.01,0.04,0.0014,0.0036,1.0,1.0,,,,,not queried
+Instamart,Bathware & Laundry,Cheston,cheston,0.0,0.01,0.0,0.0,0.0,0.0008,4.0,4.0,,,,,no selling listing
+Instamart,Bathware & Laundry,Clipking,clipking,0.02,0.06,0.01,0.04,0.0014,0.0036,1.0,1.0,2.0,0.0,2.0,False,found
 Instamart,Bathware & Laundry,Command,command,26.38,25.56,24.04,23.36,1.9988,1.6489,15.0,14.0,55308.0,309.1,82.0,False,found
 Instamart,Bathware & Laundry,Cotton Colors,cottoncolors,0.07,0.02,0.06,0.01,0.0056,0.001,1.0,1.0,293.0,1.64,95.0,False,found
 Instamart,Bathware & Laundry,Daluci,daluci,0.12,0.13,0.02,0.03,0.0091,0.0086,1.0,1.0,128370.0,358.12,200.0,False,found
-Instamart,Bathware & Laundry,DeoDap,deodap,0.0,0.0,0.0,0.0,0.0,0.0,3.0,2.0,,,,,not queried
+Instamart,Bathware & Laundry,DeoDap,deodap,0.0,0.0,0.0,0.0,0.0,0.0,3.0,2.0,1155.0,2.52,77.0,False,found
 Instamart,Bathware & Laundry,Dream Weaverz,dreamweaverz,0.02,0.05,0.0,0.01,0.0014,0.0031,2.0,2.0,4676.0,27.41,132.0,False,found
 Instamart,Bathware & Laundry,ExclusiveLane,exclusivelane,0.16,0.06,0.08,0.02,0.0123,0.0042,2.0,2.0,11434.0,133.0,500.0,True,found
 Instamart,Bathware & Laundry,Fackelmann,fackelmann,0.73,0.54,0.45,0.3,0.0552,0.0348,1.0,1.0,17.0,0.18,9.0,False,found
 Instamart,Bathware & Laundry,Fiama,fiama,0.9,0.86,0.87,0.86,0.0679,0.0555,1.0,1.0,,,,,not queried
-Instamart,Bathware & Laundry,GOEKA,goeka,2.12,1.45,0.98,0.65,0.1604,0.0938,2.0,2.0,,,,,not queried
+Instamart,Bathware & Laundry,GOEKA,goeka,2.12,1.45,0.98,0.65,0.1604,0.0938,2.0,2.0,375.0,1.75,15.0,False,found
 Instamart,Bathware & Laundry,Gebi,gebi,6.38,7.4,4.29,4.93,0.4833,0.4772,2.0,2.0,11.0,0.06,3.0,False,found
-Instamart,Bathware & Laundry,Gimi,gimi,0.0,0.04,0.0,0.01,0.0,0.0025,1.0,1.0,,,,,not queried
-Instamart,Bathware & Laundry,Grihokon,grihokon,0.11,0.01,0.04,0.0,0.0083,0.0005,1.0,1.0,,,,,not queried
+Instamart,Bathware & Laundry,Gimi,gimi,0.0,0.04,0.0,0.01,0.0,0.0025,1.0,1.0,,,,,no selling listing
+Instamart,Bathware & Laundry,Grihokon,grihokon,0.11,0.01,0.04,0.0,0.0083,0.0005,1.0,1.0,,,,,no selling listing
 Instamart,Bathware & Laundry,HashWOW,hashwow,0.07,0.06,0.03,0.01,0.0055,0.0037,4.0,4.0,545.0,2.17,33.0,False,found
 Instamart,Bathware & Laundry,Hausen,hausen,0.11,0.07,0.06,0.03,0.0087,0.0048,3.0,3.0,,,,,not queried
 Instamart,Bathware & Laundry,Hh,hh,0.68,1.48,0.36,0.5,0.0512,0.0957,10.0,10.0,,,,,not queried
 Instamart,Bathware & Laundry,Hindware,hindware,6.78,14.16,4.73,9.6,0.514,0.9132,33.0,33.0,,,,,not queried
 Instamart,Bathware & Laundry,Home Centre,homecentre,0.02,0.21,0.02,0.2,0.0015,0.0134,6.0,6.0,6952.0,525.27,315.0,False,found
 Instamart,Bathware & Laundry,HomeEssentials,homeessentials,8.16,16.62,3.69,6.46,0.6183,1.0725,12.0,12.0,4947.0,53.74,245.0,False,found
-Instamart,Bathware & Laundry,HomeLane,homelane,1.27,0.63,0.56,0.26,0.0961,0.0408,1.0,1.0,,,,,not queried
+Instamart,Bathware & Laundry,HomeLane,homelane,1.27,0.63,0.56,0.26,0.0961,0.0408,1.0,1.0,,,,,no selling listing
 Instamart,Bathware & Laundry,Homestrap,homestrap,18.26,21.49,8.86,9.86,1.383,1.3864,5.0,5.0,115024.0,676.0,500.0,True,found
 Instamart,Bathware & Laundry,IKEA,ikea,0.03,0.02,0.02,0.01,0.0023,0.0012,10.0,10.0,24154.0,151.97,500.0,True,found
 Instamart,Bathware & Laundry,Jaquar,jaquar,0.16,0.37,0.12,0.22,0.0118,0.0237,6.0,6.0,,,,,not queried
@@ -1526,7 +1526,7 @@ Instamart,Bathware & Laundry,Kent,kent,0.15,0.05,0.06,0.02,0.0114,0.0033,1.0,1.0
 Instamart,Bathware & Laundry,Kohler,kohler,8.81,24.51,7.46,13.91,0.6674,1.5812,15.0,15.0,24758.0,631.13,456.0,False,found
 Instamart,Bathware & Laundry,Kuber,kuber,4.61,4.34,1.34,1.15,0.349,0.2798,73.0,72.0,,,,,no selling listing
 Instamart,Bathware & Laundry,Lifelong,lifelong,59.46,58.25,24.78,24.51,4.5048,3.7582,20.0,20.0,523081.0,7893.04,500.0,True,found
-Instamart,Bathware & Laundry,Maruti,maruti,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Bathware & Laundry,Maruti,maruti,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,111.0,1.05,18.0,False,found
 Instamart,Bathware & Laundry,Nautica,nautica,0.69,0.96,0.29,0.31,0.0519,0.0619,4.0,4.0,2567.0,35.37,232.0,False,found
 Instamart,Bathware & Laundry,Nayasa,nayasa,4.42,6.25,3.25,4.36,0.3346,0.4033,22.0,22.0,46620.0,271.69,500.0,True,found
 Instamart,Bathware & Laundry,Nestasia,nestasia,0.35,0.64,0.22,0.38,0.0262,0.0413,9.0,9.0,145810.0,995.63,500.0,True,found
@@ -1537,18 +1537,18 @@ Instamart,Bathware & Laundry,Plantex,plantex,0.13,0.37,0.05,0.06,0.0099,0.0237,3
 Instamart,Bathware & Laundry,PrettyKrafts,prettykrafts,153.57,201.12,53.19,59.28,11.6344,12.9757,5.0,5.0,58709.0,170.41,463.0,False,found
 Instamart,Bathware & Laundry,Pure Home + Living,purehomeliving,0.0,0.04,0.0,0.02,0.0,0.0026,1.0,1.0,770.0,10.59,172.0,False,found
 Instamart,Bathware & Laundry,Quace,quace,0.03,0.02,0.01,0.01,0.0019,0.0013,7.0,7.0,9997.0,25.36,103.0,False,found
-Instamart,Bathware & Laundry,Robustt,robustt,4.47,3.51,2.14,1.65,0.3387,0.2267,6.0,6.0,237121.0,4608.44,500.0,True,found
-Instamart,Bathware & Laundry,Ruhe,ruhe,0.64,0.44,0.47,0.32,0.0482,0.0286,3.0,3.0,,,,,not queried
+Instamart,Bathware & Laundry,Robustt,robustt,4.47,3.51,2.14,1.65,0.3387,0.2267,6.0,6.0,198195.0,1216.69,497.0,True,found
+Instamart,Bathware & Laundry,Ruhe,ruhe,0.64,0.44,0.47,0.32,0.0482,0.0286,3.0,3.0,7225.0,143.68,500.0,True,found
 Instamart,Bathware & Laundry,Saaj,saaj,17.73,20.67,10.3,11.75,1.3436,1.3333,8.0,8.0,,,,,no selling listing
-Instamart,Bathware & Laundry,Savya Home,savyahome,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Bathware & Laundry,Savya Home,savyahome,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,1.0,False,found
 Instamart,Bathware & Laundry,Se7en,se7en,24.93,21.59,17.37,17.56,1.8883,1.3926,13.0,13.0,1280.0,2.57,1.0,False,found
 Instamart,Bathware & Laundry,Senego,senego,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,24664.0,113.24,93.0,False,found
-Instamart,Bathware & Laundry,Shanya,shanya,5.98,3.64,0.86,0.5,0.4532,0.2347,9.0,9.0,,,,,not queried
+Instamart,Bathware & Laundry,Shanya,shanya,5.98,3.64,0.86,0.5,0.4532,0.2347,9.0,9.0,13.0,0.02,7.0,False,found
 Instamart,Bathware & Laundry,Shri Samriddhi Enterprises,shrisamriddhienterprises,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
-Instamart,Bathware & Laundry,Smart Shelter,smartshelter,0.05,0.06,0.02,0.02,0.0038,0.0037,3.0,3.0,,,,,not queried
+Instamart,Bathware & Laundry,Smart Shelter,smartshelter,0.05,0.06,0.02,0.02,0.0038,0.0037,3.0,3.0,2291.0,26.4,22.0,False,found
 Instamart,Bathware & Laundry,Soham Housewares,sohamhousewares,49.07,68.39,26.68,36.33,3.7177,4.4124,7.0,7.0,8.0,0.02,3.0,False,found
-Instamart,Bathware & Laundry,Spartan,spartan,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,,,,,not queried
-Instamart,Bathware & Laundry,Spiderjuice,spiderjuice,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Bathware & Laundry,Spartan,spartan,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,18612.0,58.2,113.0,False,found
+Instamart,Bathware & Laundry,Spiderjuice,spiderjuice,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,7335.0,11.7,142.0,False,found
 Instamart,Bathware & Laundry,Spotzero,spotzero,0.05,0.28,0.04,0.21,0.0036,0.0181,1.0,1.0,,,,,no selling listing
 Instamart,Bathware & Laundry,Story Home,storyhome,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Instamart,Bathware & Laundry,Swastik Housewares,swastikhousewares,75.88,92.99,47.51,54.75,5.7486,5.9992,17.0,17.0,,,,,no selling listing
@@ -1557,7 +1557,7 @@ Instamart,Bathware & Laundry,The Better Home,thebetterhome,0.06,0.19,0.01,0.05,0
 Instamart,Bathware & Laundry,Tinums,tinums,0.2,0.12,0.16,0.09,0.0153,0.0078,1.0,1.0,,,,,no selling listing
 Instamart,Bathware & Laundry,Umai,umai,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,2886.0,17.34,237.0,False,found
 Instamart,Bathware & Laundry,Unbranded,unbranded,0.0,,0.0,,0.0,,1.0,,245.0,1.17,3.0,False,found
-Instamart,Bathware & Laundry,Unwynd,unwynd,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Bathware & Laundry,Unwynd,unwynd,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,762.0,1.86,32.0,False,found
 Instamart,Bathware & Laundry,UrbanFix,urbanfix,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,2776.0,12.93,34.0,False,found
 Instamart,Bathware & Laundry,WD-40,wd40,16.16,16.73,14.33,15.62,1.224,1.0791,3.0,3.0,43253.0,670.54,29.0,False,found
 Instamart,Bathware & Laundry,WaterScience,waterscience,91.96,121.61,65.79,81.77,6.9663,7.8458,12.0,12.0,42199.0,561.3,77.0,False,found
@@ -1565,10 +1565,10 @@ Instamart,Bathware & Laundry,Wewel,wewel,18.79,23.19,8.77,10.79,1.4231,1.4963,8.
 Instamart,Bathware & Laundry,WonderStand,wonderstand,0.12,0.2,0.1,0.16,0.0091,0.0127,3.0,3.0,3162.0,17.58,67.0,False,found
 Instamart,Bathware & Laundry,Zulaxy,zulaxy,31.03,29.33,5.57,5.1,2.3511,1.8921,2.0,2.0,32955.0,89.96,30.0,False,found
 Instamart,Bathware & Laundry,amro,amro,19.03,22.04,13.7,15.19,1.4419,1.4219,24.0,25.0,,,,,no selling listing
-Instamart,Bathware & Laundry,crownsy,crownsy,1.11,1.27,0.57,0.58,0.0843,0.0818,9.0,10.0,,,,,not queried
-Instamart,Bathware & Laundry,ddesh,ddesh,0.4,0.8,0.14,0.19,0.0303,0.0517,4.0,4.0,,,,,not queried
-Instamart,Bathware & Laundry,earthfokus,earthfokus,0.0,0.03,0.0,0.02,0.0,0.0017,3.0,3.0,,,,,not queried
-Instamart,Bathware & Laundry,herbiza,herbiza,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Bathware & Laundry,crownsy,crownsy,1.11,1.27,0.57,0.58,0.0843,0.0818,9.0,10.0,,,,,no selling listing
+Instamart,Bathware & Laundry,ddesh,ddesh,0.4,0.8,0.14,0.19,0.0303,0.0517,4.0,4.0,,,,,no selling listing
+Instamart,Bathware & Laundry,earthfokus,earthfokus,0.0,0.03,0.0,0.02,0.0,0.0017,3.0,3.0,11.0,0.05,3.0,False,found
+Instamart,Bathware & Laundry,herbiza,herbiza,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Instamart,Bathware & Laundry,jalore,jalore,80.08,85.37,39.38,43.2,6.0669,5.5079,32.0,32.0,,,,,no selling listing
 Instamart,Bathware & Laundry,utilikart,utilikart,0.39,0.64,0.35,0.55,0.0296,0.0415,4.0,4.0,,,,,no selling listing
 Instamart,Bottles Flasks Tiffins,Adidas,adidas,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,52093.0,711.15,459.0,False,found
@@ -1669,16 +1669,16 @@ Instamart,Bottles Flasks Tiffins,playR,playr,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,590
 Instamart,Cleaning Tools,Am Safe-X,amsafex,1.5,1.02,0.45,0.37,0.1112,0.0566,1.0,1.0,,,,,no selling listing
 Instamart,Cleaning Tools,Bathla,bathla,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,8529.0,317.16,212.0,False,found
 Instamart,Cleaning Tools,Black+Decker,blackdecker,0.49,2.57,0.29,1.12,0.036,0.1422,1.0,1.0,17510.0,439.53,186.0,False,found
-Instamart,Cleaning Tools,Broomify,broomify,0.0,0.0,0.0,0.0,0.0001,0.0,1.0,1.0,,,,,not queried
+Instamart,Cleaning Tools,Broomify,broomify,0.0,0.0,0.0,0.0,0.0001,0.0,1.0,1.0,,,,,no selling listing
 Instamart,Cleaning Tools,Capsicum,capsicum,124.31,237.51,28.71,46.44,9.2085,13.122,1.0,1.0,,,,,no selling listing
 Instamart,Cleaning Tools,Cello,cello,36.59,39.48,23.68,24.71,2.7107,2.1811,18.0,19.0,234321.0,1426.65,500.0,True,found
 Instamart,Cleaning Tools,Chakaa chak,chakaachak,211.64,250.31,158.63,172.09,15.6772,13.8295,36.0,36.0,,,,,no selling listing
-Instamart,Cleaning Tools,Chand Suraj,chandsuraj,0.62,1.0,0.44,0.7,0.0458,0.0554,4.0,4.0,,,,,not queried
-Instamart,Cleaning Tools,Cheston,cheston,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,,,,,not queried
+Instamart,Cleaning Tools,Chand Suraj,chandsuraj,0.62,1.0,0.44,0.7,0.0458,0.0554,4.0,4.0,2878.0,6.66,12.0,False,found
+Instamart,Cleaning Tools,Cheston,cheston,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,,,,,no selling listing
 Instamart,Cleaning Tools,Clean Champ,cleanchamp,0.0,0.0,0.0,0.0,0.0001,0.0001,1.0,1.0,,,,,not queried
-Instamart,Cleaning Tools,Cleanmax,cleanmax,0.0,0.0,0.0,0.0,0.0,0.0001,1.0,3.0,,,,,not queried
+Instamart,Cleaning Tools,Cleanmax,cleanmax,0.0,0.0,0.0,0.0,0.0,0.0001,1.0,3.0,,,,,no selling listing
 Instamart,Cleaning Tools,Cotton Colors,cottoncolors,1.63,1.44,1.2,0.91,0.1205,0.0793,1.0,1.0,293.0,1.64,95.0,False,found
-Instamart,Cleaning Tools,DeoDap,deodap,0.01,0.0,0.0,0.0,0.0006,0.0,2.0,2.0,,,,,not queried
+Instamart,Cleaning Tools,DeoDap,deodap,0.01,0.0,0.0,0.0,0.0006,0.0,2.0,2.0,1155.0,2.52,77.0,False,found
 Instamart,Cleaning Tools,Gala,gala,369.22,536.49,312.04,406.02,27.3496,29.6402,42.0,42.0,137624.0,390.09,95.0,False,found
 Instamart,Cleaning Tools,Gebi,gebi,30.15,31.79,21.42,22.33,2.2335,1.7564,33.0,33.0,11.0,0.06,3.0,False,found
 Instamart,Cleaning Tools,HashWOW,hashwow,0.39,0.39,0.25,0.25,0.0289,0.0214,2.0,2.0,545.0,2.17,33.0,False,found
@@ -1689,8 +1689,8 @@ Instamart,Cleaning Tools,IKEA,ikea,0.53,0.74,0.43,0.61,0.0391,0.0409,6.0,6.0,241
 Instamart,Cleaning Tools,Java,java,9.14,8.53,3.65,3.39,0.6772,0.4714,4.0,4.0,1317.0,3.97,10.0,False,found
 Instamart,Cleaning Tools,Jaypee Plus,jaypeeplus,7.37,8.8,5.42,6.65,0.5456,0.4861,6.0,6.0,11915.0,106.81,349.0,False,found
 Instamart,Cleaning Tools,Joyo,joyo,165.36,184.27,93.74,100.2,12.249,10.1804,9.0,9.0,641.0,10.52,65.0,False,found
-Instamart,Cleaning Tools,Koparo,koparo,1.2,1.33,0.92,0.99,0.0887,0.0736,1.0,1.0,,,,,not queried
-Instamart,Cleaning Tools,Kramson,kramson,0.0,0.09,0.0,0.07,0.0,0.0051,1.0,1.0,,,,,not queried
+Instamart,Cleaning Tools,Koparo,koparo,1.2,1.33,0.92,0.99,0.0887,0.0736,1.0,1.0,54869.0,159.42,42.0,False,found
+Instamart,Cleaning Tools,Kramson,kramson,0.0,0.09,0.0,0.07,0.0,0.0051,1.0,1.0,5.0,0.02,1.0,False,found
 Instamart,Cleaning Tools,Kuber,kuber,1.07,0.95,0.45,0.37,0.0793,0.0527,26.0,26.0,,,,,no selling listing
 Instamart,Cleaning Tools,Lever Ayush,leverayush,1.51,1.98,0.9,1.11,0.1121,0.1092,3.0,3.0,,,,,not queried
 Instamart,Cleaning Tools,Lifelong,lifelong,1.46,0.58,0.71,0.28,0.1085,0.032,2.0,3.0,523081.0,7893.04,500.0,True,found
@@ -1698,18 +1698,18 @@ Instamart,Cleaning Tools,MOP N ME,mopnme,24.99,35.57,13.47,16.96,1.8508,1.9653,8
 Instamart,Cleaning Tools,NB Crafted,nbcrafted,1.56,1.59,0.95,0.99,0.1155,0.0877,1.0,1.0,828.0,4.77,24.0,False,found
 Instamart,Cleaning Tools,Nayasa,nayasa,4.2,4.49,2.54,2.5,0.3111,0.2478,8.0,8.0,46620.0,271.69,500.0,True,found
 Instamart,Cleaning Tools,Nilkamal,nilkamal,0.01,0.0,0.01,0.0,0.0004,0.0002,2.0,2.0,,,,,not queried
-Instamart,Cleaning Tools,Pranay's Kleanup,pranayskleanup,3.06,3.58,1.71,2.01,0.227,0.1976,5.0,5.0,,,,,not queried
+Instamart,Cleaning Tools,Pranay's Kleanup,pranayskleanup,3.06,3.58,1.71,2.01,0.227,0.1976,5.0,5.0,128.0,0.4,18.0,False,found
 Instamart,Cleaning Tools,Pure Home + Living,purehomeliving,0.01,0.01,0.0,0.0,0.0005,0.0006,1.0,1.0,770.0,10.59,172.0,False,found
-Instamart,Cleaning Tools,Quarant,quarant,17.43,10.4,7.75,4.69,1.2909,0.5747,1.0,1.0,,,,,not queried
+Instamart,Cleaning Tools,Quarant,quarant,17.43,10.4,7.75,4.69,1.2909,0.5747,1.0,1.0,6307.0,21.91,19.0,False,found
 Instamart,Cleaning Tools,Ranvika,ranvika,0.22,0.26,0.13,0.12,0.0166,0.0144,5.0,5.0,,,,,no selling listing
-Instamart,Cleaning Tools,Robustt,robustt,0.09,0.12,0.06,0.08,0.0064,0.0069,3.0,3.0,237121.0,4608.44,500.0,True,found
+Instamart,Cleaning Tools,Robustt,robustt,0.09,0.12,0.06,0.08,0.0064,0.0069,3.0,3.0,198195.0,1216.69,497.0,True,found
 Instamart,Cleaning Tools,Royalkart,royalkart,0.48,0.06,0.14,0.02,0.0352,0.0035,1.0,1.0,1710.0,9.52,74.0,False,found
 Instamart,Cleaning Tools,Rush,rush,18.46,19.25,7.32,7.69,1.3671,1.0633,2.0,2.0,,,,,no selling listing
 Instamart,Cleaning Tools,Saaj,saaj,0.1,0.17,0.07,0.05,0.0076,0.0095,3.0,3.0,,,,,no selling listing
 Instamart,Cleaning Tools,Scotch-Brite,scotchbrite,216.22,301.5,162.29,211.3,16.0162,16.6574,34.0,34.0,209545.0,625.86,228.0,False,found
 Instamart,Cleaning Tools,Se7en,se7en,25.0,29.49,18.99,22.98,1.8519,1.6293,14.0,14.0,1280.0,2.57,1.0,False,found
 Instamart,Cleaning Tools,Shri Samriddhi Enterprises,shrisamriddhienterprises,26.25,17.66,13.43,8.88,1.9445,0.9756,7.0,7.0,,,,,no selling listing
-Instamart,Cleaning Tools,Smart Shelter,smartshelter,0.03,0.08,0.02,0.02,0.0019,0.0042,1.0,1.0,,,,,not queried
+Instamart,Cleaning Tools,Smart Shelter,smartshelter,0.03,0.08,0.02,0.02,0.0019,0.0042,1.0,1.0,2291.0,26.4,22.0,False,found
 Instamart,Cleaning Tools,Soham Housewares,sohamhousewares,3.47,5.09,2.9,4.32,0.2572,0.2814,1.0,1.0,8.0,0.02,3.0,False,found
 Instamart,Cleaning Tools,Spotzero,spotzero,1.44,5.96,0.73,3.22,0.1065,0.3291,13.0,11.0,,,,,no selling listing
 Instamart,Cleaning Tools,Star Klean,starklean,0.02,0.01,0.01,0.01,0.0013,0.0007,5.0,5.0,,,,,not queried
@@ -1717,12 +1717,12 @@ Instamart,Cleaning Tools,Swachh,swachh,1.34,2.02,0.72,0.93,0.099,0.1114,27.0,27.
 Instamart,Cleaning Tools,Swastik Housewares,swastikhousewares,6.72,12.35,4.19,7.74,0.4979,0.6823,1.0,1.0,,,,,no selling listing
 Instamart,Cleaning Tools,The Better Home,thebetterhome,0.0,0.02,0.0,0.01,0.0,0.0009,3.0,3.0,21463.0,285.16,500.0,True,found
 Instamart,Cleaning Tools,Vidhyadevam,vidhyadevam,0.0,,0.0,,0.0,,1.0,,,,,,no selling listing
-Instamart,Cleaning Tools,Vim,vim,0.0,0.0,0.0,0.0,0.0,0.0,4.0,4.0,,,,,not queried
+Instamart,Cleaning Tools,Vim,vim,0.0,0.0,0.0,0.0,0.0,0.0,4.0,4.0,274668.0,534.19,60.0,False,found
 Instamart,Cleaning Tools,amro,amro,27.37,40.03,15.23,21.33,2.0272,2.2117,10.0,10.0,,,,,no selling listing
-Instamart,Cleaning Tools,itb,itb,0.02,0.08,0.01,0.02,0.0011,0.0043,1.0,1.0,,,,,not queried
+Instamart,Cleaning Tools,itb,itb,0.02,0.08,0.01,0.02,0.0011,0.0043,1.0,1.0,,,,,no selling listing
 Instamart,Cleaning Tools,jalore,jalore,2.6,3.47,1.67,2.07,0.1922,0.1917,4.0,4.0,,,,,no selling listing
-Instamart,Cleaning Tools,qleanup,qleanup,0.0,0.0,0.0,0.0,0.0,0.0001,1.0,1.0,,,,,not queried
-Instamart,Cleaning Tools,urbanrinse,urbanrinse,0.01,0.0,0.0,0.0,0.0005,0.0001,1.0,1.0,,,,,not queried
+Instamart,Cleaning Tools,qleanup,qleanup,0.0,0.0,0.0,0.0,0.0,0.0001,1.0,1.0,,,,,no selling listing
+Instamart,Cleaning Tools,urbanrinse,urbanrinse,0.01,0.0,0.0,0.0,0.0005,0.0001,1.0,1.0,,,,,no selling listing
 Instamart,Cleaning Tools,utilikart,utilikart,0.25,0.44,0.17,0.29,0.0182,0.0244,1.0,1.0,,,,,no selling listing
 Instamart,Cookware,Anjali,anjali,10.74,10.56,7.29,6.78,1.1189,0.5473,13.0,13.0,14592.0,75.76,233.0,False,found
 Instamart,Cookware,Bergner,bergner,356.89,841.41,161.96,352.78,37.1765,43.5962,12.0,12.0,51037.0,942.64,500.0,True,found
@@ -1801,7 +1801,7 @@ Instamart,Gardening,TrustBasket,trustbasket,62.58,106.08,26.7,37.51,44.7002,50.5
 Instamart,Gardening,Ugaoo,ugaoo,31.33,44.01,21.07,28.81,22.3758,20.956,63.0,61.0,153777.0,560.55,500.0,True,found
 Instamart,Gardening,Umai,umai,0.03,0.03,0.01,0.0,0.0179,0.0152,1.0,1.0,2886.0,17.34,237.0,False,found
 Instamart,Gardening,Vipin,vipin,0.08,0.14,0.04,0.04,0.0581,0.065,13.0,13.0,,,,,not queried
-Instamart,Gardening,ddesh,ddesh,0.86,1.38,0.47,0.61,0.6116,0.6564,4.0,4.0,,,,,not queried
+Instamart,Gardening,ddesh,ddesh,0.86,1.38,0.47,0.61,0.6116,0.6564,4.0,4.0,,,,,no selling listing
 Instamart,Gardening,mtl,mtl,0.0,0.0,0.0,0.0,0.0,0.0,3.0,3.0,,,,,not queried
 Instamart,Glasses Cups Mugs,Agaro,agaro,2.08,2.0,1.41,1.45,0.3847,0.3282,3.0,3.0,489484.0,7374.62,500.0,True,found
 Instamart,Glasses Cups Mugs,Anwaliya,anwaliya,186.4,170.28,79.62,69.07,34.5188,27.9151,43.0,42.0,995.0,3.93,70.0,False,found
@@ -1921,7 +1921,7 @@ Instamart,Home Appliances,Portronics,portronics,36.99,51.39,19.44,26.13,4.5666,3
 Instamart,Home Appliances,Qubo,qubo,0.71,3.67,0.41,1.81,0.088,0.2582,3.0,3.0,32488.0,2075.51,55.0,False,found
 Instamart,Home Appliances,Tirumala,tirumala,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Instamart,Home Appliances,Wonderchef,wonderchef,0.03,0.01,0.01,0.01,0.0037,0.0009,1.0,1.0,65401.0,974.17,446.0,False,found
-Instamart,Home Decor,Abzorb,abzorb,1.02,0.7,0.52,0.35,0.0412,0.0123,1.0,1.0,,,,,not queried
+Instamart,Home Decor,Abzorb,abzorb,1.02,0.7,0.52,0.35,0.0412,0.0123,1.0,1.0,144.0,0.34,3.0,False,found
 Instamart,Home Decor,Ajanta,ajanta,0.38,1.72,0.37,1.6,0.0154,0.0303,5.0,5.0,29437.0,76.52,48.0,False,found
 Instamart,Home Decor,Amaya Decors,amayadecors,0.0,0.06,0.0,0.01,0.0,0.0011,8.0,7.0,142.0,1.32,41.0,False,found
 Instamart,Home Decor,Amogha,amogha,0.02,0.01,0.01,0.0,0.0009,0.0002,4.0,4.0,1617.0,7.9,8.0,False,found
@@ -1937,7 +1937,7 @@ Instamart,Home Decor,Celebrations,celebrations,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,5
 Instamart,Home Decor,Celsera,celsera,0.31,0.57,0.13,0.24,0.0126,0.0101,1.0,1.0,,,,,no selling listing
 Instamart,Home Decor,Chumbak,chumbak,2.98,5.56,2.01,2.98,0.1201,0.0978,19.0,19.0,4706.0,39.44,315.0,False,found
 Instamart,Home Decor,Crompton,crompton,0.44,0.35,0.31,0.16,0.0176,0.0061,9.0,9.0,212220.0,4077.61,500.0,True,found
-Instamart,Home Decor,DeoDap,deodap,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Home Decor,DeoDap,deodap,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1155.0,2.52,77.0,False,found
 Instamart,Home Decor,Desidiya,desidiya,1623.04,4356.2,207.56,402.62,65.4451,76.6937,118.0,117.0,367863.0,1380.54,236.0,False,found
 Instamart,Home Decor,DiaCraft,diacraft,1.44,2.29,0.9,1.35,0.0581,0.0403,85.0,77.0,729.0,1.47,56.0,False,found
 Instamart,Home Decor,Doft,doft,1.12,5.01,1.1,4.92,0.045,0.0881,4.0,4.0,,,,,no selling listing
@@ -1999,7 +1999,7 @@ Instamart,Home Decor,Prosperro Lumo,prosperrolumo,0.02,0.01,0.01,0.0,0.001,0.000
 Instamart,Home Decor,Pure Home + Living,purehomeliving,1.26,2.99,1.18,2.58,0.0507,0.0527,39.0,39.0,770.0,10.59,172.0,False,found
 Instamart,Home Decor,Quace,quace,137.6,165.56,43.62,43.13,5.5485,2.9148,117.0,105.0,9997.0,25.36,103.0,False,found
 Instamart,Home Decor,RITUALISTIC,ritualistic,3.84,19.22,1.96,7.53,0.1547,0.3384,8.0,8.0,982.0,20.84,21.0,False,found
-Instamart,Home Decor,Robustt,robustt,0.01,0.0,0.0,0.0,0.0002,0.0,1.0,1.0,237121.0,4608.44,500.0,True,found
+Instamart,Home Decor,Robustt,robustt,0.01,0.0,0.0,0.0,0.0002,0.0,1.0,1.0,198195.0,1216.69,497.0,True,found
 Instamart,Home Decor,Rousrie,rousrie,1.64,2.73,0.71,1.14,0.066,0.048,2.0,2.0,11186.0,42.03,446.0,False,found
 Instamart,Home Decor,SR's,srs,0.0,0.0,0.0,0.0,0.0,0.0,11.0,11.0,,,,,no selling listing
 Instamart,Home Decor,Saaj,saaj,1.34,1.9,0.96,1.34,0.0541,0.0334,1.0,1.0,,,,,no selling listing
@@ -2043,7 +2043,7 @@ Instamart,Home Furnishing,Billebon,billebon,3.76,4.04,1.33,1.4,0.1991,0.1212,2.0
 Instamart,Home Furnishing,Biogreen,biogreen,0.04,0.02,0.04,0.02,0.0021,0.0007,2.0,2.0,216.0,1.73,27.0,False,found
 Instamart,Home Furnishing,Bombay Dyeing,bombaydyeing,0.04,0.09,0.04,0.01,0.0019,0.0027,14.0,14.0,7272.0,95.18,350.0,False,found
 Instamart,Home Furnishing,Capsicum,capsicum,54.9,99.58,17.48,25.44,2.9047,2.9904,44.0,44.0,,,,,no selling listing
-Instamart,Home Furnishing,Careswipe,careswipe,0.04,0.04,0.03,0.02,0.0024,0.0011,1.0,1.0,,,,,not queried
+Instamart,Home Furnishing,Careswipe,careswipe,0.04,0.04,0.03,0.02,0.0024,0.0011,1.0,1.0,28758.0,54.31,24.0,False,found
 Instamart,Home Furnishing,Casacraft,casacraft,0.57,1.03,0.47,0.55,0.0303,0.0309,23.0,23.0,171.0,0.55,24.0,False,found
 Instamart,Home Furnishing,Chumbak,chumbak,0.11,0.23,0.05,0.08,0.006,0.007,6.0,7.0,4706.0,39.44,315.0,False,found
 Instamart,Home Furnishing,Classic Mosquito Net,classicmosquitonet,1.05,0.86,0.56,0.46,0.0555,0.0257,10.0,10.0,19577.0,177.07,500.0,True,found
@@ -2058,7 +2058,7 @@ Instamart,Home Furnishing,Detachi,detachi,0.0,,0.0,,0.0,,2.0,,25749.0,70.42,193.
 Instamart,Home Furnishing,Dream Living,dreamliving,5.53,12.66,2.61,4.76,0.2925,0.3802,52.0,51.0,773.0,4.52,69.0,False,found
 Instamart,Home Furnishing,Dream Weaverz,dreamweaverz,15.71,20.1,5.6,6.57,0.8312,0.6037,32.0,32.0,4676.0,27.41,132.0,False,found
 Instamart,Home Furnishing,Dreamscape,dreamscape,0.04,0.0,0.01,0.0,0.002,0.0,11.0,11.0,2818.0,32.66,95.0,False,found
-Instamart,Home Furnishing,DroliaFresh,droliafresh,0.11,0.06,0.09,0.04,0.0057,0.0017,1.0,1.0,,,,,not queried
+Instamart,Home Furnishing,DroliaFresh,droliafresh,0.11,0.06,0.09,0.04,0.0057,0.0017,1.0,1.0,1268.0,5.16,24.0,False,found
 Instamart,Home Furnishing,Encasa XO,encasaxo,0.01,0.02,0.0,0.01,0.0005,0.0007,6.0,6.0,19632.0,135.05,191.0,False,found
 Instamart,Home Furnishing,Eveready,eveready,0.05,0.07,0.05,0.06,0.0028,0.002,2.0,2.0,142843.0,602.38,234.0,False,found
 Instamart,Home Furnishing,Fabindia,fabindia,0.03,0.07,0.02,0.04,0.0015,0.0022,3.0,3.0,,,,,not queried
@@ -2098,7 +2098,7 @@ Instamart,Home Furnishing,Lifelong,lifelong,1.42,1.09,0.51,0.26,0.0753,0.0328,3.
 Instamart,Home Furnishing,Livpure,livpure,0.3,1.82,0.03,0.19,0.0158,0.0546,7.0,7.0,8395.0,735.52,69.0,False,found
 Instamart,Home Furnishing,Luxe Home International,luxehomeinternational,0.17,0.23,0.04,0.05,0.009,0.0069,11.0,12.0,17755.0,94.89,500.0,True,found
 Instamart,Home Furnishing,Mad Over Print,madoverprint,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
-Instamart,Home Furnishing,Majestique,majestique,0.0,0.02,0.0,0.01,0.0,0.0006,2.0,2.0,,,,,not queried
+Instamart,Home Furnishing,Majestique,majestique,0.0,0.02,0.0,0.01,0.0,0.0006,2.0,2.0,1891.0,4.89,187.0,False,found
 Instamart,Home Furnishing,Meguiar's,meguiars,0.04,0.11,0.02,0.05,0.002,0.0033,2.0,2.0,5112.0,77.08,76.0,False,found
 Instamart,Home Furnishing,Monte Carlo,montecarlo,0.73,1.58,0.61,1.15,0.0387,0.0474,157.0,155.0,,,,,not queried
 Instamart,Home Furnishing,Mush,mush,0.15,0.11,0.1,0.04,0.0081,0.0034,13.0,13.0,5625.0,55.7,283.0,False,found
@@ -2119,7 +2119,7 @@ Instamart,Home Furnishing,Premier,premier,18.32,17.76,14.44,14.25,0.9692,0.5332,
 Instamart,Home Furnishing,PrettyKrafts,prettykrafts,16.24,18.54,3.13,3.16,0.8593,0.5566,14.0,14.0,58709.0,170.41,463.0,False,found
 Instamart,Home Furnishing,Pure Home + Living,purehomeliving,0.0,,0.0,,0.0,,1.0,,770.0,10.59,172.0,False,found
 Instamart,Home Furnishing,Raymond,raymond,44.53,270.38,12.76,61.65,2.3558,8.1194,9.0,9.0,8977.0,99.67,500.0,True,found
-Instamart,Home Furnishing,Robustt,robustt,3.79,3.84,2.51,2.44,0.2003,0.1152,3.0,3.0,237121.0,4608.44,500.0,True,found
+Instamart,Home Furnishing,Robustt,robustt,3.79,3.84,2.51,2.44,0.2003,0.1152,3.0,3.0,198195.0,1216.69,497.0,True,found
 Instamart,Home Furnishing,Roma Puf,romapuf,0.03,0.03,0.02,0.02,0.0016,0.0008,1.0,1.0,437.0,4.08,25.0,False,found
 Instamart,Home Furnishing,Roxmac,roxmac,0.17,0.13,0.05,0.04,0.0089,0.004,1.0,1.0,4.0,0.04,1.0,False,found
 Instamart,Home Furnishing,Rush,rush,2.97,1.87,1.44,0.89,0.1569,0.0561,1.0,1.0,,,,,no selling listing
@@ -2180,7 +2180,7 @@ Instamart,Jars Containers Holders,Clazkit,clazkit,86.75,93.88,42.47,45.49,9.9709
 Instamart,Jars Containers Holders,Crystal,crystal,0.2,0.49,0.11,0.2,0.0231,0.0419,1.0,1.0,30625.0,72.44,361.0,False,found
 Instamart,Jars Containers Holders,Cutting Edge,cuttingedge,0.07,0.13,0.05,0.06,0.0077,0.0108,11.0,11.0,5494.0,30.94,500.0,True,found
 Instamart,Jars Containers Holders,Deli,deli,0.63,0.5,0.31,0.25,0.072,0.043,3.0,3.0,1428.0,6.22,96.0,False,found
-Instamart,Jars Containers Holders,Dr. Bio,drbio,0.19,0.09,0.1,0.05,0.022,0.0073,1.0,1.0,,,,,not queried
+Instamart,Jars Containers Holders,Dr. Bio,drbio,0.19,0.09,0.1,0.05,0.022,0.0073,1.0,1.0,133.0,0.36,17.0,False,found
 Instamart,Jars Containers Holders,Dynore,dynore,3.27,4.0,1.9,2.18,0.3757,0.3416,2.0,2.0,12665.0,35.66,500.0,True,found
 Instamart,Jars Containers Holders,Eden & Brooks,edenbrooks,0.76,0.13,0.28,0.05,0.0868,0.0112,1.0,1.0,3.0,0.01,2.0,False,found
 Instamart,Jars Containers Holders,Eha,eha,0.0,0.02,0.0,0.0,0.0,0.0016,4.0,4.0,30470.0,192.71,500.0,True,found
@@ -2191,11 +2191,11 @@ Instamart,Jars Containers Holders,Femora,femora,4.66,7.2,4.05,5.76,0.5359,0.6155
 Instamart,Jars Containers Holders,Frenchware,frenchware,0.02,0.06,0.01,0.01,0.0025,0.0048,2.0,2.0,16758.0,54.15,99.0,False,found
 Instamart,Jars Containers Holders,Ganesh,ganesh,8.54,8.82,4.47,4.84,0.9818,0.7536,2.0,2.0,108422.0,208.23,206.0,False,found
 Instamart,Jars Containers Holders,Glass Ideas,glassideas,95.21,108.17,46.31,51.34,10.9436,9.245,34.0,34.0,,,,,no selling listing
-Instamart,Jars Containers Holders,Grihokon,grihokon,0.01,0.04,0.01,0.02,0.0017,0.0035,1.0,1.0,,,,,not queried
+Instamart,Jars Containers Holders,Grihokon,grihokon,0.01,0.04,0.01,0.02,0.0017,0.0035,1.0,1.0,,,,,no selling listing
 Instamart,Jars Containers Holders,Hazel,hazel,0.67,2.31,0.31,0.65,0.0775,0.197,4.0,4.0,21333.0,140.34,500.0,True,found
 Instamart,Jars Containers Holders,Home Centre,homecentre,1.63,15.85,1.59,13.24,0.1873,1.3543,53.0,53.0,6952.0,525.27,315.0,False,found
 Instamart,Jars Containers Holders,HomeEssentials,homeessentials,0.58,1.02,0.34,0.56,0.0668,0.0873,4.0,4.0,4947.0,53.74,245.0,False,found
-Instamart,Jars Containers Holders,HomeLane,homelane,0.03,0.06,0.02,0.03,0.0038,0.0049,1.0,1.0,,,,,not queried
+Instamart,Jars Containers Holders,HomeLane,homelane,0.03,0.06,0.02,0.03,0.0038,0.0049,1.0,1.0,,,,,no selling listing
 Instamart,Jars Containers Holders,HomeStop,homestop,0.18,0.49,0.09,0.18,0.0208,0.0422,19.0,21.0,,,,,no selling listing
 Instamart,Jars Containers Holders,IKEA,ikea,2.03,3.1,1.58,2.3,0.2338,0.265,12.0,12.0,24154.0,151.97,500.0,True,found
 Instamart,Jars Containers Holders,Ireka Homes,irekahomes,1.3,1.83,0.89,0.93,0.1497,0.1565,4.0,4.0,1691.0,16.5,157.0,False,found
@@ -2268,22 +2268,22 @@ Instamart,Kitchen Appliances,Usha,usha,0.02,0.0,0.01,0.0,0.0013,0.0,1.0,1.0,3687
 Instamart,Kitchen Appliances,Wonderchef,wonderchef,11.52,18.52,4.93,7.1,0.7384,0.7984,19.0,19.0,65401.0,974.17,446.0,False,found
 Instamart,Kitchen Cleaning,Chakaa chak,chakaachak,0.34,0.42,0.32,0.37,0.0874,0.0973,3.0,3.0,,,,,no selling listing
 Instamart,Kitchen Cleaning,Clazkit,clazkit,45.13,43.34,16.36,15.33,11.5718,10.0795,2.0,2.0,147482.0,303.39,150.0,False,found
-Instamart,Kitchen Cleaning,Exo,exo,0.0,0.0,0.0,0.0,0.0,0.0001,1.0,1.0,,,,,not queried
+Instamart,Kitchen Cleaning,Exo,exo,0.0,0.0,0.0,0.0,0.0,0.0001,1.0,1.0,104747.0,64.26,27.0,False,found
 Instamart,Kitchen Cleaning,Gala,gala,82.39,96.33,58.48,59.81,21.1261,22.4028,9.0,9.0,137624.0,390.09,95.0,False,found
 Instamart,Kitchen Cleaning,Gebi,gebi,3.08,2.73,2.48,2.23,0.7906,0.6347,5.0,5.0,11.0,0.06,3.0,False,found
 Instamart,Kitchen Cleaning,Irida Naturals,iridanaturals,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,3284.0,15.15,156.0,False,found
-Instamart,Kitchen Cleaning,Koparo,koparo,0.02,0.02,0.01,0.01,0.0042,0.0035,1.0,1.0,,,,,not queried
+Instamart,Kitchen Cleaning,Koparo,koparo,0.02,0.02,0.01,0.01,0.0042,0.0035,1.0,1.0,54869.0,159.42,42.0,False,found
 Instamart,Kitchen Cleaning,Kuber,kuber,0.49,0.4,0.16,0.13,0.1261,0.0931,5.0,5.0,,,,,no selling listing
-Instamart,Kitchen Cleaning,Robustt,robustt,2.25,3.71,1.59,2.58,0.5767,0.8626,1.0,1.0,237121.0,4608.44,500.0,True,found
+Instamart,Kitchen Cleaning,Robustt,robustt,2.25,3.71,1.59,2.58,0.5767,0.8626,1.0,1.0,198195.0,1216.69,497.0,True,found
 Instamart,Kitchen Cleaning,Scotch-Brite,scotchbrite,210.4,236.27,191.72,210.38,53.9483,54.9462,24.0,24.0,209545.0,625.86,228.0,False,found
 Instamart,Kitchen Cleaning,Se7en,se7en,6.97,5.04,5.79,4.14,1.786,1.1728,4.0,4.0,1280.0,2.57,1.0,False,found
-Instamart,Kitchen Cleaning,Shinezap,shinezap,13.34,17.05,9.17,11.23,3.4212,3.9648,4.0,4.0,,,,,not queried
+Instamart,Kitchen Cleaning,Shinezap,shinezap,13.34,17.05,9.17,11.23,3.4212,3.9648,4.0,4.0,518.0,0.07,1.0,False,found
 Instamart,Kitchen Cleaning,Shri Samriddhi Enterprises,shrisamriddhienterprises,0.23,0.11,0.14,0.06,0.0584,0.0252,1.0,1.0,,,,,no selling listing
 Instamart,Kitchen Cleaning,Soham Housewares,sohamhousewares,1.39,1.31,0.88,0.79,0.3567,0.3044,1.0,1.0,8.0,0.02,3.0,False,found
-Instamart,Kitchen Cleaning,Swype,swype,7.4,6.24,3.91,3.47,1.8975,1.4518,9.0,9.0,,,,,not queried
+Instamart,Kitchen Cleaning,Swype,swype,7.4,6.24,3.91,3.47,1.8975,1.4518,9.0,9.0,,,,,no selling listing
 Instamart,Kitchen Cleaning,The Artment,theartment,0.06,0.09,0.05,0.07,0.016,0.0204,1.0,1.0,,,,,no selling listing
 Instamart,Kitchen Cleaning,Utensila,utensila,0.01,0.01,0.01,0.0,0.003,0.0018,1.0,1.0,,,,,no selling listing
-Instamart,Kitchen Cleaning,Vim,vim,0.0,0.01,0.0,0.01,0.0002,0.0025,2.0,2.0,,,,,not queried
+Instamart,Kitchen Cleaning,Vim,vim,0.0,0.01,0.0,0.01,0.0002,0.0025,2.0,2.0,274668.0,534.19,60.0,False,found
 Instamart,Kitchen Cleaning,ivs,ivs,16.5,16.93,8.92,9.39,4.2299,3.9364,6.0,6.0,,,,,no selling listing
 Instamart,Kitchen Tools,Agaro,agaro,35.34,35.16,16.72,16.51,5.0492,4.0879,4.0,4.0,489484.0,7374.62,500.0,True,found
 Instamart,Kitchen Tools,Anjali,anjali,24.65,28.48,16.41,17.73,3.5211,3.3113,19.0,19.0,14592.0,75.76,233.0,False,found
@@ -2323,7 +2323,7 @@ Instamart,Kitchen Tools,Petals,petals,0.1,0.1,0.07,0.06,0.0138,0.012,10.0,10.0,9
 Instamart,Kitchen Tools,Picfest,picfest,0.14,0.13,0.06,0.06,0.0197,0.0151,1.0,1.0,928.0,5.62,43.0,False,found
 Instamart,Kitchen Tools,Prestige,prestige,16.04,17.49,12.18,13.09,2.2915,2.0336,1.0,1.0,295220.0,6657.63,500.0,True,found
 Instamart,Kitchen Tools,Ritu,ritu,2.89,3.88,2.41,3.13,0.4124,0.4516,7.0,7.0,4419.0,5.59,4.0,False,found
-Instamart,Kitchen Tools,Robustt,robustt,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,237121.0,4608.44,500.0,True,found
+Instamart,Kitchen Tools,Robustt,robustt,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,198195.0,1216.69,497.0,True,found
 Instamart,Kitchen Tools,Saaj,saaj,0.05,0.07,0.05,0.06,0.0075,0.0085,4.0,4.0,,,,,no selling listing
 Instamart,Kitchen Tools,Se7en,se7en,2.48,2.3,2.1,2.01,0.3537,0.2672,1.0,1.0,1280.0,2.57,1.0,False,found
 Instamart,Kitchen Tools,Senego,senego,16.79,20.33,6.32,7.65,2.399,2.3639,1.0,1.0,24664.0,113.24,93.0,False,found
@@ -2398,7 +2398,7 @@ Instamart,Linen And Furnishing,Nestasia,nestasia,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
 Instamart,Linen And Furnishing,Se7en,se7en,0.0,0.0,0.0,0.0,0.0023,0.0,1.0,1.0,1280.0,2.57,1.0,False,found
 Instamart,Linen And Furnishing,Sleepsia,sleepsia,4.87,3.74,1.77,1.25,3.0449,1.4966,2.0,2.0,1939.0,20.47,139.0,False,found
 Instamart,Linen And Furnishing,Sleepycat,sleepycat,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,24268.0,945.02,531.0,False,found
-Instamart,Linen And Furnishing,Smart Shelter,smartshelter,0.03,0.02,0.03,0.01,0.0183,0.0074,1.0,1.0,,,,,not queried
+Instamart,Linen And Furnishing,Smart Shelter,smartshelter,0.03,0.02,0.03,0.01,0.0183,0.0074,1.0,1.0,2291.0,26.4,22.0,False,found
 Instamart,Linen And Furnishing,Spaces,spaces,0.0,0.0,0.0,0.0,0.0,0.0,2.0,3.0,1836.0,16.75,203.0,False,found
 Instamart,Linen And Furnishing,Stoa Paris,stoaparis,0.76,1.36,0.63,1.0,0.4765,0.5444,3.0,3.0,,,,,not queried
 Instamart,Linen And Furnishing,Story Home,storyhome,4.74,14.75,2.48,6.28,2.9643,5.8985,14.0,14.0,,,,,no selling listing
@@ -2494,7 +2494,7 @@ Instamart,Plates Bowls Crockery,Solara,solara,2.42,5.81,1.02,2.41,0.4653,0.5756,
 Instamart,Plates Bowls Crockery,Sumeet,sumeet,20.66,33.01,8.9,13.41,3.9732,3.2686,29.0,30.0,66173.0,587.85,500.0,True,found
 Instamart,Plates Bowls Crockery,The Earth Store,theearthstore,12.66,20.31,4.8,6.08,2.435,2.011,13.0,13.0,21158.0,139.0,500.0,True,found
 Instamart,Plates Bowls Crockery,The Wishing Chair,thewishingchair,0.15,0.14,0.1,0.05,0.0297,0.014,7.0,7.0,,,,,not queried
-Instamart,Plates Bowls Crockery,Timberluxe,timberluxe,0.02,0.1,0.01,0.02,0.0039,0.0097,1.0,1.0,,,,,not queried
+Instamart,Plates Bowls Crockery,Timberluxe,timberluxe,0.02,0.1,0.01,0.02,0.0039,0.0097,1.0,1.0,,,,,no selling listing
 Instamart,Plates Bowls Crockery,Trisara,trisara,0.46,0.43,0.24,0.18,0.088,0.0426,5.0,5.0,,,,,not queried
 Instamart,Plates Bowls Crockery,Tupperware,tupperware,3.32,8.72,1.98,4.7,0.6386,0.863,6.0,6.0,24881.0,154.36,500.0,True,found
 Instamart,Plates Bowls Crockery,UrbanFix,urbanfix,0.75,1.23,0.11,0.16,0.145,0.1217,1.0,1.0,2776.0,12.93,34.0,False,found
@@ -2504,61 +2504,61 @@ Instamart,Plates Bowls Crockery,Wonderchef,wonderchef,5.04,13.24,2.09,5.55,0.968
 Instamart,Plates Bowls Crockery,attro,attro,0.19,0.22,0.12,0.12,0.0371,0.0215,1.0,1.0,23960.0,73.12,73.0,False,found
 Instamart,Pooja Needs,Archies,archies,0.13,0.09,0.12,0.08,0.0116,0.0051,2.0,2.0,,,,,not queried
 Instamart,Pooja Needs,Aromahpure,aromahpure,0.11,0.12,0.09,0.08,0.0093,0.0072,3.0,3.0,41580.0,96.83,240.0,False,found
-Instamart,Pooja Needs,Art of Puja,artofpuja,0.07,0.08,0.07,0.07,0.0063,0.0045,8.0,8.0,,,,,not queried
+Instamart,Pooja Needs,Art of Puja,artofpuja,0.07,0.08,0.07,0.07,0.0063,0.0045,8.0,8.0,104.0,0.47,13.0,False,found
 Instamart,Pooja Needs,Artisyn,artisyn,0.9,1.36,0.27,0.36,0.0787,0.0797,6.0,5.0,,,,,no selling listing
 Instamart,Pooja Needs,Borosil,borosil,0.61,0.86,0.59,0.8,0.053,0.05,1.0,1.0,148240.0,1568.6,500.0,True,found
 Instamart,Pooja Needs,Chandar,chandar,6.15,9.64,4.03,5.41,0.5348,0.5638,16.0,16.0,,,,,no selling listing
 Instamart,Pooja Needs,Cock Brand,cockbrand,0.09,0.04,0.01,0.01,0.0081,0.0022,26.0,27.0,1.0,0.0,1.0,False,found
-Instamart,Pooja Needs,Cock Wow,cockwow,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Pooja Needs,Cock Wow,cockwow,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Instamart,Pooja Needs,Cycle,cycle,42.84,52.22,39.37,48.25,3.7251,3.054,13.0,13.0,50639.0,139.9,219.0,False,found
-Instamart,Pooja Needs,Dashakarma,dashakarma,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
-Instamart,Pooja Needs,Dazzle,dazzle,0.6,0.37,0.58,0.36,0.0521,0.0215,1.0,1.0,,,,,not queried
+Instamart,Pooja Needs,Dashakarma,dashakarma,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
+Instamart,Pooja Needs,Dazzle,dazzle,0.6,0.37,0.58,0.36,0.0521,0.0215,1.0,1.0,14.0,0.12,11.0,False,found
 Instamart,Pooja Needs,DiaCraft,diacraft,0.81,0.55,0.57,0.27,0.0704,0.0323,71.0,63.0,729.0,1.47,56.0,False,found
-Instamart,Pooja Needs,Eco Friend,ecofriend,0.0,,0.0,,0.0,,1.0,,,,,,not queried
+Instamart,Pooja Needs,Eco Friend,ecofriend,0.0,,0.0,,0.0,,1.0,,,,,,no selling listing
 Instamart,Pooja Needs,Ekhasa,ekhasa,0.31,0.23,0.12,0.13,0.0268,0.0135,1.0,1.0,27659.0,174.04,398.0,False,found
-Instamart,Pooja Needs,Farmerr,farmerr,7.28,,5.81,,0.6333,,2.0,,,,,,not queried
+Instamart,Pooja Needs,Farmerr,farmerr,7.28,,5.81,,0.6333,,2.0,,,,,,no selling listing
 Instamart,Pooja Needs,Ganesh,ganesh,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,108422.0,208.23,206.0,False,found
-Instamart,Pooja Needs,Giri,giri,0.0,0.0,0.0,0.0,0.0,0.0,3.0,3.0,,,,,not queried
-Instamart,Pooja Needs,Gita Press,gitapress,0.0,0.0,0.0,0.0,0.0,0.0,3.0,3.0,,,,,not queried
+Instamart,Pooja Needs,Giri,giri,0.0,0.0,0.0,0.0,0.0,0.0,3.0,3.0,3206.0,5.67,92.0,False,found
+Instamart,Pooja Needs,Gita Press,gitapress,0.0,0.0,0.0,0.0,0.0,0.0,3.0,3.0,62.0,0.08,5.0,False,found
 Instamart,Pooja Needs,Gold Winner,goldwinner,33.28,41.02,32.25,39.78,2.8936,2.399,1.0,1.0,,,,,no selling listing
 Instamart,Pooja Needs,Happy Tyohaar,happytyohaar,11.6,21.7,6.44,10.06,1.009,1.2691,55.0,56.0,,,,,not queried
-Instamart,Pooja Needs,Home Light,homelight,7.1,5.36,6.37,4.82,0.6173,0.3132,1.0,1.0,,,,,not queried
+Instamart,Pooja Needs,Home Light,homelight,7.1,5.36,6.37,4.82,0.6173,0.3132,1.0,1.0,,,,,no selling listing
 Instamart,Pooja Needs,Homelites,homelites,14.73,15.39,13.79,15.26,1.2813,0.9002,1.0,1.0,,,,,no selling listing
 Instamart,Pooja Needs,Hoovu Fresh,hoovufresh,0.04,0.05,0.04,0.04,0.0039,0.003,3.0,3.0,,,,,not queried
 Instamart,Pooja Needs,House of Festivals,houseoffestivals,0.76,1.5,0.42,0.47,0.0659,0.0874,30.0,30.0,,,,,not queried
-Instamart,Pooja Needs,Janamaz,janamaz,,0.0,,0.0,,0.0,,1.0,,,,,not queried
+Instamart,Pooja Needs,Janamaz,janamaz,,0.0,,0.0,,0.0,,1.0,,,,,no selling listing
 Instamart,Pooja Needs,Karpure,karpure,11.99,18.19,10.57,15.89,1.0428,1.0637,3.0,3.0,,,,,no selling listing
 Instamart,Pooja Needs,Mad Over Print,madoverprint,0.0,1.67,0.0,0.61,0.0003,0.0976,5.0,5.0,,,,,no selling listing
 Instamart,Pooja Needs,Mangalam,mangalam,23.65,23.46,22.3,22.21,2.0567,1.3718,4.0,4.0,26789.0,87.38,20.0,False,found
 Instamart,Pooja Needs,Mangaldeep,mangaldeep,165.17,227.68,144.48,199.32,14.3625,13.3145,28.0,27.0,39989.0,43.75,31.0,False,found
-Instamart,Pooja Needs,Mohan Publications,mohanpublications,0.0,0.0,0.0,0.0,0.0,0.0001,1.0,1.0,,,,,not queried
-Instamart,Pooja Needs,Neha,neha,0.01,0.0,0.01,0.0,0.0011,0.0,2.0,2.0,,,,,not queried
+Instamart,Pooja Needs,Mohan Publications,mohanpublications,0.0,0.0,0.0,0.0,0.0,0.0001,1.0,1.0,747.0,1.15,22.0,False,found
+Instamart,Pooja Needs,Neha,neha,0.01,0.0,0.01,0.0,0.0011,0.0,2.0,2.0,42.0,0.5,8.0,False,found
 Instamart,Pooja Needs,Nestasia,nestasia,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,145810.0,995.63,500.0,True,found
 Instamart,Pooja Needs,Om Bhakti,ombhakti,136.87,204.05,98.21,148.21,11.9021,11.9329,33.0,33.0,7.0,0.02,3.0,False,found
 Instamart,Pooja Needs,Om Shanthi,omshanthi,48.04,51.7,44.89,48.25,4.1771,3.0233,3.0,3.0,,,,,no selling listing
 Instamart,Pooja Needs,Oye Happy,oyehappy,10.16,11.24,6.5,4.37,0.8834,0.6574,18.0,19.0,6619.0,13.9,165.0,False,found
 Instamart,Pooja Needs,Phool,phool,68.8,92.1,46.85,68.97,5.9823,5.3858,36.0,36.0,,,,,no selling listing
-Instamart,Pooja Needs,Phulwaa,phulwaa,24.97,25.11,14.9,16.08,2.1715,1.4684,15.0,15.0,,,,,not queried
+Instamart,Pooja Needs,Phulwaa,phulwaa,24.97,25.11,14.9,16.08,2.1715,1.4684,15.0,15.0,,,,,no selling listing
 Instamart,Pooja Needs,Picfest,picfest,0.24,0.05,0.05,0.02,0.0212,0.0028,21.0,21.0,928.0,5.62,43.0,False,found
 Instamart,Pooja Needs,Pichai,pichai,0.96,0.92,0.45,0.2,0.0833,0.0539,9.0,7.0,,,,,no selling listing
 Instamart,Pooja Needs,Pitambari,pitambari,19.84,20.9,17.39,18.35,1.7253,1.2222,2.0,2.0,,,,,not queried
 Instamart,Pooja Needs,Quace,quace,0.19,0.47,0.11,0.23,0.0163,0.0272,10.0,10.0,9997.0,25.36,103.0,False,found
-Instamart,Pooja Needs,Saraswati,saraswati,0.0,0.0,0.0,0.0,0.0002,0.0,1.0,1.0,,,,,not queried
+Instamart,Pooja Needs,Saraswati,saraswati,0.0,0.0,0.0,0.0,0.0002,0.0,1.0,1.0,11.0,0.09,2.0,False,found
 Instamart,Pooja Needs,Satvik,satvik,24.99,63.2,16.95,30.38,2.1728,3.6959,74.0,74.0,504.0,2.06,68.0,False,found
 Instamart,Pooja Needs,Shoppr Smart,shopprsmart,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Instamart,Pooja Needs,Shri Samriddhi Enterprises,shrisamriddhienterprises,17.2,28.79,11.69,18.1,1.4957,1.6838,25.0,25.0,,,,,no selling listing
-Instamart,Pooja Needs,Shri Samridhdhi,shrisamridhdhi,2.13,3.95,1.19,1.46,0.1855,0.2312,4.0,4.0,,,,,not queried
+Instamart,Pooja Needs,Shri Samridhdhi,shrisamridhdhi,2.13,3.95,1.19,1.46,0.1855,0.2312,4.0,4.0,,,,,no selling listing
 Instamart,Pooja Needs,Shubh Kart,shubhkart,182.43,312.57,161.66,261.57,15.8633,18.2791,64.0,64.0,,,,,no selling listing
-Instamart,Pooja Needs,Simdur,simdur,,0.0,,0.0,,0.0,,1.0,,,,,not queried
+Instamart,Pooja Needs,Simdur,simdur,,0.0,,0.0,,0.0,,1.0,,,,,no selling listing
 Instamart,Pooja Needs,Soulflower,soulflower,13.38,17.62,7.11,9.04,1.1634,1.0303,17.0,16.0,47755.0,147.97,153.0,False,found
 Instamart,Pooja Needs,Star Toys India,startoysindia,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
-Instamart,Pooja Needs,Swami Ji,swamiji,0.11,0.1,0.05,0.05,0.0092,0.006,3.0,3.0,,,,,not queried
+Instamart,Pooja Needs,Swami Ji,swamiji,0.11,0.1,0.05,0.05,0.0092,0.006,3.0,3.0,,,,,no selling listing
 Instamart,Pooja Needs,Swastik Housewares,swastikhousewares,1.47,3.15,1.24,1.67,0.1278,0.1842,1.0,1.0,,,,,no selling listing
 Instamart,Pooja Needs,Tota,tota,0.23,0.11,0.12,0.04,0.0201,0.0063,20.0,21.0,35642.0,64.5,82.0,False,found
-Instamart,Pooja Needs,Ullas,ullas,19.24,16.88,15.45,15.71,1.6732,0.9871,1.0,1.0,,,,,not queried
+Instamart,Pooja Needs,Ullas,ullas,19.24,16.88,15.45,15.71,1.6732,0.9871,1.0,1.0,6.0,0.03,3.0,False,found
 Instamart,Pooja Needs,Unbranded,unbranded,245.1,426.04,192.65,337.36,21.3133,24.9149,102.0,93.0,245.0,1.17,3.0,False,found
-Instamart,Pooja Needs,Vijayalakshmi,vijayalakshmi,0.16,0.1,0.16,0.1,0.014,0.0056,1.0,1.0,,,,,not queried
-Instamart,Pooja Needs,Zed Black,zedblack,5.24,9.37,4.06,5.57,0.4552,0.548,15.0,15.0,,,,,not queried
+Instamart,Pooja Needs,Vijayalakshmi,vijayalakshmi,0.16,0.1,0.16,0.1,0.014,0.0056,1.0,1.0,,,,,no selling listing
+Instamart,Pooja Needs,Zed Black,zedblack,5.24,9.37,4.06,5.57,0.4552,0.548,15.0,15.0,2879.0,6.9,54.0,False,found
 Instamart,Powerbanks Chargers Cables,Agaro,agaro,0.01,0.12,0.0,0.03,0.0004,0.0042,2.0,2.0,489484.0,7374.62,500.0,True,found
 Instamart,Powerbanks Chargers Cables,Ambrane,ambrane,323.65,460.17,155.77,185.86,14.0718,16.2032,46.0,46.0,340129.0,2495.86,232.0,False,found
 Instamart,Powerbanks Chargers Cables,Amkette,amkette,0.0,0.02,0.0,0.01,0.0001,0.0007,4.0,4.0,,,,,not queried
@@ -2623,7 +2623,7 @@ Instamart,Serveware,Nayasa,nayasa,0.17,0.15,0.14,0.09,0.1508,0.0808,2.0,2.0,4662
 Instamart,Serveware,Nestasia,nestasia,3.64,4.95,2.68,3.62,3.3081,2.6073,9.0,8.0,145810.0,995.63,500.0,True,found
 Instamart,Serveware,Nh10 Designs,nh10designs,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,28644.0,63.92,35.0,False,found
 Instamart,Serveware,P-Tal,ptal,0.01,0.0,0.01,0.0,0.0085,0.0,1.0,1.0,2849.0,95.94,49.0,False,found
-Instamart,Serveware,Petcrux,petcrux,0.04,0.02,0.03,0.01,0.0323,0.0086,2.0,2.0,,,,,not queried
+Instamart,Serveware,Petcrux,petcrux,0.04,0.02,0.03,0.01,0.0323,0.0086,2.0,2.0,6773.0,37.87,58.0,False,found
 Instamart,Serveware,Pure Home + Living,purehomeliving,0.19,0.36,0.11,0.16,0.1692,0.1899,5.0,5.0,770.0,10.59,172.0,False,found
 Instamart,Serveware,Saaj,saaj,0.02,0.0,0.01,0.0,0.0189,0.0022,2.0,2.0,,,,,no selling listing
 Instamart,Serveware,Signoraware,signoraware,1.36,1.86,1.1,1.5,1.2362,0.9799,4.0,4.0,,,,,no selling listing
@@ -2704,11 +2704,11 @@ Instamart,Sports & Gym,Toyshine,toyshine,0.18,0.35,0.13,0.16,0.0102,0.0161,2.0,2
 Instamart,Sports & Gym,Tripole,tripole,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
 Instamart,Sports & Gym,Tynor,tynor,111.6,116.13,81.96,85.84,6.4886,5.3026,39.0,23.0,68286.0,420.29,500.0,True,found
 Instamart,Sports & Gym,Unbranded,unbranded,0.0,,0.0,,0.0,,1.0,,245.0,1.17,3.0,False,found
-Instamart,Sports & Gym,Unwynd,unwynd,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Sports & Gym,Unwynd,unwynd,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,762.0,1.86,32.0,False,found
 Instamart,Sports & Gym,Vector X,vectorx,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,,,,,not queried
 Instamart,Sports & Gym,Vicky,vicky,3.92,7.52,3.45,6.93,0.2278,0.3435,2.0,2.0,,,,,not queried
 Instamart,Sports & Gym,Vifitkit,vifitkit,0.05,0.39,0.01,0.1,0.003,0.0177,1.0,1.0,,,,,not queried
-Instamart,Sports & Gym,Voylla,voylla,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Sports & Gym,Voylla,voylla,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,3694.0,12.83,362.0,False,found
 Instamart,Sports & Gym,Watko,watko,0.34,1.09,0.28,0.91,0.0198,0.0496,2.0,2.0,,,,,not queried
 Instamart,Sports & Gym,Wilson,wilson,4.59,8.35,3.67,6.53,0.267,0.3813,1.0,1.0,,,,,not queried
 Instamart,Sports & Gym,Wiselife,wiselife,13.0,17.9,7.95,10.78,0.756,0.8174,14.0,14.0,18968.0,151.76,291.0,False,found
@@ -2717,7 +2717,7 @@ Instamart,Sports & Gym,Yonex,yonex,327.49,391.43,214.02,250.98,19.04,17.8736,12.
 Instamart,Sports & Gym,Zike,zike,2.21,1.95,0.74,0.64,0.1284,0.0888,6.0,7.0,,,,,not queried
 Instamart,Sports & Gym,silverage,silverage,0.0,,0.0,,0.0,,4.0,,,,,,not queried
 Instamart,Storage & Organizers,Absorbia,absorbia,0.02,0.04,0.01,0.02,0.0014,0.0023,6.0,6.0,,,,,not queried
-Instamart,Storage & Organizers,Abzorb,abzorb,1.04,1.07,0.7,0.71,0.0785,0.057,4.0,4.0,,,,,not queried
+Instamart,Storage & Organizers,Abzorb,abzorb,1.04,1.07,0.7,0.71,0.0785,0.057,4.0,4.0,144.0,0.34,3.0,False,found
 Instamart,Storage & Organizers,Artisyn,artisyn,0.01,0.02,0.0,0.0,0.0008,0.0008,2.0,2.0,,,,,no selling listing
 Instamart,Storage & Organizers,Asian Paints,asianpaints,0.04,0.07,0.04,0.03,0.003,0.0036,3.0,3.0,,,,,not queried
 Instamart,Storage & Organizers,Atom,atom,2.37,4.38,1.17,1.78,0.1797,0.2341,3.0,3.0,13425.0,61.81,404.0,False,found
@@ -2728,20 +2728,20 @@ Instamart,Storage & Organizers,Buildskill,buildskill,0.03,0.02,0.02,0.01,0.002,0
 Instamart,Storage & Organizers,Bulfyss,bulfyss,12.84,12.74,4.01,4.02,0.9727,0.6813,2.0,2.0,681.0,1.89,24.0,False,found
 Instamart,Storage & Organizers,Casacraft,casacraft,0.39,0.84,0.16,0.25,0.0297,0.045,9.0,9.0,171.0,0.55,24.0,False,found
 Instamart,Storage & Organizers,Cello,cello,0.2,0.28,0.13,0.19,0.0151,0.0149,2.0,2.0,234321.0,1426.65,500.0,True,found
-Instamart,Storage & Organizers,Cheston,cheston,0.0,0.0,0.0,0.0,0.0,0.0,3.0,3.0,,,,,not queried
+Instamart,Storage & Organizers,Cheston,cheston,0.0,0.0,0.0,0.0,0.0,0.0,3.0,3.0,,,,,no selling listing
 Instamart,Storage & Organizers,Chumbak,chumbak,0.07,0.03,0.05,0.01,0.0049,0.0017,2.0,2.0,4706.0,39.44,315.0,False,found
 Instamart,Storage & Organizers,Citizen,citizen,36.1,45.7,11.42,14.55,2.7349,2.4438,27.0,28.0,12539.0,127.11,246.0,False,found
 Instamart,Storage & Organizers,Decathlon,decathlon,13.1,14.12,10.51,10.22,0.9924,0.7549,1.0,1.0,811.0,6.03,59.0,False,found
 Instamart,Storage & Organizers,Digitek,digitek,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,66529.0,1269.88,239.0,False,found
-Instamart,Storage & Organizers,Dr. Bio,drbio,0.05,0.02,0.01,0.0,0.004,0.0009,1.0,1.0,,,,,not queried
+Instamart,Storage & Organizers,Dr. Bio,drbio,0.05,0.02,0.01,0.0,0.004,0.0009,1.0,1.0,133.0,0.36,17.0,False,found
 Instamart,Storage & Organizers,Dream Weaverz,dreamweaverz,26.16,30.23,7.58,8.57,1.9819,1.6168,3.0,3.0,4676.0,27.41,132.0,False,found
-Instamart,Storage & Organizers,DroliaFresh,droliafresh,0.73,0.72,0.37,0.36,0.0555,0.0388,1.0,1.0,,,,,not queried
+Instamart,Storage & Organizers,DroliaFresh,droliafresh,0.73,0.72,0.37,0.36,0.0555,0.0388,1.0,1.0,1268.0,5.16,24.0,False,found
 Instamart,Storage & Organizers,EVM,evm,162.63,248.83,69.0,99.7,12.3205,13.3067,18.0,18.0,28611.0,686.7,167.0,False,found
 Instamart,Storage & Organizers,Embassy,embassy,,0.0,,0.0,,0.0,,1.0,,,,,not queried
 Instamart,Storage & Organizers,Encasa XO,encasaxo,0.02,0.05,0.01,0.01,0.0016,0.0029,2.0,2.0,19632.0,135.05,191.0,False,found
 Instamart,Storage & Organizers,Eume,eume,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1809.0,86.69,187.0,False,found
 Instamart,Storage & Organizers,Fendo,fendo,4.17,9.85,1.64,3.3,0.3157,0.5266,10.0,9.0,19.0,0.11,12.0,False,found
-Instamart,Storage & Organizers,Filixtrue,filixtrue,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Storage & Organizers,Filixtrue,filixtrue,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,96.0,2.84,20.0,False,found
 Instamart,Storage & Organizers,Gala,gala,0.09,0.08,0.09,0.08,0.0065,0.0043,1.0,1.0,137624.0,390.09,95.0,False,found
 Instamart,Storage & Organizers,Godrej Locks,godrejlocks,0.93,1.47,0.84,1.33,0.0708,0.0785,4.0,4.0,,,,,not queried
 Instamart,Storage & Organizers,Godrej Security Solutions,godrejsecuritysolutions,0.07,0.13,0.06,0.11,0.005,0.007,1.0,1.0,,,,,not queried
@@ -2750,11 +2750,11 @@ Instamart,Storage & Organizers,HP,hp,137.21,186.09,38.86,50.23,10.395,9.9513,11.
 Instamart,Storage & Organizers,HashWOW,hashwow,0.01,0.0,0.01,0.0,0.0009,0.0,1.0,1.0,545.0,2.17,33.0,False,found
 Instamart,Storage & Organizers,Hausen,hausen,0.14,0.5,0.06,0.21,0.0106,0.0267,1.0,1.0,,,,,not queried
 Instamart,Storage & Organizers,Hh,hh,0.0,0.01,0.0,0.0,0.0,0.0003,3.0,3.0,,,,,not queried
-Instamart,Storage & Organizers,Hindson,hindson,0.26,0.17,0.1,0.06,0.0196,0.0089,1.0,1.0,,,,,not queried
+Instamart,Storage & Organizers,Hindson,hindson,0.26,0.17,0.1,0.06,0.0196,0.0089,1.0,1.0,1055.0,5.81,42.0,False,found
 Instamart,Storage & Organizers,HomeEssentials,homeessentials,19.11,29.06,7.38,10.79,1.4476,1.5539,16.0,16.0,4947.0,53.74,245.0,False,found
 Instamart,Storage & Organizers,Homestrap,homestrap,44.38,58.83,24.45,31.77,3.3619,3.146,12.0,12.0,115024.0,676.0,500.0,True,found
 Instamart,Storage & Organizers,IKEA,ikea,2.81,3.64,2.23,2.96,0.2131,0.1945,16.0,16.0,24154.0,151.97,500.0,True,found
-Instamart,Storage & Organizers,Ifazah,ifazah,0.0,0.0,0.0,0.0,0.0004,0.0001,1.0,1.0,,,,,not queried
+Instamart,Storage & Organizers,Ifazah,ifazah,0.0,0.0,0.0,0.0,0.0004,0.0001,1.0,1.0,,,,,no selling listing
 Instamart,Storage & Organizers,Inesis,inesis,31.86,34.92,26.83,23.85,2.414,1.8671,3.0,3.0,,,,,no selling listing
 Instamart,Storage & Organizers,Java,java,0.03,0.05,0.02,0.04,0.0025,0.0029,2.0,2.0,1317.0,3.97,10.0,False,found
 Instamart,Storage & Organizers,Jaypee Plus,jaypeeplus,8.9,8.91,5.44,5.41,0.6743,0.4766,2.0,2.0,11915.0,106.81,349.0,False,found
@@ -2764,8 +2764,8 @@ Instamart,Storage & Organizers,Kuber,kuber,26.59,25.91,8.43,6.66,2.0143,1.3857,1
 Instamart,Storage & Organizers,Lifelong,lifelong,31.81,47.56,11.79,16.88,2.4097,2.5434,25.0,25.0,523081.0,7893.04,500.0,True,found
 Instamart,Storage & Organizers,Luxe Home International,luxehomeinternational,0.0,0.01,0.0,0.0,0.0004,0.0006,2.0,2.0,17755.0,94.89,500.0,True,found
 Instamart,Storage & Organizers,Mokobara,mokobara,0.16,0.22,0.15,0.22,0.0122,0.012,2.0,2.0,22895.0,1304.85,287.0,False,found
-Instamart,Storage & Organizers,Mr Toolman,mrtoolman,0.0,0.01,0.0,0.01,0.0003,0.0005,2.0,2.0,,,,,not queried
-Instamart,Storage & Organizers,MrRight,mrright,0.47,0.49,0.43,0.45,0.0358,0.0264,3.0,3.0,,,,,not queried
+Instamart,Storage & Organizers,Mr Toolman,mrtoolman,0.0,0.01,0.0,0.01,0.0003,0.0005,2.0,2.0,,,,,no selling listing
+Instamart,Storage & Organizers,MrRight,mrright,0.47,0.49,0.43,0.45,0.0358,0.0264,3.0,3.0,,,,,no selling listing
 Instamart,Storage & Organizers,Nayasa,nayasa,2.49,4.25,1.73,3.34,0.1889,0.2273,6.0,6.0,46620.0,271.69,500.0,True,found
 Instamart,Storage & Organizers,Nestasia,nestasia,2.61,6.0,1.75,4.08,0.1976,0.3206,6.0,6.0,145810.0,995.63,500.0,True,found
 Instamart,Storage & Organizers,Nuovi,nuovi,0.02,0.02,0.02,0.02,0.0018,0.001,4.0,4.0,,,,,not queried
@@ -2773,7 +2773,7 @@ Instamart,Storage & Organizers,Oye Happy,oyehappy,0.0,0.04,0.0,0.03,0.0,0.0019,5
 Instamart,Storage & Organizers,PrettyKrafts,prettykrafts,122.29,167.34,67.2,85.02,9.2646,8.9488,21.0,20.0,58709.0,170.41,463.0,False,found
 Instamart,Storage & Organizers,Quace,quace,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,9997.0,25.36,103.0,False,found
 Instamart,Storage & Organizers,Quechua,quechua,23.56,50.58,16.49,31.19,1.7846,2.7048,10.0,10.0,,,,,no selling listing
-Instamart,Storage & Organizers,Robustt,robustt,35.91,31.3,19.15,19.08,2.7208,1.6738,16.0,16.0,237121.0,4608.44,500.0,True,found
+Instamart,Storage & Organizers,Robustt,robustt,35.91,31.3,19.15,19.08,2.7208,1.6738,16.0,16.0,198195.0,1216.69,497.0,True,found
 Instamart,Storage & Organizers,Rusabl,rusabl,0.0,0.02,0.0,0.0,0.0,0.0009,2.0,2.0,9443.0,26.54,47.0,False,found
 Instamart,Storage & Organizers,Rush,rush,4.23,4.42,1.69,1.77,0.3201,0.2363,1.0,1.0,,,,,no selling listing
 Instamart,Storage & Organizers,Saaj,saaj,7.71,9.92,4.07,5.26,0.5844,0.5302,9.0,10.0,,,,,no selling listing
@@ -2781,15 +2781,15 @@ Instamart,Storage & Organizers,Samsung,samsung,1.18,0.06,0.75,0.02,0.0894,0.0033
 Instamart,Storage & Organizers,SanDisk,sandisk,228.17,357.87,115.0,165.64,17.2858,19.1377,39.0,39.0,91149.0,4348.82,287.0,False,found
 Instamart,Storage & Organizers,Satvik,satvik,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,504.0,2.06,68.0,False,found
 Instamart,Storage & Organizers,Se7en,se7en,57.59,67.54,42.76,50.74,4.3632,3.612,31.0,31.0,1280.0,2.57,1.0,False,found
-Instamart,Storage & Organizers,Seagate,seagate,0.07,1.04,0.04,0.5,0.0054,0.0555,3.0,3.0,,,,,not queried
+Instamart,Storage & Organizers,Seagate,seagate,0.07,1.04,0.04,0.5,0.0054,0.0555,3.0,3.0,18222.0,2784.08,92.0,False,found
 Instamart,Storage & Organizers,Senego,senego,9.63,20.88,5.81,12.44,0.7296,1.1166,4.0,4.0,24664.0,113.24,93.0,False,found
-Instamart,Storage & Organizers,Simond,simond,4.53,14.46,2.96,8.84,0.3435,0.7733,2.0,2.0,,,,,not queried
-Instamart,Storage & Organizers,Smart Shelter,smartshelter,4.25,12.9,2.35,4.84,0.3221,0.6901,5.0,5.0,,,,,not queried
+Instamart,Storage & Organizers,Simond,simond,4.53,14.46,2.96,8.84,0.3435,0.7733,2.0,2.0,,,,,no selling listing
+Instamart,Storage & Organizers,Smart Shelter,smartshelter,4.25,12.9,2.35,4.84,0.3221,0.6901,5.0,5.0,2291.0,26.4,22.0,False,found
 Instamart,Storage & Organizers,Solognac,solognac,6.29,7.26,5.49,5.53,0.4764,0.3883,1.0,1.0,,,,,not queried
 Instamart,Storage & Organizers,Sounce,sounce,0.02,0.16,0.0,0.02,0.0014,0.0085,1.0,1.0,124662.0,371.4,500.0,True,found
-Instamart,Storage & Organizers,Stainoff,stainoff,0.17,0.11,0.17,0.11,0.0129,0.0061,1.0,1.0,,,,,not queried
+Instamart,Storage & Organizers,Stainoff,stainoff,0.17,0.11,0.17,0.11,0.0129,0.0061,1.0,1.0,3.0,0.01,2.0,False,found
 Instamart,Storage & Organizers,Sun,sun,7.41,12.23,5.58,8.73,0.5615,0.6539,21.0,22.0,205.0,3.07,16.0,False,found
-Instamart,Storage & Organizers,Sy,sy,0.0,0.01,0.0,0.01,0.0,0.0003,1.0,1.0,,,,,not queried
+Instamart,Storage & Organizers,Sy,sy,0.0,0.01,0.0,0.01,0.0,0.0003,1.0,1.0,,,,,no selling listing
 Instamart,Storage & Organizers,The Artment,theartment,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Instamart,Storage & Organizers,The Better Home,thebetterhome,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,21463.0,285.16,500.0,True,found
 Instamart,Storage & Organizers,The Clownfish,theclownfish,0.0,0.0,0.0,0.0,0.0,0.0,4.0,4.0,,,,,not queried
@@ -2799,35 +2799,35 @@ Instamart,Storage & Organizers,Unbranded,unbranded,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1
 Instamart,Storage & Organizers,UrbanFix,urbanfix,3.29,3.6,1.18,1.29,0.2491,0.1923,7.0,7.0,2776.0,12.93,34.0,False,found
 Instamart,Storage & Organizers,WD,wd,27.62,39.44,22.55,29.66,2.0926,2.1093,2.0,2.0,,,,,no selling listing
 Instamart,Storage & Organizers,Western Digital,westerndigital,17.18,27.8,14.28,22.27,1.3019,1.4865,1.0,1.0,,,,,not queried
-Instamart,Storage & Organizers,Wildcraft,wildcraft,0.04,0.66,0.03,0.6,0.0028,0.0355,7.0,7.0,,,,,not queried
+Instamart,Storage & Organizers,Wildcraft,wildcraft,0.04,0.66,0.03,0.6,0.0028,0.0355,7.0,7.0,11164.0,167.04,500.0,True,found
 Instamart,Storage & Organizers,Wini Krafts,winikrafts,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
 Instamart,Storage & Organizers,WonderStand,wonderstand,1.03,1.67,1.0,1.6,0.0782,0.0894,3.0,3.0,3162.0,17.58,67.0,False,found
 Instamart,Storage & Organizers,Zeel,zeel,61.33,79.73,58.37,73.22,4.6462,4.2635,21.0,21.0,3340.0,45.61,94.0,False,found
 Instamart,Storage & Organizers,Zulaxy,zulaxy,11.39,19.16,4.35,6.87,0.863,1.0244,3.0,3.0,32955.0,89.96,30.0,False,found
 Instamart,Storage & Organizers,amro,amro,0.0,0.0,0.0,0.0,0.0001,0.0001,1.0,1.0,,,,,no selling listing
-Instamart,Storage & Organizers,cleanstac,cleanstac,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
-Instamart,Storage & Organizers,cozykare,cozykare,0.03,0.02,0.02,0.02,0.0021,0.0013,1.0,1.0,,,,,not queried
-Instamart,Storage & Organizers,crownsy,crownsy,0.09,0.08,0.03,0.01,0.0069,0.0042,18.0,17.0,,,,,not queried
-Instamart,Storage & Organizers,ddesh,ddesh,0.48,2.17,0.25,0.93,0.036,0.1159,7.0,7.0,,,,,not queried
+Instamart,Storage & Organizers,cleanstac,cleanstac,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,98.0,0.2,2.0,False,found
+Instamart,Storage & Organizers,cozykare,cozykare,0.03,0.02,0.02,0.02,0.0021,0.0013,1.0,1.0,,,,,no selling listing
+Instamart,Storage & Organizers,crownsy,crownsy,0.09,0.08,0.03,0.01,0.0069,0.0042,18.0,17.0,,,,,no selling listing
+Instamart,Storage & Organizers,ddesh,ddesh,0.48,2.17,0.25,0.93,0.036,0.1159,7.0,7.0,,,,,no selling listing
 Instamart,Storage & Organizers,prolume,prolume,0.7,0.4,0.57,0.32,0.0527,0.0212,2.0,2.0,,,,,not queried
 Instamart,Storage & Organizers,utilikart,utilikart,25.26,35.77,11.99,16.43,1.9133,1.9126,6.0,6.0,,,,,no selling listing
-Instamart,Tissues & Disposables,Ador,ador,1.19,1.3,1.08,1.17,0.0991,0.0919,5.0,5.0,,,,,not queried
+Instamart,Tissues & Disposables,Ador,ador,1.19,1.3,1.08,1.17,0.0991,0.0919,5.0,5.0,1.0,0.02,1.0,False,found
 Instamart,Tissues & Disposables,Artisyn,artisyn,0.0,,0.0,,0.0,,1.0,,,,,,no selling listing
-Instamart,Tissues & Disposables,Awenest,awenest,0.73,1.63,0.7,1.35,0.0611,0.1149,1.0,1.0,,,,,not queried
+Instamart,Tissues & Disposables,Awenest,awenest,0.73,1.63,0.7,1.35,0.0611,0.1149,1.0,1.0,8894.0,19.01,31.0,False,found
 Instamart,Tissues & Disposables,Beco,beco,220.92,246.63,172.17,173.92,18.4097,17.3683,9.0,9.0,459947.0,1215.79,67.0,False,found
-Instamart,Tissues & Disposables,Century,century,0.0,0.0,0.0,0.0,0.0,0.0001,3.0,3.0,,,,,not queried
+Instamart,Tissues & Disposables,Century,century,0.0,0.0,0.0,0.0,0.0,0.0001,3.0,3.0,621.0,3.11,33.0,False,found
 Instamart,Tissues & Disposables,Chuk,chuk,35.45,38.47,24.08,31.5,2.9545,2.709,10.0,10.0,,,,,no selling listing
-Instamart,Tissues & Disposables,Dispo Queen,dispoqueen,0.24,0.19,0.11,0.09,0.0204,0.0137,2.0,2.0,,,,,not queried
-Instamart,Tissues & Disposables,Envome,envome,0.55,1.11,0.47,0.8,0.0462,0.0782,6.0,6.0,,,,,not queried
+Instamart,Tissues & Disposables,Dispo Queen,dispoqueen,0.24,0.19,0.11,0.09,0.0204,0.0137,2.0,2.0,,,,,no selling listing
+Instamart,Tissues & Disposables,Envome,envome,0.55,1.11,0.47,0.8,0.0462,0.0782,6.0,6.0,,,,,no selling listing
 Instamart,Tissues & Disposables,Ezee,ezee,98.99,119.22,77.32,85.64,8.2493,8.3956,14.0,14.0,619.0,1.53,21.0,False,found
 Instamart,Tissues & Disposables,Fackelmann,fackelmann,8.44,10.93,6.47,8.49,0.7032,0.7695,2.0,2.0,17.0,0.18,9.0,False,found
-Instamart,Tissues & Disposables,Freshee,freshee,0.5,0.82,0.43,0.53,0.0413,0.058,10.0,10.0,,,,,not queried
+Instamart,Tissues & Disposables,Freshee,freshee,0.5,0.82,0.43,0.53,0.0413,0.058,10.0,10.0,2036.0,7.49,109.0,False,found
 Instamart,Tissues & Disposables,Home Truths,hometruths,78.22,61.21,56.89,56.84,6.5181,4.3106,35.0,35.0,,,,,no selling listing
-Instamart,Tissues & Disposables,Homefoil,homefoil,8.63,11.25,5.73,7.37,0.7188,0.7919,3.0,3.0,,,,,not queried
+Instamart,Tissues & Disposables,Homefoil,homefoil,8.63,11.25,5.73,7.37,0.7188,0.7919,3.0,3.0,10871.0,41.48,19.0,False,found
 Instamart,Tissues & Disposables,JK Paper,jkpaper,1.97,3.82,1.11,2.02,0.1646,0.2688,1.0,1.0,6876.0,14.82,24.0,False,found
 Instamart,Tissues & Disposables,Nature's Solutions,naturessolutions,3.04,0.68,2.69,0.56,0.2537,0.0479,9.0,9.0,,,,,no selling listing
 Instamart,Tissues & Disposables,Origami,origami,514.8,655.38,440.19,486.16,42.8998,46.1535,33.0,32.0,155574.0,344.99,59.0,False,found
-Instamart,Tissues & Disposables,Paperbees,paperbees,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Tissues & Disposables,Paperbees,paperbees,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Instamart,Tissues & Disposables,Paseo,paseo,38.05,46.94,15.52,18.26,3.1708,3.3059,9.0,9.0,2820.0,12.86,55.0,False,found
 Instamart,Tissues & Disposables,Se7en,se7en,0.0,0.01,0.0,0.01,0.0,0.0006,3.0,3.0,1280.0,2.57,1.0,False,found
 Instamart,Tissues & Disposables,Shri Samriddhi Enterprises,shrisamriddhienterprises,0.42,0.34,0.29,0.31,0.0352,0.0238,4.0,4.0,,,,,no selling listing
@@ -2836,7 +2836,7 @@ Instamart,Tissues & Disposables,Star Ever White,stareverwhite,0.16,0.15,0.09,0.1
 Instamart,Tissues & Disposables,The Honest Home Company,thehonesthomecompany,61.07,63.73,41.19,42.58,5.0895,4.4877,6.0,6.0,9283.0,20.14,43.0,False,found
 Instamart,Tissues & Disposables,Unbranded,unbranded,0.0,,0.0,,0.0,,1.0,,245.0,1.17,3.0,False,found
 Instamart,Tissues & Disposables,Urgo,urgo,98.09,132.01,85.91,116.68,8.1745,9.2965,10.0,10.0,,,,,no selling listing
-Instamart,Tissues & Disposables,Wrap N Wrap,wrapnwrap,0.33,0.51,0.28,0.34,0.0275,0.0361,1.0,1.0,,,,,not queried
+Instamart,Tissues & Disposables,Wrap N Wrap,wrapnwrap,0.33,0.51,0.28,0.34,0.0275,0.0361,1.0,1.0,,,,,no selling listing
 Instamart,Travel And Luggage,Adidas,adidas,1.34,3.64,1.15,3.26,0.2967,0.4981,7.0,7.0,52093.0,711.15,459.0,False,found
 Instamart,Travel And Luggage,American Tourister,americantourister,1.88,6.68,0.88,1.82,0.4176,0.9149,9.0,9.0,86592.0,2261.69,500.0,True,found
 Instamart,Travel And Luggage,Aristocrat,aristocrat,0.37,0.23,0.08,0.04,0.0822,0.0321,13.0,11.0,86038.0,1974.58,245.0,False,found
@@ -2876,66 +2876,66 @@ Instamart,Travel And Luggage,Wiki,wiki,0.01,0.0,0.01,0.0,0.0029,0.0,2.0,2.0,,,,,
 Instamart,Travel And Luggage,Xtrim,xtrim,2.45,2.26,1.63,1.52,0.5436,0.3102,1.0,1.0,11874.0,67.12,41.0,False,found
 Instamart,Travel And Luggage,Zouk,zouk,3.31,6.04,1.43,2.45,0.7359,0.8273,1.0,1.0,61775.0,775.9,500.0,True,found
 Instamart,Travel And Luggage,varkaus,varkaus,0.08,0.21,0.06,0.15,0.0184,0.0283,1.0,1.0,,,,,not queried
-Instamart,Utility & Tools,2OOLS,2ools,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,2OOLS,2ools,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,6074.0,5.84,17.0,False,found
 Instamart,Utility & Tools,Absorbia,absorbia,0.09,0.13,0.07,0.07,0.009,0.0111,4.0,4.0,,,,,not queried
-Instamart,Utility & Tools,Abzorb,abzorb,13.83,11.71,8.43,7.11,1.4113,0.9681,4.0,4.0,,,,,not queried
+Instamart,Utility & Tools,Abzorb,abzorb,13.83,11.71,8.43,7.11,1.4113,0.9681,4.0,4.0,144.0,0.34,3.0,False,found
 Instamart,Utility & Tools,Anjali,anjali,0.04,0.06,0.02,0.03,0.0041,0.0051,1.0,1.0,14592.0,75.76,233.0,False,found
-Instamart,Utility & Tools,Araldite,araldite,0.11,0.3,0.1,0.29,0.0114,0.0247,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Araldite,araldite,0.11,0.3,0.1,0.29,0.0114,0.0247,1.0,1.0,3627.0,7.88,19.0,False,found
 Instamart,Utility & Tools,Archies,archies,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,,,,,not queried
 Instamart,Utility & Tools,Asian Paints,asianpaints,5.0,14.07,2.83,8.46,0.5106,1.1628,24.0,24.0,,,,,not queried
 Instamart,Utility & Tools,Awestuffs,awestuffs,0.53,0.62,0.33,0.35,0.0545,0.0515,3.0,3.0,917.0,4.3,176.0,False,found
-Instamart,Utility & Tools,Bare Essentials,bareessentials,3.18,3.79,2.69,3.2,0.3242,0.3134,8.0,8.0,,,,,not queried
+Instamart,Utility & Tools,Bare Essentials,bareessentials,3.18,3.79,2.69,3.2,0.3242,0.3134,8.0,8.0,104.0,0.16,21.0,False,found
 Instamart,Utility & Tools,Bathla,bathla,2.58,2.91,1.6,1.33,0.2631,0.2404,11.0,11.0,8529.0,317.16,212.0,False,found
 Instamart,Utility & Tools,Beardo,beardo,0.7,0.85,0.49,0.52,0.0714,0.0703,1.0,1.0,310856.0,1266.36,460.0,False,found
-Instamart,Utility & Tools,Beaute Secrets,beautesecrets,0.48,0.43,0.44,0.42,0.0485,0.0353,16.0,15.0,,,,,not queried
-Instamart,Utility & Tools,Beautiliss,beautiliss,0.37,0.42,0.13,0.16,0.0381,0.0344,26.0,25.0,,,,,not queried
+Instamart,Utility & Tools,Beaute Secrets,beautesecrets,0.48,0.43,0.44,0.42,0.0485,0.0353,16.0,15.0,,,,,no selling listing
+Instamart,Utility & Tools,Beautiliss,beautiliss,0.37,0.42,0.13,0.16,0.0381,0.0344,26.0,25.0,,,,,no selling listing
 Instamart,Utility & Tools,Bergner,bergner,0.31,1.06,0.24,0.82,0.0321,0.0874,1.0,1.0,51037.0,942.64,500.0,True,found
 Instamart,Utility & Tools,Bianca,bianca,0.08,0.04,0.05,0.03,0.008,0.0035,5.0,5.0,49.0,0.41,19.0,False,found
 Instamart,Utility & Tools,Black+Decker,blackdecker,8.23,31.09,5.33,17.91,0.8402,2.5693,17.0,17.0,17510.0,439.53,186.0,False,found
-Instamart,Utility & Tools,Blue Heaven,blueheaven,0.01,0.0,0.01,0.0,0.0011,0.0003,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Blue Heaven,blueheaven,0.01,0.0,0.01,0.0,0.0011,0.0003,1.0,1.0,63249.0,102.37,287.0,False,found
 Instamart,Utility & Tools,Boldfit,boldfit,4.61,1.71,1.66,0.63,0.4704,0.1412,2.0,2.0,525202.0,2673.28,500.0,True,found
-Instamart,Utility & Tools,Bondtite,bondtite,0.0,0.08,0.0,0.07,0.0002,0.0067,2.0,3.0,,,,,not queried
+Instamart,Utility & Tools,Bondtite,bondtite,0.0,0.08,0.0,0.07,0.0002,0.0067,2.0,3.0,5523.0,9.82,38.0,False,found
 Instamart,Utility & Tools,Bosch,bosch,22.1,30.81,9.67,19.8,2.255,2.5463,42.0,43.0,195392.0,12031.57,500.0,True,found
-Instamart,Utility & Tools,Bronson,bronson,0.33,0.21,0.17,0.14,0.0336,0.0177,15.0,15.0,,,,,not queried
+Instamart,Utility & Tools,Bronson,bronson,0.33,0.21,0.17,0.14,0.0336,0.0177,15.0,15.0,29.0,1.28,1.0,False,found
 Instamart,Utility & Tools,Buildskill,buildskill,0.07,0.03,0.05,0.01,0.0072,0.0025,5.0,5.0,31613.0,496.92,140.0,False,found
 Instamart,Utility & Tools,Bulfyss,bulfyss,5.07,7.88,1.58,2.41,0.5173,0.651,2.0,2.0,681.0,1.89,24.0,False,found
-Instamart,Utility & Tools,Cheston,cheston,0.0,0.13,0.0,0.05,0.0,0.0105,11.0,11.0,,,,,not queried
+Instamart,Utility & Tools,Cheston,cheston,0.0,0.13,0.0,0.05,0.0,0.0105,11.0,11.0,,,,,no selling listing
 Instamart,Utility & Tools,Chumbak,chumbak,0.49,0.77,0.38,0.58,0.05,0.0636,1.0,1.0,4706.0,39.44,315.0,False,found
 Instamart,Utility & Tools,Citizen,citizen,29.75,36.94,10.61,14.38,3.0359,3.0532,11.0,11.0,12539.0,127.11,246.0,False,found
 Instamart,Utility & Tools,Clazkit,clazkit,9.34,9.25,3.44,3.18,0.9528,0.7646,4.0,4.0,147482.0,303.39,150.0,False,found
-Instamart,Utility & Tools,Coco Crush,cococrush,0.12,0.06,0.09,0.05,0.0125,0.0048,1.0,1.0,,,,,not queried
-Instamart,Utility & Tools,Colorbar,colorbar,0.0,0.01,0.0,0.0,0.0004,0.0004,2.0,2.0,,,,,not queried
-Instamart,Utility & Tools,Colors Queen,colorsqueen,1.23,2.21,0.84,1.52,0.1251,0.183,1.0,1.0,,,,,not queried
-Instamart,Utility & Tools,Cureskin,cureskin,0.62,1.06,0.6,0.88,0.0631,0.0879,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Coco Crush,cococrush,0.12,0.06,0.09,0.05,0.0125,0.0048,1.0,1.0,4751.0,12.63,380.0,False,found
+Instamart,Utility & Tools,Colorbar,colorbar,0.0,0.01,0.0,0.0,0.0004,0.0004,2.0,2.0,9220.0,41.8,265.0,False,found
+Instamart,Utility & Tools,Colors Queen,colorsqueen,1.23,2.21,0.84,1.52,0.1251,0.183,1.0,1.0,25843.0,60.94,500.0,True,found
+Instamart,Utility & Tools,Cureskin,cureskin,0.62,1.06,0.6,0.88,0.0631,0.0879,1.0,1.0,23702.0,68.23,67.0,False,found
 Instamart,Utility & Tools,Deli,deli,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1428.0,6.22,96.0,False,found
-Instamart,Utility & Tools,DeoDap,deodap,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
-Instamart,Utility & Tools,Dr. Bio,drbio,0.01,,0.0,,0.0007,,1.0,,,,,,not queried
+Instamart,Utility & Tools,DeoDap,deodap,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1155.0,2.52,77.0,False,found
+Instamart,Utility & Tools,Dr. Bio,drbio,0.01,,0.0,,0.0007,,1.0,,133.0,0.36,17.0,False,found
 Instamart,Utility & Tools,Dr. Fixit,drfixit,2.94,5.79,2.55,5.5,0.3004,0.4788,4.0,4.0,,,,,not queried
 Instamart,Utility & Tools,Dream Weaverz,dreamweaverz,66.05,81.26,18.79,22.9,6.7393,6.7159,2.0,2.0,4676.0,27.41,132.0,False,found
 Instamart,Utility & Tools,Eden & Brooks,edenbrooks,0.22,0.11,0.11,0.06,0.0225,0.0095,1.0,1.0,3.0,0.01,2.0,False,found
 Instamart,Utility & Tools,Ekam,ekam,0.18,0.13,0.13,0.08,0.0181,0.0105,8.0,8.0,14852.0,45.85,48.0,False,found
-Instamart,Utility & Tools,ElastPro,elastpro,0.82,0.78,0.38,0.37,0.0832,0.0642,2.0,2.0,,,,,not queried
-Instamart,Utility & Tools,Elephant,elephant,6.34,10.8,4.23,6.63,0.6467,0.8924,20.0,20.0,,,,,not queried
+Instamart,Utility & Tools,ElastPro,elastpro,0.82,0.78,0.38,0.37,0.0832,0.0642,2.0,2.0,11354.0,57.38,267.0,False,found
+Instamart,Utility & Tools,Elephant,elephant,6.34,10.8,4.23,6.63,0.6467,0.8924,20.0,20.0,874.0,28.61,109.0,False,found
 Instamart,Utility & Tools,Embassy,embassy,0.0,0.0,0.0,0.0,0.0,0.0001,1.0,1.0,,,,,not queried
 Instamart,Utility & Tools,Encasa XO,encasaxo,0.02,0.03,0.01,0.01,0.0025,0.0025,3.0,3.0,19632.0,135.05,191.0,False,found
-Instamart,Utility & Tools,Enn,enn,0.24,0.33,0.24,0.32,0.0247,0.0273,2.0,2.0,,,,,not queried
+Instamart,Utility & Tools,Enn,enn,0.24,0.33,0.24,0.32,0.0247,0.0273,2.0,2.0,154.0,0.6,14.0,False,found
 Instamart,Utility & Tools,Eume,eume,0.13,0.29,0.07,0.15,0.013,0.0237,3.0,3.0,1809.0,86.69,187.0,False,found
 Instamart,Utility & Tools,Evaa Enterprises,evaaenterprises,1.68,1.07,0.67,0.46,0.1714,0.0886,1.0,1.0,,,,,no selling listing
-Instamart,Utility & Tools,Fablas,fablas,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Fablas,fablas,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Instamart,Utility & Tools,Fadman,fadman,113.7,136.66,58.22,69.8,11.6016,11.2942,23.0,23.0,95.0,0.39,46.0,False,found
-Instamart,Utility & Tools,Farlin,farlin,0.01,0.04,0.01,0.04,0.0011,0.0037,1.0,1.0,,,,,not queried
-Instamart,Utility & Tools,Feals,feals,0.01,0.06,0.01,0.06,0.0008,0.0052,1.0,1.0,,,,,not queried
-Instamart,Utility & Tools,Feel Good Club,feelgoodclub,0.11,0.08,0.09,0.07,0.0108,0.0068,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Farlin,farlin,0.01,0.04,0.01,0.04,0.0011,0.0037,1.0,1.0,81.0,0.77,22.0,False,found
+Instamart,Utility & Tools,Feals,feals,0.01,0.06,0.01,0.06,0.0008,0.0052,1.0,1.0,31.0,0.08,12.0,False,found
+Instamart,Utility & Tools,Feel Good Club,feelgoodclub,0.11,0.08,0.09,0.07,0.0108,0.0068,1.0,1.0,750.0,1.29,29.0,False,found
 Instamart,Utility & Tools,Fendo,fendo,21.43,52.27,6.22,14.31,2.1868,4.3201,19.0,19.0,19.0,0.11,12.0,False,found
 Instamart,Utility & Tools,Fevibond,fevibond,4.01,4.34,3.8,4.05,0.4087,0.3586,1.0,1.0,,,,,not queried
 Instamart,Utility & Tools,Fevicol,fevicol,21.26,23.06,19.69,21.69,2.1695,1.9059,7.0,7.0,,,,,not queried
 Instamart,Utility & Tools,Fevikwik,fevikwik,35.19,34.13,33.59,33.52,3.5912,2.8204,4.0,4.0,14150.0,15.82,21.0,False,found
 Instamart,Utility & Tools,Fevistik,fevistik,0.77,0.86,0.76,0.86,0.0781,0.0712,1.0,1.0,,,,,not queried
 Instamart,Utility & Tools,Freemans,freemans,12.4,15.34,8.38,9.76,1.2658,1.2677,3.0,3.0,44603.0,98.93,181.0,False,found
-Instamart,Utility & Tools,Freshzap,freshzap,1.04,1.45,0.52,0.73,0.1062,0.1201,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Freshzap,freshzap,1.04,1.45,0.52,0.73,0.1062,0.1201,1.0,1.0,9.0,0.01,1.0,False,found
 Instamart,Utility & Tools,Gala,gala,0.0,0.03,0.0,0.02,0.0,0.0026,1.0,1.0,137624.0,390.09,95.0,False,found
 Instamart,Utility & Tools,Ganesh,ganesh,0.44,0.36,0.31,0.26,0.0453,0.03,1.0,1.0,108422.0,208.23,206.0,False,found
-Instamart,Utility & Tools,Gleva,gleva,0.15,0.21,0.14,0.19,0.015,0.0172,3.0,3.0,,,,,not queried
+Instamart,Utility & Tools,Gleva,gleva,0.15,0.21,0.14,0.19,0.015,0.0172,3.0,3.0,6659.0,12.01,166.0,False,found
 Instamart,Utility & Tools,Godrej Locks,godrejlocks,15.92,17.93,13.35,15.4,1.6246,1.4817,11.0,10.0,,,,,not queried
 Instamart,Utility & Tools,Gubb,gubb,67.38,69.57,58.76,57.14,6.8758,5.7499,54.0,54.0,18352.0,31.38,208.0,False,found
 Instamart,Utility & Tools,Habitat,habitat,0.02,0.02,0.01,0.01,0.0019,0.002,3.0,3.0,327.0,1.68,86.0,False,found
@@ -2946,97 +2946,97 @@ Instamart,Utility & Tools,Hawkins,hawkins,0.0,,0.0,,0.0,,1.0,,158661.0,3100.84,5
 Instamart,Utility & Tools,Hazel,hazel,3.59,6.61,1.54,2.78,0.3667,0.5463,8.0,7.0,21333.0,140.34,500.0,True,found
 Instamart,Utility & Tools,Heart Home,hearthome,0.21,0.68,0.07,0.13,0.0217,0.0564,1.0,1.0,8551.0,32.92,500.0,True,found
 Instamart,Utility & Tools,Hh,hh,0.02,0.02,0.02,0.02,0.0018,0.0018,3.0,2.0,,,,,not queried
-Instamart,Utility & Tools,Hilary Rhoda,hilaryrhoda,0.2,0.3,0.15,0.24,0.02,0.0251,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Hilary Rhoda,hilaryrhoda,0.2,0.3,0.15,0.24,0.02,0.0251,1.0,1.0,17474.0,35.64,305.0,False,found
 Instamart,Utility & Tools,Home Centre,homecentre,0.08,0.57,0.08,0.49,0.0086,0.0468,8.0,8.0,6952.0,525.27,315.0,False,found
-Instamart,Utility & Tools,Home Kit,homekit,0.0,0.0,0.0,0.0,0.0003,0.0001,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Home Kit,homekit,0.0,0.0,0.0,0.0,0.0003,0.0001,1.0,1.0,,,,,no selling listing
 Instamart,Utility & Tools,Home Truths,hometruths,23.18,20.87,16.1,19.7,2.3654,1.7251,3.0,3.0,,,,,no selling listing
 Instamart,Utility & Tools,HomeEssentials,homeessentials,0.18,0.19,0.04,0.04,0.0184,0.0158,2.0,2.0,4947.0,53.74,245.0,False,found
 Instamart,Utility & Tools,HomeStop,homestop,0.0,0.01,0.0,0.0,0.0004,0.0005,1.0,1.0,,,,,no selling listing
 Instamart,Utility & Tools,Homestrap,homestrap,0.05,0.03,0.04,0.01,0.0054,0.0023,3.0,3.0,115024.0,676.0,500.0,True,found
 Instamart,Utility & Tools,IKEA,ikea,3.46,3.99,3.03,3.49,0.3532,0.3301,11.0,11.0,24154.0,151.97,500.0,True,found
-Instamart,Utility & Tools,Insight Cosmetics,insightcosmetics,0.06,0.11,0.06,0.11,0.0061,0.009,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Insight Cosmetics,insightcosmetics,0.06,0.11,0.06,0.11,0.0061,0.009,1.0,1.0,,,,,no selling listing
 Instamart,Utility & Tools,Ireka Homes,irekahomes,0.1,0.21,0.07,0.07,0.0102,0.017,1.0,1.0,1691.0,16.5,157.0,False,found
 Instamart,Utility & Tools,Iris,iris,0.03,0.01,0.03,0.01,0.0028,0.0009,2.0,2.0,20530.0,71.41,332.0,False,found
 Instamart,Utility & Tools,Jaspo,jaspo,3.64,4.44,3.07,3.76,0.3715,0.3669,2.0,2.0,30675.0,247.79,500.0,True,found
-Instamart,Utility & Tools,Jlt Basics,jltbasics,0.39,0.26,0.31,0.25,0.0396,0.0218,14.0,14.0,,,,,not queried
+Instamart,Utility & Tools,Jlt Basics,jltbasics,0.39,0.26,0.31,0.25,0.0396,0.0218,14.0,14.0,,,,,no selling listing
 Instamart,Utility & Tools,Joseph Joseph,josephjoseph,0.0,0.03,0.0,0.02,0.0,0.0021,2.0,2.0,84.0,3.7,60.0,False,found
 Instamart,Utility & Tools,Joyo,joyo,41.43,49.61,18.17,21.21,4.2279,4.1,4.0,4.0,641.0,10.52,65.0,False,found
 Instamart,Utility & Tools,KitchenAid,kitchenaid,0.02,0.07,0.02,0.07,0.0021,0.0062,1.0,1.0,,,,,not queried
-Instamart,Utility & Tools,Kloy,kloy,0.02,0.0,0.01,0.0,0.0021,0.0002,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Kloy,kloy,0.02,0.0,0.01,0.0,0.0021,0.0002,1.0,1.0,5741.0,7.82,19.0,False,found
 Instamart,Utility & Tools,Konquer Times,konquertimes,2.19,1.89,0.99,0.86,0.224,0.1559,1.0,1.0,17516.0,65.91,85.0,False,found
 Instamart,Utility & Tools,Kores,kores,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
 Instamart,Utility & Tools,Kosher,kosher,0.79,0.86,0.48,0.51,0.0808,0.0708,1.0,1.0,,,,,not queried
 Instamart,Utility & Tools,Kuber,kuber,1.92,2.61,0.88,1.09,0.1954,0.2155,33.0,33.0,,,,,no selling listing
-Instamart,Utility & Tools,Lakme,lakme,0.06,0.04,0.05,0.03,0.0061,0.0037,4.0,4.0,,,,,not queried
+Instamart,Utility & Tools,Lakme,lakme,0.06,0.04,0.05,0.03,0.0061,0.0037,4.0,4.0,518116.0,1213.56,500.0,False,found
 Instamart,Utility & Tools,Lifelong,lifelong,50.75,60.45,22.02,27.0,5.1781,4.9959,7.0,7.0,523081.0,7893.04,500.0,True,found
 Instamart,Utility & Tools,Link,link,23.87,31.15,20.5,24.67,2.4357,2.5743,10.0,10.0,13082.0,42.39,268.0,False,found
-Instamart,Utility & Tools,Lovechild,lovechild,0.18,0.06,0.13,0.04,0.0187,0.0048,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Lovechild,lovechild,0.18,0.06,0.13,0.04,0.0187,0.0048,1.0,1.0,,,,,no selling listing
 Instamart,Utility & Tools,M-Seal,mseal,5.48,6.45,5.36,6.26,0.5592,0.533,5.0,5.0,59.0,0.04,2.0,False,found
-Instamart,Utility & Tools,Majestique,majestique,4.82,5.7,3.7,4.38,0.4918,0.4713,41.0,41.0,,,,,not queried
+Instamart,Utility & Tools,Majestique,majestique,4.82,5.7,3.7,4.38,0.4918,0.4713,41.0,41.0,1891.0,4.89,187.0,False,found
 Instamart,Utility & Tools,Mars,mars,2.84,3.14,2.56,2.75,0.2902,0.2596,13.0,13.0,,,,,not queried
-Instamart,Utility & Tools,Maybelline New York,maybellinenewyork,0.17,0.57,0.16,0.5,0.0176,0.0474,4.0,4.0,,,,,not queried
-Instamart,Utility & Tools,Midazzle,midazzle,5.44,7.53,4.65,6.26,0.5553,0.622,50.0,50.0,,,,,not queried
-Instamart,Utility & Tools,Moxie Beauty,moxiebeauty,8.07,8.96,7.45,6.05,0.8234,0.7408,1.0,1.0,,,,,not queried
-Instamart,Utility & Tools,MyORL-Care,myorlcare,0.15,0.07,0.13,0.06,0.0148,0.0055,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Maybelline New York,maybellinenewyork,0.17,0.57,0.16,0.5,0.0176,0.0474,4.0,4.0,382366.0,1087.1,501.0,False,found
+Instamart,Utility & Tools,Midazzle,midazzle,5.44,7.53,4.65,6.26,0.5553,0.622,50.0,50.0,403.0,0.53,24.0,False,found
+Instamart,Utility & Tools,Moxie Beauty,moxiebeauty,8.07,8.96,7.45,6.05,0.8234,0.7408,1.0,1.0,38737.0,195.31,42.0,False,found
+Instamart,Utility & Tools,MyORL-Care,myorlcare,0.15,0.07,0.13,0.06,0.0148,0.0055,1.0,1.0,766.0,4.9,30.0,False,found
 Instamart,Utility & Tools,Nayasa,nayasa,2.39,2.39,1.83,1.83,0.2439,0.1979,1.0,1.0,46620.0,271.69,500.0,True,found
-Instamart,Utility & Tools,Neha,neha,2.04,5.95,2.04,5.55,0.2086,0.4921,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Neha,neha,2.04,5.95,2.04,5.55,0.2086,0.4921,1.0,1.0,42.0,0.5,8.0,False,found
 Instamart,Utility & Tools,Nilkamal,nilkamal,0.02,0.0,0.01,0.0,0.002,0.0,1.0,1.0,,,,,not queried
-Instamart,Utility & Tools,Nutips,nutips,0.82,1.0,0.76,0.95,0.0836,0.0829,3.0,3.0,,,,,not queried
-Instamart,Utility & Tools,Om Prabhat,omprabhat,0.46,0.48,0.25,0.29,0.0466,0.0395,2.0,2.0,,,,,not queried
+Instamart,Utility & Tools,Nutips,nutips,0.82,1.0,0.76,0.95,0.0836,0.0829,3.0,3.0,1.0,0.0,1.0,False,found
+Instamart,Utility & Tools,Om Prabhat,omprabhat,0.46,0.48,0.25,0.29,0.0466,0.0395,2.0,2.0,7.0,0.02,3.0,False,found
 Instamart,Utility & Tools,Oye Happy,oyehappy,0.0,0.0,0.0,0.0,0.0005,0.0,1.0,1.0,6619.0,13.9,165.0,False,found
 Instamart,Utility & Tools,Pee Safe,peesafe,6.86,5.97,6.09,5.48,0.6996,0.4936,2.0,2.0,,,,,no selling listing
 Instamart,Utility & Tools,Peepul Tree,peepultree,0.0,0.02,0.0,0.0,0.0,0.0012,1.0,1.0,2270.0,16.69,166.0,False,found
-Instamart,Utility & Tools,Pep Nails,pepnails,0.12,0.03,0.12,0.03,0.0127,0.0027,2.0,2.0,,,,,not queried
+Instamart,Utility & Tools,Pep Nails,pepnails,0.12,0.03,0.12,0.03,0.0127,0.0027,2.0,2.0,7.0,0.03,5.0,False,found
 Instamart,Utility & Tools,Petals,petals,0.01,0.01,0.01,0.01,0.0008,0.0005,1.0,1.0,94.0,1.61,4.0,False,found
 Instamart,Utility & Tools,Picfest,picfest,0.03,0.01,0.01,0.01,0.0027,0.0012,5.0,6.0,928.0,5.62,43.0,False,found
 Instamart,Utility & Tools,Pidilite,pidilite,0.0,,0.0,,0.0,,1.0,,,,,,not queried
-Instamart,Utility & Tools,Plush,plush,0.0,0.0,0.0,0.0,0.0001,0.0,2.0,2.0,,,,,not queried
-Instamart,Utility & Tools,Polish Me Pretty,polishmepretty,0.01,0.02,0.01,0.01,0.0012,0.0014,2.0,2.0,,,,,not queried
-Instamart,Utility & Tools,Pure Origin,pureorigin,0.05,0.02,0.05,0.02,0.0056,0.0021,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Plush,plush,0.0,0.0,0.0,0.0,0.0001,0.0,2.0,2.0,45694.0,109.51,280.0,False,found
+Instamart,Utility & Tools,Polish Me Pretty,polishmepretty,0.01,0.02,0.01,0.01,0.0012,0.0014,2.0,2.0,,,,,no selling listing
+Instamart,Utility & Tools,Pure Origin,pureorigin,0.05,0.02,0.05,0.02,0.0056,0.0021,1.0,1.0,139.0,0.62,8.0,False,found
 Instamart,Utility & Tools,Quick Click Goods,quickclickgoods,0.04,0.06,0.03,0.05,0.004,0.0046,1.0,1.0,1509.0,3.47,62.0,False,found
-Instamart,Utility & Tools,Renee,renee,0.35,0.66,0.28,0.5,0.0354,0.0543,9.0,9.0,,,,,not queried
-Instamart,Utility & Tools,Resitape,resitape,0.0,0.02,0.0,0.01,0.0001,0.0017,1.0,2.0,,,,,not queried
-Instamart,Utility & Tools,Richfeel,richfeel,0.01,0.0,0.0,0.0,0.0007,0.0003,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Renee,renee,0.35,0.66,0.28,0.5,0.0354,0.0543,9.0,9.0,155477.0,612.24,500.0,True,found
+Instamart,Utility & Tools,Resitape,resitape,0.0,0.02,0.0,0.01,0.0001,0.0017,1.0,2.0,6022.0,11.01,28.0,False,found
+Instamart,Utility & Tools,Richfeel,richfeel,0.01,0.0,0.0,0.0,0.0007,0.0003,1.0,1.0,6096.0,14.94,85.0,False,found
 Instamart,Utility & Tools,Ritu,ritu,0.18,0.2,0.12,0.13,0.0186,0.0166,1.0,1.0,4419.0,5.59,4.0,False,found
-Instamart,Utility & Tools,Robustt,robustt,41.12,34.09,20.46,17.29,4.1955,2.8177,6.0,6.0,237121.0,4608.44,500.0,True,found
-Instamart,Utility & Tools,Roots,roots,0.07,0.04,0.04,0.04,0.007,0.0033,22.0,21.0,,,,,not queried
+Instamart,Utility & Tools,Robustt,robustt,41.12,34.09,20.46,17.29,4.1955,2.8177,6.0,6.0,198195.0,1216.69,497.0,True,found
+Instamart,Utility & Tools,Roots,roots,0.07,0.04,0.04,0.04,0.007,0.0033,22.0,21.0,2642.0,9.19,185.0,False,found
 Instamart,Utility & Tools,Royalkart,royalkart,2.59,2.07,1.29,1.04,0.2642,0.1715,1.0,1.0,1710.0,9.52,74.0,False,found
 Instamart,Utility & Tools,Saaj,saaj,0.0,0.01,0.0,0.0,0.0001,0.0006,1.0,1.0,,,,,no selling listing
 Instamart,Utility & Tools,Saffron,saffron,14.49,14.97,5.34,5.65,1.4788,1.2375,6.0,6.0,23.0,0.47,12.0,False,found
-Instamart,Utility & Tools,Sanfe,sanfe,1.7,1.99,1.61,1.66,0.1732,0.1648,10.0,10.0,,,,,not queried
+Instamart,Utility & Tools,Sanfe,sanfe,1.7,1.99,1.61,1.66,0.1732,0.1648,10.0,10.0,41063.0,77.31,140.0,False,found
 Instamart,Utility & Tools,Scotch,scotch,8.23,9.61,7.88,8.69,0.8398,0.7944,2.0,3.0,,,,,not queried
 Instamart,Utility & Tools,Scotch-Brite,scotchbrite,15.3,13.05,14.62,12.35,1.5616,1.0788,1.0,1.0,209545.0,625.86,228.0,False,found
 Instamart,Utility & Tools,Se7en,se7en,56.16,65.32,43.19,49.96,5.7303,5.398,31.0,30.0,1280.0,2.57,1.0,False,found
-Instamart,Utility & Tools,Shryoan,shryoan,0.04,0.02,0.02,0.02,0.0039,0.0014,2.0,2.0,,,,,not queried
+Instamart,Utility & Tools,Shryoan,shryoan,0.04,0.02,0.02,0.02,0.0039,0.0014,2.0,2.0,338.0,0.81,110.0,False,found
 Instamart,Utility & Tools,Signoraware,signoraware,0.24,0.42,0.21,0.37,0.0242,0.0344,1.0,1.0,,,,,no selling listing
 Instamart,Utility & Tools,Sipologie,sipologie,0.82,1.42,0.52,0.71,0.0832,0.1176,5.0,5.0,2541.0,47.4,20.0,False,found
-Instamart,Utility & Tools,Smart Shelter,smartshelter,0.0,0.01,0.0,0.01,0.0,0.0007,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Smart Shelter,smartshelter,0.0,0.01,0.0,0.01,0.0,0.0007,1.0,1.0,2291.0,26.4,22.0,False,found
 Instamart,Utility & Tools,Soham Housewares,sohamhousewares,29.25,33.19,13.81,13.87,2.9847,2.7434,7.0,7.0,8.0,0.02,3.0,False,found
 Instamart,Utility & Tools,Solara,solara,2.76,3.17,2.08,2.35,0.2818,0.262,1.0,1.0,72388.0,2969.91,141.0,False,found
 Instamart,Utility & Tools,Spaces,spaces,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1836.0,16.75,203.0,False,found
-Instamart,Utility & Tools,Spartan,spartan,3.2,4.02,1.07,1.36,0.3268,0.3326,18.0,18.0,,,,,not queried
+Instamart,Utility & Tools,Spartan,spartan,3.2,4.02,1.07,1.36,0.3268,0.3326,18.0,18.0,18612.0,58.2,113.0,False,found
 Instamart,Utility & Tools,Stag,stag,0.3,0.41,0.3,0.41,0.0305,0.0341,1.0,1.0,,,,,not queried
 Instamart,Utility & Tools,Stanley,stanley,27.49,38.87,15.12,22.88,2.8052,3.2123,53.0,53.0,40228.0,400.67,500.0,True,found
-Instamart,Utility & Tools,Staze,staze,0.02,0.04,0.01,0.03,0.0019,0.0031,3.0,3.0,,,,,not queried
-Instamart,Utility & Tools,Steelgrip,steelgrip,2.52,3.25,2.48,2.98,0.2568,0.269,2.0,2.0,,,,,not queried
+Instamart,Utility & Tools,Staze,staze,0.02,0.04,0.01,0.03,0.0019,0.0031,3.0,3.0,13062.0,43.9,25.0,False,found
+Instamart,Utility & Tools,Steelgrip,steelgrip,2.52,3.25,2.48,2.98,0.2568,0.269,2.0,2.0,,,,,no selling listing
 Instamart,Utility & Tools,Sumeet,sumeet,0.05,0.1,0.02,0.04,0.0047,0.0083,2.0,2.0,66173.0,587.85,500.0,True,found
 Instamart,Utility & Tools,Sun,sun,37.34,55.13,31.81,46.03,3.8103,4.5559,14.0,14.0,205.0,3.07,16.0,False,found
 Instamart,Utility & Tools,Swastik Housewares,swastikhousewares,0.16,0.12,0.06,0.03,0.0168,0.0097,1.0,1.0,,,,,no selling listing
-Instamart,Utility & Tools,Swiss Beauty,swissbeauty,1.59,1.06,1.51,1.05,0.1625,0.0873,10.0,10.0,,,,,not queried
+Instamart,Utility & Tools,Swiss Beauty,swissbeauty,1.59,1.06,1.51,1.05,0.1625,0.0873,10.0,10.0,190549.0,414.46,500.0,True,found
 Instamart,Utility & Tools,Taparia,taparia,0.23,0.52,0.18,0.41,0.0238,0.0433,18.0,18.0,,,,,not queried
-Instamart,Utility & Tools,Tencha,tencha,0.09,0.05,0.06,0.01,0.0089,0.0037,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Tencha,tencha,0.09,0.05,0.06,0.01,0.0089,0.0037,1.0,1.0,1371.0,8.68,17.0,False,found
 Instamart,Utility & Tools,The Clownfish,theclownfish,0.0,0.04,0.0,0.04,0.0,0.0032,2.0,2.0,,,,,not queried
-Instamart,Utility & Tools,Timberluxe,timberluxe,6.74,6.48,4.47,4.33,0.6877,0.5355,11.0,11.0,,,,,not queried
+Instamart,Utility & Tools,Timberluxe,timberluxe,6.74,6.48,4.47,4.33,0.6877,0.5355,11.0,11.0,,,,,no selling listing
 Instamart,Utility & Tools,Tramontina,tramontina,1.25,1.87,0.83,1.31,0.128,0.1543,2.0,2.0,8773.0,234.03,306.0,False,found
 Instamart,Utility & Tools,Trisara,trisara,0.0,0.0,0.0,0.0,0.0003,0.0,1.0,1.0,,,,,not queried
-Instamart,Utility & Tools,Trishul,trishul,2.09,2.3,2.01,2.22,0.2134,0.1904,1.0,1.0,,,,,not queried
-Instamart,Utility & Tools,Tulips,tulips,0.11,0.13,0.11,0.13,0.011,0.0111,5.0,5.0,,,,,not queried
+Instamart,Utility & Tools,Trishul,trishul,2.09,2.3,2.01,2.22,0.2134,0.1904,1.0,1.0,2281.0,8.52,5.0,False,found
+Instamart,Utility & Tools,Tulips,tulips,0.11,0.13,0.11,0.13,0.011,0.0111,5.0,5.0,9593.0,19.49,170.0,False,found
 Instamart,Utility & Tools,Unbranded,unbranded,0.02,0.02,0.02,0.02,0.0024,0.0021,6.0,5.0,245.0,1.17,3.0,False,found
-Instamart,Utility & Tools,VLCC,vlcc,0.9,1.48,0.85,1.24,0.0923,0.1221,1.0,1.0,,,,,not queried
-Instamart,Utility & Tools,Vaadi Herbals,vaadiherbals,0.01,0.05,0.01,0.04,0.0014,0.0038,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,VLCC,vlcc,0.9,1.48,0.85,1.24,0.0923,0.1221,1.0,1.0,40778.0,111.41,180.0,False,found
+Instamart,Utility & Tools,Vaadi Herbals,vaadiherbals,0.01,0.05,0.01,0.04,0.0014,0.0038,1.0,1.0,3824.0,9.48,230.0,False,found
 Instamart,Utility & Tools,Vega,vega,20.33,25.73,18.5,23.45,2.0741,2.1265,17.0,17.0,232639.0,1511.68,500.0,True,found
 Instamart,Utility & Tools,Vesta Homes,vestahomes,2.62,3.04,0.83,0.97,0.2675,0.2514,1.0,1.0,7241.0,55.61,69.0,False,found
-Instamart,Utility & Tools,Vitalogy,vitalogy,0.13,0.1,0.05,0.04,0.0128,0.008,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Vitalogy,vitalogy,0.13,0.1,0.05,0.04,0.0128,0.008,1.0,1.0,597.0,1.65,10.0,False,found
 Instamart,Utility & Tools,Voiish,voiish,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,4391.0,7.47,98.0,False,found
 Instamart,Utility & Tools,Welspun,welspun,0.0,0.0,0.0,0.0,0.0004,0.0,4.0,4.0,20715.0,87.81,289.0,False,found
 Instamart,Utility & Tools,Wonderchef,wonderchef,6.01,7.68,2.57,3.16,0.6133,0.6349,6.0,6.0,65401.0,974.17,446.0,False,found
@@ -3045,7 +3045,7 @@ Instamart,Utility & Tools,amro,amro,10.61,21.88,6.35,12.79,1.0826,1.8084,14.0,14
 Instamart,Utility & Tools,jalore,jalore,,0.0,,0.0,,0.0,,1.0,,,,,no selling listing
 Instamart,Utility & Tools,prolume,prolume,0.07,0.1,0.04,0.1,0.0076,0.0085,4.0,4.0,,,,,not queried
 Instamart,Utility & Tools,utilikart,utilikart,0.77,0.56,0.53,0.39,0.0781,0.0464,7.0,7.0,,,,,no selling listing
-Zepto,Bath & Laundry,AGMECO,agmeco,0.43,0.37,0.36,0.32,0.1295,0.1228,2.0,2.0,,,,,not queried
+Zepto,Bath & Laundry,AGMECO,agmeco,0.43,0.37,0.36,0.32,0.1295,0.1228,2.0,2.0,33.0,0.14,15.0,False,found
 Zepto,Bath & Laundry,All Time,alltime,,0.0,,0.0,,0.0015,,1.0,,,,,not queried
 Zepto,Bath & Laundry,BAY6,bay6,0.27,1.5,0.09,0.58,0.0811,0.499,16.0,14.0,,,,,no selling listing
 Zepto,Bath & Laundry,Capsicum,capsicum,0.03,0.0,0.01,0.0,0.0091,0.0,1.0,1.0,,,,,no selling listing
@@ -3061,16 +3061,16 @@ Zepto,Bath & Laundry,Joyo,joyo,151.43,136.24,72.59,66.42,45.8869,45.4129,9.0,9.0
 Zepto,Bath & Laundry,Kohler,kohler,0.47,0.26,0.43,0.25,0.1435,0.0851,1.0,1.0,24758.0,631.13,456.0,False,found
 Zepto,Bath & Laundry,Kolorr,kolorr,2.09,1.42,1.58,1.2,0.6319,0.4738,5.0,5.0,26407.0,164.05,92.0,False,found
 Zepto,Bath & Laundry,Kuber,kuber,8.54,3.14,3.15,1.09,2.5882,1.0479,26.0,22.0,,,,,no selling listing
-Zepto,Bath & Laundry,Liza,liza,0.19,0.0,0.1,0.0,0.058,0.0,2.0,1.0,,,,,not queried
+Zepto,Bath & Laundry,Liza,liza,0.19,0.0,0.1,0.0,0.058,0.0,2.0,1.0,176.0,3.14,45.0,False,found
 Zepto,Bath & Laundry,Lushomes,lushomes,3.12,11.41,1.38,5.14,0.9468,3.8034,61.0,67.0,12.0,0.09,8.0,False,found
 Zepto,Bath & Laundry,Nayasa,nayasa,8.92,6.59,4.9,4.52,2.7036,2.197,8.0,8.0,46620.0,271.69,500.0,True,found
 Zepto,Bath & Laundry,Perpetual,perpetual,69.17,57.65,35.96,31.32,20.9604,19.2166,30.0,30.0,649.0,2.55,61.0,False,found
 Zepto,Bath & Laundry,Plantex,plantex,5.07,5.22,1.8,2.27,1.535,1.7389,11.0,10.0,167416.0,2438.48,2943.0,False,found
 Zepto,Bath & Laundry,Ratan,ratan,1.46,1.46,0.86,1.04,0.4426,0.4871,9.0,9.0,6151.0,46.51,450.0,False,found
-Zepto,Bath & Laundry,Ratan Plastics,ratanplastics,4.0,2.08,2.48,1.48,1.2124,0.6925,14.0,14.0,,,,,not queried
-Zepto,Bath & Laundry,Robustt,robustt,1.86,1.49,0.83,0.71,0.5646,0.4981,2.0,2.0,237121.0,4608.44,500.0,True,found
+Zepto,Bath & Laundry,Ratan Plastics,ratanplastics,4.0,2.08,2.48,1.48,1.2124,0.6925,14.0,14.0,,,,,no selling listing
+Zepto,Bath & Laundry,Robustt,robustt,1.86,1.49,0.83,0.71,0.5646,0.4981,2.0,2.0,198195.0,1216.69,497.0,True,found
 Zepto,Bath & Laundry,Soham Housewares,sohamhousewares,12.12,9.92,10.75,9.63,3.6726,3.3074,3.0,3.0,8.0,0.02,3.0,False,found
-Zepto,Bath & Laundry,Sparkmate,sparkmate,2.97,1.72,1.24,0.9,0.8991,0.5722,1.0,1.0,,,,,not queried
+Zepto,Bath & Laundry,Sparkmate,sparkmate,2.97,1.72,1.24,0.9,0.8991,0.5722,1.0,1.0,,,,,no selling listing
 Zepto,Bath & Laundry,Story Home,storyhome,0.05,0.03,0.02,0.01,0.0164,0.0098,2.0,2.0,,,,,no selling listing
 Zepto,Bath & Laundry,Swastik Housewares,swastikhousewares,8.36,7.42,5.17,4.67,2.5344,2.4745,1.0,1.0,,,,,no selling listing
 Zepto,Bath & Laundry,UrbanFix,urbanfix,0.53,0.37,0.42,0.3,0.1596,0.1238,1.0,1.0,2776.0,12.93,34.0,False,found
@@ -3078,7 +3078,7 @@ Zepto,Bath & Laundry,Youbee,youbee,0.03,,0.02,,0.0106,,2.0,,14.0,0.04,4.0,False,
 Zepto,Bulbs & Lights,Bajaj,bajaj,0.91,0.44,0.42,0.18,0.0311,0.0124,9.0,9.0,157760.0,2938.66,466.0,False,found
 Zepto,Bulbs & Lights,Crompton,crompton,2.67,1.08,1.23,0.47,0.0911,0.0306,20.0,12.0,212220.0,4077.61,500.0,True,found
 Zepto,Bulbs & Lights,Desidiya,desidiya,1100.85,1687.68,150.47,225.11,37.5716,47.8096,76.0,75.0,367863.0,1380.54,236.0,False,found
-Zepto,Bulbs & Lights,Divine Vibes,divinevibes,0.01,0.0,0.01,0.0,0.0004,0.0,1.0,1.0,,,,,not queried
+Zepto,Bulbs & Lights,Divine Vibes,divinevibes,0.01,0.0,0.01,0.0,0.0004,0.0,1.0,1.0,,,,,no selling listing
 Zepto,Bulbs & Lights,EcoLink,ecolink,2.85,3.79,1.75,2.27,0.0973,0.1074,6.0,6.0,1444.0,12.64,14.0,False,found
 Zepto,Bulbs & Lights,Eveready,eveready,94.29,90.74,43.27,42.44,3.2182,2.5706,11.0,12.0,142843.0,602.38,234.0,False,found
 Zepto,Bulbs & Lights,FanCode,fancode,0.1,0.1,0.03,0.03,0.0033,0.0028,1.0,1.0,,,,,not queried
@@ -3114,9 +3114,9 @@ Zepto,Cleaning Aids,Chakaa chak,chakaachak,212.26,196.98,162.23,147.32,9.392,8.4
 Zepto,Cleaning Aids,Chrome,chrome,0.04,0.05,0.04,0.04,0.002,0.0021,2.0,2.0,,,,,not queried
 Zepto,Cleaning Aids,Crystal,crystal,146.33,147.17,125.4,128.69,6.4748,6.3436,24.0,23.0,30625.0,72.44,361.0,False,found
 Zepto,Cleaning Aids,Daluci,daluci,16.95,8.92,5.2,3.16,0.7499,0.3843,3.0,3.0,128370.0,358.12,200.0,False,found
-Zepto,Cleaning Aids,Earthmate,earthmate,0.16,0.0,0.13,0.0,0.0073,0.0,9.0,7.0,,,,,not queried
+Zepto,Cleaning Aids,Earthmate,earthmate,0.16,0.0,0.13,0.0,0.0073,0.0,9.0,7.0,,,,,no selling listing
 Zepto,Cleaning Aids,Eco Soul,ecosoul,1.08,0.57,0.54,0.32,0.0479,0.0246,4.0,5.0,8134.0,22.57,55.0,False,found
-Zepto,Cleaning Aids,Esquire,esquire,21.77,4.22,10.66,2.1,0.9634,0.182,5.0,5.0,,,,,not queried
+Zepto,Cleaning Aids,Esquire,esquire,21.77,4.22,10.66,2.1,0.9634,0.182,5.0,5.0,4614.0,25.46,13.0,False,found
 Zepto,Cleaning Aids,Ezee,ezee,275.7,279.0,241.2,248.26,12.1991,12.026,20.0,20.0,619.0,1.53,21.0,False,found
 Zepto,Cleaning Aids,Flair,flair,0.01,0.0,0.01,0.0,0.0004,0.0002,2.0,1.0,44342.0,82.93,441.0,False,found
 Zepto,Cleaning Aids,Gala,gala,343.31,436.37,288.4,329.48,15.1905,18.8091,37.0,37.0,137624.0,390.09,95.0,False,found
@@ -3126,10 +3126,10 @@ Zepto,Cleaning Aids,HIC,hic,0.72,0.73,0.59,0.64,0.0321,0.0316,19.0,22.0,,,,,not 
 Zepto,Cleaning Aids,Jaypee Plus,jaypeeplus,0.07,0.01,0.05,0.01,0.0029,0.0005,1.0,1.0,11915.0,106.81,349.0,False,found
 Zepto,Cleaning Aids,Joyo,joyo,115.07,96.59,57.59,52.45,5.0918,4.1634,3.0,3.0,641.0,10.52,65.0,False,found
 Zepto,Cleaning Aids,Kolorr,kolorr,8.56,4.5,5.4,2.86,0.3787,0.1939,5.0,5.0,26407.0,164.05,92.0,False,found
-Zepto,Cleaning Aids,Koparo,koparo,0.89,0.6,0.76,0.52,0.0394,0.026,1.0,1.0,,,,,not queried
+Zepto,Cleaning Aids,Koparo,koparo,0.89,0.6,0.76,0.52,0.0394,0.026,1.0,1.0,54869.0,159.42,42.0,False,found
 Zepto,Cleaning Aids,Kuber,kuber,8.09,3.17,2.65,1.07,0.3582,0.1365,20.0,12.0,,,,,no selling listing
 Zepto,Cleaning Aids,Lifelong,lifelong,7.92,10.65,3.49,4.79,0.3503,0.4591,2.0,2.0,523081.0,7893.04,500.0,True,found
-Zepto,Cleaning Aids,Maitri Enviro,maitrienviro,0.0,,0.0,,0.0,,1.0,,,,,,not queried
+Zepto,Cleaning Aids,Maitri Enviro,maitrienviro,0.0,,0.0,,0.0,,1.0,,9.0,0.02,4.0,False,found
 Zepto,Cleaning Aids,Monkey 555,monkey555,95.94,88.51,72.73,78.01,4.2452,3.8149,10.0,10.0,528.0,1.75,28.0,False,found
 Zepto,Cleaning Aids,Mumma's Life,mummaslife,0.1,0.16,0.05,0.07,0.0044,0.0067,1.0,2.0,15392.0,109.94,56.0,False,found
 Zepto,Cleaning Aids,Naturepac,naturepac,0.32,0.7,0.27,0.66,0.0142,0.0303,2.0,2.0,,,,,no selling listing
@@ -3139,26 +3139,26 @@ Zepto,Cleaning Aids,Newtone,newtone,0.45,0.84,0.36,0.68,0.0199,0.0362,4.0,4.0,15
 Zepto,Cleaning Aids,Perpetual,perpetual,60.32,58.41,24.94,24.88,2.6692,2.5177,14.0,14.0,649.0,2.55,61.0,False,found
 Zepto,Cleaning Aids,Pro Clean,proclean,244.0,249.78,145.13,161.61,10.7963,10.7663,40.0,40.0,,,,,no selling listing
 Zepto,Cleaning Aids,Ranvika,ranvika,45.56,58.8,18.94,21.17,2.0161,2.5344,3.0,4.0,,,,,no selling listing
-Zepto,Cleaning Aids,Robustt,robustt,5.29,11.51,3.4,6.99,0.234,0.4962,6.0,6.0,237121.0,4608.44,500.0,True,found
-Zepto,Cleaning Aids,Savlon,savlon,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Zepto,Cleaning Aids,Robustt,robustt,5.29,11.51,3.4,6.99,0.234,0.4962,6.0,6.0,198195.0,1216.69,497.0,True,found
+Zepto,Cleaning Aids,Savlon,savlon,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,80040.0,164.31,30.0,False,found
 Zepto,Cleaning Aids,Scotch-Brite,scotchbrite,256.26,300.08,207.6,229.4,11.3387,12.9345,37.0,37.0,209545.0,625.86,228.0,False,found
 Zepto,Cleaning Aids,Se7en,se7en,46.69,67.83,38.97,62.45,2.066,2.9239,6.0,6.0,1280.0,2.57,1.0,False,found
-Zepto,Cleaning Aids,Selleys,selleys,0.02,0.03,0.02,0.03,0.0011,0.0014,1.0,1.0,,,,,not queried
+Zepto,Cleaning Aids,Selleys,selleys,0.02,0.03,0.02,0.03,0.0011,0.0014,1.0,1.0,7.0,0.02,1.0,False,found
 Zepto,Cleaning Aids,Shalimar,shalimar,3.71,9.8,2.97,8.17,0.164,0.4225,5.0,5.0,78350.0,300.98,123.0,False,found
 Zepto,Cleaning Aids,Sheen And Shine,sheenandshine,0.0,,0.0,,0.0,,1.0,,,,,,no selling listing
 Zepto,Cleaning Aids,Smart One,smartone,88.47,62.5,55.62,48.8,3.9146,2.6939,11.0,12.0,,,,,no selling listing
 Zepto,Cleaning Aids,Soft Attire,softattire,5.93,4.26,3.89,3.17,0.2623,0.1836,1.0,1.0,,,,,not queried
 Zepto,Cleaning Aids,Softspun,softspun,0.67,1.32,0.26,0.51,0.0297,0.0567,1.0,1.0,60564.0,165.85,148.0,False,found
 Zepto,Cleaning Aids,Soham Housewares,sohamhousewares,17.73,14.34,10.55,10.85,0.7843,0.6181,2.0,2.0,8.0,0.02,3.0,False,found
-Zepto,Cleaning Aids,Sparkmate,sparkmate,3.39,4.63,2.73,4.18,0.1501,0.1996,5.0,6.0,,,,,not queried
+Zepto,Cleaning Aids,Sparkmate,sparkmate,3.39,4.63,2.73,4.18,0.1501,0.1996,5.0,6.0,,,,,no selling listing
 Zepto,Cleaning Aids,Spotzero,spotzero,14.36,1.34,8.75,0.79,0.6353,0.0579,4.0,4.0,,,,,no selling listing
 Zepto,Cleaning Aids,Status,status,7.54,8.63,2.75,3.61,0.3336,0.3719,2.0,2.0,99.0,0.19,1.0,False,found
-Zepto,Cleaning Aids,Swachh Touch,swachhtouch,0.05,0.01,0.04,0.01,0.0021,0.0003,4.0,1.0,,,,,not queried
+Zepto,Cleaning Aids,Swachh Touch,swachhtouch,0.05,0.01,0.04,0.01,0.0021,0.0003,4.0,1.0,,,,,no selling listing
 Zepto,Cleaning Aids,Swachhta First,swachhtafirst,25.64,14.47,16.83,11.58,1.1345,0.6239,8.0,10.0,,,,,no selling listing
 Zepto,Cleaning Aids,Tempware,tempware,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Zepto,Cleaning Aids,Urgo,urgo,0.16,0.3,0.1,0.24,0.007,0.0131,2.0,2.0,,,,,no selling listing
 Zepto,Cleaning Aids,Zulaxy,zulaxy,19.85,28.16,3.98,6.28,0.8785,1.2136,2.0,2.0,32955.0,89.96,30.0,False,found
-Zepto,Cleaning Aids,happyshield,happyshield,8.2,7.66,6.53,6.65,0.3627,0.33,8.0,8.0,,,,,not queried
+Zepto,Cleaning Aids,happyshield,happyshield,8.2,7.66,6.53,6.65,0.3627,0.33,8.0,8.0,,,,,no selling listing
 Zepto,Cleaning Aids,himaakars,himaakars,0.01,0.05,0.0,0.03,0.0003,0.0021,1.0,1.0,,,,,not queried
 Zepto,Cookware,Agaro,agaro,2.48,1.35,1.7,1.01,0.3227,0.2419,10.0,7.0,489484.0,7374.62,500.0,True,found
 Zepto,Cookware,Anjali,anjali,0.97,1.06,0.77,0.98,0.1255,0.1893,3.0,3.0,14592.0,75.76,233.0,False,found
@@ -3299,7 +3299,7 @@ Zepto,Gardening,Nayra,nayra,1.29,1.57,0.51,0.75,0.4959,0.562,17.0,20.0,,,,,not q
 Zepto,Gardening,Nurturing Green,nurturinggreen,6.74,7.31,4.37,5.58,2.5924,2.6101,27.0,26.0,6529.0,28.79,128.0,False,found
 Zepto,Gardening,Peng Essentials,pengessentials,0.17,0.16,0.04,0.04,0.0639,0.0583,1.0,1.0,,,,,not queried
 Zepto,Gardening,Pot and Bloom,potandbloom,0.83,1.16,0.48,0.77,0.3187,0.4152,10.0,9.0,,,,,not queried
-Zepto,Gardening,Robustt,robustt,0.04,0.01,0.01,0.0,0.0135,0.0035,2.0,2.0,237121.0,4608.44,500.0,True,found
+Zepto,Gardening,Robustt,robustt,0.04,0.01,0.01,0.0,0.0135,0.0035,2.0,2.0,198195.0,1216.69,497.0,True,found
 Zepto,Gardening,Se7en,se7en,0.01,0.01,0.0,0.01,0.0027,0.0025,1.0,1.0,1280.0,2.57,1.0,False,found
 Zepto,Gardening,Soham Housewares,sohamhousewares,0.04,0.0,0.02,0.0,0.014,0.0,2.0,1.0,8.0,0.02,3.0,False,found
 Zepto,Gardening,TrustBasket,trustbasket,132.28,143.95,48.32,54.24,50.8758,51.4107,55.0,53.0,52137.0,203.27,484.0,False,found
@@ -3334,14 +3334,14 @@ Zepto,Gas Stove & Accessories,TrustBasket,trustbasket,8.73,7.83,2.06,1.91,3.1181
 Zepto,Gas Stove & Accessories,Unbranded,unbranded,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,245.0,1.17,3.0,False,found
 Zepto,Gas Stove & Accessories,Wonderchef,wonderchef,20.54,26.14,9.52,10.22,7.3351,11.882,1.0,1.0,65401.0,974.17,446.0,False,found
 Zepto,Gas Stove & Accessories,Youbee,youbee,2.22,3.34,0.93,1.41,0.7928,1.519,1.0,1.0,14.0,0.04,4.0,False,found
-Zepto,Hardware & Fittings,AGMECO,agmeco,1.2,1.58,1.03,1.43,0.6657,0.9314,23.0,23.0,,,,,not queried
-Zepto,Hardware & Fittings,Cheston,cheston,1.29,1.21,0.62,0.57,0.7185,0.7095,3.0,3.0,,,,,not queried
+Zepto,Hardware & Fittings,AGMECO,agmeco,1.2,1.58,1.03,1.43,0.6657,0.9314,23.0,23.0,33.0,0.14,15.0,False,found
+Zepto,Hardware & Fittings,Cheston,cheston,1.29,1.21,0.62,0.57,0.7185,0.7095,3.0,3.0,,,,,no selling listing
 Zepto,Hardware & Fittings,Daluci,daluci,14.55,13.86,6.46,6.06,8.0807,8.1544,4.0,4.0,128370.0,358.12,200.0,False,found
 Zepto,Hardware & Fittings,GLOXY,gloxy,0.14,0.12,0.05,0.05,0.0789,0.0733,7.0,4.0,,,,,not queried
 Zepto,Hardware & Fittings,Godrej Cartini,godrejcartini,0.02,0.0,0.02,0.0,0.012,0.0,1.0,1.0,,,,,no selling listing
-Zepto,Hardware & Fittings,Happi Planet,happiplanet,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Zepto,Hardware & Fittings,Happi Planet,happiplanet,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,293249.0,645.51,29.0,False,found
 Zepto,Hardware & Fittings,Johnson Bathware,johnsonbathware,2.7,2.44,1.81,1.77,1.4997,1.4362,4.0,4.0,,,,,not queried
-Zepto,Hardware & Fittings,Kamal,kamal,0.4,0.27,0.15,0.09,0.2229,0.1587,4.0,5.0,,,,,not queried
+Zepto,Hardware & Fittings,Kamal,kamal,0.4,0.27,0.15,0.09,0.2229,0.1587,4.0,5.0,703.0,5.92,133.0,False,found
 Zepto,Hardware & Fittings,Kohler,kohler,12.38,7.56,10.8,6.86,6.8792,4.4444,11.0,11.0,24758.0,631.13,456.0,False,found
 Zepto,Hardware & Fittings,Kuber,kuber,0.83,1.63,0.22,0.46,0.4606,0.9617,1.0,1.0,,,,,no selling listing
 Zepto,Hardware & Fittings,Lifelong,lifelong,24.55,35.04,11.9,17.05,13.6374,20.6144,7.0,7.0,523081.0,7893.04,500.0,True,found
@@ -3349,8 +3349,8 @@ Zepto,Hardware & Fittings,Lorazzo,lorazzo,43.07,37.04,14.1,12.54,23.9285,21.7892
 Zepto,Hardware & Fittings,Nippon Paint,nipponpaint,9.71,4.88,7.15,4.23,5.3952,2.8703,13.0,10.0,,,,,not queried
 Zepto,Hardware & Fittings,Plantex,plantex,12.02,10.48,4.23,3.97,6.6792,6.1671,48.0,51.0,167416.0,2438.48,2943.0,False,found
 Zepto,Hardware & Fittings,RiverSoft,riversoft,12.1,7.25,3.33,1.98,6.7221,4.2639,5.0,5.0,12374.0,155.84,126.0,False,found
-Zepto,Hardware & Fittings,Robustt,robustt,2.4,4.23,1.57,2.84,1.3324,2.4879,2.0,2.0,237121.0,4608.44,500.0,True,found
-Zepto,Hardware & Fittings,Ruhe,ruhe,0.2,0.27,0.15,0.2,0.1097,0.1578,6.0,7.0,,,,,not queried
+Zepto,Hardware & Fittings,Robustt,robustt,2.4,4.23,1.57,2.84,1.3324,2.4879,2.0,2.0,198195.0,1216.69,497.0,True,found
+Zepto,Hardware & Fittings,Ruhe,ruhe,0.2,0.27,0.15,0.2,0.1097,0.1578,6.0,7.0,7225.0,143.68,500.0,True,found
 Zepto,Hardware & Fittings,Swastik Housewares,swastikhousewares,0.84,0.59,0.41,0.34,0.4688,0.3442,1.0,1.0,,,,,no selling listing
 Zepto,Hardware & Fittings,UrbanFix,urbanfix,1.25,1.58,0.44,0.6,0.6931,0.9272,1.0,1.0,2776.0,12.93,34.0,False,found
 Zepto,Hardware & Fittings,WaterScience,waterscience,40.35,39.96,31.56,29.15,22.4154,23.5085,5.0,5.0,42199.0,561.3,77.0,False,found
@@ -3439,12 +3439,12 @@ Zepto,Home Decor,Cortina,cortina,0.64,0.33,0.34,0.19,0.0684,0.0408,7.0,6.0,42626
 Zepto,Home Decor,Daak Vaak,daakvaak,0.02,0.01,0.01,0.01,0.0018,0.001,3.0,4.0,,,,,no selling listing
 Zepto,Home Decor,Daluci,daluci,10.22,6.34,3.79,2.68,1.0871,0.7731,4.0,4.0,128370.0,358.12,200.0,False,found
 Zepto,Home Decor,Desidiya,desidiya,11.93,14.47,5.6,6.34,1.2691,1.7646,4.0,4.0,367863.0,1380.54,236.0,False,found
-Zepto,Home Decor,Divine Vibes,divinevibes,3.55,0.07,1.75,0.04,0.3779,0.0079,3.0,3.0,,,,,not queried
+Zepto,Home Decor,Divine Vibes,divinevibes,3.55,0.07,1.75,0.04,0.3779,0.0079,3.0,3.0,,,,,no selling listing
 Zepto,Home Decor,Ekhasa,ekhasa,0.35,0.67,0.12,0.22,0.0372,0.0814,6.0,4.0,27659.0,174.04,398.0,False,found
 Zepto,Home Decor,Flower Aura,floweraura,1.17,1.03,0.89,0.81,0.1249,0.1251,3.0,3.0,,,,,no selling listing
 Zepto,Home Decor,Folkulture,folkulture,0.04,,0.01,,0.0048,,1.0,,,,,,not queried
 Zepto,Home Decor,Go Hooked,gohooked,0.04,0.04,0.01,0.01,0.004,0.0046,1.0,1.0,14256.0,76.91,62.0,False,found
-Zepto,Home Decor,Gullak,gullak,0.97,0.02,0.55,0.01,0.1032,0.0024,3.0,2.0,,,,,not queried
+Zepto,Home Decor,Gullak,gullak,0.97,0.02,0.55,0.01,0.1032,0.0024,3.0,2.0,,,,,no selling listing
 Zepto,Home Decor,Hola Candles,holacandles,0.27,0.07,0.13,0.04,0.0283,0.0081,5.0,5.0,,,,,no selling listing
 Zepto,Home Decor,House of Festivals,houseoffestivals,8.78,0.11,3.94,0.05,0.9341,0.0134,16.0,16.0,,,,,not queried
 Zepto,Home Decor,IGP,igp,0.77,0.41,0.39,0.23,0.0824,0.0496,3.0,2.0,1993.0,10.17,151.0,False,found
@@ -3500,7 +3500,7 @@ Zepto,Home Furnishing,Bombay Dyeing,bombaydyeing,68.42,39.05,34.53,24.81,2.1999,
 Zepto,Home Furnishing,Boutique Living,boutiqueliving,0.05,0.11,0.04,0.09,0.0016,0.0041,2.0,2.0,5.0,0.1,3.0,False,found
 Zepto,Home Furnishing,Bright Storey,brightstorey,0.1,0.04,0.03,0.01,0.0034,0.0014,1.0,1.0,,,,,no selling listing
 Zepto,Home Furnishing,Capsicum,capsicum,0.58,0.01,0.27,0.0,0.0186,0.0004,2.0,2.0,,,,,no selling listing
-Zepto,Home Furnishing,Careswipe,careswipe,0.01,0.0,0.01,0.0,0.0003,0.0,1.0,1.0,,,,,not queried
+Zepto,Home Furnishing,Careswipe,careswipe,0.01,0.0,0.01,0.0,0.0003,0.0,1.0,1.0,28758.0,54.31,24.0,False,found
 Zepto,Home Furnishing,Casacraft,casacraft,101.59,87.82,43.68,38.49,3.2665,3.2527,89.0,85.0,171.0,0.55,24.0,False,found
 Zepto,Home Furnishing,Chhavi,chhavi,0.04,,0.01,,0.0012,,1.0,,,,,,no selling listing
 Zepto,Home Furnishing,Chumbak,chumbak,0.17,0.18,0.1,0.12,0.0056,0.0065,10.0,10.0,4706.0,39.44,315.0,False,found
@@ -3524,7 +3524,7 @@ Zepto,Home Furnishing,Frido,frido,34.51,31.77,15.61,13.44,1.1097,1.1767,18.0,18.
 Zepto,Home Furnishing,Furnofy,furnofy,14.25,6.43,4.2,2.03,0.4582,0.2383,28.0,25.0,4388.0,15.32,71.0,False,found
 Zepto,Home Furnishing,Gala,gala,1.22,1.94,0.72,1.13,0.0393,0.0719,1.0,1.0,137624.0,390.09,95.0,False,found
 Zepto,Home Furnishing,Gebi,gebi,0.23,0.04,0.16,0.04,0.0073,0.0017,2.0,2.0,11.0,0.06,3.0,False,found
-Zepto,Home Furnishing,Gullak,gullak,0.15,0.01,0.07,0.01,0.0049,0.0005,2.0,2.0,,,,,not queried
+Zepto,Home Furnishing,Gullak,gullak,0.15,0.01,0.07,0.01,0.0049,0.0005,2.0,2.0,,,,,no selling listing
 Zepto,Home Furnishing,HD Creations,hdcreations,36.52,34.19,24.57,25.5,1.1742,1.2663,14.0,10.0,,,,,no selling listing
 Zepto,Home Furnishing,Happy Mail,happymail,0.01,0.01,0.0,0.0,0.0002,0.0002,1.0,1.0,,,,,no selling listing
 Zepto,Home Furnishing,Haus & Kinder,hauskinder,113.34,82.99,61.0,41.43,3.6445,3.0738,21.0,22.0,48121.0,529.9,500.0,True,found
@@ -3609,7 +3609,7 @@ Zepto,Household Utility,Bathla,bathla,65.05,40.82,26.95,17.1,3.5351,2.4156,25.0,
 Zepto,Household Utility,Capsicum,capsicum,2.92,0.63,0.84,0.21,0.1589,0.0371,4.0,4.0,,,,,no selling listing
 Zepto,Household Utility,Casacraft,casacraft,3.8,1.95,2.82,1.72,0.2065,0.1154,4.0,4.0,171.0,0.55,24.0,False,found
 Zepto,Household Utility,Cello,cello,0.0,,0.0,,0.0,,2.0,,234321.0,1426.65,500.0,True,found
-Zepto,Household Utility,Cheston,cheston,0.13,0.1,0.12,0.09,0.0068,0.0061,2.0,2.0,,,,,not queried
+Zepto,Household Utility,Cheston,cheston,0.13,0.1,0.12,0.09,0.0068,0.0061,2.0,2.0,,,,,no selling listing
 Zepto,Household Utility,Chrome,chrome,0.11,0.02,0.09,0.02,0.0061,0.001,9.0,6.0,,,,,not queried
 Zepto,Household Utility,Citizen,citizen,263.54,218.9,80.36,73.91,14.3228,12.9524,17.0,17.0,12539.0,127.11,246.0,False,found
 Zepto,Household Utility,Command,command,37.53,43.8,34.7,40.48,2.0395,2.5916,9.0,9.0,55308.0,309.1,82.0,False,found
@@ -3624,11 +3624,11 @@ Zepto,Household Utility,Gebi,gebi,2.53,2.31,1.76,1.88,0.1374,0.1368,1.0,1.0,11.0
 Zepto,Household Utility,Godrej Locks,godrejlocks,4.98,7.83,4.14,6.93,0.2708,0.4634,12.0,9.0,,,,,not queried
 Zepto,Household Utility,Godrej Security Solutions,godrejsecuritysolutions,1.51,0.0,1.12,0.0,0.0818,0.0,3.0,2.0,,,,,not queried
 Zepto,Household Utility,Happy to Hang,happytohang,42.09,42.43,28.39,29.29,2.2875,2.5107,13.0,13.0,4981.0,9.01,14.0,False,found
-Zepto,Household Utility,Harrison,harrison,0.0,,0.0,,0.0001,,1.0,,,,,,not queried
+Zepto,Household Utility,Harrison,harrison,0.0,,0.0,,0.0001,,1.0,,4097.0,15.72,194.0,False,found
 Zepto,Household Utility,Homestrap,homestrap,38.55,43.31,17.16,18.46,2.0952,2.5628,9.0,9.0,115024.0,676.0,500.0,True,found
 Zepto,Household Utility,Jatin,jatin,76.74,70.55,50.46,51.08,4.1704,4.1746,11.0,11.0,,,,,no selling listing
 Zepto,Household Utility,Joyo,joyo,13.63,10.4,8.0,6.5,0.7405,0.6157,1.0,1.0,641.0,10.52,65.0,False,found
-Zepto,Household Utility,Kcofoil,kcofoil,0.47,0.44,0.32,0.3,0.0255,0.026,2.0,2.0,,,,,not queried
+Zepto,Household Utility,Kcofoil,kcofoil,0.47,0.44,0.32,0.3,0.0255,0.026,2.0,2.0,226.0,0.66,51.0,False,found
 Zepto,Household Utility,Kuber,kuber,34.33,19.06,11.1,5.68,1.8656,1.1279,35.0,35.0,,,,,no selling listing
 Zepto,Household Utility,Lifelong,lifelong,19.58,24.9,7.15,9.65,1.0641,1.4734,9.0,9.0,523081.0,7893.04,500.0,True,found
 Zepto,Household Utility,Link,link,28.35,24.2,22.29,18.38,1.5407,1.4319,24.0,22.0,13082.0,42.39,268.0,False,found
@@ -3643,17 +3643,17 @@ Zepto,Household Utility,Plantex,plantex,3.8,2.94,1.1,0.85,0.2066,0.1738,10.0,9.0
 Zepto,Household Utility,Portronics,portronics,0.08,0.07,0.04,0.03,0.0041,0.0044,2.0,1.0,739041.0,4744.79,500.0,True,found
 Zepto,Household Utility,PrettyKrafts,prettykrafts,118.11,130.63,38.94,41.34,6.4189,7.7299,19.0,19.0,58709.0,170.41,463.0,False,found
 Zepto,Household Utility,Quechua,quechua,1.41,1.35,1.4,1.36,0.0765,0.0799,1.0,1.0,,,,,no selling listing
-Zepto,Household Utility,Robustt,robustt,0.77,0.08,0.43,0.05,0.042,0.0046,1.0,1.0,237121.0,4608.44,500.0,True,found
+Zepto,Household Utility,Robustt,robustt,0.77,0.08,0.43,0.05,0.042,0.0046,1.0,1.0,198195.0,1216.69,497.0,True,found
 Zepto,Household Utility,Se7en,se7en,85.39,79.43,68.64,69.71,4.6406,4.7003,16.0,16.0,1280.0,2.57,1.0,False,found
 Zepto,Household Utility,Senego,senego,0.42,1.16,0.18,0.44,0.0227,0.0684,1.0,1.0,24664.0,113.24,93.0,False,found
-Zepto,Household Utility,Sinco,sinco,4.08,1.78,3.39,1.59,0.2217,0.1054,24.0,22.0,,,,,not queried
+Zepto,Household Utility,Sinco,sinco,4.08,1.78,3.39,1.59,0.2217,0.1054,24.0,22.0,652.0,0.78,24.0,False,found
 Zepto,Household Utility,Soham Housewares,sohamhousewares,61.86,61.04,40.13,43.1,3.3621,3.6116,12.0,11.0,8.0,0.02,3.0,False,found
 Zepto,Household Utility,Story Home,storyhome,15.95,13.89,4.95,4.62,0.867,0.8222,3.0,3.0,,,,,no selling listing
 Zepto,Household Utility,Swastik Housewares,swastikhousewares,17.92,16.4,10.9,9.63,0.9738,0.9703,4.0,4.0,,,,,no selling listing
 Zepto,Household Utility,The Artment,theartment,0.19,0.22,0.14,0.17,0.0102,0.0133,1.0,1.0,,,,,no selling listing
 Zepto,Household Utility,TrustBasket,trustbasket,0.03,0.06,0.01,0.03,0.0014,0.0035,1.0,1.0,52137.0,203.27,484.0,False,found
 Zepto,Household Utility,Usha,usha,0.52,0.0,0.41,0.0,0.0285,0.0,1.0,1.0,36872.0,1121.54,352.0,False,found
-Zepto,Household Utility,Uttam,uttam,2.06,0.64,1.06,0.38,0.1121,0.038,2.0,2.0,,,,,not queried
+Zepto,Household Utility,Uttam,uttam,2.06,0.64,1.06,0.38,0.1121,0.038,2.0,2.0,46.0,0.27,14.0,False,found
 Zepto,Household Utility,WD-40,wd40,36.47,38.25,31.58,33.58,1.982,2.2631,3.0,3.0,43253.0,670.54,29.0,False,found
 Zepto,Household Utility,Zike,zike,0.24,0.17,0.13,0.09,0.013,0.0101,1.0,1.0,,,,,not queried
 Zepto,Household Utility,autoguys,autoguys,0.41,0.47,0.24,0.3,0.0222,0.0277,3.0,5.0,1111.0,3.06,30.0,False,found
@@ -3661,7 +3661,7 @@ Zepto,Household Utility,motorzee,motorzee,39.02,44.7,10.92,14.48,2.1207,2.645,2.
 Zepto,Kitchen Aids,Ambition,ambition,0.0,0.0,0.0,0.0,0.0012,0.0,1.0,1.0,,,,,no selling listing
 Zepto,Kitchen Aids,Beco,beco,28.87,29.63,24.85,24.92,7.598,7.4072,1.0,1.0,459947.0,1215.79,67.0,False,found
 Zepto,Kitchen Aids,Capsicum,capsicum,8.32,14.98,2.75,4.63,2.1895,3.7447,2.0,2.0,,,,,no selling listing
-Zepto,Kitchen Aids,Century,century,0.01,,0.01,,0.0025,,1.0,,,,,,not queried
+Zepto,Kitchen Aids,Century,century,0.01,,0.01,,0.0025,,1.0,,621.0,3.11,33.0,False,found
 Zepto,Kitchen Aids,Chakaa chak,chakaachak,2.5,1.0,1.72,0.7,0.6577,0.2491,2.0,2.0,,,,,no selling listing
 Zepto,Kitchen Aids,Clazkit,clazkit,0.0,0.0,0.0,0.0,0.0005,0.0009,1.0,1.0,147482.0,303.39,150.0,False,found
 Zepto,Kitchen Aids,Gala,gala,26.08,30.99,20.49,24.45,6.8633,7.7483,6.0,6.0,137624.0,390.09,95.0,False,found
@@ -3678,10 +3678,10 @@ Zepto,Kitchen Aids,Pro Clean,proclean,0.0,,0.0,,0.0001,,1.0,,,,,,no selling list
 Zepto,Kitchen Aids,Scotch-Brite,scotchbrite,169.67,182.67,160.41,174.26,44.6507,45.6675,17.0,17.0,209545.0,625.86,228.0,False,found
 Zepto,Kitchen Aids,Se7en,se7en,0.71,0.78,0.49,0.61,0.1863,0.1957,2.0,2.0,1280.0,2.57,1.0,False,found
 Zepto,Kitchen Aids,Selpak,selpak,0.17,1.07,0.16,1.0,0.0444,0.268,2.0,2.0,15398.0,111.15,77.0,False,found
-Zepto,Kitchen Aids,Shinezap,shinezap,4.39,8.86,3.64,7.67,1.1554,2.2138,4.0,4.0,,,,,not queried
+Zepto,Kitchen Aids,Shinezap,shinezap,4.39,8.86,3.64,7.67,1.1554,2.2138,4.0,4.0,518.0,0.07,1.0,False,found
 Zepto,Kitchen Aids,Softspun,softspun,,0.51,,0.21,,0.128,,2.0,60564.0,165.85,148.0,False,found
 Zepto,Kitchen Aids,Soham Housewares,sohamhousewares,4.17,3.83,1.98,1.82,1.0964,0.9569,1.0,1.0,8.0,0.02,3.0,False,found
-Zepto,Kitchen Aids,Sparkmate,sparkmate,0.93,1.06,0.92,1.06,0.2444,0.2647,2.0,2.0,,,,,not queried
+Zepto,Kitchen Aids,Sparkmate,sparkmate,0.93,1.06,0.92,1.06,0.2444,0.2647,2.0,2.0,,,,,no selling listing
 Zepto,Kitchen Aids,Tempware,tempware,15.65,16.14,13.42,15.23,4.1193,4.0347,1.0,1.0,,,,,no selling listing
 Zepto,Kitchen Aids,The Honest Home Company,thehonesthomecompany,5.04,9.2,3.35,5.93,1.3259,2.2995,3.0,3.0,9283.0,20.14,43.0,False,found
 Zepto,Kitchen Aids,Wintex,wintex,0.12,0.37,0.09,0.26,0.0327,0.0928,1.0,1.0,159.0,1.03,31.0,False,found
@@ -3741,18 +3741,18 @@ Zepto,Kitchen Appliances,Wipro,wipro,8.47,8.68,4.77,4.52,0.3652,0.3759,7.0,7.0,1
 Zepto,Kitchen Appliances,Wonderchef,wonderchef,93.27,81.07,47.54,39.34,4.0201,3.5094,22.0,21.0,65401.0,974.17,446.0,False,found
 Zepto,Kitchen Appliances,Your Food Lab,yourfoodlab,3.03,6.62,2.01,4.12,0.1304,0.2864,1.0,1.0,,,,,no selling listing
 Zepto,Kitchen Appliances,Zunvolt,zunvolt,34.32,24.45,14.18,10.48,1.4794,1.0585,9.0,9.0,32.0,0.32,6.0,False,found
-Zepto,Kitchen Cleaning,Awenest,awenest,,0.0,,0.0,,0.0,,1.0,,,,,not queried
-Zepto,Kitchen Cleaning,Blueoxy,blueoxy,0.28,0.28,0.22,0.19,0.4258,0.2534,1.0,1.0,,,,,not queried
+Zepto,Kitchen Cleaning,Awenest,awenest,,0.0,,0.0,,0.0,,1.0,8894.0,19.01,31.0,False,found
+Zepto,Kitchen Cleaning,Blueoxy,blueoxy,0.28,0.28,0.22,0.19,0.4258,0.2534,1.0,1.0,8462.0,38.97,77.0,False,found
 Zepto,Kitchen Cleaning,Bosch,bosch,1.4,0.78,1.4,0.75,2.0919,0.7136,2.0,2.0,195392.0,12031.57,500.0,True,found
 Zepto,Kitchen Cleaning,Cif,cif,9.26,18.95,6.72,13.31,13.8665,17.2254,5.0,5.0,,,,,not queried
 Zepto,Kitchen Cleaning,Cleevo,cleevo,0.02,0.06,0.02,0.04,0.0373,0.0571,2.0,3.0,,,,,not queried
-Zepto,Kitchen Cleaning,Dettol,dettol,0.02,0.03,0.02,0.03,0.0228,0.0262,1.0,1.0,,,,,not queried
-Zepto,Kitchen Cleaning,Joff,joff,0.25,0.31,0.24,0.28,0.375,0.2803,2.0,2.0,,,,,not queried
-Zepto,Kitchen Cleaning,Klenzmo,klenzmo,0.0,0.0,0.0,0.0,0.0,0.0035,1.0,1.0,,,,,not queried
+Zepto,Kitchen Cleaning,Dettol,dettol,0.02,0.03,0.02,0.03,0.0228,0.0262,1.0,1.0,565187.0,1305.28,226.0,False,found
+Zepto,Kitchen Cleaning,Joff,joff,0.25,0.31,0.24,0.28,0.375,0.2803,2.0,2.0,6209.0,13.89,8.0,False,found
+Zepto,Kitchen Cleaning,Klenzmo,klenzmo,0.0,0.0,0.0,0.0,0.0,0.0035,1.0,1.0,1838.0,7.35,2.0,False,found
 Zepto,Kitchen Cleaning,Lizol,lizol,11.72,17.53,10.3,14.0,17.5404,15.9323,2.0,2.0,,,,,not queried
 Zepto,Kitchen Cleaning,Mr Muscle,mrmuscle,32.43,42.63,25.74,33.91,48.5412,38.7567,3.0,3.0,21880.0,48.66,26.0,False,found
-Zepto,Kitchen Cleaning,Proklean,proklean,0.13,0.3,0.11,0.23,0.197,0.2735,1.0,1.0,,,,,not queried
-Zepto,Kitchen Cleaning,Urban Wipe,urbanwipe,11.29,29.13,7.53,18.64,16.9021,26.4779,1.0,1.0,,,,,not queried
+Zepto,Kitchen Cleaning,Proklean,proklean,0.13,0.3,0.11,0.23,0.197,0.2735,1.0,1.0,371.0,2.54,19.0,False,found
+Zepto,Kitchen Cleaning,Urban Wipe,urbanwipe,11.29,29.13,7.53,18.64,16.9021,26.4779,1.0,1.0,28326.0,70.57,18.0,False,found
 Zepto,Kitchen Storage,2mech,2mech,12.48,9.5,7.6,6.76,1.7098,1.4851,6.0,6.0,32.0,0.05,1.0,False,found
 Zepto,Kitchen Storage,Agaro,agaro,1.8,1.46,1.1,1.1,0.2471,0.2286,3.0,3.0,489484.0,7374.62,500.0,True,found
 Zepto,Kitchen Storage,All Time,alltime,4.67,3.36,2.78,2.03,0.6394,0.5249,11.0,11.0,,,,,not queried
@@ -3765,7 +3765,7 @@ Zepto,Kitchen Storage,Bombay Kookware,bombaykookware,58.53,45.9,23.9,21.22,8.017
 Zepto,Kitchen Storage,Borosil,borosil,7.56,13.52,6.03,10.34,1.0361,2.1119,10.0,10.0,148240.0,1568.6,500.0,True,found
 Zepto,Kitchen Storage,Capsicum,capsicum,11.01,13.07,3.59,4.56,1.5085,2.0427,1.0,1.0,,,,,no selling listing
 Zepto,Kitchen Storage,Cello,cello,35.5,25.73,19.59,13.49,4.8637,4.02,9.0,10.0,234321.0,1426.65,500.0,True,found
-Zepto,Kitchen Storage,Cheston,cheston,0.16,0.0,0.15,0.0,0.0226,0.0,2.0,1.0,,,,,not queried
+Zepto,Kitchen Storage,Cheston,cheston,0.16,0.0,0.15,0.0,0.0226,0.0,2.0,1.0,,,,,no selling listing
 Zepto,Kitchen Storage,Classic Essentials,classicessentials,0.02,0.0,0.01,0.0,0.0027,0.0,1.0,1.0,5137.0,31.42,117.0,False,found
 Zepto,Kitchen Storage,Clazkit,clazkit,0.04,0.18,0.02,0.09,0.0057,0.0278,1.0,1.0,147482.0,303.39,150.0,False,found
 Zepto,Kitchen Storage,Cosmo Plastoware,cosmoplastoware,0.07,0.09,0.03,0.05,0.0089,0.0146,3.0,3.0,,,,,no selling listing
@@ -3773,7 +3773,7 @@ Zepto,Kitchen Storage,Crystal,crystal,29.31,34.75,24.63,28.59,4.0156,5.4303,8.0,
 Zepto,Kitchen Storage,Curaa,curaa,0.12,0.73,0.09,0.61,0.0165,0.1145,1.0,1.0,,,,,no selling listing
 Zepto,Kitchen Storage,Cutting Edge,cuttingedge,1.16,0.71,0.45,0.33,0.1585,0.1102,4.0,4.0,5494.0,30.94,500.0,True,found
 Zepto,Kitchen Storage,Deep Cutlery,deepcutlery,0.05,0.0,0.03,0.0,0.0066,0.0,2.0,1.0,,,,,not queried
-Zepto,Kitchen Storage,Dr. Bio,drbio,0.16,0.06,0.13,0.05,0.0225,0.0095,1.0,1.0,,,,,not queried
+Zepto,Kitchen Storage,Dr. Bio,drbio,0.16,0.06,0.13,0.05,0.0225,0.0095,1.0,1.0,133.0,0.36,17.0,False,found
 Zepto,Kitchen Storage,Eha,eha,0.03,0.03,0.01,0.01,0.0035,0.0039,1.0,1.0,30470.0,192.71,500.0,True,found
 Zepto,Kitchen Storage,Embassy,embassy,1.22,0.94,0.77,0.64,0.1673,0.1476,3.0,3.0,,,,,not queried
 Zepto,Kitchen Storage,Everest,everest,7.04,5.85,5.18,5.3,0.9646,0.9137,1.0,1.0,187016.0,307.41,187.0,False,found
@@ -3889,7 +3889,7 @@ Zepto,Kitchen Tools,TrustBasket,trustbasket,0.15,0.07,0.08,0.04,0.0173,0.0091,1.
 Zepto,Kitchen Tools,Umai,umai,0.27,0.0,0.12,0.0,0.0302,0.0,6.0,2.0,2886.0,17.34,237.0,False,found
 Zepto,Kitchen Tools,Unbranded,unbranded,0.0,0.03,0.0,0.01,0.0,0.0034,1.0,1.0,245.0,1.17,3.0,False,found
 Zepto,Kitchen Tools,UrbanFix,urbanfix,1.14,0.55,0.21,0.1,0.1299,0.0677,6.0,6.0,2776.0,12.93,34.0,False,found
-Zepto,Kitchen Tools,Uttam,uttam,0.01,0.01,0.0,0.0,0.0008,0.0008,1.0,1.0,,,,,not queried
+Zepto,Kitchen Tools,Uttam,uttam,0.01,0.01,0.0,0.0,0.0008,0.0008,1.0,1.0,46.0,0.27,14.0,False,found
 Zepto,Kitchen Tools,Vesta Homes,vestahomes,25.2,22.4,10.99,9.52,2.864,2.766,13.0,13.0,7241.0,55.61,69.0,False,found
 Zepto,Kitchen Tools,Wonderchef,wonderchef,9.22,7.83,5.35,4.43,1.048,0.9664,12.0,12.0,65401.0,974.17,446.0,False,found
 Zepto,Kitchen Tools,Youbee,youbee,33.21,29.76,14.74,14.95,3.7737,3.6736,12.0,12.0,14.0,0.04,4.0,False,found
@@ -3916,7 +3916,7 @@ Zepto,Lunch Boxes,Jaypee Plus,jaypeeplus,3.85,4.05,2.36,2.91,1.0127,1.226,4.0,4.
 Zepto,Lunch Boxes,Jensons,jensons,53.63,51.2,23.52,24.28,14.1121,15.5145,9.0,9.0,1315.0,3.85,74.0,False,found
 Zepto,Lunch Boxes,Joyo,joyo,0.91,0.29,0.6,0.22,0.24,0.0865,1.0,1.0,641.0,10.52,65.0,False,found
 Zepto,Lunch Boxes,Larah,larah,0.27,,0.18,,0.0718,,7.0,,,,,,no selling listing
-Zepto,Lunch Boxes,Liza,liza,0.0,,0.0,,0.0,,1.0,,,,,,not queried
+Zepto,Lunch Boxes,Liza,liza,0.0,,0.0,,0.0,,1.0,,176.0,3.14,45.0,False,found
 Zepto,Lunch Boxes,Magnus,magnus,62.61,53.62,41.72,37.27,16.4763,16.2472,18.0,17.0,1570.0,19.73,124.0,False,found
 Zepto,Lunch Boxes,Marvel,marvel,0.02,,0.02,,0.0066,,1.0,,,,,,not queried
 Zepto,Lunch Boxes,Milton,milton,75.98,66.44,39.63,34.63,19.996,20.1337,22.0,21.0,594937.0,4450.52,500.0,True,found
@@ -3941,39 +3941,39 @@ Zepto,Lunch Boxes,Vinayak,vinayak,0.01,,0.01,,0.0016,,1.0,,,,,,no selling listin
 Zepto,Lunch Boxes,Youbee,youbee,9.73,7.3,4.36,3.79,2.5611,2.2134,1.0,1.0,14.0,0.04,4.0,False,found
 Zepto,Lunch Boxes,khatana,khatana,0.07,0.14,0.03,0.07,0.0172,0.0424,3.0,4.0,,,,,no selling listing
 Zepto,Pooja & Worship Needs,10club,10club,3.98,1.63,0.97,0.54,0.1114,0.0563,7.0,7.0,,,,,not queried
-Zepto,Pooja & Worship Needs,Adilqadri,adilqadri,3.59,2.95,2.38,1.93,0.1004,0.1022,1.0,1.0,,,,,not queried
+Zepto,Pooja & Worship Needs,Adilqadri,adilqadri,3.59,2.95,2.38,1.93,0.1004,0.1022,1.0,1.0,11639.0,60.25,62.0,False,found
 Zepto,Pooja & Worship Needs,Aksharveda,aksharveda,25.66,23.62,20.18,23.43,0.7189,0.8171,16.0,16.0,9005.0,27.33,51.0,False,found
-Zepto,Pooja & Worship Needs,Ambica,ambica,0.1,0.05,0.08,0.05,0.0028,0.0016,2.0,2.0,,,,,not queried
+Zepto,Pooja & Worship Needs,Ambica,ambica,0.1,0.05,0.08,0.05,0.0028,0.0016,2.0,2.0,443.0,1.22,35.0,False,found
 Zepto,Pooja & Worship Needs,Amul,amul,3.45,2.41,3.44,2.4,0.0965,0.0836,1.0,1.0,,,,,not queried
-Zepto,Pooja & Worship Needs,Anandam,anandam,0.51,0.62,0.48,0.62,0.0144,0.0214,1.0,1.0,,,,,not queried
-Zepto,Pooja & Worship Needs,Ananth Mangalmai,ananthmangalmai,0.21,0.23,0.21,0.23,0.0059,0.0078,5.0,3.0,,,,,not queried
-Zepto,Pooja & Worship Needs,Anveshan,anveshan,0.02,,0.01,,0.0005,,1.0,,,,,,not queried
+Zepto,Pooja & Worship Needs,Anandam,anandam,0.51,0.62,0.48,0.62,0.0144,0.0214,1.0,1.0,187.0,0.62,16.0,False,found
+Zepto,Pooja & Worship Needs,Ananth Mangalmai,ananthmangalmai,0.21,0.23,0.21,0.23,0.0059,0.0078,5.0,3.0,,,,,no selling listing
+Zepto,Pooja & Worship Needs,Anveshan,anveshan,0.02,,0.01,,0.0005,,1.0,,85489.0,856.87,41.0,False,found
 Zepto,Pooja & Worship Needs,Aravi,aravi,10.29,8.28,4.7,5.12,0.2881,0.2865,20.0,21.0,,,,,no selling listing
 Zepto,Pooja & Worship Needs,Archies,archies,0.22,0.04,0.13,0.03,0.0061,0.0016,3.0,2.0,,,,,not queried
-Zepto,Pooja & Worship Needs,Arou Nest,arounest,3.68,3.83,2.46,2.95,0.1031,0.1325,7.0,7.0,,,,,not queried
+Zepto,Pooja & Worship Needs,Arou Nest,arounest,3.68,3.83,2.46,2.95,0.1031,0.1325,7.0,7.0,3.0,0.04,3.0,False,found
 Zepto,Pooja & Worship Needs,Artisyn,artisyn,20.59,9.84,5.34,3.53,0.5769,0.3404,10.0,9.0,,,,,no selling listing
 Zepto,Pooja & Worship Needs,Astrotalk,astrotalk,317.61,127.4,100.87,38.64,8.8968,4.4084,28.0,28.0,12451.0,97.4,259.0,False,found
 Zepto,Pooja & Worship Needs,Astroyogi,astroyogi,755.15,163.35,212.36,48.68,21.1525,5.6522,9.0,9.0,420.0,2.42,26.0,False,found
 Zepto,Pooja & Worship Needs,Auradecor,auradecor,0.85,0.9,0.33,0.5,0.0237,0.0312,1.0,1.0,21826.0,68.14,297.0,False,found
 Zepto,Pooja & Worship Needs,B-NET,bnet,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Zepto,Pooja & Worship Needs,BAY6,bay6,12.79,9.09,4.24,3.41,0.3583,0.3145,2.0,2.0,,,,,no selling listing
-Zepto,Pooja & Worship Needs,Bodh Gem and Crystals,bodhgemandcrystals,0.6,0.72,0.29,0.37,0.0169,0.0251,2.0,2.0,,,,,not queried
-Zepto,Pooja & Worship Needs,Carlton London,carltonlondon,0.27,0.01,0.11,0.01,0.0077,0.0005,2.0,2.0,,,,,not queried
+Zepto,Pooja & Worship Needs,Bodh Gem and Crystals,bodhgemandcrystals,0.6,0.72,0.29,0.37,0.0169,0.0251,2.0,2.0,,,,,no selling listing
+Zepto,Pooja & Worship Needs,Carlton London,carltonlondon,0.27,0.01,0.11,0.01,0.0077,0.0005,2.0,2.0,19813.0,227.86,500.0,True,found
 Zepto,Pooja & Worship Needs,Chandar,chandar,242.71,213.97,135.8,132.51,6.7985,7.4037,65.0,68.0,,,,,no selling listing
 Zepto,Pooja & Worship Needs,Cock Brand,cockbrand,0.97,2.38,0.29,0.96,0.0272,0.0825,1.0,1.0,1.0,0.0,1.0,False,found
 Zepto,Pooja & Worship Needs,Cycle,cycle,194.55,177.74,144.81,148.09,5.4495,6.15,40.0,40.0,50639.0,139.9,219.0,False,found
-Zepto,Pooja & Worship Needs,Dashakarma,dashakarma,0.0,0.0,0.0,0.0,0.0001,0.0,2.0,1.0,,,,,not queried
-Zepto,Pooja & Worship Needs,Dazzle,dazzle,2.59,2.13,2.54,2.08,0.0726,0.0736,1.0,1.0,,,,,not queried
-Zepto,Pooja & Worship Needs,Devnidhi,devnidhi,4.8,5.28,3.97,4.96,0.1345,0.1829,89.0,87.0,,,,,not queried
+Zepto,Pooja & Worship Needs,Dashakarma,dashakarma,0.0,0.0,0.0,0.0,0.0001,0.0,2.0,1.0,,,,,no selling listing
+Zepto,Pooja & Worship Needs,Dazzle,dazzle,2.59,2.13,2.54,2.08,0.0726,0.0736,1.0,1.0,14.0,0.12,11.0,False,found
+Zepto,Pooja & Worship Needs,Devnidhi,devnidhi,4.8,5.28,3.97,4.96,0.1345,0.1829,89.0,87.0,,,,,no selling listing
 Zepto,Pooja & Worship Needs,Dheepam,dheepam,71.67,67.83,71.04,66.43,2.0075,2.3471,2.0,2.0,,,,,no selling listing
 Zepto,Pooja & Worship Needs,DiaCraft,diacraft,1.75,20.28,0.77,11.64,0.0491,0.7016,9.0,8.0,729.0,1.47,56.0,False,found
-Zepto,Pooja & Worship Needs,Divine Vibes,divinevibes,23.8,21.91,11.8,14.17,0.6668,0.7583,56.0,55.0,,,,,not queried
+Zepto,Pooja & Worship Needs,Divine Vibes,divinevibes,23.8,21.91,11.8,14.17,0.6668,0.7583,56.0,55.0,,,,,no selling listing
 Zepto,Pooja & Worship Needs,Folkulture,folkulture,0.0,0.01,0.0,0.01,0.0,0.0003,1.0,1.0,,,,,not queried
-Zepto,Pooja & Worship Needs,Gullak,gullak,9.79,8.11,4.85,4.69,0.2742,0.2807,42.0,41.0,,,,,not queried
-Zepto,Pooja & Worship Needs,Gw Creations,gwcreations,0.02,0.07,0.0,0.02,0.0006,0.0024,4.0,5.0,,,,,not queried
+Zepto,Pooja & Worship Needs,Gullak,gullak,9.79,8.11,4.85,4.69,0.2742,0.2807,42.0,41.0,,,,,no selling listing
+Zepto,Pooja & Worship Needs,Gw Creations,gwcreations,0.02,0.07,0.0,0.02,0.0006,0.0024,4.0,5.0,6.0,0.07,5.0,False,found
 Zepto,Pooja & Worship Needs,Happy Mail,happymail,105.53,112.0,40.37,50.45,2.9561,3.8756,21.0,22.0,,,,,no selling listing
 Zepto,Pooja & Worship Needs,Hari Darshan,haridarshan,22.1,26.9,19.24,23.75,0.6191,0.9309,14.0,15.0,6482.0,17.7,80.0,False,found
-Zepto,Pooja & Worship Needs,Help Us Green,helpusgreen,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Zepto,Pooja & Worship Needs,Help Us Green,helpusgreen,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,133.0,0.3,84.0,False,found
 Zepto,Pooja & Worship Needs,Hem,hem,0.06,0.05,0.04,0.05,0.0016,0.0019,7.0,8.0,32205.0,72.43,42.0,False,found
 Zepto,Pooja & Worship Needs,Homelites,homelites,34.03,33.5,33.9,33.26,0.9531,1.1593,4.0,4.0,,,,,no selling listing
 Zepto,Pooja & Worship Needs,House of Festivals,houseoffestivals,0.96,0.85,0.33,0.41,0.0268,0.0293,28.0,25.0,,,,,not queried
@@ -3984,19 +3984,19 @@ Zepto,Pooja & Worship Needs,Mad Over Print,madoverprint,0.04,0.02,0.02,0.01,0.00
 Zepto,Pooja & Worship Needs,Mangal Bhawan,mangalbhawan,18.19,27.4,12.0,21.69,0.5095,0.9481,7.0,7.0,,,,,no selling listing
 Zepto,Pooja & Worship Needs,Mangalam,mangalam,69.6,66.41,54.88,57.59,1.9496,2.298,6.0,6.0,26789.0,87.38,20.0,False,found
 Zepto,Pooja & Worship Needs,Mangaldeep,mangaldeep,246.68,247.35,223.44,223.4,6.9098,8.5588,35.0,34.0,39989.0,43.75,31.0,False,found
-Zepto,Pooja & Worship Needs,Mayyur,mayyur,1.06,0.37,0.51,0.21,0.0298,0.0127,11.0,10.0,,,,,not queried
+Zepto,Pooja & Worship Needs,Mayyur,mayyur,1.06,0.37,0.51,0.21,0.0298,0.0127,11.0,10.0,,,,,no selling listing
 Zepto,Pooja & Worship Needs,Multibrand Combo,multibrandcombo,,0.0,,0.0,,0.0,,1.0,,,,,no selling listing
-Zepto,Pooja & Worship Needs,Neha,neha,6.25,6.64,6.01,6.56,0.175,0.2297,1.0,1.0,,,,,not queried
+Zepto,Pooja & Worship Needs,Neha,neha,6.25,6.64,6.01,6.56,0.175,0.2297,1.0,1.0,42.0,0.5,8.0,False,found
 Zepto,Pooja & Worship Needs,Nestasia,nestasia,1.19,1.18,0.76,0.71,0.0333,0.0408,2.0,2.0,145810.0,995.63,500.0,True,found
-Zepto,Pooja & Worship Needs,Nirmal,nirmal,3.59,5.09,3.43,4.82,0.1004,0.176,1.0,1.0,,,,,not queried
+Zepto,Pooja & Worship Needs,Nirmal,nirmal,3.59,5.09,3.43,4.82,0.1004,0.176,1.0,1.0,28.0,0.04,7.0,False,found
 Zepto,Pooja & Worship Needs,Nirmalaya,nirmalaya,5.65,6.68,3.94,5.31,0.1582,0.231,4.0,4.0,14153.0,37.53,155.0,False,found
 Zepto,Pooja & Worship Needs,OGGN,oggn,0.05,0.0,0.02,0.0,0.0014,0.0,1.0,1.0,54.0,0.28,36.0,False,found
 Zepto,Pooja & Worship Needs,Om Bhakti,ombhakti,9.8,18.79,7.44,14.03,0.2745,0.6502,11.0,12.0,7.0,0.02,3.0,False,found
 Zepto,Pooja & Worship Needs,Om Shanthi,omshanthi,106.04,137.56,92.17,120.49,2.9704,4.76,18.0,18.0,,,,,no selling listing
 Zepto,Pooja & Worship Needs,Oye Happy,oyehappy,35.52,35.35,12.6,16.46,0.995,1.2233,33.0,33.0,6619.0,13.9,165.0,False,found
-Zepto,Pooja & Worship Needs,Panchami,panchami,0.06,0.18,0.04,0.12,0.0017,0.0063,5.0,5.0,,,,,not queried
-Zepto,Pooja & Worship Needs,Pankh,pankh,0.85,0.98,0.45,0.71,0.0238,0.0337,1.0,1.0,,,,,not queried
-Zepto,Pooja & Worship Needs,Pankhudiyan,pankhudiyan,0.6,0.14,0.23,0.09,0.0169,0.0049,1.0,1.0,,,,,not queried
+Zepto,Pooja & Worship Needs,Panchami,panchami,0.06,0.18,0.04,0.12,0.0017,0.0063,5.0,5.0,,,,,no selling listing
+Zepto,Pooja & Worship Needs,Pankh,pankh,0.85,0.98,0.45,0.71,0.0238,0.0337,1.0,1.0,,,,,no selling listing
+Zepto,Pooja & Worship Needs,Pankhudiyan,pankhudiyan,0.6,0.14,0.23,0.09,0.0169,0.0049,1.0,1.0,199.0,0.98,13.0,False,found
 Zepto,Pooja & Worship Needs,Party Propz,partypropz,0.03,0.1,0.02,0.07,0.0008,0.0035,2.0,1.0,44902.0,119.9,450.0,False,found
 Zepto,Pooja & Worship Needs,Patanjali,patanjali,0.06,0.07,0.06,0.07,0.0018,0.0026,3.0,3.0,289144.0,556.95,500.0,True,found
 Zepto,Pooja & Worship Needs,Phool,phool,92.15,80.52,75.44,68.71,2.5813,2.7862,33.0,25.0,,,,,no selling listing
@@ -4005,32 +4005,32 @@ Zepto,Pooja & Worship Needs,Pranah,pranah,3.0,3.91,2.97,3.87,0.0841,0.1354,4.0,4
 Zepto,Pooja & Worship Needs,Pujashree,pujashree,89.0,104.06,59.73,78.68,2.4929,3.6008,76.0,75.0,467.0,1.45,55.0,False,found
 Zepto,Pooja & Worship Needs,Rangeela,rangeela,0.0,,0.0,,0.0001,,1.0,,,,,,not queried
 Zepto,Pooja & Worship Needs,Samsidhi,samsidhi,1.7,1.0,1.08,0.77,0.0477,0.0346,25.0,24.0,,,,,not queried
-Zepto,Pooja & Worship Needs,Sanskriti,sanskriti,0.39,0.07,0.18,0.04,0.011,0.0024,4.0,4.0,,,,,not queried
+Zepto,Pooja & Worship Needs,Sanskriti,sanskriti,0.39,0.07,0.18,0.04,0.011,0.0024,4.0,4.0,9.0,0.02,1.0,False,found
 Zepto,Pooja & Worship Needs,Satvik,satvik,53.58,70.08,25.73,40.54,1.5008,2.4249,50.0,52.0,504.0,2.06,68.0,False,found
 Zepto,Pooja & Worship Needs,Se7en,se7en,2.84,2.62,2.04,1.97,0.0795,0.0906,4.0,4.0,1280.0,2.57,1.0,False,found
-Zepto,Pooja & Worship Needs,Seetara,seetara,1.61,1.66,1.02,1.19,0.045,0.0575,6.0,6.0,,,,,not queried
+Zepto,Pooja & Worship Needs,Seetara,seetara,1.61,1.66,1.02,1.19,0.045,0.0575,6.0,6.0,,,,,no selling listing
 Zepto,Pooja & Worship Needs,Servdharm,servdharm,285.97,348.84,167.3,209.2,8.0104,12.0706,144.0,142.0,12903.0,46.25,103.0,False,found
 Zepto,Pooja & Worship Needs,Shubh Kart,shubhkart,483.32,514.69,406.54,423.93,13.5383,17.8095,106.0,101.0,,,,,no selling listing
-Zepto,Pooja & Worship Needs,Silver Fiire,silverfiire,0.14,0.18,0.1,0.14,0.0041,0.0062,2.0,3.0,,,,,not queried
+Zepto,Pooja & Worship Needs,Silver Fiire,silverfiire,0.14,0.18,0.1,0.14,0.0041,0.0062,2.0,3.0,,,,,no selling listing
 Zepto,Pooja & Worship Needs,Sohum,sohum,0.6,0.21,0.3,0.1,0.0168,0.0074,12.0,11.0,958.0,5.26,31.0,False,found
 Zepto,Pooja & Worship Needs,Soulflower,soulflower,1.65,1.62,0.97,0.97,0.0463,0.0561,2.0,2.0,47755.0,147.97,153.0,False,found
 Zepto,Pooja & Worship Needs,Svasti,svasti,38.62,39.82,25.02,29.34,1.0818,1.378,29.0,29.0,1398.0,5.64,19.0,False,found
-Zepto,Pooja & Worship Needs,Swaha,swaha,1.05,0.71,0.82,0.62,0.0293,0.0245,13.0,11.0,,,,,not queried
+Zepto,Pooja & Worship Needs,Swaha,swaha,1.05,0.71,0.82,0.62,0.0293,0.0245,13.0,11.0,15.0,0.06,7.0,False,found
 Zepto,Pooja & Worship Needs,Swarajya,swarajya,26.67,30.2,18.59,22.79,0.7471,1.0449,5.0,5.0,,,,,no selling listing
-Zepto,Pooja & Worship Needs,Swell,swell,5.63,4.38,4.01,4.14,0.1577,0.1514,1.0,1.0,,,,,not queried
+Zepto,Pooja & Worship Needs,Swell,swell,5.63,4.38,4.01,4.14,0.1577,0.1514,1.0,1.0,,,,,no selling listing
 Zepto,Pooja & Worship Needs,The Wishing Chair,thewishingchair,0.06,0.05,0.06,0.05,0.0018,0.0017,2.0,2.0,,,,,not queried
 Zepto,Pooja & Worship Needs,Tied Ribbons,tiedribbons,0.24,0.19,0.12,0.09,0.0067,0.0065,2.0,2.0,86844.0,367.14,500.0,True,found
-Zepto,Pooja & Worship Needs,Tiyu Traditions,tiyutraditions,0.4,0.27,0.13,0.08,0.0113,0.0094,3.0,2.0,,,,,not queried
+Zepto,Pooja & Worship Needs,Tiyu Traditions,tiyutraditions,0.4,0.27,0.13,0.08,0.0113,0.0094,3.0,2.0,,,,,no selling listing
 Zepto,Pooja & Worship Needs,Ugaoo,ugaoo,0.01,0.0,0.01,0.0,0.0003,0.0,1.0,1.0,153777.0,560.55,500.0,True,found
 Zepto,Pooja & Worship Needs,Unbranded,unbranded,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,245.0,1.17,3.0,False,found
 Zepto,Pooja & Worship Needs,Urban Born,urbanborn,1.33,2.06,0.4,1.05,0.0372,0.0712,11.0,9.0,3947.0,28.15,10.0,False,found
-Zepto,Pooja & Worship Needs,Voylla,voylla,0.57,0.07,0.35,0.06,0.016,0.0026,2.0,2.0,,,,,not queried
+Zepto,Pooja & Worship Needs,Voylla,voylla,0.57,0.07,0.35,0.06,0.016,0.0026,2.0,2.0,3694.0,12.83,362.0,False,found
 Zepto,Pooja & Worship Needs,Walton,walton,2.7,0.46,0.98,0.22,0.0755,0.0159,13.0,12.0,,,,,not queried
-Zepto,Pooja & Worship Needs,aarvi,aarvi,0.13,0.12,0.09,0.09,0.0036,0.0041,3.0,3.0,,,,,not queried
-Zepto,Pooja & Worship Needs,dealberg,dealberg,0.29,0.02,0.13,0.01,0.0082,0.0007,2.0,2.0,,,,,not queried
-Zepto,Pooja & Worship Needs,gibox,gibox,4.47,2.9,2.45,2.01,0.1251,0.1003,3.0,3.0,,,,,not queried
+Zepto,Pooja & Worship Needs,aarvi,aarvi,0.13,0.12,0.09,0.09,0.0036,0.0041,3.0,3.0,11.0,0.07,5.0,False,found
+Zepto,Pooja & Worship Needs,dealberg,dealberg,0.29,0.02,0.13,0.01,0.0082,0.0007,2.0,2.0,,,,,no selling listing
+Zepto,Pooja & Worship Needs,gibox,gibox,4.47,2.9,2.45,2.01,0.1251,0.1003,3.0,3.0,49.0,0.59,28.0,False,found
 Zepto,Pooja & Worship Needs,homeharmony,homeharmony,0.05,0.01,0.02,0.0,0.0015,0.0002,1.0,1.0,,,,,no selling listing
-Zepto,Pooja & Worship Needs,svastika,svastika,0.07,0.02,0.05,0.01,0.0021,0.0006,1.0,2.0,,,,,not queried
+Zepto,Pooja & Worship Needs,svastika,svastika,0.07,0.02,0.05,0.01,0.0021,0.0006,1.0,2.0,352.0,5.32,17.0,False,found
 Zepto,Pressure Cooker,Bajaj,bajaj,0.27,0.03,0.15,0.02,0.1094,0.0132,2.0,2.0,157760.0,2938.66,466.0,False,found
 Zepto,Pressure Cooker,Classic Essentials,classicessentials,0.0,0.04,0.0,0.02,0.0,0.015,1.0,1.0,5137.0,31.42,117.0,False,found
 Zepto,Pressure Cooker,Dolfin,dolfin,4.57,1.99,2.87,1.46,1.8277,0.7961,1.0,1.0,,,,,no selling listing
@@ -4082,7 +4082,7 @@ Zepto,Stationery & Crafts,Rangeela,rangeela,0.07,0.07,0.06,0.06,0.0306,0.0337,2.
 Zepto,Stationery & Crafts,Ratnas,ratnas,13.42,13.1,9.53,10.11,6.1012,6.2378,45.0,46.0,,,,,not queried
 Zepto,Stationery & Crafts,Skillmatics,skillmatics,8.92,8.78,6.59,6.46,4.0545,4.1803,11.0,8.0,,,,,not queried
 Zepto,Stationery & Crafts,Smartivity,smartivity,0.34,0.06,0.27,0.04,0.1531,0.0283,3.0,3.0,,,,,not queried
-Zepto,Stationery & Crafts,Steelgrip,steelgrip,0.03,0.17,0.03,0.15,0.0142,0.0824,1.0,1.0,,,,,not queried
+Zepto,Stationery & Crafts,Steelgrip,steelgrip,0.03,0.17,0.03,0.15,0.0142,0.0824,1.0,1.0,,,,,no selling listing
 Zepto,Stationery & Crafts,Sterling,sterling,0.03,0.0,0.02,0.0,0.0137,0.0,4.0,3.0,,,,,not queried
 Zepto,Stationery & Crafts,Toyshine,toyshine,63.03,58.55,24.04,25.08,28.6477,27.8822,15.0,15.0,18119.0,93.85,500.0,True,found
 Zepto,Stationery & Crafts,Webby,webby,0.99,1.35,0.62,0.8,0.4515,0.6422,5.0,5.0,,,,,not queried
@@ -4127,7 +4127,7 @@ Zepto,Tableware,Cello,cello,22.63,13.37,16.59,9.9,15.0879,8.9106,34.0,31.0,23432
 Zepto,Tableware,Chumbak,chumbak,0.01,0.27,0.01,0.19,0.0078,0.1798,1.0,1.0,4706.0,39.44,315.0,False,found
 Zepto,Tableware,Crystal,crystal,0.12,0.1,0.09,0.08,0.083,0.066,1.0,1.0,30625.0,72.44,361.0,False,found
 Zepto,Tableware,Deep Cutlery,deepcutlery,0.41,0.0,0.22,0.0,0.2708,0.0,1.0,1.0,,,,,not queried
-Zepto,Tableware,Dr. Bio,drbio,0.96,1.03,0.84,0.9,0.6391,0.6843,1.0,1.0,,,,,not queried
+Zepto,Tableware,Dr. Bio,drbio,0.96,1.03,0.84,0.9,0.6391,0.6843,1.0,1.0,133.0,0.36,17.0,False,found
 Zepto,Tableware,Eha,eha,13.42,11.69,8.64,8.67,8.9473,7.7952,15.0,13.0,30470.0,192.71,500.0,True,found
 Zepto,Tableware,Ellementry,ellementry,0.02,0.0,0.01,0.0,0.011,0.0,1.0,1.0,1407.0,21.99,152.0,False,found
 Zepto,Tableware,Everest,everest,1.18,1.06,0.66,0.66,0.7889,0.7069,1.0,1.0,187016.0,307.41,187.0,False,found
@@ -4145,7 +4145,7 @@ Zepto,Tableware,Kvg,kvg,0.13,0.18,0.13,0.18,0.0874,0.1209,1.0,1.0,,,,,no selling
 Zepto,Tableware,La Opala,laopala,15.19,13.2,9.72,9.73,10.1241,8.8011,16.0,26.0,,,,,not queried
 Zepto,Tableware,Larah,larah,8.42,9.32,5.42,6.16,5.6164,6.2166,16.0,16.0,,,,,no selling listing
 Zepto,Tableware,Le Creuset,lecreuset,3.11,1.2,2.52,1.1,2.0701,0.798,10.0,9.0,,,,,not queried
-Zepto,Tableware,Liza,liza,0.03,0.0,0.01,0.0,0.0169,0.0,2.0,2.0,,,,,not queried
+Zepto,Tableware,Liza,liza,0.03,0.0,0.01,0.0,0.0169,0.0,2.0,2.0,176.0,3.14,45.0,False,found
 Zepto,Tableware,Luminarc,luminarc,0.33,0.0,0.21,0.0,0.2172,0.0,3.0,2.0,,,,,not queried
 Zepto,Tableware,Lushomes,lushomes,0.08,0.01,0.04,0.0,0.0509,0.0043,2.0,2.0,12.0,0.09,8.0,False,found
 Zepto,Tableware,Mad Over Print,madoverprint,0.94,0.01,0.46,0.0,0.6289,0.0051,3.0,4.0,,,,,no selling listing
@@ -4174,20 +4174,20 @@ Zepto,Tissues & Disposables,Aravi,aravi,2.2,0.0,1.21,0.0,0.1341,0.0,3.0,3.0,,,,,
 Zepto,Tissues & Disposables,Asahi Kasei,asahikasei,0.79,0.01,0.79,0.01,0.0484,0.0006,3.0,3.0,,,,,not queried
 Zepto,Tissues & Disposables,BAY6,bay6,49.73,49.98,25.17,24.47,3.0322,3.0106,41.0,37.0,,,,,no selling listing
 Zepto,Tissues & Disposables,Beco,beco,202.0,226.69,170.64,189.42,12.3169,13.6559,8.0,8.0,459947.0,1215.79,67.0,False,found
-Zepto,Tissues & Disposables,Careswipe,careswipe,0.82,0.92,0.49,0.61,0.05,0.0557,14.0,14.0,,,,,not queried
-Zepto,Tissues & Disposables,Century,century,0.7,0.08,0.62,0.08,0.0427,0.005,6.0,5.0,,,,,not queried
+Zepto,Tissues & Disposables,Careswipe,careswipe,0.82,0.92,0.49,0.61,0.05,0.0557,14.0,14.0,28758.0,54.31,24.0,False,found
+Zepto,Tissues & Disposables,Century,century,0.7,0.08,0.62,0.08,0.0427,0.005,6.0,5.0,621.0,3.11,33.0,False,found
 Zepto,Tissues & Disposables,Chuk,chuk,0.04,0.0,0.03,0.0,0.0027,0.0,1.0,1.0,,,,,no selling listing
-Zepto,Tissues & Disposables,Dr. Bio,drbio,1.73,3.06,1.53,2.88,0.1054,0.1844,3.0,4.0,,,,,not queried
+Zepto,Tissues & Disposables,Dr. Bio,drbio,1.73,3.06,1.53,2.88,0.1054,0.1844,3.0,4.0,133.0,0.36,17.0,False,found
 Zepto,Tissues & Disposables,Eco Soul,ecosoul,220.49,228.36,154.52,178.32,13.4444,13.7565,44.0,44.0,8134.0,22.57,55.0,False,found
 Zepto,Tissues & Disposables,Ellementry,ellementry,0.08,0.08,0.08,0.08,0.005,0.0049,1.0,1.0,1407.0,21.99,152.0,False,found
-Zepto,Tissues & Disposables,Envome,envome,0.09,0.06,0.08,0.05,0.0055,0.0037,6.0,6.0,,,,,not queried
+Zepto,Tissues & Disposables,Envome,envome,0.09,0.06,0.08,0.05,0.0055,0.0037,6.0,6.0,,,,,no selling listing
 Zepto,Tissues & Disposables,Ezee,ezee,162.17,169.0,120.84,126.18,9.8882,10.1809,19.0,19.0,619.0,1.53,21.0,False,found
 Zepto,Tissues & Disposables,Fackelmann,fackelmann,0.0,0.03,0.0,0.02,0.0003,0.0016,1.0,1.0,17.0,0.18,9.0,False,found
 Zepto,Tissues & Disposables,Freshwrapp,freshwrapp,25.3,28.25,22.45,25.18,1.5425,1.7018,4.0,4.0,1256.0,7.29,20.0,False,found
-Zepto,Tissues & Disposables,Hindalco,hindalco,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Zepto,Tissues & Disposables,Hindalco,hindalco,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,137.0,0.4,14.0,False,found
 Zepto,Tissues & Disposables,JK Paper,jkpaper,12.98,17.72,7.48,7.94,0.7912,1.0677,1.0,1.0,6876.0,14.82,24.0,False,found
-Zepto,Tissues & Disposables,Jk Pac,jkpac,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
-Zepto,Tissues & Disposables,Kcofoil,kcofoil,23.61,21.92,11.91,11.97,1.4399,1.3202,8.0,8.0,,,,,not queried
+Zepto,Tissues & Disposables,Jk Pac,jkpac,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
+Zepto,Tissues & Disposables,Kcofoil,kcofoil,23.61,21.92,11.91,11.97,1.4399,1.3202,8.0,8.0,226.0,0.66,51.0,False,found
 Zepto,Tissues & Disposables,Kotton,kotton,58.74,41.11,42.8,35.08,3.5816,2.4767,18.0,17.0,,,,,no selling listing
 Zepto,Tissues & Disposables,Naturepac,naturepac,69.49,59.63,51.02,51.15,4.237,3.5919,14.0,14.0,,,,,no selling listing
 Zepto,Tissues & Disposables,Oddy,oddy,4.03,4.31,4.03,4.19,0.2459,0.2597,4.0,4.0,11474.0,23.17,12.0,False,found
@@ -4198,13 +4198,13 @@ Zepto,Tissues & Disposables,Royal,royal,0.03,0.01,0.03,0.01,0.0019,0.0003,1.0,1.
 Zepto,Tissues & Disposables,Se7en,se7en,5.4,6.12,4.26,5.58,0.3295,0.3685,7.0,5.0,1280.0,2.57,1.0,False,found
 Zepto,Tissues & Disposables,Selpak,selpak,4.9,6.59,4.58,6.19,0.2989,0.3971,11.0,11.0,15398.0,111.15,77.0,False,found
 Zepto,Tissues & Disposables,Softouch,softouch,0.07,0.07,0.06,0.07,0.004,0.0043,10.0,7.0,144726.0,395.62,75.0,False,found
-Zepto,Tissues & Disposables,Superwrap,superwrap,2.32,2.7,1.9,2.2,0.1414,0.1627,3.0,3.0,,,,,not queried
+Zepto,Tissues & Disposables,Superwrap,superwrap,2.32,2.7,1.9,2.2,0.1414,0.1627,3.0,3.0,8.0,0.05,2.0,False,found
 Zepto,Tissues & Disposables,Tempware,tempware,126.84,137.48,80.97,97.9,7.7341,8.282,46.0,45.0,,,,,no selling listing
 Zepto,Tissues & Disposables,The Honest Home Company,thehonesthomecompany,174.75,180.84,118.27,123.47,10.6553,10.8939,19.0,19.0,9283.0,20.14,43.0,False,found
 Zepto,Tissues & Disposables,Urgo,urgo,0.04,2.01,0.03,1.71,0.0022,0.1214,7.0,7.0,,,,,no selling listing
 Zepto,Tissues & Disposables,Vinay Trading,vinaytrading,0.2,0.05,0.16,0.04,0.0123,0.0028,26.0,17.0,,,,,not queried
 Zepto,Tissues & Disposables,Wintex,wintex,3.68,4.43,2.28,2.73,0.2242,0.2672,4.0,4.0,159.0,1.03,31.0,False,found
-Zepto,Tissues & Disposables,deliwrap,deliwrap,2.1,2.93,1.22,1.82,0.1278,0.1764,5.0,5.0,,,,,not queried
-Zepto,Tissues & Disposables,zepbake,zepbake,16.29,16.24,13.45,15.02,0.993,0.9785,1.0,1.0,,,,,not queried
+Zepto,Tissues & Disposables,deliwrap,deliwrap,2.1,2.93,1.22,1.82,0.1278,0.1764,5.0,5.0,,,,,no selling listing
+Zepto,Tissues & Disposables,zepbake,zepbake,16.29,16.24,13.45,15.02,0.993,0.9785,1.0,1.0,,,,,no selling listing
 Zepto,Tissues & Disposables,zepfoil,zepfoil,63.38,50.9,43.47,41.52,3.8648,3.0665,4.0,4.0,,,,,no selling listing
-Zepto,Tissues & Disposables,zepwrap,zepwrap,1.9,1.59,1.4,1.3,0.1159,0.0961,2.0,2.0,,,,,not queried
+Zepto,Tissues & Disposables,zepwrap,zepwrap,1.9,1.59,1.4,1.3,0.1159,0.0961,2.0,2.0,,,,,no selling listing

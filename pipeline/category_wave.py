@@ -21,8 +21,12 @@ from pipeline.category_market import brand_table, num
 OUT = "runs/_categories/category_market.csv"
 
 
+DQ = json.load(open(os.path.join(os.path.dirname(__file__), "data_quality.json")))["exclude_asins"]
+
+
 def load(f):
-    d = pd.read_csv(f).drop_duplicates("ASIN")
+    d = pd.read_csv(f, low_memory=False).drop_duplicates("ASIN")
+    d = d[~d.ASIN.isin(DQ)]  # implausible Helium 10 estimates
     return pd.DataFrame({"asin": d.ASIN, "brand": d.Brand.fillna("(no brand)").astype(str).str.strip(), "units": num(d["ASIN Sales"]),
                          "revenue": num(d["ASIN Revenue"]), "yoy": num(d["Sales Year Over Year (%)"]),
                          "rating": num(d["Reviews Rating"]), "reviews": num(d["Review Count"])})
