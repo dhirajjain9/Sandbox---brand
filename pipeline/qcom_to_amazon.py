@@ -38,7 +38,7 @@ import pandas as pd
 from pipeline.category_groups import QCOM_TO_GROUP
 
 QCOM_SRC = "data/raw/gobblecube/rca_JulOct.csv.gz"
-BB_GLOBS = ["data/raw/helium10/wave1/**/*.csv", "data/raw/sourcing/**/*.csv",
+BB_GLOBS = ["data/raw/helium10/wave1/**/*.csv", "data/raw/helium10/wave2/**/*.csv", "data/raw/sourcing/**/*.csv",
             "data/raw/helium10/*blackbox*.csv", "data/raw/helium10/*/bb_*.csv"]
 KEEPA = "runs/_taxonomy/keepa_in_tree.jsonl"
 WAVES = "runs/_target/master_list_waves.csv"
@@ -167,7 +167,7 @@ def load_amazon():
     ds = []
     for f in _bb_files():
         d = pd.read_csv(f, low_memory=False, usecols=cols)
-        d["source"] = "wave1" if "/wave1/" in f else ("sourcing" if "/sourcing/" in f else "brand_run")
+        d["source"] = "wave1" if "/wave1/" in f else ("wave2" if "/wave2/" in f else ("sourcing" if "/sourcing/" in f else "brand_run"))
         ds.append(d)
     a = pd.concat(ds, ignore_index=True)
     a["revenue"] = pd.to_numeric(a["ASIN Revenue"].astype(str).str.replace(",", ""), errors="coerce")
