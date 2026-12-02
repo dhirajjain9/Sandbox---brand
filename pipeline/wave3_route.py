@@ -41,6 +41,29 @@ SUB_BY_SEARCH = {  # generic Amazon subcategories kept only for these searches (
     "Food Covers": {"Foil, Cling Wrap & Baking Paper"}}
 KEYWORD_SEARCHES = set(FILE_KW) | {"Dustbins + Garbage Bags", "Laundry Baskets & Bags", "Shoe Racks", "Foil, Cling Wrap & Baking Paper"}
 
+BATH_HW = {"Bathroom Shelves", "Racks & Holders", "Soap Holders & Dispensers", "Drain Strainers", "Toilet Paper Holders",
+           "Bath Towel Hooks", "Towel Racks", "Bathroom Hardware", "Bathroom Fixture Hardware Parts", "Shower Mounting Brackets",
+           "Shaving Mirrors", "Hand Dryers", "Towel Bars", "Towel Rings", "Robe Hooks"}
+PARENT_SEARCH = {  # whole-node searches split by Amazon subcategory: search -> {subcategory: our sub-category, "*": default}
+    "Bathroom Accessories + Toilet Brushes + Shower Curtains": {
+        "Toilet Brushes & Holders": "Toilet Brushes", "Shower Curtains": "Shower Curtains & Rods",
+        "Shower Curtain Rods": "Shower Curtains & Rods", "First Aid & Medical Cabinets": None, "*": "Bathroom Accessories"},
+    "Bathroom Fixtures": {**{k: "Bathroom Hardware" for k in BATH_HW}, "*": "Bathroom Fixtures"},
+    "Bathroom Hardware": {"*": "Bathroom Hardware"},
+    "Garbage Bags + Foil & Cling Wrap": {
+        "Plastic Wrap": "Foil, Cling Wrap & Baking Paper", "Aluminium Foil": "Foil, Cling Wrap & Baking Paper",
+        "Food Bags & Sealer Rolls": "Foil, Cling Wrap & Baking Paper", "Papers, Wraps & Bags": "Foil, Cling Wrap & Baking Paper",
+        "Paper Towels": "Tissues & Paper Towels", "Toilet Tissue": "Tissues & Paper Towels", "Box Tissues": "Tissues & Paper Towels",
+        "Facial Tissue": "Tissues & Paper Towels", "Pocket Tissues": "Tissues & Paper Towels", "Table Napkins": "Tissues & Paper Towels",
+        "Towelettes": "Tissues & Paper Towels", "*": None}}
+POOJA_TITLE = [  # Amazon's Health & Personal Care > Pooja Supplies node, routed by title (first match wins)
+    ("Incense & Dhoop", r"agarbatt|incense|dhoop|dhup|sambrani|loban|guggal"),
+    ("Pooja Thalis & Sets", r"thali"),
+    ("Pooja Mandir & Chowki", r"mandir|chowki|chauki|temple|singhasan|sinhasan"),
+    ("Deity Idols & Frames", r"idol|murti|statue|photo frame|god frame"),
+    ("Pooja Lamps, Diyas & Bells", r"diya|deepak|diyas|\bbell|ghanti|kalash|shankh|kapoor dani|camphor holder|aarti|akhand|lamp"),
+    ("Pooja Supplies", r".")]
+
 
 def earlier_asins():
     fs = glob.glob("data/raw/helium10/wave1/**/*.csv", recursive=True) + glob.glob("data/raw/helium10/wave2/partA_bands/*.csv") \
@@ -64,7 +87,15 @@ def main():
     d["Category"] = d.Category.fillna("")
     d["Subcategory"] = d.Subcategory.fillna("")
 
+    import re
+
     def route(r):
+        if r.search in PARENT_SEARCH:
+            m = PARENT_SEARCH[r.search]
+            return m.get(r.Subcategory, m["*"])
+        if r.search == "Pooja":
+            t = str(r.Title).lower()
+            return next(s for s, pat in POOJA_TITLE if re.search(pat, t))
         if r.search not in KEYWORD_SEARCHES:
             return r.search  # clean category node
         if r.Subcategory in SUB_FIXED:
