@@ -1,0 +1,40 @@
+src,rule,Brand,ASIN,Price,cheapest_price,ASIN Sales,u_cheapest,ASIN Revenue,Parent Level Sales,title,verdict
+w3_market,family,Robustt,B0FB8VRKBS,13699.0,125.0,16411,14770.0,224820528.97,62728,Robustt Heavy Duty Rubber Hand gloves - 200 Pairs (Free,IMPLAUSIBLE - multipack units look copied from the 1-pair listing; already excluded from wave 3 totals
+w1_market,outlier,ECOVACS,B0GKFDM4JZ,59999.0,59999.0,3307,3307.0,190475947.9,3307,ECOVACS Deebot N50 Pro Omni 2 in 1 Robotic Vacuum Clean,"HIGH, UNVERIFIED - robot vacuums Rs 33-80k selling 1,000-5,500/month (festive sale window); kept, flagged"
+w1_market,outlier,ECOVACS,B0FL2D9SLV,32999.0,32999.0,5532,5532.0,170911322.67,7748,ECOVACS DEEBOT N30 Plus White 2 in 1 Robot Vacuum & Mop,"HIGH, UNVERIFIED - robot vacuums Rs 33-80k selling 1,000-5,500/month (festive sale window); kept, flagged"
+w1_market,outlier,ECOVACS,B0GYR9QHXV,54999.0,54999.0,3312,3312.0,169852269.19,3683,ECOVACS Deebot T30e Omni 2 in 1 Robot Vacuum Cleaner & ,"HIGH, UNVERIFIED - robot vacuums Rs 33-80k selling 1,000-5,500/month (festive sale window); kept, flagged"
+w3_market,family,Robustt,B0FB8QX39L,7299.0,125.0,14326,14770.0,104563160.34,62728,Robustt Heavy Duty Rubber Hand gloves - 100 Pairs (Free,IMPLAUSIBLE - multipack units look copied from the 1-pair listing; already excluded from wave 3 totals
+w1_market,outlier,dreame,B0H2YVXLBR,49999.0,44999.0,1488,413.0,70031125.73,1900,"DREAME D30 Ultra Robot Vacuum and Mop Combo, 25,000Pa S","HIGH, UNVERIFIED - robot vacuums Rs 33-80k selling 1,000-5,500/month (festive sale window); kept, flagged"
+w1_market,outlier,dreame,B0GX5HFRHZ,64998.0,64998.0,1041,1041.0,60369445.3,2020,"DREAME L50 Ultra CE Robot Vacuum and Mop, 25000Pa Stron","HIGH, UNVERIFIED - robot vacuums Rs 33-80k selling 1,000-5,500/month (festive sale window); kept, flagged"
+w1_market,outlier,dreame,B0H2DD8Z5T,34998.0,34998.0,1047,1047.0,36138772.76,1744,dreame L50 Plus Self-Emptying Robot Vacuum and Mop Comb,"HIGH, UNVERIFIED - robot vacuums Rs 33-80k selling 1,000-5,500/month (festive sale window); kept, flagged"
+w3_market,family,GLOBOMOTIVE,B08NVJF125,739.0,129.0,10025,1858.0,7408189.2,13878,"GLOBOMOTIVE Teeth Grip Nylon Self Locking Cable Ties, B",plausible - multipack/bundle or premium variant; kept
+w3_market,outlier,AYSIS,B0H6X8LKTP,7075.0,7075.0,1028,1028.0,7140050.79,1221,AYSIS Plastic Wardrobe for Clothes | 𝟒 𝐋𝐀𝐘𝐄𝐑 Foldable S,plausible - multipack/bundle or premium variant; kept
+w3_market,outlier,Ingco,B0DFTGGMR9,6799.0,6799.0,1130,1130.0,6866309.54,1130,"INGCO 20V Cordless Impact Drill 66NM, Brushless Motor, ",plausible - multipack/bundle or premium variant; kept
+w3_brands,family,Anveshan,B0BQ3N5J3C,2100.0,345.0,3482,1287.0,6707461.69,9813,"Anveshan A2 Gir Cow Ghee Bilona Method 1Litre, Traditio",plausible - multipack/bundle or premium variant; kept
+w1_brands,family,Onelap,B0CW3FJ2RD,3598.0,599.0,1129,2070.0,3899877.78,4193,Onelap Quikflate Plus™ - Wired + Wireless (Real 7800 mA,plausible - multipack/bundle or premium variant; kept
+w3_market,family,Barebeauty,B0FQ5JKJSK,2969.0,99.0,1171,2093.0,3444152.05,14460,"Barebeauty 3D Wall Panel Wallpaper, Self Adhesive PE Fo",plausible - multipack/bundle or premium variant; kept
+w3_market,family,Plantex,B0D8SWDG18,10499.0,2099.0,336,619.0,3436168.42,1718,"Plantex Glass, Ceramic, HPP Unbrekable Bathroom Vanity ",plausible - multipack/bundle or premium variant; kept
+w2_market,family,Desidiya,B0HN2BF66J,2599.0,335.0,962,1636.0,2448808.7,35959,Desidiya LED Rope Light 100 Meter Warm White | Decorati,plausible - multipack/bundle or premium variant; kept
+w3_brands,family,Dettol,B076ZK785P,880.0,151.0,2644,1376.0,2327041.41,41487,"Dettol Liquid Disinfectant for Floor Cleaner, Surface D",plausible - multipack/bundle or premium variant; kept
+w3_market,family,amazon basics,B0FXXVRPL7,5699.0,899.0,396,112.0,2325765.23,6435,Amazon Basics Multi-Purpose Large Organizer | Modular S,plausible - multipack/bundle or premium variant; kept
+w2_market,family,Murphy,B09VDMGGCM,1822.0,329.0,1469,905.0,2294899.54,44345,"Murphy LED Outdoor Up/Down Wall Light - 6W, Warm White,",plausible - multipack/bundle or premium variant; kept
+w3_market,family,amazon basics,B0FXXYYL71,5899.0,899.0,498,112.0,2220742.44,6435,Amazon Basics Multi-Purpose Large Organizer | Modular S,plausible - multipack/bundle or premium variant; kept
+w1_brands,family,Sounce,B0D9SYMCWS,1099.0,139.0,2272,762.0,1922380.67,3467,Sounce 3.5 Inch Hard Drive Enclosure USB 3.0 External H,plausible - multipack/bundle or premium variant; kept
+w1_brands,family,Dylect,B0F334NYKZ,8999.0,129.0,223,49.0,1918134.49,457,"Dylect® Sense Smartchoice 4K Max 2 Channel Dash Cam, 4K",plausible - multipack/bundle or premium variant; kept
+w2_market,family,Desidiya,B0HBR4YKVG,2499.0,335.0,1299,1636.0,1772404.99,35959,DesiDiya 50M LED Rope Light Multicolor Lights For Decor,plausible - multipack/bundle or premium variant; kept
+w3_brands,family,Koparo,B09P82DSVL,899.0,169.0,2429,755.0,1685087.82,8522,Koparo Liquid Detergent | 5 Litre | Top Load & Front Lo,plausible - multipack/bundle or premium variant; kept
+w2_market,family,Ein Sof,B07DK5BZXG,999.0,199.0,1441,351.0,1384526.11,6168,"EIN SOF Tea Lights Candle Set of 100, 9 Hour Burn Time ",plausible - multipack/bundle or premium variant; kept
+w3_market,family,Boniry,B0DNXK8F6X,1899.0,299.0,748,208.0,1377337.93,1594,Boniry Makeup Organizer Box | Countertop Cosmetic Organ,plausible - multipack/bundle or premium variant; kept
+w2_brands,family,Floryn Decor,B095PVY1DZ,1196.0,228.0,1146,117.0,1358269.38,5742,Floryn Decor Jar Scented Candles Gift Set | Scented Can,plausible - multipack/bundle or premium variant; kept
+w1_market,family,MILTON,B00MISH5W8,3566.0,395.0,382,638.0,1320748.25,1321,"Milton Beverage Dispenser 2500 Flask,Steelplain",plausible - multipack/bundle or premium variant; kept
+w3_market,family,GLOBOMOTIVE,B08NVJXQSJ,845.0,129.0,1559,1858.0,1317355.01,13878,"GLOBOMOTIVE Teeth Grip Nylon Self Locking Cable Ties, B",plausible - multipack/bundle or premium variant; kept
+w1_market,family,MILTON,B09DDF6KHP,1862.0,263.0,697,1155.0,1298662.93,11507,"MILTON Aqua 750 Stainless Steel Water Bottle Set, 750 m",plausible - multipack/bundle or premium variant; kept
+w2_market,family,Floryn Decor,B095PVY1DZ,1196.0,228.0,1090,135.0,1294963.9,5584,Floryn Decor Jar Scented Candles Gift Set | Scented Can,plausible - multipack/bundle or premium variant; kept
+w3_brands,family,Maybelline,B074VG89HB,4107.0,352.0,191,284.0,1288409.16,6032,"Maybelline 1 Count , Philosopher : Maybelline Superstay",plausible - multipack/bundle or premium variant; kept
+w3_market,family,HAPPY HOMES,B0C4FY8M7X,17499.0,2399.0,77,25.0,1270920.34,1136,HAPPY HOMES 30x18x9 Inch BLACK Kitchen Sink 100% Certif,plausible - multipack/bundle or premium variant; kept
+w3_market,family,PrettyKrafts,B0F9YMSCKJ,1348.0,100.66,937,82.0,1152153.53,1019,PrettyKrafts 81 Liter Eco-Friendly Foldable Bamboo Laun,plausible - multipack/bundle or premium variant; kept
+w3_brands,family,RENEE,B0H4LFG4G6,2059.0,379.0,528,528.0,1119164.77,528,Princess by RENEE Dear Diary Makeup Kit For Kids & Pret,plausible - multipack/bundle or premium variant; kept
+w2_market,family,Gesto,B09FHT71KW,1699.0,249.0,678,942.0,1114343.98,7272,Gesto 40 Meter Multicolor RGB LED Strip Light | 8 Modes,plausible - multipack/bundle or premium variant; kept
+w1_market,family,MILTON,B09DDBWBM9,1552.0,263.0,714,1155.0,1107718.37,11507,"MILTON Aqua 750 Stainless Steel Water Bottle, Set of 5,",plausible - multipack/bundle or premium variant; kept
+w1_market,family,CELLO,B08SMH5CQX,1249.0,219.0,834,658.0,1095002.08,8259,CELLO Qube Fresh Glass Storage Jar for Kitchen Set of 6,plausible - multipack/bundle or premium variant; kept
+w2_brands,family,WaveX,B01DHJJVVE,1824.0,340.0,581,276.0,1016347.48,1763,"Wavex Foam Car Shampoo Concentrate 5Ltr pH Neutral, Ext",plausible - multipack/bundle or premium variant; kept
