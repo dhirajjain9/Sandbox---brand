@@ -26,7 +26,7 @@ batches is expensive (about one call per brand); budget Helium 10 calls (1,000 a
 
 ## TARGET: master extraction list (set by the user, 26 Nov 2026)
 
-`runs/_target/master_list.csv`: **1,194 brands** (27 Nov: 116 flagged "Mostly non-home on Amazon" = under 50% of Amazon sales in Home & Kitchen, Home Improvement or Outdoor Living, applied where category is known for at least half the sales; review after wave 4. Generic and Disney excluded; 6 duplicates merged via aliases, Snapple un-excluded; after wave 1 Part B listed-company and licence additions and 27 no-product-fit electronics/gaming brands) = Master File brands excluding "Skipped" and
+`runs/_target/master_list.csv`: **1,191 brands** (2 Dec: 119 flagged "Mostly non-home on Amazon" = under 50% of Amazon sales in Home & Kitchen, Home Improvement or Outdoor Living, applied where category is known for at least half the sales; review after wave 4. Generic and Disney excluded; 6 duplicates merged via aliases, Snapple un-excluded; after wave 1 Part B listed-company and licence additions and 27 no-product-fit electronics/gaming brands) = Master File brands excluding "Skipped" and
 "Skipped (Established)" (336) + quick-commerce brands not in the Master File (1,233), minus 215 exclusions
 (established per workbook or well-known, listed-company owned, roll-up owned: Mensa, GlobalBees, Upscalio, GOAT;
 lists in `pipeline/target_exclusions.py`; excluded rows kept in master_list_with_exclusions.csv).
@@ -40,7 +40,7 @@ Status 27 Nov: WAVE 1 COMPLETE. Brand pulls: 214 found, 115 no match. Categories
 (Appliances 20, Kitchen & Dining 14, Kitchen Storage & Bottles 5; Egg Boilers had nothing to export). Sales floors differ
 and are labelled per sub-category: 5 (most), 20 (Bakeware, Mugs, Glasses, Bottles, Flasks, Lunch Boxes, Spice), 50 (Kitchen
 Tools, Storage Containers). Brand-name aliases (our name -> Amazon brand) in `pipeline/brand_aliases.json`, applied by amazon_brand_sales build and target_list (merges Master File + quick-commerce duplicates); alias checks are parked until all 4 waves are done, then one combined round: `runs/_target/alias_check_pending.tsv` (add each wave's no-match brands to it). Kitchen Tools excludes products already in Knives, Choppers, Bakeware, Serveware, Cutlery; Glasses excludes Mugs and Flasks products; Cutlery = cutlery
-sub-categories only. Next: wave 2 (run sheet: brand batches first, one search per category at min 20).
+sub-categories only. WAVE 2 (2 Dec): brand pulls COMPLETE (152 found, 121 no match; no-match list added to alias_check_pending.tsv). Categories: 17 of 31 sub-categories merged (top 500 listings by revenue at 20+ sales, so floors; Bedsheets clearly understated). Missing: Pillows, Curtains, Sofa Covers (exported, not yet uploaded), Party Decorations, Gift Hampers, 9 Lighting sub-categories (resume notes: runs/_target/waves/wave2_resume_notes.md).
 Roles: we do data and diligence; outreach decisions belong to the outreach team.
 
 ## Sourcing universe (the team's brand list)

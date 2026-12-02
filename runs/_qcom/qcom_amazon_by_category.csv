@@ -663,7 +663,7 @@ Blinkit,Home Decor,Yellocut,yellocut,0.24,0.15,0.13,0.08,0.0149,0.0075,3.0,2.0,,
 Blinkit,Home Decor,Zulaxy,zulaxy,36.8,39.79,15.19,16.25,2.2713,2.0616,2.0,2.0,32955.0,89.96,30.0,False,found
 Blinkit,Home Decor,rumeha,rumeha,0.02,0.02,0.02,0.02,0.0009,0.0013,1.0,1.0,,,,,no selling listing
 Blinkit,Home Furnishing,AMRO Beautility Needs,amrobeautilityneeds,22.51,24.52,11.22,12.22,0.3006,0.3247,1.0,1.0,2125.0,5.31,42.0,False,found
-Blinkit,Home Furnishing,AVS,avs,0.0,0.01,0.0,0.01,0.0,0.0002,1.0,1.0,,,,,not queried
+Blinkit,Home Furnishing,AVS,avs,0.0,0.01,0.0,0.01,0.0,0.0002,1.0,1.0,740.0,4.67,134.0,False,found
 Blinkit,Home Furnishing,Aasaan Decor,aasaandecor,15.45,10.41,5.94,4.0,0.2063,0.1378,4.0,4.0,,,,,not queried
 Blinkit,Home Furnishing,Adify,adify,6.28,4.02,1.63,1.04,0.0838,0.0533,1.0,1.0,,,,,no selling listing
 Blinkit,Home Furnishing,Alina,alina,0.78,0.61,0.51,0.4,0.0105,0.008,6.0,6.0,5.0,0.02,4.0,False,found
@@ -2031,7 +2031,7 @@ Instamart,Home Decor,artypillar,artypillar,0.05,0.0,0.01,0.0,0.0022,0.0,6.0,6.0,
 Instamart,Home Decor,chokhat,chokhat,,0.0,,0.0,,0.0,,1.0,,,,,not queried
 Instamart,Home Decor,varkaus,varkaus,0.07,0.06,0.06,0.05,0.0028,0.001,1.0,1.0,,,,,not queried
 Instamart,Home Furnishing,10on,10on,1.86,3.11,1.07,1.62,0.0987,0.0934,1.0,1.0,,,,,no selling listing
-Instamart,Home Furnishing,1st Step,1ststep,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Home Furnishing,1st Step,1ststep,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,5699.0,28.95,296.0,False,found
 Instamart,Home Furnishing,A-WELL,awell,0.0,0.0,0.0,0.0,0.0,0.0001,1.0,1.0,83.0,0.28,16.0,False,found
 Instamart,Home Furnishing,Aazeem,aazeem,0.0,,0.0,,0.0,,1.0,,11507.0,22.59,31.0,False,found
 Instamart,Home Furnishing,Am Safe-X,amsafex,0.37,0.53,0.1,0.15,0.0197,0.0158,2.0,2.0,,,,,no selling listing
@@ -3484,9 +3484,9 @@ Zepto,Home Decor,hizzar,hizzar,0.15,0.14,0.14,0.14,0.0161,0.0176,7.0,7.0,,,,,not
 Zepto,Home Decor,wollzo,wollzo,2.7,1.93,0.32,0.26,0.2868,0.2355,34.0,36.0,,,,,not queried
 Zepto,Home Furnishing,10club,10club,1.52,1.44,1.02,1.05,0.049,0.0533,8.0,7.0,,,,,not queried
 Zepto,Home Furnishing,3M,3m,1.53,1.25,1.15,0.89,0.0493,0.0462,5.0,5.0,,,,,not queried
-Zepto,Home Furnishing,3R,3r,0.0,0.01,0.0,0.01,0.0,0.0004,1.0,1.0,,,,,not queried
+Zepto,Home Furnishing,3R,3r,0.0,0.01,0.0,0.01,0.0,0.0004,1.0,1.0,,,,,no selling listing
 Zepto,Home Furnishing,AUTOFURNISH,autofurnish,0.08,0.0,0.02,0.0,0.0024,0.0,1.0,1.0,300.0,5.13,54.0,False,found
-Zepto,Home Furnishing,Airganic,airganic,0.0,0.0,0.0,0.0,0.0002,0.0,1.0,1.0,,,,,not queried
+Zepto,Home Furnishing,Airganic,airganic,0.0,0.0,0.0,0.0,0.0002,0.0,1.0,1.0,6021.0,18.02,25.0,False,found
 Zepto,Home Furnishing,Antzco,antzco,1.2,0.7,0.71,0.44,0.0385,0.026,14.0,12.0,23.0,0.08,7.0,False,found
 Zepto,Home Furnishing,Arrabi,arrabi,1.26,1.57,0.38,0.48,0.0404,0.058,10.0,10.0,,,,,no selling listing
 Zepto,Home Furnishing,Artisyn,artisyn,1.26,0.03,0.44,0.01,0.0404,0.0012,1.0,1.0,,,,,no selling listing
