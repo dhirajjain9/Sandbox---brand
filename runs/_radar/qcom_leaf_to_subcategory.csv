@@ -68,6 +68,7 @@ Waste & Recycling,Dustbins,1.0
 Biometric Scanners,Home Safety & Security,1.0
 Cushion Covers,Cushion Covers,0.9947728604816386
 Safes & Safe Accessories,Home Safety & Security,1.0
+Plant Stands,Plant Stands,1.0
 Ironing Boards,Ironing Boards & Accessories,1.0
 Comforters,Comforters & Quilts,0.998811213878613
 Table Cloths,Table Linen,1.0
@@ -108,7 +109,9 @@ Box Tissues,Tissues & Paper Towels,1.0
 Stir-Fry Pans,Kadhais & Woks,1.0
 Neck Pillows,Pillows,1.0
 Vases,Vases,1.0
+"Solar Lights, Heaters & Gadgets",Garden Decor & Solar Lights,0.8457863879439121
 Pop-up Toasters,Toasters,1.0
+Multi-Purpose Fertilizers,"Soil, Fertiliser & Plant Care",1.0
 Jugs,Serveware,1.0
 Manual Espresso Machines,Coffee Makers,1.0
 Incense Sticks,Incense & Dhoop,1.0
@@ -126,6 +129,7 @@ Clothes Rails,Drawer & Wardrobe Organisers,1.0
 Alarm Clocks,Clocks,0.9996909256519406
 Shelf Baskets,Storage Boxes & Baskets,0.9764299378278625
 Carpets,Carpets & Rugs,1.0
+Flower Pots,Flower Pots & Planters,1.0
 Doormats,Doormats,1.0
 Drill Drivers,Power Tools,1.0
 Serveware,Serveware,0.9934393335643681
@@ -155,7 +159,7 @@ Shower Curtain Rods,Shower Curtains & Rods,1.0
 Cleaning Gloves,Cleaning Gloves,1.0
 Kitchen Cleaning Sponges,"Scrubs, Sponges & Brushes",1.0
 Bathroom Cosmetic Organizers,Bathroom Accessories,1.0
-Brooms,Brooms & Dustpans,1.0
+Brooms,Brooms & Dustpans,0.9929806747044161
 Smart & Remote Controlled Plugs,Electrical Accessories,1.0
 Toothbrush Holders,Bathroom Accessories,1.0
 Home Temple,Pooja Mandir & Chowki,1.0
@@ -170,6 +174,7 @@ Hand Towels,Bath Towels,1.0
 Door Closers,Door Hardware & Locks,1.0
 Graters,Choppers & Graters,1.0
 Mug Sets,Mugs,1.0
+Sprayers,"Soil, Fertiliser & Plant Care",1.0
 Paint Sprayers,Paint & Painting Tools,1.0
 Espresso Machines,Coffee Makers,1.0
 Tableware,Cutlery,0.9178673641041006
@@ -191,6 +196,7 @@ Tealight Candle Holders,"Pooja Lamps, Diyas & Bells",0.9177732896572657
 Coffee Makers,Coffee Makers,1.0
 Wire Strippers,Hand Tools & Tool Kits,1.0
 Oil Sprayers,Kitchen Tools & Utensils,1.0
+Multi-Purpose,"Soil, Fertiliser & Plant Care",1.0
 Touch On Taps,Bathroom Fixtures,1.0
 Kitchen Sink Aerators,Kitchen Fixtures,1.0
 Lunch Bags,Kitchen Storage Containers,1.0
@@ -202,6 +208,7 @@ Wall Stickers,Wallpaper & Wall Stickers,1.0
 Runners,Carpets & Rugs,1.0
 Dead Bolts,Door Hardware & Locks,1.0
 Surveillance DVR Kits,Home Safety & Security,1.0
+Garden Hoses,Watering Equipment,1.0
 Candle Sets,Candles,1.0
 Mortise Locks,Door Hardware & Locks,1.0
 Serving Bowls,Serveware,1.0
@@ -238,19 +245,20 @@ Close-to-Ceiling Lights,Ceiling Lights,1.0
 Iced Drink Dispensers,Serveware,1.0
 Jar Candles,Candles,1.0
 Bath & Shower Systems,Bathroom Fixtures,1.0
+Plant Bags,Flower Pots & Planters,1.0
 Laser Levels,Hand Tools & Tool Kits,1.0
 Food Bags & Sealer Rolls,"Foil, Cling Wrap & Baking Paper",1.0
 Art Prints,Wall Decor,1.0
-"Solar Lights, Heaters & Gadgets",String & Fairy Lights,1.0
 Plug Adapters,Electrical Accessories,1.0
 Laundry Organization,Laundry Baskets & Bags,1.0
+Coco,"Soil, Fertiliser & Plant Care",1.0
 Shower Curtains,Shower Curtains & Rods,1.0
 Commercial Toilet Seats,Bathroom Fixtures,1.0
 Drill Bit Sets,Power Tools,1.0
 Towelettes,Tissues & Paper Towels,1.0
 Standard,Hand Tools & Tool Kits,1.0
 Angle Valves,Bathroom Fixtures,1.0
-Accessories,Mops & Mopping Supplies,0.9624203700524839
+Accessories,Mops & Mopping Supplies,0.860566720944589
 Roof Coatings & Paints,Paint & Painting Tools,1.0
 Clothes Pegs,Cloth Drying Stands,1.0
 Showpieces & Collectibles,Showpieces & Figurines,1.0
@@ -258,12 +266,14 @@ Tape Measures,Hand Tools & Tool Kits,1.0
 Leg Positioner Pillows,Pillows,1.0
 Paring & Peeling Knives,Kitchen Knives,1.0
 Home Fragrance,Pooja Supplies,0.951588065454394
+Gardening Tools,Gardening Tools,1.0
 Food Storage,Kitchen Storage Containers,0.9977772824744974
 Stops,Door Hardware & Locks,1.0
 Heat Convectors,Room Heaters,1.0
 Gas Stove Replacement Parts,Kitchen Tools & Utensils,1.0
 Pulls,Cabinet & Furniture Hardware,1.0
 Pepper Mills,Spice Racks & Organisers,1.0
+Hanging Planters,Hanging & Railing Planters,1.0
 Table Napkins,Tissues & Paper Towels,0.8704438695266368
 Tool Boxes,Hand Tools & Tool Kits,1.0
 Handheld Showers,Bathroom Fixtures,1.0
@@ -288,6 +298,7 @@ Shower & Bath Taps,Bathroom Fixtures,1.0
 Washcloths,Bath Towels,1.0
 Multi-Purpose Hooks,Wall Hooks & Key Holders,0.9921051703341752
 Water Detectors,Home Safety & Security,1.0
+Gardening Scissors,Gardening Tools,1.0
 Chocolate Moulds,Bakeware,0.9711553164817507
 Locks,Cabinet & Furniture Hardware,1.0
 Socket Wrenches,Hand Tools & Tool Kits,1.0
@@ -298,6 +309,7 @@ Freestanding Bathtubs,Bathroom Fixtures,1.0
 Ironing Accessories,Ironing Boards & Accessories,1.0
 Barware,Kitchen Tools & Utensils,0.9822374982903262
 Wall Timer Switches,Electrical Accessories,1.0
+Flowers,Live Plants,1.0
 Wall Spotlights,Wall Lamps,1.0
 Floor Lamps,Decorative Lamps,0.7966630012221488
 Pants Hangers,Hangers,1.0
@@ -308,10 +320,12 @@ Home Fragrance Lamps,"Pooja Lamps, Diyas & Bells",0.8546570487622236
 Multi-Outlets,Extension Boards,0.5707924008547014
 Replacement Mop Pads,Mops & Mopping Supplies,1.0
 Kitchen Brushes,"Scrubs, Sponges & Brushes",1.0
+Plant Cages & Supports,Plant Supports & Trellises,1.0
 Coat Hangers,Hangers,1.0
 Tile Cutters,Power Tools,1.0
 Wall Mount,Bathroom Fixtures,1.0
 Red Wine Glasses,Glasses,1.0
+Hose Nozzles,Watering Equipment,1.0
 Hex Keys,Hand Tools & Tool Kits,1.0
 Hand Tool Kits,Hand Tools & Tool Kits,1.0
 Measuring Spoon Sets,Kitchen Tools & Utensils,1.0
@@ -324,8 +338,10 @@ Tool Bags,Hand Tools & Tool Kits,1.0
 Cable Straps,Electrical Accessories,0.9862665672855762
 Muffin & Cupcake Moulds,Bakeware,1.0
 Serving Dish Covers,Serveware,1.0
+Soils,"Soil, Fertiliser & Plant Care",1.0
 Moisture Meters,Hand Tools & Tool Kits,1.0
 Open Storage Bins,Storage Boxes & Baskets,1.0
+Vegetables,Seeds & Bulbs,1.0
 Decorative Trays,Decorative Trays & Bowls,0.9727603550775767
 Scrapers,Hand Tools & Tool Kits,1.0
 Floating Candles,Candles,1.0
@@ -337,12 +353,16 @@ Study & Home Office Furniture,Ladders,1.0
 Containers,Kitchen Storage Containers,1.0
 Home Fragrance Accessories,Incense & Dhoop,1.0
 Loaf Pans,Bakeware,1.0
+Watering Cans,Watering Equipment,1.0
 Votive Candles,Candles,1.0
 Wall Paint,Paint & Painting Tools,1.0
 Insulated Drinks Containers,Flasks & Thermos,1.0
+Rakes,Gardening Tools,1.0
 Mopping Supplies,Mops & Mopping Supplies,1.0
 Shaving Mirrors,Bathroom Hardware,1.0
 Cabinets,Shelves & Drawer Units,1.0
+Pumps,"Soil, Fertiliser & Plant Care",1.0
+Plant Cachepots,Flower Pots & Planters,1.0
 Bathroom Trays,Bathroom Accessories,0.9626793070275819
 Vanity Suites,Bathroom Fixtures,1.0
 Combination Wrenches,Hand Tools & Tool Kits,1.0
@@ -369,8 +389,11 @@ Vacuums,Vacuum Cleaners,1.0
 Pour Spouts,Kitchen Tools & Utensils,0.999131477773522
 Clothing & Wardrobe Storage,Storage Boxes & Baskets,1.0
 Lidded Storage Bins,Storage Boxes & Baskets,0.9957918459363754
+Indoor Plants,Live Plants,1.0
+Plaques & Wall Art,Garden Decor & Solar Lights,1.0
 Bakeware,Bakeware,1.0
 Ironing Board Covers,Ironing Boards & Accessories,1.0
+Gardening Tool Sets,Gardening Tools,1.0
 Hinges,Door Hardware & Locks,1.0
 Oil Filter Pots,Kitchen Tools & Utensils,1.0
 Bathroom Basin Taps,Bathroom Fixtures,1.0
@@ -382,13 +405,16 @@ Knobs,Cabinet & Furniture Hardware,1.0
 3D Wall Panels,Wallpaper & Wall Stickers,1.0
 Concrete Tools,Power Tools,1.0
 Multitools & Accessories,Hand Tools & Tool Kits,0.9902396623574675
+Cacti & Succulent Plants,Live Plants,1.0
 Planers,Power Tools,1.0
+Plant Netting,Plant Supports & Trellises,1.0
 Facial Tissue,Tissues & Paper Towels,1.0
 Dome Cameras,Home Safety & Security,1.0
 Mattress Encasements,Mattress Protectors,1.0
 Party Packs,Party Decorations,1.0
 Hand Dryers,Bathroom Hardware,1.0
 Halogen Heaters,Room Heaters,1.0
+Water Pumps,Watering Equipment,1.0
 Paint Rollers,Paint & Painting Tools,1.0
 Handlesets,Door Hardware & Locks,1.0
 Needle-Nose Pliers,Hand Tools & Tool Kits,1.0
@@ -405,7 +431,11 @@ Bathroom Fixtures,Bathroom Fixtures,1.0
 Routers,Power Tools,1.0
 Specialty & Decorative Lighting,Decorative Lamps,1.0
 Magazine & Newspaper Racks,Shelves & Drawer Units,1.0
+Watering Hoses & Accessories,Watering Equipment,1.0
+Bamboo,Live Plants,1.0
 "Boxes, Baskets & Bins",Storage Boxes & Baskets,1.0
+Controllers,Watering Equipment,1.0
+Hose Parts & Connectors,Watering Equipment,1.0
 Artwork,Wall Decor,0.9589494916601865
 Flush Valves,Bathroom Fixtures,1.0
 Outlets & Accessories,Electrical Accessories,1.0
@@ -413,10 +443,14 @@ Wardrobe Jewelry Organisers,Drawer & Wardrobe Organisers,1.0
 Cutters,Hand Tools & Tool Kits,1.0
 Bells,Pooja Mandir & Chowki,0.5958284669256583
 Wire Cutters,Hand Tools & Tool Kits,1.0
+Drip Irrigation Kits,Watering Equipment,1.0
 Wallpaper Borders,Wallpaper & Wall Stickers,1.0
 Toilets & Toilet Parts,Bathroom Fixtures,1.0
+Garden Stakes,Plant Supports & Trellises,1.0
 Cake Making Supplies,Bakeware,1.0
+Sprinklers,Watering Equipment,1.0
 Pocket Tissues,Tissues & Paper Towels,1.0
+Bulbs,Seeds & Bulbs,1.0
 Birthday Candles,Candles,1.0
 Waste Coupling,Bathroom Fixtures,1.0
 Soldering Materials & Accessories,Power Tools,1.0
@@ -426,19 +460,23 @@ Decorative Boxes,Gift Hampers,1.0
 Suit Hangers,Hangers,1.0
 Polishing Pads,Power Tools,1.0
 Tapestries,Wall Decor,1.0
+Hedge Shears,Gardening Tools,1.0
 Handsaws,Hand Tools & Tool Kits,1.0
+Fruit & Fruit Trees,Live Plants,1.0
 Cordless Tool Accessories,Power Tools,1.0
 Stencils,Paint & Painting Tools,1.0
 Water Heater Parts,Water Heaters / Geysers,1.0
 Laundry Bins,Laundry Baskets & Bags,1.0
 Fabric,Party Decorations,1.0
 Baby Room Décor,Night Lights,1.0
+Germination Trays,Grow Kits & Grow Lights,1.0
 Cleaning Sets,"Scrubs, Sponges & Brushes",1.0
 Lazy Susans,Serveware,1.0
 Fruit and Vegetable Knives,Kitchen Knives,1.0
 Remote Control Racks,Shelves & Drawer Units,1.0
 Fruit & Vegetable Preparation Tools,Kitchen Tools & Utensils,1.0
 Claw Hammers,Hand Tools & Tool Kits,1.0
+Gardening Picks,Gardening Tools,1.0
 Cooking Utensils,Kitchen Tools & Utensils,1.0
 Dustpan & Brush Sets,Brooms & Dustpans,1.0
 Round,Bakeware,1.0
@@ -449,12 +487,14 @@ Bathroom Fixture Hardware Parts,Bathroom Hardware,1.0
 Hole Saws,Power Tools,1.0
 Furniture Hardware,Cabinet & Furniture Hardware,1.0
 Corers,Kitchen Tools & Utensils,1.0
+Irrigation Drippers,Watering Equipment,1.0
 Pruning Saws,Hand Tools & Tool Kits,1.0
 Pipe Fittings & Accessories,Bathroom Fixtures,1.0
 Photobooth Props,Party Decorations,1.0
 Wicks,Pooja Supplies,1.0
 Surveillance NVR Kits,Home Safety & Security,1.0
 Concrete Paint,Paint & Painting Tools,1.0
+Composters,"Soil, Fertiliser & Plant Care",1.0
 Flatware Sets,Cutlery,1.0
 Spirit Decanters,Serveware,1.0
 Screwdrivers,Hand Tools & Tool Kits,1.0
@@ -462,17 +502,19 @@ Saws & Accessories,Hand Tools & Tool Kits,1.0
 Aerators,Kitchen Fixtures,1.0
 Bathroom Hardware,Bathroom Hardware,1.0
 Duvets,Comforters & Quilts,1.0
-Shovels,Brooms & Dustpans,1.0
+Shovels,Brooms & Dustpans,0.7789115156647164
 Door Chimes & Bells,Electrical Accessories,1.0
 Pillows,Pillows,1.0
 Serving Bowls & Tureens,Serveware,1.0
 Measuring & Layout Tools,Hand Tools & Tool Kits,1.0
+Clay Rocks,"Soil, Fertiliser & Plant Care",1.0
 Magnetic Frames,Photo Frames,1.0
 Folded Knives,Hand Tools & Tool Kits,1.0
 Water Heaters & Geysers,Water Heaters / Geysers,1.0
 Super-Automatic Espresso Machines,Coffee Makers,1.0
 Steel Wool,Hand Tools & Tool Kits,1.0
 Square & Rectangle,Bakeware,1.0
+Nutrients & Additives,Grow Kits & Grow Lights,1.0
 Food Covers,Kitchen Storage Containers,0.996736748526656
 Tissue Paper Boxes,Bathroom Accessories,1.0
 Quilt Sets,Blankets & Dohars,1.0
@@ -485,10 +527,14 @@ Drop Cloths & Plastic Sheeting,Paint & Painting Tools,1.0
 Alarms,Home Safety & Security,0.8848487999323942
 Vanity Sinks,Bathroom Fixtures,1.0
 Glue Guns,Power Tools,1.0
+Fountain Pumps,Watering Equipment,1.0
 Engraving Tools,Power Tools,1.0
+Flower Fertilizers,"Soil, Fertiliser & Plant Care",1.0
 Tea Cups,Mugs,1.0
+Mulches,"Soil, Fertiliser & Plant Care",1.0
 Chef's Knives,Kitchen Knives,1.0
 Square Drive,Hand Tools & Tool Kits,1.0
+Post Lights,Garden Decor & Solar Lights,1.0
 Socket Sets,Hand Tools & Tool Kits,1.0
 Levels,Hand Tools & Tool Kits,1.0
 Egg Cutters,Choppers & Graters,1.0
@@ -500,30 +546,42 @@ Bidet Attachments,Bathroom Fixtures,1.0
 Folding Steps,Ladders,1.0
 Riveters,Hand Tools & Tool Kits,1.0
 Shower Mounting Brackets,Bathroom Hardware,1.0
+Herbs,Live Plants,0.9944710337063066
 Bathroom Canisters,Bathroom Accessories,1.0
 Sockets & Socket Sets,Hand Tools & Tool Kits,1.0
+Hose Reels,Watering Equipment,1.0
 Cable Sleeves,Electrical Accessories,1.0
+Gloves,Gardening Tools,1.0
 Cabinet Hardware,Cabinet & Furniture Hardware,1.0
+Root Stimulators,"Soil, Fertiliser & Plant Care",1.0
 Champagne Flutes,Glasses,1.0
 Standard Outlets,Electrical Accessories,1.0
+Growing Kits & Systems,Grow Kits & Grow Lights,1.0
 Candles,Candles,1.0
 Meat Cleavers,Kitchen Knives,1.0
 Pipe Cutters,Hand Tools & Tool Kits,1.0
 Chip & Dip Sets,Serveware,1.0
 Empty Knife Blocks,Kitchen Knives,1.0
 Home Security Systems,Home Safety & Security,0.685712470058362
+Compost,"Soil, Fertiliser & Plant Care",1.0
 Bent-node Pliers,Hand Tools & Tool Kits,1.0
 Ribbons,Party Decorations,1.0
 Caulking Guns,Hand Tools & Tool Kits,1.0
+Perlit,"Soil, Fertiliser & Plant Care",1.0
+Garden Faucets,Watering Equipment,1.0
 Bench Vises,Hand Tools & Tool Kits,1.0
 Tumbler Holders,Bathroom Fixtures,1.0
 Kitchen Sink Taps,Kitchen Fixtures,1.0
 Toothpicks,Kitchen Tools & Utensils,1.0
+Manual Weeders,Gardening Tools,1.0
 Towel Racks,Bathroom Accessories,1.0
+Fertilizers & Plant Food,"Soil, Fertiliser & Plant Care",1.0
 Kitchen Fixtures,Kitchen Fixtures,1.0
 Clothes Hangers,Hangers,1.0
 Magnetic Knife Strips,Kitchen Knives,1.0
+Growing Lamps,Grow Kits & Grow Lights,1.0
 Air-Compressor Accessories,Power Tools,1.0
+Security Lighting,Garden Decor & Solar Lights,0.7144220517187554
 Jigs,Power Tools,1.0
 Weighted Blankets,Blankets & Dohars,1.0
 Air Tool Accessories,Power Tools,1.0
@@ -537,7 +595,9 @@ Catches,Cabinet & Furniture Hardware,1.0
 Furniture Paint,Paint & Painting Tools,1.0
 Fondant & Gum Paste Moulds,Bakeware,1.0
 Angle Clamps,Hand Tools & Tool Kits,1.0
+Pebbles,Garden Decor & Solar Lights,1.0
 Balloons,Party Decorations,1.0
+Arbors,Plant Supports & Trellises,1.0
 Range Hoods & Chimneys,Kitchen Chimneys,1.0
 Chisels,Hand Tools & Tool Kits,1.0
 Slipper Racks,Shoe Racks,1.0
@@ -548,7 +608,9 @@ Edge Treatment & Grooving Bits,Power Tools,1.0
 Tool Organisers,Hand Tools & Tool Kits,1.0
 Fire Safety,Home Safety & Security,1.0
 Potato Chippers,Kitchen Tools & Utensils,1.0
+Fountain Accessories,Garden Decor & Solar Lights,1.0
 Carpentry Squares,Hand Tools & Tool Kits,1.0
+"Soils, Mulches & Planting Media","Soil, Fertiliser & Plant Care",1.0
 Specialty Clocks,Clocks,1.0
 Putty Knives,Hand Tools & Tool Kits,1.0
 Dead-blow Hammers,Hand Tools & Tool Kits,1.0
@@ -565,7 +627,9 @@ Showers,Bathroom Fixtures,1.0
 Infusion Mugs,Mugs,1.0
 Air Purifiers,Air Purifiers,1.0
 Outdoor Lighting Accessories,Night Lights,1.0
+Gardening Twist Ties,Gardening Tools,1.0
 Decorative Garlands,Party Decorations,1.0
+Pole Saws,Gardening Tools,1.0
 Ladders,Ladders,1.0
 Taps & Dies,Hand Tools & Tool Kits,1.0
 Molds,Bakeware,1.0
@@ -574,17 +638,20 @@ Under-Bed Storage,Clothes Covers & Storage Bags,1.0
 Bedroom Wardrobes,Drawer & Wardrobe Organisers,1.0
 Files & Rasps,Hand Tools & Tool Kits,1.0
 Chisel Sets,Hand Tools & Tool Kits,1.0
+Tanks,"Soil, Fertiliser & Plant Care",1.0
 Combi Drills,Power Tools,1.0
 Garlands,Party Decorations,1.0
 Pot Sets,Cookware Sets,1.0
 Pasta Containers,Kitchen Storage Containers,1.0
 Bidets & Bidet Parts,Bathroom Fixtures,1.0
+Grass,Seeds & Bulbs,1.0
 Gravy Boats,Serveware,1.0
 Metal Paint,Paint & Painting Tools,1.0
 Replacement Parts,Flasks & Thermos,1.0
 Food Containers,Kitchen Storage Containers,1.0
 Floor & Grandfather Clocks,Clocks,1.0
 Sanding Paper,Hand Tools & Tool Kits,1.0
+Medicinal Plants,Live Plants,1.0
 White Wine Glasses,Glasses,1.0
 Tomato Knives,Kitchen Knives,1.0
 Coat Hooks,Wall Hooks & Key Holders,1.0
@@ -601,41 +668,53 @@ Artificial Fruits,Artificial Flowers,1.0
 Honey Jars,Serveware,1.0
 Decorative Hand Fans,Party Decorations,1.0
 Bathtubs,Bathroom Fixtures,1.0
+Nozzles,"Soil, Fertiliser & Plant Care",0.806692514293072
 Combination Sets,Dinner Sets,1.0
 Shears & Scissors,Hand Tools & Tool Kits,1.0
 Clamps,Hand Tools & Tool Kits,1.0
+Sand,"Soil, Fertiliser & Plant Care",1.0
 Back & Seat Cushions,Pillows,1.0
 Hole Saws & Accessories,Power Tools,1.0
 Oven Thermometers,Kitchen Tools & Utensils,1.0
 Mattress Protectors & Encasements,Mattress Protectors,1.0
+Garden Showers,Watering Equipment,1.0
 Heating Elements,Water Heaters / Geysers,1.0
 Cushions & Cushion Covers,Sofa Covers,0.5176401403151647
 Art & Craft Supplies,Party Decorations,0.8479148407635302
+Hand Cultivators & Tillers,Gardening Tools,1.0
 Box-end Wrenches,Hand Tools & Tool Kits,1.0
+Grow Your Own Kits,Grow Kits & Grow Lights,1.0
+Lawn Fertilizers,"Soil, Fertiliser & Plant Care",1.0
 Showerheads & Handheld Showers,Bathroom Fixtures,1.0
 Ramekins & Soufflé Dishes,Bakeware,1.0
 Towels,Bath Towels,1.0
 Drive Sockets,Hand Tools & Tool Kits,1.0
+Wind Chimes,Garden Decor & Solar Lights,0.8266536345493086
+Bonsai,Live Plants,1.0
 Oil Preparation & Dispensers,Kitchen Tools & Utensils,1.0
 Hose Clamping Pliers,Hand Tools & Tool Kits,1.0
 Marking Tools,Hand Tools & Tool Kits,1.0
 In-Home Compost Bins,Dustbins,1.0
+Vegetable Plant Fertilizers,"Soil, Fertiliser & Plant Care",1.0
 Sharpening Stones,Hand Tools & Tool Kits,1.0
-Automatic Irrigation Equipment,String & Fairy Lights,1.0
+Automatic Irrigation Equipment,String & Fairy Lights,0.932702381077728
 Hourglasses,Showpieces & Figurines,1.0
 Diwan Cover Sets,Sofa Covers,1.0
 Specialty Candles,Candles,1.0
 Screwdrivers & Nut Drivers,Hand Tools & Tool Kits,1.0
+Garden Twine,Gardening Tools,1.0
 Corner Sinks,Bathroom Fixtures,1.0
 Painting Supplies & Tools,Paint & Painting Tools,1.0
 Indian Toilets,Bathroom Fixtures,1.0
+Fruit Plant Fertilizers,"Soil, Fertiliser & Plant Care",1.0
 Paint Roller Extension Poles,Paint & Painting Tools,1.0
 Under-Cabinet Lights,Night Lights,1.0
 Industrial Tweezers,Hand Tools & Tool Kits,1.0
 Document Frames,Photo Frames,1.0
-Security Lighting,Night Lights,1.0
+Growing Media,Grow Kits & Grow Lights,1.0
 Coffee Sets,Mugs,1.0
 Drinking Jars,Glasses,1.0
+Watering Equipment,Watering Equipment,0.8769848654158153
 Breakfast Trays,Serveware,1.0
 Wallpaper & Wallpapering Supplies,Wallpaper & Wall Stickers,1.0
 Toggle Clamps,Hand Tools & Tool Kits,1.0
@@ -645,13 +724,15 @@ Key Lock Boxes,Home Safety & Security,1.0
 Square,Bakeware,1.0
 Knockers,Door Hardware & Locks,1.0
 Signs & Plaques,Party Decorations,1.0
-Decking & Patio Lighting,String & Fairy Lights,1.0
+Decking & Patio Lighting,String & Fairy Lights,0.5201332825062935
 Cord Switches,Electrical Accessories,1.0
 Ice Pop Molds,Kitchen Tools & Utensils,1.0
 One Way Drive,Hand Tools & Tool Kits,1.0
+Tubing,Watering Equipment,1.0
 Spoons,Cutlery,1.0
 Party Supplies,Party Decorations,1.0
 Centerpieces,Party Decorations,1.0
+Axes,Gardening Tools,1.0
 Pan Sets,Cookware Sets,1.0
 Wine & Champagne Glasses,Glasses,1.0
 Sofas,Sofa Covers,1.0
@@ -659,6 +740,7 @@ Padlocks,Door Hardware & Locks,1.0
 Moulds,Party Decorations,0.6647617344119751
 Rotary Tool Accessories,Power Tools,1.0
 Specialty Shaped & Novelty,Bakeware,1.0
+Rose Fertilizers,"Soil, Fertiliser & Plant Care",1.0
 Dried Plants,Party Decorations,1.0
 Hanging Ornaments,Party Decorations,1.0
 Bundt,Bakeware,1.0
@@ -669,6 +751,7 @@ Food and Sandwich Bags,Kitchen Storage Containers,0.9032543139980598
 Craft Materials,Gift Hampers,0.500633101885864
 House Paint,Paint & Painting Tools,1.0
 Armrest Covers,Sofa Covers,1.0
+Decorative Pebbles & Vase Fillers,Garden Decor & Solar Lights,0.8047462814647183
 Bath Sheets,Bath Towels,1.0
 International Power Adapters,Electrical Accessories,1.0
 Ceiling Lighting,Ceiling Lights,1.0
@@ -683,16 +766,21 @@ Core Drills,Power Tools,1.0
 Cutlery,Cutlery,1.0
 Finishing Trowels,Hand Tools & Tool Kits,1.0
 Door Levers,Door Hardware & Locks,1.0
+Hedges & Shrubs,Live Plants,1.0
 Door Chains,Door Hardware & Locks,1.0
+Resin Glow in Dark Pebbles,Garden Decor & Solar Lights,1.0
 Adhesive Wall Murals,Wallpaper & Wall Stickers,1.0
 Cake Decorating Kits,Bakeware,1.0
 Indoor Lighting,String & Fairy Lights,0.6065867171482026
 Center,Hand Tools & Tool Kits,1.0
+Gardening Loppers,Gardening Tools,1.0
 Pipe Clamps,Bathroom Fixtures,1.0
+Garden Figurines,Garden Decor & Solar Lights,1.0
 Scarf Hangers,Hangers,1.0
 Body Pillows,Pillows,1.0
 Club Hammers,Hand Tools & Tool Kits,1.0
 Manual Shaved Ice Machines,Kitchen Tools & Utensils,1.0
+Outdoor Décor,Garden Decor & Solar Lights,1.0
 Pizza Pans,Bakeware,1.0
 Motion-Activated Wall Switches,Electrical Accessories,1.0
 Household Alarms,Home Safety & Security,1.0
@@ -703,19 +791,26 @@ Pushbutton Switches,Electrical Accessories,1.0
 Candy Making Supplies,Bakeware,1.0
 Candy Moulds,Bakeware,1.0
 Clocks,Clocks,1.0
+Fountains,Garden Decor & Solar Lights,1.0
 Bath Mats,Doormats,0.9271907064035445
 Trowels,Hand Tools & Tool Kits,1.0
+Plant Bowls,Flower Pots & Planters,1.0
 Continuous Output Lighting,Night Lights,1.0
 Bread Proofing Baskets,Bakeware,1.0
 Island Lights,Ceiling Lights,1.0
 Ratchet Wrenches,Power Tools,1.0
+Sun Catchers,Garden Decor & Solar Lights,1.0
+Post Hole Diggers,Gardening Tools,1.0
 Patio Sofa Covers,Sofa Covers,1.0
 Adult Novelty,Party Decorations,1.0
+Garden Statues,Garden Decor & Solar Lights,1.0
 Wine and Champagne Glasses,Glasses,1.0
+Hoes,Gardening Tools,1.0
 Water Purifier Accessories,Water Purifiers,0.9903789743128169
 Spiral Bits,Power Tools,1.0
 Sanders,Power Tools,1.0
 Specialty Forms,Bakeware,1.0
+Seeds,Seeds & Bulbs,1.0
 Engineers' Hammers,Hand Tools & Tool Kits,1.0
 Dream Catchers,Gift Hampers,1.0
 Accessoy Sets,Power Tools,1.0
@@ -727,6 +822,7 @@ Bristle Brushes,Paint & Painting Tools,1.0
 Coffee Containers,Kitchen Storage Containers,1.0
 Pedestal,Bathroom Fixtures,1.0
 Tool Pouches,Hand Tools & Tool Kits,1.0
+Lighting,Grow Kits & Grow Lights,0.8626003255457951
 Carpenters' Pincers,Hand Tools & Tool Kits,1.0
 Handsaw Blades,Hand Tools & Tool Kits,1.0
 Cheese Slicers,Choppers & Graters,1.0
@@ -750,21 +846,31 @@ Snips,Hand Tools & Tool Kits,1.0
 Lace,Sofa Covers,1.0
 Star Drive,Hand Tools & Tool Kits,1.0
 Washer Parts & Accessories,Cabinet & Furniture Hardware,1.0
+Growing Fibers,"Soil, Fertiliser & Plant Care",1.0
 Duvet Covers,Comforters & Quilts,1.0
 Electric Coffee Percolators,Coffee Makers,1.0
 Arts & Crafts Tape,Party Decorations,1.0
 Finishing Products,Hand Tools & Tool Kits,1.0
+Growing Light Fixtures,Grow Kits & Grow Lights,1.0
 Wall Stickers & Murals,Wallpaper & Wall Stickers,1.0
 Risers,Party Decorations,1.0
+Soil Activators,"Soil, Fertiliser & Plant Care",1.0
 Bathroom Linen,Party Decorations,1.0
-Nozzles,Power Tools,1.0
 Ceiling-mounted lights,Ceiling Lights,1.0
+Pathway Lighting,Garden Decor & Solar Lights,1.0
 Sanding Sponges,Hand Tools & Tool Kits,1.0
+Rail Planters,Hanging & Railing Planters,1.0
+Decorative Stones,Garden Decor & Solar Lights,1.0
 Tissue Pom Poms,Party Decorations,1.0
 Decorative Plates,Gift Hampers,0.6681288009323176
+Aquatic Plants,Live Plants,1.0
 Party Games & Activities,Party Decorations,1.0
+Orchid Fertilizers,"Soil, Fertiliser & Plant Care",1.0
+Growing Light Bulbs,Grow Kits & Grow Lights,1.0
+Plant Caddies,Plant Stands,1.0
 "Meat, Fish and Poultry Tools",Kitchen Tools & Utensils,1.0
 Round Threading Dies,Hand Tools & Tool Kits,1.0
+Bonsai Training Wire,Gardening Tools,1.0
 Tile Chisels,Hand Tools & Tool Kits,1.0
 Converters,Power Tools,1.0
 Taco Holders,Serveware,1.0
@@ -778,16 +884,18 @@ Donut Molds,Bakeware,1.0
 Construction Heavy Machinery & Accessories,Hand Tools & Tool Kits,1.0
 Dinnerware & Serving Pieces,Kitchen Tools & Utensils,1.0
 Bathtub Drains,Bathroom Fixtures,1.0
+Ornamental & Shade Trees,Live Plants,1.0
 Japanese Teacups,Mugs,1.0
-Wind Chimes,Party Decorations,1.0
 Door Plates,Door Hardware & Locks,1.0
 Hacksaw Frames,Hand Tools & Tool Kits,1.0
 Color Panels,Wallpaper & Wall Stickers,1.0
 Hooks,Bathroom Fixtures,1.0
 Nut Drivers,Hand Tools & Tool Kits,1.0
 Built-In Soap Dispensers,Kitchen Fixtures,1.0
+Gardening Trowels,Gardening Tools,1.0
 Cables,String & Fairy Lights,1.0
 Oscillating Tools Accessories,Power Tools,1.0
+Grass Shears,Gardening Tools,1.0
 Wallpaper Adhesives,Wallpaper & Wall Stickers,1.0
 Lamp Shades,Party Decorations,1.0
 Kitchen Towel Hooks,Wall Hooks & Key Holders,1.0
@@ -796,12 +904,15 @@ Rhinestones,Party Decorations,1.0
 Candle Holders,Gift Hampers,1.0
 Router Accessories,Power Tools,1.0
 Food Carriers,Kitchen Storage Containers,1.0
+Granulate,"Soil, Fertiliser & Plant Care",1.0
 Brackets,Cabinet & Furniture Hardware,1.0
 Electrical Wire,String & Fairy Lights,1.0
 Food Dispensers,Kitchen Storage Containers,1.0
 Hand Threading Taps,Hand Tools & Tool Kits,1.0
 Photo Backgrounds,String & Fairy Lights,0.8535641080455724
+Greenhouses & Plant Germination Equipment,Grow Kits & Grow Lights,1.0
 ESD Tool Sets,Hand Tools & Tool Kits,1.0
+Vines,Live Plants,1.0
 Instant-Read Thermometers,Kitchen Tools & Utensils,1.0
 Kitchen & Dining,Pillows,1.0
 Buffing Pads,Hand Tools & Tool Kits,1.0
@@ -815,14 +926,16 @@ Paint Gloves,Paint & Painting Tools,1.0
 Seafood Preparation Tools,Kitchen Tools & Utensils,1.0
 Paint Additives,Paint & Painting Tools,1.0
 Hole Cutters,Hand Tools & Tool Kits,1.0
-Decorative Pebbles & Vase Fillers,Party Decorations,1.0
+Grow Tents,Grow Kits & Grow Lights,1.0
 Calipers,Hand Tools & Tool Kits,1.0
 Kitchen Thermometers,Kitchen Tools & Utensils,1.0
 Cappuccino Cups,Mugs,1.0
 "Solder, Fluxes and Pastes",Power Tools,1.0
+Garden Twine & Twist Ties,Gardening Tools,1.0
 Bedsheets & Pillowcases,Bedsheets,1.0
 Casting Moulds,Bakeware,1.0
 Salt Shakers,Spice Racks & Organisers,1.0
+Spades,Gardening Tools,1.0
 Woodburning Tools & Accessories,Power Tools,1.0
 Snap-ring Pliers,Hand Tools & Tool Kits,1.0
 Paint Trays,Paint & Painting Tools,1.0
@@ -831,12 +944,13 @@ Tile Nippers,Hand Tools & Tool Kits,1.0
 Storage Trunks & Chests,Kitchen Storage Containers,1.0
 Pin Vises,Hand Tools & Tool Kits,1.0
 Bathroom Furniture,Bathroom Fixtures,1.0
-Watering Equipment,String & Fairy Lights,1.0
 Bowls,Serveware,0.6821322018370657
 Tadka Pans,Serveware,1.0
 Storage,Storage Boxes & Baskets,0.6246274128730217
+Ventilation Equipment,Grow Kits & Grow Lights,1.0
 Patio Furniture Covers,Sofa Covers,1.0
 Cake Decorating Supplies,String & Fairy Lights,1.0
+Ferns,Live Plants,1.0
 Dinnerware,Serveware,1.0
 Cooking Dredges,Spice Racks & Organisers,1.0
 Condiment Pots,Serveware,1.0
@@ -844,10 +958,12 @@ Cutting Wheels,Power Tools,1.0
 Mixed Media,Wall Decor,1.0
 Sanding Rolls,Hand Tools & Tool Kits,1.0
 Madeleine Pans,Bakeware,1.0
+Propagators,Grow Kits & Grow Lights,1.0
 Stirrer Accessories,Paint & Painting Tools,1.0
 Recycling Bins,Dustbins,1.0
 Beading Cords & Threads,String & Fairy Lights,1.0
 Shower Bases & Pans,Bathroom Fixtures,1.0
+Outdoor Plants,Live Plants,1.0
 Telescopes,Showpieces & Figurines,1.0
 Paint Edgers,Paint & Painting Tools,1.0
 Tool Holsters,Hand Tools & Tool Kits,1.0
@@ -869,20 +985,24 @@ Pin,Hand Tools & Tool Kits,1.0
 Jigsaws,Hand Tools & Tool Kits,1.0
 Folding Saws,Hand Tools & Tool Kits,1.0
 Sheet Fasteners,Sofa Covers,1.0
+Lawn,"Soil, Fertiliser & Plant Care",1.0
 Touchless Kitchen Sink Faucets,Kitchen Fixtures,1.0
 Edging Trowels,Hand Tools & Tool Kits,1.0
 Sculptural Frames & Holders,Photo Frames,1.0
 First Aid Kits,Storage Boxes & Baskets,1.0
+Decorative Garden Stools,Garden Decor & Solar Lights,1.0
 Kitchen Scales,Kitchen Tools & Utensils,1.0
 Flat-nose Pliers,Hand Tools & Tool Kits,1.0
 Disposable Containers,Kitchen Storage Containers,1.0
 Thangka,Wall Decor,1.0
+Aquatic Plant Food,"Soil, Fertiliser & Plant Care",1.0
 Vacuum & Dust Collector Accessories,Power Tools,1.0
 Cookware,Serveware,1.0
 Compasses,Showpieces & Figurines,1.0
 Electronic Levels,Hand Tools & Tool Kits,1.0
 Salt Mills,Spice Racks & Organisers,1.0
 "Tops, T-Shirts & Shirts",Pooja Supplies,1.0
+Garden Sculptures & Statues,Garden Decor & Solar Lights,1.0
 Hand Planes & Accessories,Hand Tools & Tool Kits,1.0
 Frying Pans,Cookware Sets,0.5962574402575198
 Molding & Casting,Bakeware,1.0
@@ -893,7 +1013,9 @@ Ham Knives,Kitchen Knives,1.0
 Rulers,Hand Tools & Tool Kits,1.0
 Pillow Shams,Bedsheets,1.0
 Artificial Vegetables,Artificial Flowers,1.0
+Wind Spinners,Garden Decor & Solar Lights,1.0
 Jewellery-Making Display & Packaging,Storage Boxes & Baskets,1.0
+Watering Wands,Watering Equipment,1.0
 Baking and Pastry Utensils,Bakeware,1.0
 Flashlights,Hand Tools & Tool Kits,1.0
 Spice Cellars,Spice Racks & Organisers,1.0
@@ -901,6 +1023,7 @@ Paint Roller Sleeves,Paint & Painting Tools,1.0
 Heavy Equipment & Agricultural Supplies,Hand Tools & Tool Kits,1.0
 Plumbing,Kitchen Fixtures,1.0
 Centerpiece Bowls,Serveware,1.0
+Cacti & Succulent Fertilizers,"Soil, Fertiliser & Plant Care",1.0
 Sink & Bathtub Drains,Bathroom Fixtures,1.0
 Kitchen Linen,Kitchen Tools & Utensils,1.0
 Cellophane Treat Bags,Bakeware,1.0
@@ -923,11 +1046,14 @@ Drainboards,Shelves & Drawer Units,1.0
 Bread & Loaf Tins,Bakeware,1.0
 Scrapbooking,Sofa Covers,1.0
 Bathroom Bins,Bathroom Accessories,1.0
+Compost Aerators,Gardening Tools,1.0
 Air Ionizers,Air Purifiers,1.0
 Knife Sharpeners,Kitchen Tools & Utensils,1.0
 Kitchen Storage & Containers,Storage Boxes & Baskets,1.0
+Herb Fertilisers,"Soil, Fertiliser & Plant Care",1.0
 Ashtrays,Serveware,1.0
 Coasters,Serveware,1.0
+Hydroponics,Grow Kits & Grow Lights,1.0
 Hasps,Door Hardware & Locks,1.0
 Trays,Serveware,1.0
 Household Supplies,"Scrubs, Sponges & Brushes",1.0

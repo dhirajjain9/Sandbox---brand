@@ -24,7 +24,7 @@ Blinkit,Appliances,Borosil,borosil,29.97,20.23,24.19,16.36,0.1889,0.0948,4.0,4.0
 Blinkit,Appliances,Boult,boult,1.05,2.55,0.29,0.67,0.0066,0.0119,1.0,1.0,,,,,no selling listing
 Blinkit,Appliances,Braun,braun,12.28,4.85,8.62,3.36,0.0774,0.0227,3.0,3.0,,,,,not queried
 Blinkit,Appliances,Buildskill,buildskill,5.99,6.47,4.13,4.45,0.0377,0.0303,2.0,2.0,31613.0,496.92,140.0,False,found
-Blinkit,Appliances,Butterfly,butterfly,11.36,9.09,6.42,5.23,0.0717,0.0426,3.0,3.0,89343.0,2038.82,235.0,False,found
+Blinkit,Appliances,Butterfly,butterfly,11.36,9.09,6.42,5.23,0.0717,0.0426,3.0,3.0,89337.0,2038.71,234.0,False,found
 Blinkit,Appliances,CD Projekt Red,cdprojektred,0.12,0.03,0.09,0.03,0.0008,0.0002,1.0,1.0,,,,,no selling listing
 Blinkit,Appliances,Canon,canon,176.93,168.79,162.16,147.08,1.1155,0.791,12.0,12.0,34181.0,2606.62,231.0,False,found
 Blinkit,Appliances,Caresmith,caresmith,54.24,61.2,38.38,38.92,0.342,0.2868,5.0,5.0,50327.0,1000.74,44.0,False,found
@@ -158,51 +158,51 @@ Blinkit,Bags,American Tourister,americantourister,51.98,55.05,20.51,16.5,1.3935,
 Blinkit,Bags,Aristocrat,aristocrat,66.95,102.53,21.34,20.34,1.7949,2.6089,7.0,7.0,86038.0,1974.58,245.0,False,found
 Blinkit,Bags,BeastLife,beastlife,9.88,9.37,4.67,4.43,0.2649,0.2383,1.0,1.0,17131.0,269.6,132.0,False,found
 Blinkit,Bags,Boldfit,boldfit,115.59,109.26,51.87,48.19,3.0988,2.7803,3.0,3.0,525202.0,2673.28,500.0,True,found
-Blinkit,Bags,Bulkhunt,bulkhunt,3.0,3.5,1.92,2.24,0.0805,0.089,2.0,2.0,,,,,not queried
+Blinkit,Bags,Bulkhunt,bulkhunt,3.0,3.5,1.92,2.24,0.0805,0.089,2.0,2.0,97.0,2.59,4.0,False,found
 Blinkit,Bags,Caprese,caprese,22.82,11.71,12.31,6.4,0.6118,0.2979,19.0,17.0,,,,,not queried
 Blinkit,Bags,Chumbak,chumbak,42.1,41.5,24.13,21.19,1.1288,1.056,15.0,15.0,4706.0,39.44,315.0,False,found
 Blinkit,Bags,Cosco,cosco,1.7,1.18,1.55,1.08,0.0456,0.03,1.0,1.0,8707.0,50.34,355.0,False,found
-Blinkit,Bags,Craloft,craloft,2.4,2.38,0.94,0.92,0.0644,0.0605,1.0,1.0,,,,,not queried
-Blinkit,Bags,Da Milano,damilano,0.1,0.01,0.09,0.01,0.0026,0.0004,3.0,3.0,,,,,not queried
-Blinkit,Bags,Daily Objects,dailyobjects,0.0,0.01,0.0,0.0,0.0,0.0002,2.0,2.0,,,,,not queried
-Blinkit,Bags,Denzo,denzo,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Blinkit,Bags,Craloft,craloft,2.4,2.38,0.94,0.92,0.0644,0.0605,1.0,1.0,2208.0,13.51,24.0,False,found
+Blinkit,Bags,Da Milano,damilano,0.1,0.01,0.09,0.01,0.0026,0.0004,3.0,3.0,108.0,3.42,28.0,False,found
+Blinkit,Bags,Daily Objects,dailyobjects,0.0,0.01,0.0,0.0,0.0,0.0002,2.0,2.0,,,,,no selling listing
+Blinkit,Bags,Denzo,denzo,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Blinkit,Bags,Domyos,domyos,15.36,15.2,10.25,10.11,0.4117,0.3869,1.0,1.0,,,,,no selling listing
 Blinkit,Bags,EcoRight,ecoright,101.27,79.42,51.02,39.0,2.715,2.0207,17.0,17.0,1957.0,12.6,119.0,False,found
 Blinkit,Bags,Fastrack,fastrack,146.84,129.43,97.67,85.91,3.9367,3.2934,27.0,25.0,114963.0,2101.52,500.0,True,found
 Blinkit,Bags,Forclaz,forclaz,4.92,5.47,2.67,2.99,0.1318,0.1391,6.0,6.0,,,,,not queried
-Blinkit,Bags,Freecultr,freecultr,15.23,12.79,5.58,4.65,0.4082,0.3254,1.0,1.0,,,,,not queried
+Blinkit,Bags,Freecultr,freecultr,15.23,12.79,5.58,4.65,0.4082,0.3254,1.0,1.0,7974.0,60.53,500.0,True,found
 Blinkit,Bags,FunBlast,funblast,0.87,0.74,0.32,0.27,0.0235,0.0188,3.0,2.0,42414.0,139.03,500.0,True,found
-Blinkit,Bags,Genie,genie,17.52,11.04,7.02,4.03,0.4698,0.2809,19.0,19.0,,,,,not queried
-Blinkit,Bags,Genius,genius,0.29,0.11,0.11,0.04,0.0078,0.0027,2.0,2.0,,,,,not queried
+Blinkit,Bags,Genie,genie,17.52,11.04,7.02,4.03,0.4698,0.2809,19.0,19.0,1573.0,17.5,72.0,False,found
+Blinkit,Bags,Genius,genius,0.29,0.11,0.11,0.04,0.0078,0.0027,2.0,2.0,,,,,no selling listing
 Blinkit,Bags,House of Quirk,houseofquirk,3.23,1.73,1.53,0.81,0.0866,0.0439,3.0,3.0,64036.0,743.18,500.0,True,found
 Blinkit,Bags,Impulse,impulse,919.13,898.07,225.48,222.78,24.6415,22.8518,16.0,15.0,14905.0,126.57,123.0,False,found
 Blinkit,Bags,Kipsta,kipsta,17.2,16.82,15.72,15.35,0.461,0.428,2.0,2.0,440.0,3.71,36.0,False,found
 Blinkit,Bags,Kuber,kuber,0.01,3.83,0.0,1.2,0.0002,0.0974,4.0,13.0,,,,,no selling listing
-Blinkit,Bags,Lavie,lavie,5.1,2.38,1.95,0.82,0.1368,0.0605,26.0,25.0,,,,,not queried
-Blinkit,Bags,Marvel,marvel,0.04,0.03,0.03,0.02,0.001,0.0007,1.0,1.0,,,,,not queried
+Blinkit,Bags,Lavie,lavie,5.1,2.38,1.95,0.82,0.1368,0.0605,26.0,25.0,34843.0,389.48,500.0,True,found
+Blinkit,Bags,Marvel,marvel,0.04,0.03,0.03,0.02,0.001,0.0007,1.0,1.0,5438.0,43.37,199.0,False,found
 Blinkit,Bags,Mokobara,mokobara,101.75,89.77,55.73,44.23,2.7277,2.2842,15.0,14.0,22895.0,1304.85,287.0,False,found
 Blinkit,Bags,MuscleBlaze,muscleblaze,25.66,13.15,12.41,7.82,0.6878,0.3345,1.0,1.0,124409.0,2612.74,301.0,False,found
 Blinkit,Bags,Nasher Miles,nashermiles,125.47,105.43,22.54,19.2,3.3639,2.6826,14.0,11.0,2225.0,63.59,411.0,False,found
 Blinkit,Bags,Nivia,nivia,39.67,42.05,24.4,25.93,1.0635,1.0699,2.0,2.0,128732.0,683.67,500.0,False,found
 Blinkit,Bags,Nu Republic,nurepublic,35.3,23.56,13.8,9.43,0.9463,0.5996,1.0,1.0,3773.0,28.27,29.0,False,found
-Blinkit,Bags,Puma,puma,0.0,0.01,0.0,0.0,0.0,0.0002,1.0,1.0,,,,,not queried
+Blinkit,Bags,Puma,puma,0.0,0.01,0.0,0.0,0.0,0.0002,1.0,1.0,67508.0,1110.61,500.0,True,found
 Blinkit,Bags,QIPS,qips,0.56,0.07,0.41,0.04,0.015,0.0017,14.0,8.0,495.0,1.56,102.0,False,found
 Blinkit,Bags,Quechua,quechua,1.63,0.93,1.09,0.64,0.0437,0.0237,6.0,6.0,,,,,no selling listing
 Blinkit,Bags,Safari,safari,980.69,1395.2,223.86,285.64,26.2919,35.5011,28.0,24.0,274082.0,6956.69,371.0,False,found
-Blinkit,Bags,Scarters,scarters,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Blinkit,Bags,Scarters,scarters,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,891.0,14.53,42.0,False,found
 Blinkit,Bags,Skip Hop,skiphop,0.3,0.16,0.18,0.1,0.008,0.0041,1.0,1.0,,,,,not queried
 Blinkit,Bags,Skybags,skybags,44.29,69.79,18.11,21.6,1.1873,1.7759,13.0,12.0,41121.0,606.37,377.0,False,found
-Blinkit,Bags,Storescent,storescent,4.33,3.26,1.72,1.3,0.1161,0.0829,2.0,2.0,,,,,not queried
+Blinkit,Bags,Storescent,storescent,4.33,3.26,1.72,1.3,0.1161,0.0829,2.0,2.0,4895.0,15.2,56.0,False,found
 Blinkit,Bags,Storite,storite,2.39,1.39,0.65,0.35,0.0641,0.0353,6.0,8.0,104081.0,622.85,372.0,False,found
-Blinkit,Bags,Striders,striders,1.52,1.1,0.87,0.62,0.0409,0.0279,15.0,14.0,,,,,not queried
-Blinkit,Bags,Teakwood,teakwood,2.5,1.59,0.65,0.46,0.0671,0.0404,13.0,13.0,,,,,not queried
-Blinkit,Bags,The Clownfish,theclownfish,1.31,1.2,0.5,0.44,0.035,0.0306,10.0,10.0,,,,,not queried
+Blinkit,Bags,Striders,striders,1.52,1.1,0.87,0.62,0.0409,0.0279,15.0,14.0,244.0,1.58,57.0,False,found
+Blinkit,Bags,Teakwood,teakwood,2.5,1.59,0.65,0.46,0.0671,0.0404,13.0,13.0,,,,,no selling listing
+Blinkit,Bags,The Clownfish,theclownfish,1.31,1.2,0.5,0.44,0.035,0.0306,10.0,10.0,382.0,8.79,113.0,False,found
 Blinkit,Bags,Toytales,toytales,23.55,45.4,15.28,32.25,0.6315,1.1552,1.0,1.0,521.0,1.8,38.0,False,found
 Blinkit,Bags,Travalate,travalate,222.77,217.76,97.63,96.45,5.9724,5.5409,11.0,11.0,11900.0,63.98,112.0,False,found
 Blinkit,Bags,Travel Blue,travelblue,59.75,47.67,27.55,18.89,1.6019,1.2129,43.0,43.0,314.0,4.16,86.0,False,found
 Blinkit,Bags,Urban Jungle,urbanjungle,112.7,28.33,52.69,12.36,3.0214,0.7209,17.0,17.0,1813.0,82.46,104.0,False,found
 Blinkit,Bags,VIP,vip,24.96,1.19,5.91,0.4,0.6692,0.0304,3.0,3.0,,,,,not queried
-Blinkit,Bags,Wildhorn,wildhorn,0.01,0.01,0.01,0.01,0.0002,0.0002,1.0,1.0,,,,,not queried
+Blinkit,Bags,Wildhorn,wildhorn,0.01,0.01,0.01,0.01,0.0002,0.0002,1.0,1.0,24954.0,121.47,500.0,True,found
 Blinkit,Bags,Zouk,zouk,339.94,315.33,113.39,92.97,9.1136,8.0236,27.0,27.0,61775.0,775.9,500.0,True,found
 Blinkit,Bathroom Essentials,Aravi,aravi,161.54,138.13,61.72,50.44,6.8162,5.6843,5.0,5.0,,,,,no selling listing
 Blinkit,Bathroom Essentials,Bathla,bathla,132.6,149.22,42.41,47.08,5.5947,6.1408,3.0,3.0,8529.0,317.16,212.0,False,found
@@ -293,43 +293,43 @@ Blinkit,Cleaning Tools,Yellocut,yellocut,1.11,0.16,0.86,0.12,0.0525,0.006,1.0,1.
 Blinkit,Cleaning Tools,Zeiss,zeiss,5.74,6.24,5.11,4.92,0.2709,0.2355,2.0,2.0,,,,,not queried
 Blinkit,Cleaning Tools,Zulaxy,zulaxy,25.22,38.66,9.36,12.38,1.1895,1.4588,3.0,3.0,32955.0,89.96,30.0,False,found
 Blinkit,Cleaning Tools,fullhouz,fullhouz,0.95,1.2,0.63,0.79,0.0448,0.0451,1.0,1.0,,,,,no selling listing
-Blinkit,"Clothing, Footwear & Accessories",Action,action,0.62,1.22,0.37,0.73,0.0243,0.0445,1.0,1.0,,,,,not queried
+Blinkit,"Clothing, Footwear & Accessories",Action,action,0.62,1.22,0.37,0.73,0.0243,0.0445,1.0,1.0,3314.0,19.64,444.0,False,found
 Blinkit,"Clothing, Footwear & Accessories",Adidas,adidas,49.29,42.98,36.88,32.37,1.9179,1.5745,9.0,9.0,52093.0,711.15,459.0,False,found
 Blinkit,"Clothing, Footwear & Accessories",Aravi,aravi,0.02,0.05,0.01,0.02,0.0006,0.0018,2.0,2.0,,,,,no selling listing
 Blinkit,"Clothing, Footwear & Accessories",Bahamas,bahamas,65.57,64.21,65.47,64.32,2.5514,2.3519,3.0,3.0,729.0,2.07,69.0,False,found
 Blinkit,"Clothing, Footwear & Accessories",Bersache,bersache,1470.23,1554.59,233.73,247.83,57.2075,56.9446,30.0,30.0,7497.0,36.64,500.0,True,found
-Blinkit,"Clothing, Footwear & Accessories",Birde,birde,0.0,0.49,0.0,0.13,0.0,0.0181,1.0,1.0,,,,,not queried
+Blinkit,"Clothing, Footwear & Accessories",Birde,birde,0.0,0.49,0.0,0.13,0.0,0.0181,1.0,1.0,1301.0,5.88,169.0,False,found
 Blinkit,"Clothing, Footwear & Accessories",Boldfit,boldfit,150.6,137.1,75.54,68.76,5.8598,5.0218,3.0,3.0,525202.0,2673.28,500.0,True,found
-Blinkit,"Clothing, Footwear & Accessories",Bonkerz,bonkerz,10.18,2.74,4.7,1.86,0.3962,0.1002,55.0,51.0,,,,,not queried
+Blinkit,"Clothing, Footwear & Accessories",Bonkerz,bonkerz,10.18,2.74,4.7,1.86,0.3962,0.1002,55.0,51.0,5.0,0.03,4.0,False,found
 Blinkit,"Clothing, Footwear & Accessories",Campus,campus,91.61,104.47,80.09,91.41,3.5647,3.8269,6.0,5.0,111334.0,1151.87,500.0,True,found
 Blinkit,"Clothing, Footwear & Accessories",Careforce,careforce,107.11,100.91,46.76,44.2,4.1677,3.6965,2.0,2.0,,,,,no selling listing
 Blinkit,"Clothing, Footwear & Accessories",Chumbak,chumbak,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,4706.0,39.44,315.0,False,found
 Blinkit,"Clothing, Footwear & Accessories",Doctor Extra Soft,doctorextrasoft,35.78,79.05,14.13,33.34,1.392,2.8957,57.0,55.0,59781.0,413.92,500.0,True,found
-Blinkit,"Clothing, Footwear & Accessories",FASON,fason,1.58,1.81,1.31,1.51,0.0614,0.0662,1.0,1.0,,,,,not queried
-Blinkit,"Clothing, Footwear & Accessories",FanCode,fancode,0.01,0.05,0.01,0.05,0.0003,0.0017,1.0,1.0,,,,,not queried
+Blinkit,"Clothing, Footwear & Accessories",FASON,fason,1.58,1.81,1.31,1.51,0.0614,0.0662,1.0,1.0,,,,,no selling listing
+Blinkit,"Clothing, Footwear & Accessories",FanCode,fancode,0.01,0.05,0.01,0.05,0.0003,0.0017,1.0,1.0,,,,,no selling listing
 Blinkit,"Clothing, Footwear & Accessories",Flite,flite,59.75,72.15,59.65,72.26,2.3247,2.6427,8.0,8.0,20602.0,61.41,500.0,False,found
-Blinkit,"Clothing, Footwear & Accessories",French Connection,frenchconnection,0.01,0.01,0.01,0.01,0.0004,0.0005,2.0,2.0,,,,,not queried
+Blinkit,"Clothing, Footwear & Accessories",French Connection,frenchconnection,0.01,0.01,0.01,0.01,0.0004,0.0005,2.0,2.0,1890.0,50.25,255.0,False,found
 Blinkit,"Clothing, Footwear & Accessories",Frido,frido,8.65,10.67,3.51,3.99,0.3366,0.3909,1.0,1.0,119681.0,1710.79,500.0,True,found
-Blinkit,"Clothing, Footwear & Accessories",Intellilens,intellilens,0.0,,0.0,,0.0,,1.0,,,,,,not queried
+Blinkit,"Clothing, Footwear & Accessories",Intellilens,intellilens,0.0,,0.0,,0.0,,1.0,,49.0,0.24,8.0,False,found
 Blinkit,"Clothing, Footwear & Accessories",Jockey,jockey,11.22,6.8,11.15,6.78,0.4365,0.249,1.0,1.0,237552.0,1454.57,500.0,False,found
 Blinkit,"Clothing, Footwear & Accessories",Liberty,liberty,99.06,106.82,60.04,64.62,3.8546,3.913,14.0,12.0,112501.0,732.81,500.0,True,found
 Blinkit,"Clothing, Footwear & Accessories",Mad Over Print,madoverprint,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Blinkit,"Clothing, Footwear & Accessories",Nabaiji,nabaiji,31.39,25.65,13.58,11.66,1.2213,0.9394,1.0,1.0,,,,,no selling listing
-Blinkit,"Clothing, Footwear & Accessories",Nostrain,nostrain,10.2,12.86,6.79,8.32,0.3969,0.4709,4.0,4.0,,,,,not queried
+Blinkit,"Clothing, Footwear & Accessories",Nostrain,nostrain,10.2,12.86,6.79,8.32,0.3969,0.4709,4.0,4.0,324.0,4.98,179.0,False,found
 Blinkit,"Clothing, Footwear & Accessories",Olaian,olaian,54.15,47.92,52.28,46.41,2.1072,1.7553,2.0,2.0,,,,,no selling listing
-Blinkit,"Clothing, Footwear & Accessories",Omizoo,omizoo,0.23,0.1,0.11,0.05,0.0088,0.0038,1.0,1.0,,,,,not queried
+Blinkit,"Clothing, Footwear & Accessories",Omizoo,omizoo,0.23,0.1,0.11,0.05,0.0088,0.0038,1.0,1.0,,,,,no selling listing
 Blinkit,"Clothing, Footwear & Accessories",Ortho + Rest,orthorest,38.34,34.0,22.73,19.26,1.4919,1.2454,19.0,19.0,13229.0,52.34,500.0,True,found
-Blinkit,"Clothing, Footwear & Accessories",Puma,puma,0.53,0.48,0.26,0.25,0.0206,0.0175,3.0,3.0,,,,,not queried
+Blinkit,"Clothing, Footwear & Accessories",Puma,puma,0.53,0.48,0.26,0.25,0.0206,0.0175,3.0,3.0,67508.0,1110.61,500.0,True,found
 Blinkit,"Clothing, Footwear & Accessories",Red Chief,redchief,31.41,34.99,10.57,11.78,1.2224,1.2817,4.0,4.0,20260.0,424.04,500.0,True,found
-Blinkit,"Clothing, Footwear & Accessories",Solethreads,solethreads,0.27,0.27,0.24,0.25,0.0107,0.01,5.0,5.0,,,,,not queried
+Blinkit,"Clothing, Footwear & Accessories",Solethreads,solethreads,0.27,0.27,0.24,0.25,0.0107,0.01,5.0,5.0,40.0,0.47,22.0,False,found
 Blinkit,"Clothing, Footwear & Accessories",Sparx,sparx,40.91,39.55,40.4,39.0,1.5918,1.4487,7.0,6.0,96029.0,668.91,500.0,True,found
-Blinkit,"Clothing, Footwear & Accessories",Theater,theater,3.14,2.46,2.65,1.83,0.122,0.0899,3.0,3.0,,,,,not queried
-Blinkit,"Clothing, Footwear & Accessories",Thela Gaadi,thelagaadi,0.04,0.03,0.04,0.03,0.0016,0.001,1.0,1.0,,,,,not queried
-Blinkit,"Clothing, Footwear & Accessories",Trase,trase,0.07,0.19,0.07,0.19,0.0026,0.0068,5.0,5.0,,,,,not queried
-Blinkit,"Clothing, Footwear & Accessories",Vincent Chase,vincentchase,0.03,0.01,0.02,0.01,0.001,0.0003,2.0,2.0,,,,,not queried
-Blinkit,"Clothing, Footwear & Accessories",YUKI,yuki,14.82,13.22,6.64,5.94,0.5765,0.4842,2.0,1.0,,,,,not queried
+Blinkit,"Clothing, Footwear & Accessories",Theater,theater,3.14,2.46,2.65,1.83,0.122,0.0899,3.0,3.0,4918.0,92.42,500.0,True,found
+Blinkit,"Clothing, Footwear & Accessories",Thela Gaadi,thelagaadi,0.04,0.03,0.04,0.03,0.0016,0.001,1.0,1.0,948.0,3.6,34.0,False,found
+Blinkit,"Clothing, Footwear & Accessories",Trase,trase,0.07,0.19,0.07,0.19,0.0026,0.0068,5.0,5.0,9949.0,79.59,500.0,True,found
+Blinkit,"Clothing, Footwear & Accessories",Vincent Chase,vincentchase,0.03,0.01,0.02,0.01,0.001,0.0003,2.0,2.0,,,,,no selling listing
+Blinkit,"Clothing, Footwear & Accessories",YUKI,yuki,14.82,13.22,6.64,5.94,0.5765,0.4842,2.0,1.0,1081.0,3.36,91.0,False,found
 Blinkit,"Clothing, Footwear & Accessories",Yoho,yoho,177.55,216.65,108.61,126.35,6.9088,7.9361,14.0,14.0,33651.0,216.32,500.0,True,found
-Blinkit,"Clothing, Footwear & Accessories",Zoom Shoes,zoomshoes,5.63,15.51,1.63,4.5,0.2192,0.5683,1.0,1.0,,,,,not queried
+Blinkit,"Clothing, Footwear & Accessories",Zoom Shoes,zoomshoes,5.63,15.51,1.63,4.5,0.2192,0.5683,1.0,1.0,945.0,17.78,173.0,False,found
 Blinkit,Decorative Lights,Adify,adify,3.81,5.98,1.92,3.19,0.0809,0.098,1.0,1.0,,,,,no selling listing
 Blinkit,Decorative Lights,Aganta,aganta,11.79,6.96,4.73,2.85,0.2503,0.1141,7.0,7.0,4.0,0.03,3.0,False,found
 Blinkit,Decorative Lights,Ant Esports,antesports,0.85,1.24,0.2,0.28,0.018,0.0203,5.0,5.0,82273.0,505.69,336.0,False,found
@@ -340,7 +340,7 @@ Blinkit,Decorative Lights,Btag,btag,0.03,0.02,0.01,0.0,0.0007,0.0003,5.0,2.0,257
 Blinkit,Decorative Lights,Bunsak,bunsak,1.8,2.81,0.65,1.05,0.0382,0.0461,2.0,2.0,,,,,no selling listing
 Blinkit,Decorative Lights,CHIBAU,chibau,0.25,0.15,0.09,0.06,0.0054,0.0025,1.0,1.0,,,,,no selling listing
 Blinkit,Decorative Lights,Caddle & Toes,caddletoes,1.45,2.01,0.56,0.78,0.0307,0.0329,1.0,1.0,5219.0,84.53,96.0,False,found
-Blinkit,Decorative Lights,Chigy Wooh,chigywooh,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Blinkit,Decorative Lights,Chigy Wooh,chigywooh,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,393.0,3.22,41.0,False,found
 Blinkit,Decorative Lights,Chocozone,chocozone,7.27,9.09,3.28,4.14,0.1543,0.149,5.0,5.0,13783.0,46.02,152.0,False,found
 Blinkit,Decorative Lights,CraftVatika,craftvatika,0.15,0.04,0.05,0.01,0.0032,0.0007,1.0,1.0,207311.0,752.12,713.0,False,found
 Blinkit,Decorative Lights,Dancing Panda,dancingpanda,0.14,0.09,0.04,0.03,0.0029,0.0014,1.0,1.0,109.0,0.59,13.0,False,found
@@ -399,7 +399,7 @@ Blinkit,Decorative Lights,Slainte,slainte,60.11,60.53,8.06,7.77,1.2763,0.9923,2.
 Blinkit,Decorative Lights,Smiva,smiva,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Blinkit,Decorative Lights,Softdreams,softdreams,2.89,2.02,1.01,0.71,0.0614,0.0332,1.0,1.0,1216.0,4.06,64.0,False,found
 Blinkit,Decorative Lights,Special You,specialyou,13.02,24.86,5.74,10.97,0.2764,0.4075,3.0,3.0,,,,,no selling listing
-Blinkit,Decorative Lights,Storescent,storescent,0.12,0.04,0.06,0.01,0.0025,0.0006,2.0,2.0,,,,,not queried
+Blinkit,Decorative Lights,Storescent,storescent,0.12,0.04,0.06,0.01,0.0025,0.0006,2.0,2.0,4895.0,15.2,56.0,False,found
 Blinkit,Decorative Lights,Strauss,strauss,0.05,0.12,0.03,0.07,0.0011,0.002,1.0,1.0,,,,,not queried
 Blinkit,Decorative Lights,Suvilit,suvilit,0.64,0.25,0.17,0.08,0.0136,0.004,12.0,11.0,,,,,no selling listing
 Blinkit,Decorative Lights,Teckle,teckle,29.85,39.95,7.36,9.12,0.6337,0.6549,11.0,13.0,3.0,0.01,1.0,False,found
@@ -422,7 +422,7 @@ Blinkit,Decorative Lights,Xech,xech,23.79,32.94,7.09,9.71,0.5051,0.54,6.0,5.0,31
 Blinkit,Decorative Lights,Xergy,xergy,4.81,11.7,1.89,4.75,0.1021,0.1917,13.0,12.0,52326.0,353.69,81.0,False,found
 Blinkit,Decorative Lights,Zaicus,zaicus,1.57,1.07,0.33,0.27,0.0332,0.0175,1.0,1.0,494.0,3.08,112.0,False,found
 Blinkit,Decorative Lights,Zoci Voci,zocivoci,50.76,47.43,23.7,22.13,1.0776,0.7776,7.0,7.0,5643.0,63.04,353.0,False,found
-Blinkit,Decorative Lights,varkaus,varkaus,1.32,0.37,0.45,0.13,0.028,0.006,1.0,1.0,,,,,not queried
+Blinkit,Decorative Lights,varkaus,varkaus,1.32,0.37,0.45,0.13,0.028,0.006,1.0,1.0,,,,,no selling listing
 Blinkit,Decorative Lights,vibrantvibe,vibrantvibe,2.99,5.85,2.1,4.09,0.0636,0.0959,1.0,1.0,,,,,no selling listing
 Blinkit,Festive & Occasion Needs,Amaya Decors,amayadecors,2.24,2.1,1.56,1.37,0.1393,0.1144,1.0,1.0,142.0,1.32,41.0,False,found
 Blinkit,Festive & Occasion Needs,Aravi,aravi,4.42,91.42,2.1,57.65,0.2744,4.9684,10.0,13.0,,,,,no selling listing
@@ -462,7 +462,7 @@ Blinkit,Festive & Occasion Needs,Jeevan Jyoti,jeevanjyoti,0.0,0.0,0.0,0.0,0.0,0.
 Blinkit,Festive & Occasion Needs,JingleCrafts,jinglecrafts,0.1,0.11,0.04,0.04,0.006,0.0061,17.0,18.0,,,,,no selling listing
 Blinkit,Festive & Occasion Needs,Kidology,kidology,0.0,0.0,0.0,0.0,0.0001,0.0001,1.0,1.0,50435.0,323.84,355.0,False,found
 Blinkit,Festive & Occasion Needs,Mad Over Print,madoverprint,2.89,0.28,0.92,0.12,0.1793,0.0151,10.0,9.0,,,,,no selling listing
-Blinkit,Festive & Occasion Needs,Marvel,marvel,0.0,,0.0,,0.0002,,5.0,,,,,,not queried
+Blinkit,Festive & Occasion Needs,Marvel,marvel,0.0,,0.0,,0.0002,,5.0,,5438.0,43.37,199.0,False,found
 Blinkit,Festive & Occasion Needs,Mr. Pen,mrpen,9.5,26.6,3.47,9.61,0.5899,1.4457,1.0,1.0,1729.0,3.72,23.0,False,found
 Blinkit,Festive & Occasion Needs,Navum,navum,0.23,0.66,0.09,0.35,0.0146,0.036,23.0,17.0,,,,,no selling listing
 Blinkit,Festive & Occasion Needs,O.n.e living,oneliving,0.01,,0.01,,0.0008,,1.0,,53.0,0.23,12.0,False,found
@@ -474,7 +474,7 @@ Blinkit,Festive & Occasion Needs,Picfest,picfest,48.42,38.7,39.19,31.25,3.0075,2
 Blinkit,Festive & Occasion Needs,Propsicle,propsicle,0.08,0.01,0.03,0.0,0.0052,0.0007,1.0,1.0,5518.0,12.53,91.0,False,found
 Blinkit,Festive & Occasion Needs,Quace,quace,0.04,0.05,0.02,0.03,0.0026,0.0028,12.0,8.0,9997.0,25.36,103.0,False,found
 Blinkit,Festive & Occasion Needs,RKV,rkv,0.09,0.22,0.09,0.22,0.0057,0.0118,2.0,2.0,10.0,0.02,5.0,False,found
-Blinkit,Festive & Occasion Needs,Rangeela,rangeela,0.03,0.02,0.02,0.01,0.0019,0.0011,2.0,2.0,,,,,not queried
+Blinkit,Festive & Occasion Needs,Rangeela,rangeela,0.03,0.02,0.02,0.01,0.0019,0.0011,2.0,2.0,,,,,no selling listing
 Blinkit,Festive & Occasion Needs,Salty,salty,0.02,0.0,0.02,0.0,0.001,0.0001,6.0,1.0,6387.0,29.62,500.0,True,found
 Blinkit,Festive & Occasion Needs,Satvik,satvik,0.1,0.13,0.07,0.11,0.0065,0.0068,15.0,12.0,504.0,2.06,68.0,False,found
 Blinkit,Festive & Occasion Needs,Satyam Kraft,satyamkraft,1.96,4.57,1.07,2.17,0.1216,0.2484,1.0,1.0,100459.0,400.96,500.0,True,found
@@ -540,26 +540,26 @@ Blinkit,Festive Gifting,Urban Fest,urbanfest,23.83,12.88,14.58,7.82,4.4969,2.147
 Blinkit,Festive Gifting,Wonderchef,wonderchef,5.03,6.69,2.41,3.2,0.9496,1.1158,1.0,1.0,65401.0,974.17,446.0,False,found
 Blinkit,Festive Gifting,skiindle,skiindle,0.0,0.01,0.0,0.01,0.0,0.0011,1.0,1.0,,,,,no selling listing
 Blinkit,"Flowers, Plants & Gardening",Am Safe-X,amsafex,0.02,0.01,0.01,0.0,0.0012,0.0006,1.0,1.0,,,,,no selling listing
-Blinkit,"Flowers, Plants & Gardening",Bombay Greens,bombaygreens,0.05,0.02,0.04,0.02,0.0022,0.0008,1.0,1.0,,,,,not queried
+Blinkit,"Flowers, Plants & Gardening",Bombay Greens,bombaygreens,0.05,0.02,0.04,0.02,0.0022,0.0008,1.0,1.0,,,,,no selling listing
 Blinkit,"Flowers, Plants & Gardening",Chumbak,chumbak,0.02,0.01,0.02,0.01,0.0012,0.0005,1.0,1.0,4706.0,39.44,315.0,False,found
 Blinkit,"Flowers, Plants & Gardening",Cutting Edge,cuttingedge,0.62,0.35,0.38,0.21,0.0298,0.0145,2.0,1.0,5494.0,30.94,500.0,True,found
 Blinkit,"Flowers, Plants & Gardening",Daak Vaak,daakvaak,0.62,0.49,0.33,0.27,0.0296,0.0207,2.0,2.0,,,,,no selling listing
-Blinkit,"Flowers, Plants & Gardening",EXALT,exalt,0.3,0.84,0.2,0.56,0.0143,0.0353,1.0,1.0,,,,,not queried
+Blinkit,"Flowers, Plants & Gardening",EXALT,exalt,0.3,0.84,0.2,0.56,0.0143,0.0353,1.0,1.0,2410.0,18.42,25.0,False,found
 Blinkit,"Flowers, Plants & Gardening",Ekhasa,ekhasa,0.06,0.12,0.03,0.06,0.0027,0.0051,7.0,8.0,27659.0,174.04,398.0,False,found
 Blinkit,"Flowers, Plants & Gardening",ExclusiveLane,exclusivelane,1.82,2.73,0.89,1.34,0.0869,0.1142,6.0,5.0,11434.0,133.0,500.0,True,found
 Blinkit,"Flowers, Plants & Gardening",FNP,fnp,131.68,197.66,63.41,97.67,6.2707,8.2705,8.0,8.0,2596.0,10.04,65.0,False,found
 Blinkit,"Flowers, Plants & Gardening",Fadman,fadman,0.38,0.56,0.14,0.2,0.0179,0.0232,2.0,2.0,95.0,0.39,46.0,False,found
 Blinkit,"Flowers, Plants & Gardening",Flower Aura,floweraura,198.66,242.76,119.82,150.17,9.4598,10.1575,7.0,7.0,,,,,no selling listing
-Blinkit,"Flowers, Plants & Gardening",Freshbury,freshbury,0.65,0.82,0.52,0.65,0.0307,0.0345,1.0,1.0,,,,,not queried
+Blinkit,"Flowers, Plants & Gardening",Freshbury,freshbury,0.65,0.82,0.52,0.65,0.0307,0.0345,1.0,1.0,,,,,no selling listing
 Blinkit,"Flowers, Plants & Gardening",IGP,igp,219.32,280.9,132.98,170.0,10.444,11.7533,5.0,5.0,1993.0,10.17,151.0,False,found
-Blinkit,"Flowers, Plants & Gardening",Klassic,klassic,10.7,13.07,3.56,4.37,0.5094,0.5469,1.0,1.0,,,,,not queried
+Blinkit,"Flowers, Plants & Gardening",Klassic,klassic,10.7,13.07,3.56,4.37,0.5094,0.5469,1.0,1.0,8807.0,26.2,43.0,False,found
 Blinkit,"Flowers, Plants & Gardening",Kyari,kyari,103.17,114.26,53.69,60.14,4.9127,4.7807,5.0,5.0,6996.0,28.67,297.0,False,found
-Blinkit,"Flowers, Plants & Gardening",Lazy Gardener,lazygardener,5.26,5.6,3.19,3.47,0.2503,0.2345,1.0,1.0,,,,,not queried
+Blinkit,"Flowers, Plants & Gardening",Lazy Gardener,lazygardener,5.26,5.6,3.19,3.47,0.2503,0.2345,1.0,1.0,448.0,1.9,16.0,False,found
 Blinkit,"Flowers, Plants & Gardening",Navum,navum,11.03,10.15,4.56,4.15,0.5254,0.4246,2.0,2.0,,,,,no selling listing
 Blinkit,"Flowers, Plants & Gardening",Nurturing Green,nurturinggreen,203.0,231.38,93.31,103.88,9.6666,9.6814,11.0,11.0,6529.0,28.79,128.0,False,found
-Blinkit,"Flowers, Plants & Gardening",Phlavar,phlavar,18.98,23.96,8.63,10.28,0.9038,1.0024,1.0,1.0,,,,,not queried
+Blinkit,"Flowers, Plants & Gardening",Phlavar,phlavar,18.98,23.96,8.63,10.28,0.9038,1.0024,1.0,1.0,3.0,0.01,1.0,False,found
 Blinkit,"Flowers, Plants & Gardening",Pieces and Accents,piecesandaccents,1.41,1.21,0.86,0.73,0.067,0.0507,3.0,3.0,,,,,not queried
-Blinkit,"Flowers, Plants & Gardening",Rooted,rooted,0.0,,0.0,,0.0,,1.0,,,,,,not queried
+Blinkit,"Flowers, Plants & Gardening",Rooted,rooted,0.0,,0.0,,0.0,,1.0,,,,,,no selling listing
 Blinkit,"Flowers, Plants & Gardening",Satyam Kraft,satyamkraft,159.6,178.65,38.84,43.88,7.6,7.4748,13.0,13.0,100459.0,400.96,500.0,True,found
 Blinkit,"Flowers, Plants & Gardening",The Artment,theartment,0.21,0.11,0.14,0.08,0.0102,0.0046,2.0,2.0,,,,,no selling listing
 Blinkit,"Flowers, Plants & Gardening",Tied Ribbons,tiedribbons,28.95,57.63,9.38,18.75,1.3786,2.4114,31.0,31.0,86844.0,367.14,500.0,True,found
@@ -567,7 +567,7 @@ Blinkit,"Flowers, Plants & Gardening",TrustBasket,trustbasket,316.65,302.46,112.
 Blinkit,"Flowers, Plants & Gardening",Ugaoo,ugaoo,664.09,704.74,363.39,374.75,31.6232,29.4868,27.0,26.0,153777.0,560.55,500.0,True,found
 Blinkit,"Flowers, Plants & Gardening",Umai,umai,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,2886.0,17.34,237.0,False,found
 Blinkit,"Flowers, Plants & Gardening",Unbranded,unbranded,2.3,3.55,1.9,2.94,0.1094,0.1484,1.0,1.0,245.0,1.17,3.0,False,found
-Blinkit,"Flowers, Plants & Gardening",Urban Plant,urbanplant,0.02,0.06,0.01,0.03,0.0008,0.0027,2.0,3.0,,,,,not queried
+Blinkit,"Flowers, Plants & Gardening",Urban Plant,urbanplant,0.02,0.06,0.01,0.03,0.0008,0.0027,2.0,3.0,6317.0,67.15,129.0,False,found
 Blinkit,"Flowers, Plants & Gardening",WonderStand,wonderstand,20.43,15.86,17.68,13.78,0.9729,0.6636,4.0,4.0,3162.0,17.58,67.0,False,found
 Blinkit,Garbage Bags,Beco,beco,44.5,45.4,28.27,28.67,3.9384,3.6614,1.0,1.0,459947.0,1215.79,67.0,False,found
 Blinkit,Garbage Bags,Crystal,crystal,780.19,755.38,624.77,616.16,69.0437,60.9174,21.0,21.0,30625.0,72.44,361.0,False,found
@@ -923,7 +923,7 @@ Blinkit,Kitchen & Dining Needs,Cello,cello,460.41,553.78,312.78,361.73,5.7913,6.
 Blinkit,Kitchen & Dining Needs,Chumbak,chumbak,176.15,144.31,128.84,95.98,2.2157,1.6251,42.0,41.0,4706.0,39.44,315.0,False,found
 Blinkit,Kitchen & Dining Needs,Classic Essentials,classicessentials,8.56,16.22,3.42,6.1,0.1077,0.1827,4.0,4.0,5137.0,31.42,117.0,False,found
 Blinkit,Kitchen & Dining Needs,Clearline,clearline,0.03,0.03,0.02,0.02,0.0003,0.0003,1.0,1.0,933.0,40.44,5.0,False,found
-Blinkit,Kitchen & Dining Needs,Corength,corength,7.16,5.11,6.05,4.32,0.0901,0.0575,2.0,2.0,,,,,not queried
+Blinkit,Kitchen & Dining Needs,Corength,corength,7.16,5.11,6.05,4.32,0.0901,0.0575,2.0,2.0,,,,,no selling listing
 Blinkit,Kitchen & Dining Needs,Cosco,cosco,7.78,5.63,3.39,2.45,0.0979,0.0634,1.0,1.0,8707.0,50.34,355.0,False,found
 Blinkit,Kitchen & Dining Needs,Cpensus,cpensus,4.8,5.28,2.25,1.98,0.0603,0.0595,1.0,1.0,3424.0,29.03,6.0,False,found
 Blinkit,Kitchen & Dining Needs,CutTales,cuttales,129.09,159.38,30.49,35.56,1.6238,1.7948,16.0,17.0,6.0,0.04,2.0,False,found
@@ -942,7 +942,7 @@ Blinkit,Kitchen & Dining Needs,ExclusiveLane,exclusivelane,19.08,19.07,9.8,9.43,
 Blinkit,Kitchen & Dining Needs,Ezypac,ezypac,12.2,11.71,6.21,5.6,0.1534,0.1319,3.0,3.0,199.0,0.38,13.0,False,found
 Blinkit,Kitchen & Dining Needs,Fabindia,fabindia,0.0,,0.0,,0.0001,,1.0,,,,,,not queried
 Blinkit,Kitchen & Dining Needs,Fackelmann,fackelmann,231.18,221.63,129.96,115.69,2.9079,2.4958,36.0,36.0,17.0,0.18,9.0,False,found
-Blinkit,Kitchen & Dining Needs,FanCode,fancode,0.02,0.05,0.01,0.02,0.0002,0.0005,3.0,3.0,,,,,not queried
+Blinkit,Kitchen & Dining Needs,FanCode,fancode,0.02,0.05,0.01,0.02,0.0002,0.0005,3.0,3.0,,,,,no selling listing
 Blinkit,Kitchen & Dining Needs,Femora,femora,212.58,224.37,133.67,137.62,2.6739,2.5266,34.0,33.0,9198.0,76.45,313.0,False,found
 Blinkit,Kitchen & Dining Needs,Frenchware,frenchware,13.81,21.06,8.4,11.89,0.1737,0.2371,3.0,3.0,16758.0,54.15,99.0,False,found
 Blinkit,Kitchen & Dining Needs,Frestol,frestol,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
@@ -986,7 +986,7 @@ Blinkit,Kitchen & Dining Needs,Joseph Joseph,josephjoseph,0.05,0.0,0.03,0.0,0.00
 Blinkit,Kitchen & Dining Needs,Judge,judge,118.68,122.68,88.15,87.91,1.4929,1.3815,21.0,21.0,4343.0,48.97,98.0,False,found
 Blinkit,Kitchen & Dining Needs,Kavi The Poetry-Art Project,kavithepoetryartproject,1.28,2.18,1.02,1.74,0.0161,0.0245,1.0,1.0,,,,,no selling listing
 Blinkit,Kitchen & Dining Needs,Kent,kent,2.48,2.19,1.78,1.67,0.0312,0.0246,1.0,1.0,42440.0,2077.41,141.0,False,found
-Blinkit,Kitchen & Dining Needs,Kolar,kolar,9.05,7.8,2.1,1.81,0.1139,0.0879,1.0,1.0,,,,,not queried
+Blinkit,Kitchen & Dining Needs,Kolar,kolar,9.05,7.8,2.1,1.81,0.1139,0.0879,1.0,1.0,1113.0,6.9,45.0,False,found
 Blinkit,Kitchen & Dining Needs,Kooltech,kooltech,0.0,0.0,0.0,0.0,0.0001,0.0,3.0,2.0,14.0,0.03,3.0,False,found
 Blinkit,Kitchen & Dining Needs,Kressa,kressa,11.08,11.95,7.19,7.55,0.1393,0.1346,2.0,2.0,1466.0,6.8,104.0,False,found
 Blinkit,Kitchen & Dining Needs,Kuber,kuber,0.02,16.03,0.01,5.06,0.0003,0.1805,6.0,33.0,,,,,no selling listing
@@ -995,7 +995,7 @@ Blinkit,Kitchen & Dining Needs,Lazer,lazer,1.63,2.47,0.44,0.63,0.0205,0.0278,2.0
 Blinkit,Kitchen & Dining Needs,Lifelong,lifelong,65.6,160.65,29.88,55.34,0.8251,1.8091,15.0,14.0,523081.0,7893.04,500.0,True,found
 Blinkit,Kitchen & Dining Needs,Lynrex,lynrex,0.02,0.02,0.01,0.01,0.0002,0.0002,1.0,1.0,11233.0,34.67,12.0,False,found
 Blinkit,Kitchen & Dining Needs,Mad Over Print,madoverprint,38.35,25.52,13.58,9.04,0.4823,0.2874,11.0,9.0,,,,,no selling listing
-Blinkit,Kitchen & Dining Needs,Marvel,marvel,0.01,0.0,0.01,0.0,0.0001,0.0001,1.0,1.0,,,,,not queried
+Blinkit,Kitchen & Dining Needs,Marvel,marvel,0.01,0.0,0.01,0.0,0.0001,0.0001,1.0,1.0,5438.0,43.37,199.0,False,found
 Blinkit,Kitchen & Dining Needs,McCoy,mccoy,0.0,0.01,0.0,0.01,0.0,0.0001,1.0,1.0,37.0,1.01,6.0,False,found
 Blinkit,Kitchen & Dining Needs,Melii,melii,0.43,0.34,0.34,0.25,0.0054,0.0038,5.0,5.0,88.0,0.43,22.0,False,found
 Blinkit,Kitchen & Dining Needs,Metallure Home,metallurehome,2.46,2.95,1.23,1.47,0.0309,0.0332,1.0,1.0,2273.0,18.18,101.0,False,found
@@ -1170,7 +1170,7 @@ Blinkit,Pooja Needs,Japam,japam,0.26,0.34,0.13,0.16,0.0065,0.007,1.0,2.0,1681.0,
 Blinkit,Pooja Needs,Jeevan Jyoti,jeevanjyoti,21.85,32.04,13.2,19.13,0.5532,0.6675,37.0,33.0,,,,,no selling listing
 Blinkit,Pooja Needs,Kritilife,kritilife,0.33,0.52,0.33,0.52,0.0083,0.0108,1.0,1.0,977.0,8.74,47.0,False,found
 Blinkit,Pooja Needs,Kuber,kuber,,0.34,,0.1,,0.007,,2.0,,,,,no selling listing
-Blinkit,Pooja Needs,Majik,majik,2.08,1.86,0.85,0.85,0.0526,0.0388,1.0,1.0,,,,,not queried
+Blinkit,Pooja Needs,Majik,majik,2.08,1.86,0.85,0.85,0.0526,0.0388,1.0,1.0,149.0,0.62,32.0,False,found
 Blinkit,Pooja Needs,Mangalam,mangalam,304.5,339.16,288.85,325.58,7.7089,7.0658,4.0,4.0,26789.0,87.38,20.0,False,found
 Blinkit,Pooja Needs,Mangaldeep,mangaldeep,598.12,676.66,557.59,636.77,15.1424,14.0971,38.0,38.0,39989.0,43.75,31.0,False,found
 Blinkit,Pooja Needs,Moksh,moksh,0.03,0.01,0.02,0.01,0.0007,0.0003,1.0,1.0,210.0,0.54,6.0,False,found
@@ -1211,69 +1211,69 @@ Blinkit,Pooja Needs,Vibhuticrafts,vibhuticrafts,0.33,0.19,0.22,0.13,0.0085,0.004
 Blinkit,Pooja Needs,Voylla,voylla,0.05,0.0,0.05,0.0,0.0012,0.0,1.0,1.0,3694.0,12.83,362.0,False,found
 Blinkit,Pooja Needs,Waaho,waaho,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Blinkit,Pooja Needs,fullhouz,fullhouz,0.03,0.02,0.03,0.02,0.0007,0.0005,3.0,2.0,,,,,no selling listing
-Blinkit,Sports & Fitness,ARROW max,arrowmax,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Blinkit,Sports & Fitness,ARROW max,arrowmax,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Blinkit,Sports & Fitness,Aegon,aegon,1.7,1.55,0.68,0.62,0.051,0.0489,1.0,1.0,9549.0,24.47,38.0,False,found
-Blinkit,Sports & Fitness,Anomeo,anomeo,0.33,0.17,0.19,0.09,0.0098,0.0053,1.0,1.0,,,,,not queried
+Blinkit,Sports & Fitness,Anomeo,anomeo,0.33,0.17,0.19,0.09,0.0098,0.0053,1.0,1.0,,,,,no selling listing
 Blinkit,Sports & Fitness,Artengo,artengo,4.85,4.01,3.66,3.05,0.1451,0.1262,4.0,4.0,,,,,not queried
 Blinkit,Sports & Fitness,BeastLife,beastlife,4.14,3.97,2.11,1.94,0.1239,0.1248,3.0,3.0,17131.0,269.6,132.0,False,found
-Blinkit,Sports & Fitness,Bodyband,bodyband,2.91,3.36,1.15,1.32,0.087,0.1058,1.0,1.0,,,,,not queried
+Blinkit,Sports & Fitness,Bodyband,bodyband,2.91,3.36,1.15,1.32,0.087,0.1058,1.0,1.0,7231.0,22.86,40.0,False,found
 Blinkit,Sports & Fitness,Boldfit,boldfit,1309.88,1122.52,507.03,442.71,39.2178,35.2995,56.0,56.0,525202.0,2673.28,500.0,True,found
-Blinkit,Sports & Fitness,Confirtino,confirtino,11.71,13.14,5.86,6.56,0.3507,0.4133,1.0,1.0,,,,,not queried
-Blinkit,Sports & Fitness,Corength,corength,15.56,14.02,11.49,10.38,0.4658,0.441,9.0,9.0,,,,,not queried
+Blinkit,Sports & Fitness,Confirtino,confirtino,11.71,13.14,5.86,6.56,0.3507,0.4133,1.0,1.0,,,,,no selling listing
+Blinkit,Sports & Fitness,Corength,corength,15.56,14.02,11.49,10.38,0.4658,0.441,9.0,9.0,,,,,no selling listing
 Blinkit,Sports & Fitness,Cosco,cosco,184.65,188.98,114.26,117.39,5.5285,5.9427,35.0,35.0,8707.0,50.34,355.0,False,found
 Blinkit,Sports & Fitness,Domyos,domyos,19.48,16.82,15.36,13.33,0.5831,0.5288,13.0,13.0,,,,,no selling listing
-Blinkit,Sports & Fitness,FLX,flx,11.2,10.06,8.45,7.5,0.3352,0.3163,7.0,7.0,,,,,not queried
+Blinkit,Sports & Fitness,FLX,flx,11.2,10.06,8.45,7.5,0.3352,0.3163,7.0,7.0,,,,,no selling listing
 Blinkit,Sports & Fitness,Fadman,fadman,2.03,1.7,0.84,0.7,0.0609,0.0536,1.0,1.0,95.0,0.39,46.0,False,found
 Blinkit,Sports & Fitness,Forclaz,forclaz,0.62,0.49,0.48,0.38,0.0186,0.0156,1.0,1.0,,,,,not queried
-Blinkit,Sports & Fitness,Head,head,1.87,1.9,1.76,1.78,0.0561,0.0599,2.0,2.0,,,,,not queried
-Blinkit,Sports & Fitness,Hipkoo,hipkoo,0.07,0.17,0.07,0.17,0.0022,0.0052,2.0,2.0,,,,,not queried
+Blinkit,Sports & Fitness,Head,head,1.87,1.9,1.76,1.78,0.0561,0.0599,2.0,2.0,1967.0,28.13,148.0,False,found
+Blinkit,Sports & Fitness,Hipkoo,hipkoo,0.07,0.17,0.07,0.17,0.0022,0.0052,2.0,2.0,,,,,no selling listing
 Blinkit,Sports & Fitness,Impetus,impetus,12.88,13.69,7.05,7.56,0.3857,0.4306,6.0,6.0,477.0,2.71,111.0,False,found
-Blinkit,Sports & Fitness,KARBD,karbd,0.0,,0.0,,0.0001,,1.0,,,,,,not queried
+Blinkit,Sports & Fitness,KARBD,karbd,0.0,,0.0,,0.0001,,1.0,,139.0,0.53,31.0,False,found
 Blinkit,Sports & Fitness,Kidology,kidology,4.93,3.36,2.15,1.46,0.1477,0.1055,1.0,1.0,50435.0,323.84,355.0,False,found
 Blinkit,Sports & Fitness,Kimjaly,kimjaly,1.5,0.91,0.97,0.59,0.0448,0.0287,1.0,1.0,,,,,no selling listing
 Blinkit,Sports & Fitness,Kipsta,kipsta,5.47,3.65,4.15,2.85,0.1637,0.1148,5.0,5.0,440.0,3.71,36.0,False,found
-Blinkit,Sports & Fitness,Kolar,kolar,8.87,9.96,2.77,3.11,0.2654,0.3132,1.0,1.0,,,,,not queried
+Blinkit,Sports & Fitness,Kolar,kolar,8.87,9.96,2.77,3.11,0.2654,0.3132,1.0,1.0,1113.0,6.9,45.0,False,found
 Blinkit,Sports & Fitness,Lifelong,lifelong,616.54,530.64,201.11,175.8,18.4592,16.6868,27.0,27.0,523081.0,7893.04,500.0,True,found
-Blinkit,Sports & Fitness,Majik,majik,16.32,17.63,8.51,9.05,0.4888,0.5544,4.0,4.0,,,,,not queried
+Blinkit,Sports & Fitness,Majik,majik,16.32,17.63,8.51,9.05,0.4888,0.5544,4.0,4.0,149.0,0.62,32.0,False,found
 Blinkit,Sports & Fitness,Nabaiji,nabaiji,238.05,241.45,129.33,141.36,7.1274,7.5928,23.0,22.0,,,,,no selling listing
 Blinkit,Sports & Fitness,Nike,nike,3.53,3.35,3.42,3.23,0.1058,0.1054,4.0,4.0,,,,,not queried
 Blinkit,Sports & Fitness,Nivia,nivia,158.92,151.16,100.92,91.57,4.7582,4.7536,16.0,14.0,128732.0,683.67,500.0,False,found
-Blinkit,Sports & Fitness,Octus,octus,0.0,0.01,0.0,0.0,0.0001,0.0002,1.0,1.0,,,,,not queried
+Blinkit,Sports & Fitness,Octus,octus,0.0,0.01,0.0,0.0,0.0001,0.0002,1.0,1.0,,,,,no selling listing
 Blinkit,Sports & Fitness,Olaian,olaian,3.97,4.58,2.72,3.19,0.1188,0.1441,1.0,1.0,,,,,no selling listing
 Blinkit,Sports & Fitness,Perfly,perfly,0.4,0.56,0.32,0.44,0.0121,0.0177,1.0,1.0,,,,,not queried
-Blinkit,Sports & Fitness,Pie Matrix,piematrix,0.88,4.53,0.57,2.86,0.0263,0.1424,2.0,2.0,,,,,not queried
-Blinkit,Sports & Fitness,Pongori,pongori,13.78,12.05,10.17,9.06,0.4126,0.3789,4.0,4.0,,,,,not queried
+Blinkit,Sports & Fitness,Pie Matrix,piematrix,0.88,4.53,0.57,2.86,0.0263,0.1424,2.0,2.0,163.0,9.4,3.0,False,found
+Blinkit,Sports & Fitness,Pongori,pongori,13.78,12.05,10.17,9.06,0.4126,0.3789,4.0,4.0,,,,,no selling listing
 Blinkit,Sports & Fitness,Quechua,quechua,4.22,3.94,3.8,3.44,0.1264,0.124,5.0,5.0,,,,,no selling listing
-Blinkit,Sports & Fitness,Reach,reach,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Blinkit,Sports & Fitness,Reach,reach,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,9.0,0.74,2.0,False,found
 Blinkit,Sports & Fitness,SG,sg,23.16,26.44,22.04,25.24,0.6934,0.8314,15.0,15.0,18386.0,179.63,500.0,True,found
 Blinkit,Sports & Fitness,Slovic,slovic,517.29,626.38,207.78,236.35,15.4877,19.6975,42.0,42.0,103229.0,659.15,312.0,False,found
 Blinkit,Sports & Fitness,Spartan,spartan,0.02,0.01,0.02,0.01,0.0007,0.0003,1.0,1.0,18612.0,58.2,113.0,False,found
 Blinkit,Sports & Fitness,Speedo,speedo,17.24,26.59,16.85,25.84,0.5162,0.836,26.0,26.0,3496.0,49.28,500.0,True,found
-Blinkit,Sports & Fitness,Stag,stag,7.45,9.68,6.45,8.21,0.2229,0.3045,6.0,6.0,,,,,not queried
-Blinkit,Sports & Fitness,Stiga,stiga,2.17,2.22,1.91,1.93,0.0651,0.0698,2.0,2.0,,,,,not queried
+Blinkit,Sports & Fitness,Stag,stag,7.45,9.68,6.45,8.21,0.2229,0.3045,6.0,6.0,44.0,0.95,7.0,False,found
+Blinkit,Sports & Fitness,Stiga,stiga,2.17,2.22,1.91,1.93,0.0651,0.0698,2.0,2.0,89.0,2.98,8.0,False,found
 Blinkit,Sports & Fitness,Strauss,strauss,17.05,12.45,8.58,6.19,0.5103,0.3916,11.0,11.0,,,,,not queried
 Blinkit,Sports & Fitness,Tarmak,tarmak,2.48,2.6,2.07,2.16,0.0743,0.0818,11.0,11.0,,,,,not queried
-Blinkit,Sports & Fitness,Vicky,vicky,6.38,6.6,5.78,6.01,0.1909,0.2076,2.0,2.0,,,,,not queried
-Blinkit,Sports & Fitness,Watko,watko,2.24,1.88,1.74,1.46,0.067,0.059,1.0,1.0,,,,,not queried
+Blinkit,Sports & Fitness,Vicky,vicky,6.38,6.6,5.78,6.01,0.1909,0.2076,2.0,2.0,62.0,0.22,18.0,False,found
+Blinkit,Sports & Fitness,Watko,watko,2.24,1.88,1.74,1.46,0.067,0.059,1.0,1.0,,,,,no selling listing
 Blinkit,Sports & Fitness,Wiselife,wiselife,16.34,13.96,9.33,7.2,0.4893,0.4389,4.0,4.0,18968.0,151.76,291.0,False,found
 Blinkit,Sports & Fitness,Yonex,yonex,66.59,66.53,45.88,45.71,1.9938,2.0921,5.0,5.0,65067.0,807.86,500.0,True,found
-Blinkit,Sports & Fitness,Zike,zike,0.31,0.3,0.2,0.19,0.0094,0.0093,4.0,4.0,,,,,not queried
-Blinkit,Sports & Fitness,sarefit,sarefit,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
-Blinkit,Stationery Needs,7stars,7stars,6.38,5.16,2.11,1.7,0.3545,0.3071,2.0,2.0,,,,,not queried
+Blinkit,Sports & Fitness,Zike,zike,0.31,0.3,0.2,0.19,0.0094,0.0093,4.0,4.0,,,,,no selling listing
+Blinkit,Sports & Fitness,sarefit,sarefit,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
+Blinkit,Stationery Needs,7stars,7stars,6.38,5.16,2.11,1.7,0.3545,0.3071,2.0,2.0,,,,,no selling listing
 Blinkit,Stationery Needs,Adify,adify,5.18,7.98,2.14,2.75,0.2877,0.4752,1.0,1.0,,,,,no selling listing
 Blinkit,Stationery Needs,Apsara,apsara,81.67,77.59,81.44,77.23,4.5375,4.6184,12.0,12.0,30441.0,45.54,374.0,False,found
 Blinkit,Stationery Needs,BIC,bic,57.7,25.86,57.65,25.8,3.2057,1.5395,16.0,15.0,954.0,8.73,158.0,False,found
 Blinkit,Stationery Needs,Birthday Popper,birthdaypopper,0.12,0.16,0.06,0.07,0.0069,0.0093,4.0,4.0,5397.0,32.38,185.0,False,found
 Blinkit,Stationery Needs,Brustro,brustro,49.7,56.03,46.49,52.34,2.7612,3.3351,7.0,7.0,52352.0,193.23,500.0,True,found
-Blinkit,Stationery Needs,Bulkhunt,bulkhunt,0.02,0.01,0.01,0.0,0.001,0.0003,1.0,1.0,,,,,not queried
+Blinkit,Stationery Needs,Bulkhunt,bulkhunt,0.02,0.01,0.01,0.0,0.001,0.0003,1.0,1.0,97.0,2.59,4.0,False,found
 Blinkit,Stationery Needs,Camlin,camlin,34.48,29.08,34.46,29.02,1.9153,1.7311,3.0,3.0,13234.0,24.89,322.0,False,found
-Blinkit,Stationery Needs,Chigy Wooh,chigywooh,0.06,0.12,0.04,0.07,0.0033,0.0073,2.0,2.0,,,,,not queried
+Blinkit,Stationery Needs,Chigy Wooh,chigywooh,0.06,0.12,0.04,0.07,0.0033,0.0073,2.0,2.0,393.0,3.22,41.0,False,found
 Blinkit,Stationery Needs,Classmate,classmate,112.84,127.62,107.28,107.13,6.2688,7.5966,5.0,5.0,56467.0,109.78,208.0,False,found
 Blinkit,Stationery Needs,Crayola,crayola,2.77,3.49,2.76,3.48,0.1537,0.2075,3.0,3.0,,,,,not queried
-Blinkit,Stationery Needs,Cynvexa,cynvexa,1.86,2.26,1.16,1.41,0.1032,0.1345,1.0,1.0,,,,,not queried
+Blinkit,Stationery Needs,Cynvexa,cynvexa,1.86,2.26,1.16,1.41,0.1032,0.1345,1.0,1.0,856.0,6.55,22.0,False,found
 Blinkit,Stationery Needs,Doms,doms,17.13,18.03,17.11,17.98,0.9515,1.073,5.0,5.0,,,,,not queried
-Blinkit,Stationery Needs,Eduwation,eduwation,9.71,13.08,2.91,3.9,0.5396,0.7783,1.0,1.0,,,,,not queried
-Blinkit,Stationery Needs,Eduway,eduway,7.77,12.06,3.65,5.67,0.4315,0.7176,2.0,2.0,,,,,not queried
+Blinkit,Stationery Needs,Eduwation,eduwation,9.71,13.08,2.91,3.9,0.5396,0.7783,1.0,1.0,1610.0,10.54,10.0,False,found
+Blinkit,Stationery Needs,Eduway,eduway,7.77,12.06,3.65,5.67,0.4315,0.7176,2.0,2.0,9216.0,39.24,315.0,False,found
 Blinkit,Stationery Needs,Faber-Castell,fabercastell,74.75,67.01,69.81,66.32,4.1525,3.9887,9.0,9.0,31196.0,64.37,500.0,True,found
 Blinkit,Stationery Needs,Fablue,fablue,30.65,28.5,15.1,13.57,1.7027,1.6964,12.0,12.0,,,,,no selling listing
 Blinkit,Stationery Needs,Figment,figment,0.26,0.88,0.09,0.29,0.0144,0.0525,1.0,1.0,1203.0,3.45,53.0,False,found
@@ -1281,51 +1281,51 @@ Blinkit,Stationery Needs,Flair,flair,104.13,132.3,104.07,132.0,5.7849,7.8752,16.
 Blinkit,Stationery Needs,Flyngo,flyngo,1.14,1.78,0.57,0.89,0.0631,0.1059,1.0,1.0,132256.0,548.16,141.0,False,found
 Blinkit,Stationery Needs,FunBlast,funblast,57.32,53.52,27.39,24.9,3.1842,3.1859,76.0,69.0,42414.0,139.03,500.0,True,found
 Blinkit,Stationery Needs,Hauser,hauser,42.58,34.83,42.56,34.75,2.3656,2.0734,4.0,4.0,39813.0,66.96,200.0,False,found
-Blinkit,Stationery Needs,Hoblie,hoblie,0.02,0.23,0.02,0.22,0.001,0.0138,1.0,1.0,,,,,not queried
-Blinkit,Stationery Needs,International Gift,internationalgift,,0.0,,0.0,,0.0002,,1.0,,,,,not queried
+Blinkit,Stationery Needs,Hoblie,hoblie,0.02,0.23,0.02,0.22,0.001,0.0138,1.0,1.0,7.0,0.04,2.0,False,found
+Blinkit,Stationery Needs,International Gift,internationalgift,,0.0,,0.0,,0.0002,,1.0,3769.0,25.7,151.0,False,found
 Blinkit,Stationery Needs,Kaco,kaco,170.61,137.05,164.69,132.28,9.4786,8.1577,19.0,19.0,843.0,4.9,45.0,False,found
-Blinkit,Stationery Needs,Kores,kores,13.36,14.38,13.35,14.34,0.7422,0.8557,3.0,3.0,,,,,not queried
-Blinkit,Stationery Needs,Lamy,lamy,1.41,0.97,1.25,0.86,0.0786,0.058,4.0,4.0,,,,,not queried
-Blinkit,Stationery Needs,Lifekrafts,lifekrafts,0.36,0.37,0.24,0.24,0.02,0.0218,1.0,1.0,,,,,not queried
+Blinkit,Stationery Needs,Kores,kores,13.36,14.38,13.35,14.34,0.7422,0.8557,3.0,3.0,8725.0,19.67,43.0,False,found
+Blinkit,Stationery Needs,Lamy,lamy,1.41,0.97,1.25,0.86,0.0786,0.058,4.0,4.0,610.0,17.48,63.0,False,found
+Blinkit,Stationery Needs,Lifekrafts,lifekrafts,0.36,0.37,0.24,0.24,0.02,0.0218,1.0,1.0,35253.0,258.14,500.0,True,found
 Blinkit,Stationery Needs,Linc,linc,99.07,104.26,99.0,104.0,5.504,6.2062,5.0,5.0,5815.0,7.34,43.0,False,found
 Blinkit,Stationery Needs,Luxor,luxor,32.15,42.36,30.85,41.14,1.7861,2.5214,4.0,4.0,29144.0,49.5,294.0,False,found
-Blinkit,Stationery Needs,Mestiere,mestiere,0.13,0.14,0.08,0.09,0.007,0.0082,1.0,1.0,,,,,not queried
+Blinkit,Stationery Needs,Mestiere,mestiere,0.13,0.14,0.08,0.09,0.007,0.0082,1.0,1.0,84.0,0.3,2.0,False,found
 Blinkit,Stationery Needs,Nataraj,nataraj,23.27,17.47,23.26,17.43,1.2928,1.0398,5.0,5.0,,,,,not queried
-Blinkit,Stationery Needs,Nuovi,nuovi,18.57,15.48,18.05,15.44,1.0315,0.9214,3.0,3.0,,,,,not queried
-Blinkit,Stationery Needs,Oytra,oytra,6.63,9.63,4.36,6.77,0.3685,0.5735,15.0,15.0,,,,,not queried
+Blinkit,Stationery Needs,Nuovi,nuovi,18.57,15.48,18.05,15.44,1.0315,0.9214,3.0,3.0,9985.0,12.95,40.0,False,found
+Blinkit,Stationery Needs,Oytra,oytra,6.63,9.63,4.36,6.77,0.3685,0.5735,15.0,15.0,4133.0,19.33,101.0,False,found
 Blinkit,Stationery Needs,Paperkraft,paperkraft,3.0,5.91,2.92,4.94,0.1669,0.3518,3.0,3.0,,,,,not queried
 Blinkit,Stationery Needs,Parker,parker,164.54,208.13,136.44,161.12,9.141,12.3887,14.0,13.0,49118.0,212.67,408.0,False,found
-Blinkit,Stationery Needs,Pentel,pentel,11.74,8.9,11.74,8.88,0.6525,0.5298,4.0,4.0,,,,,not queried
+Blinkit,Stationery Needs,Pentel,pentel,11.74,8.9,11.74,8.88,0.6525,0.5298,4.0,4.0,6635.0,22.93,140.0,False,found
 Blinkit,Stationery Needs,Pierre Cardin,pierrecardin,56.45,36.53,56.42,36.45,3.1364,2.1744,9.0,8.0,480.0,1.8,48.0,False,found
 Blinkit,Stationery Needs,Pilot,pilot,134.18,109.77,133.99,109.37,7.4543,6.534,18.0,18.0,20914.0,81.66,500.0,True,found
-Blinkit,Stationery Needs,Pureklen,pureklen,6.41,9.39,2.4,3.51,0.356,0.5592,1.0,1.0,,,,,not queried
+Blinkit,Stationery Needs,Pureklen,pureklen,6.41,9.39,2.4,3.51,0.356,0.5592,1.0,1.0,,,,,no selling listing
 Blinkit,Stationery Needs,Reynolds,reynolds,101.29,16.27,97.85,15.12,5.6273,0.9684,40.0,40.0,10880.0,19.64,146.0,False,found
 Blinkit,Stationery Needs,Schneider,schneider,1.06,15.35,0.67,11.01,0.0588,0.9135,2.0,2.0,,,,,not queried
-Blinkit,Stationery Needs,Shape,shape,0.0,,0.0,,0.0,,1.0,,,,,,not queried
-Blinkit,Stationery Needs,Sheaffer,sheaffer,2.24,1.83,2.24,1.82,0.1243,0.1088,7.0,7.0,,,,,not queried
-Blinkit,Stationery Needs,Shinetoy,shinetoy,0.37,6.86,0.07,1.36,0.0205,0.4083,1.0,1.0,,,,,not queried
+Blinkit,Stationery Needs,Shape,shape,0.0,,0.0,,0.0,,1.0,,176.0,0.28,29.0,False,found
+Blinkit,Stationery Needs,Sheaffer,sheaffer,2.24,1.83,2.24,1.82,0.1243,0.1088,7.0,7.0,2474.0,39.07,175.0,False,found
+Blinkit,Stationery Needs,Shinetoy,shinetoy,0.37,6.86,0.07,1.36,0.0205,0.4083,1.0,1.0,,,,,no selling listing
 Blinkit,Stationery Needs,Skuviz,skuviz,1.32,1.29,0.49,0.48,0.0735,0.0767,1.0,1.0,4.0,0.01,1.0,False,found
-Blinkit,Stationery Needs,Sposito,sposito,0.45,0.26,0.27,0.15,0.0249,0.0156,1.0,1.0,,,,,not queried
-Blinkit,Stationery Needs,Stabilo,stabilo,0.11,0.06,0.11,0.06,0.0058,0.0034,2.0,2.0,,,,,not queried
-Blinkit,Stationery Needs,Storescent,storescent,0.5,0.48,0.17,0.16,0.028,0.0288,1.0,1.0,,,,,not queried
-Blinkit,Stationery Needs,Submarine,submarine,0.0,,0.0,,0.0,,1.0,,,,,,not queried
-Blinkit,Stationery Needs,Technochitra,technochitra,0.0,0.19,0.0,0.1,0.0,0.0116,1.0,1.0,,,,,not queried
+Blinkit,Stationery Needs,Sposito,sposito,0.45,0.26,0.27,0.15,0.0249,0.0156,1.0,1.0,,,,,no selling listing
+Blinkit,Stationery Needs,Stabilo,stabilo,0.11,0.06,0.11,0.06,0.0058,0.0034,2.0,2.0,144.0,0.81,21.0,False,found
+Blinkit,Stationery Needs,Storescent,storescent,0.5,0.48,0.17,0.16,0.028,0.0288,1.0,1.0,4895.0,15.2,56.0,False,found
+Blinkit,Stationery Needs,Submarine,submarine,0.0,,0.0,,0.0,,1.0,,3.0,0.02,1.0,False,found
+Blinkit,Stationery Needs,Technochitra,technochitra,0.0,0.19,0.0,0.1,0.0,0.0116,1.0,1.0,499.0,1.46,11.0,False,found
 Blinkit,Stationery Needs,Tekcool,tekcool,38.52,39.88,14.47,15.17,2.1401,2.3735,2.0,2.0,69869.0,490.9,500.0,True,found
-Blinkit,Stationery Needs,The Messy Corner,themessycorner,,0.25,,0.08,,0.0149,,1.0,,,,,not queried
-Blinkit,Stationery Needs,Tinker Squad,tinkersquad,0.33,0.18,0.16,0.09,0.0181,0.0104,2.0,2.0,,,,,not queried
-Blinkit,Stationery Needs,Tombow,tombow,0.27,0.32,0.25,0.29,0.0151,0.0192,2.0,2.0,,,,,not queried
+Blinkit,Stationery Needs,The Messy Corner,themessycorner,,0.25,,0.08,,0.0149,,1.0,1440.0,5.51,109.0,False,found
+Blinkit,Stationery Needs,Tinker Squad,tinkersquad,0.33,0.18,0.16,0.09,0.0181,0.0104,2.0,2.0,,,,,no selling listing
+Blinkit,Stationery Needs,Tombow,tombow,0.27,0.32,0.25,0.29,0.0151,0.0192,2.0,2.0,1680.0,6.3,211.0,False,found
 Blinkit,Stationery Needs,Toyshine,toyshine,4.71,2.63,2.16,1.2,0.2616,0.1566,1.0,1.0,18119.0,93.85,500.0,True,found
 Blinkit,Stationery Needs,Uni,uni,7.92,6.69,7.92,6.67,0.4402,0.3981,1.0,1.0,,,,,not queried
 Blinkit,Stationery Needs,Uni-ball,uniball,76.35,66.64,76.21,66.27,4.2418,3.9664,16.0,16.0,37744.0,102.0,305.0,False,found
 Blinkit,Stationery Needs,Wazdorf,wazdorf,0.09,0.03,0.02,0.01,0.0048,0.002,1.0,1.0,12668.0,43.9,116.0,False,found
-Blinkit,Stationery Needs,Win,win,0.3,0.42,0.29,0.42,0.0164,0.0251,3.0,3.0,,,,,not queried
+Blinkit,Stationery Needs,Win,win,0.3,0.42,0.29,0.42,0.0164,0.0251,3.0,3.0,105.0,0.35,35.0,False,found
 Blinkit,Stationery Needs,Wynhard,wynhard,118.16,98.27,33.81,27.82,6.5645,5.8495,9.0,8.0,5097.0,25.88,27.0,False,found
-Blinkit,Stationery Needs,Zebra,zebra,3.79,2.85,3.79,2.84,0.2106,0.1696,2.0,2.0,,,,,not queried
-Blinkit,Stationery Needs,giftonetree,giftonetree,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
-Blinkit,Stationery Needs,varkaus,varkaus,2.12,0.93,1.13,0.5,0.1175,0.0553,2.0,2.0,,,,,not queried
+Blinkit,Stationery Needs,Zebra,zebra,3.79,2.85,3.79,2.84,0.2106,0.1696,2.0,2.0,5.0,0.07,3.0,False,found
+Blinkit,Stationery Needs,giftonetree,giftonetree,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,465.0,1.83,22.0,False,found
+Blinkit,Stationery Needs,varkaus,varkaus,2.12,0.93,1.13,0.5,0.1175,0.0553,2.0,2.0,,,,,no selling listing
 Blinkit,Tissues & Disposables,10on,10on,127.28,127.66,88.36,86.66,2.2021,1.9402,10.0,10.0,,,,,no selling listing
 Blinkit,Tissues & Disposables,Am Safe-X,amsafex,51.67,42.77,14.69,12.19,0.8939,0.65,1.0,1.0,,,,,no selling listing
-Blinkit,Tissues & Disposables,Anomeo,anomeo,0.04,0.03,0.03,0.01,0.0007,0.0004,1.0,1.0,,,,,not queried
+Blinkit,Tissues & Disposables,Anomeo,anomeo,0.04,0.03,0.03,0.01,0.0007,0.0004,1.0,1.0,,,,,no selling listing
 Blinkit,Tissues & Disposables,Beco,beco,493.46,491.71,387.58,378.18,8.5374,7.4728,9.0,9.0,459947.0,1215.79,67.0,False,found
 Blinkit,Tissues & Disposables,Biogreen,biogreen,0.0,0.0,0.0,0.0,0.0,0.0001,3.0,3.0,216.0,1.73,27.0,False,found
 Blinkit,Tissues & Disposables,Bulfyss,bulfyss,7.29,5.73,3.9,3.17,0.1261,0.0871,1.0,1.0,681.0,1.89,24.0,False,found
@@ -1353,7 +1353,7 @@ Blinkit,Tissues & Disposables,KLAP,klap,0.02,0.01,0.01,0.01,0.0004,0.0002,1.0,1.
 Blinkit,Tissues & Disposables,Kitchenette,kitchenette,0.0,0.01,0.0,0.01,0.0,0.0001,3.0,3.0,1872.0,4.42,13.0,False,found
 Blinkit,Tissues & Disposables,Kleenex,kleenex,0.09,0.08,0.09,0.08,0.0016,0.0013,1.0,1.0,2805.0,14.95,26.0,False,found
 Blinkit,Tissues & Disposables,Kressa,kressa,74.42,109.88,42.92,64.55,1.2876,1.6699,8.0,8.0,1466.0,6.8,104.0,False,found
-Blinkit,Tissues & Disposables,Majik,majik,2.3,1.5,1.85,1.2,0.0398,0.0228,2.0,2.0,,,,,not queried
+Blinkit,Tissues & Disposables,Majik,majik,2.3,1.5,1.85,1.2,0.0398,0.0228,2.0,2.0,149.0,0.62,32.0,False,found
 Blinkit,Tissues & Disposables,Masking,masking,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Blinkit,Tissues & Disposables,Melii,melii,0.05,0.05,0.03,0.03,0.0009,0.0007,1.0,1.0,88.0,0.43,22.0,False,found
 Blinkit,Tissues & Disposables,Nature's Solutions,naturessolutions,72.94,74.94,52.0,53.97,1.262,1.139,4.0,4.0,,,,,no selling listing
@@ -1788,9 +1788,9 @@ Instamart,Gardening,Fadman,fadman,2.99,3.2,1.71,1.83,2.1363,1.5259,4.0,4.0,95.0,
 Instamart,Gardening,Joyo,joyo,0.0,,0.0,,0.0,,1.0,,641.0,10.52,65.0,False,found
 Instamart,Gardening,Kuber,kuber,0.77,0.89,0.2,0.1,0.547,0.4216,8.0,8.0,,,,,no selling listing
 Instamart,Gardening,Kyari,kyari,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,6996.0,28.67,297.0,False,found
-Instamart,Gardening,Leafy tales,leafytales,7.76,11.99,3.48,4.91,5.5461,5.709,48.0,48.0,,,,,not queried
+Instamart,Gardening,Leafy tales,leafytales,7.76,11.99,3.48,4.91,5.5461,5.709,48.0,48.0,2418.0,8.61,51.0,False,found
 Instamart,Gardening,Lifelong,lifelong,1.85,1.76,0.71,0.67,1.3208,0.8393,1.0,1.0,523081.0,7893.04,500.0,True,found
-Instamart,Gardening,Nature's Plus,naturesplus,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Gardening,Nature's Plus,naturesplus,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Instamart,Gardening,Nestasia,nestasia,0.02,0.01,0.02,0.01,0.0113,0.0034,8.0,9.0,145810.0,995.63,500.0,True,found
 Instamart,Gardening,Scotch-Brite,scotchbrite,9.1,14.53,8.73,11.99,6.5029,6.9196,1.0,1.0,209545.0,625.86,228.0,False,found
 Instamart,Gardening,Se7en,se7en,0.77,0.73,0.64,0.67,0.5494,0.3461,2.0,2.0,1280.0,2.57,1.0,False,found
@@ -1800,9 +1800,9 @@ Instamart,Gardening,Tied Ribbons,tiedribbons,0.2,0.29,0.05,0.04,0.1435,0.136,3.0
 Instamart,Gardening,TrustBasket,trustbasket,62.58,106.08,26.7,37.51,44.7002,50.5131,58.0,58.0,52137.0,203.27,484.0,False,found
 Instamart,Gardening,Ugaoo,ugaoo,31.33,44.01,21.07,28.81,22.3758,20.956,63.0,61.0,153777.0,560.55,500.0,True,found
 Instamart,Gardening,Umai,umai,0.03,0.03,0.01,0.0,0.0179,0.0152,1.0,1.0,2886.0,17.34,237.0,False,found
-Instamart,Gardening,Vipin,vipin,0.08,0.14,0.04,0.04,0.0581,0.065,13.0,13.0,,,,,not queried
+Instamart,Gardening,Vipin,vipin,0.08,0.14,0.04,0.04,0.0581,0.065,13.0,13.0,,,,,no selling listing
 Instamart,Gardening,ddesh,ddesh,0.86,1.38,0.47,0.61,0.6116,0.6564,4.0,4.0,,,,,no selling listing
-Instamart,Gardening,mtl,mtl,0.0,0.0,0.0,0.0,0.0,0.0,3.0,3.0,,,,,not queried
+Instamart,Gardening,mtl,mtl,0.0,0.0,0.0,0.0,0.0,0.0,3.0,3.0,,,,,no selling listing
 Instamart,Glasses Cups Mugs,Agaro,agaro,2.08,2.0,1.41,1.45,0.3847,0.3282,3.0,3.0,489484.0,7374.62,500.0,True,found
 Instamart,Glasses Cups Mugs,Anwaliya,anwaliya,186.4,170.28,79.62,69.07,34.5188,27.9151,43.0,42.0,995.0,3.93,70.0,False,found
 Instamart,Glasses Cups Mugs,Archies,archies,0.0,0.02,0.0,0.02,0.0,0.0028,1.0,1.0,,,,,not queried
@@ -1972,7 +1972,7 @@ Instamart,Home Decor,Iris,iris,106.76,143.8,90.21,121.31,4.3049,2.5317,93.0,94.0
 Instamart,Home Decor,Iris Celeste,irisceleste,0.45,1.8,0.44,1.76,0.0181,0.0316,1.0,1.0,139.0,1.48,17.0,False,found
 Instamart,Home Decor,Itsy Bitsy,itsybitsy,0.0,0.02,0.0,0.01,0.0,0.0003,1.0,1.0,3106.0,13.02,253.0,False,found
 Instamart,Home Decor,Kidara,kidara,0.19,0.35,0.06,0.1,0.0075,0.0061,1.0,1.0,860.0,2.07,5.0,False,found
-Instamart,Home Decor,Klassic,klassic,0.01,0.0,0.01,0.0,0.0002,0.0,2.0,1.0,,,,,not queried
+Instamart,Home Decor,Klassic,klassic,0.01,0.0,0.01,0.0,0.0002,0.0,2.0,1.0,8807.0,26.2,43.0,False,found
 Instamart,Home Decor,Koti,koti,0.0,,0.0,,0.0,,1.0,,,,,,no selling listing
 Instamart,Home Decor,Kuber,kuber,0.67,0.4,0.23,0.1,0.0272,0.0071,8.0,8.0,,,,,no selling listing
 Instamart,Home Decor,Lexton,lexton,0.0,0.01,0.0,0.01,0.0,0.0001,1.0,2.0,24006.0,60.71,323.0,False,found
@@ -1989,7 +1989,7 @@ Instamart,Home Decor,Oye Happy,oyehappy,0.24,0.2,0.13,0.1,0.0095,0.0036,47.0,42.
 Instamart,Home Decor,Parax,parax,1.33,1.78,0.4,0.46,0.0538,0.0313,19.0,19.0,,,,,no selling listing
 Instamart,Home Decor,Party Propz,partypropz,18.05,15.48,6.79,4.87,0.7278,0.2725,27.0,26.0,44902.0,119.9,450.0,False,found
 Instamart,Home Decor,Philips,philips,4.18,3.96,2.93,1.99,0.1685,0.0697,11.0,11.0,772153.0,21128.26,500.0,True,found
-Instamart,Home Decor,Phlavar,phlavar,2.82,3.59,1.64,1.96,0.1139,0.0632,9.0,9.0,,,,,not queried
+Instamart,Home Decor,Phlavar,phlavar,2.82,3.59,1.64,1.96,0.1139,0.0632,9.0,9.0,3.0,0.01,1.0,False,found
 Instamart,Home Decor,Picfest,picfest,0.0,0.05,0.0,0.02,0.0,0.0008,22.0,22.0,928.0,5.62,43.0,False,found
 Instamart,Home Decor,Pichai,pichai,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Instamart,Home Decor,Poppotato,poppotato,0.32,0.61,0.18,0.34,0.0131,0.0107,3.0,3.0,1366.0,6.99,40.0,False,found
@@ -2029,7 +2029,7 @@ Instamart,Home Decor,Vega,vega,0.0,0.0,0.0,0.0,0.0001,0.0,1.0,1.0,232639.0,1511.
 Instamart,Home Decor,Vibebling,vibebling,0.02,0.02,0.01,0.0,0.0009,0.0003,4.0,4.0,,,,,no selling listing
 Instamart,Home Decor,artypillar,artypillar,0.05,0.0,0.01,0.0,0.0022,0.0,6.0,6.0,,,,,no selling listing
 Instamart,Home Decor,chokhat,chokhat,,0.0,,0.0,,0.0,,1.0,,,,,not queried
-Instamart,Home Decor,varkaus,varkaus,0.07,0.06,0.06,0.05,0.0028,0.001,1.0,1.0,,,,,not queried
+Instamart,Home Decor,varkaus,varkaus,0.07,0.06,0.06,0.05,0.0028,0.001,1.0,1.0,,,,,no selling listing
 Instamart,Home Furnishing,10on,10on,1.86,3.11,1.07,1.62,0.0987,0.0934,1.0,1.0,,,,,no selling listing
 Instamart,Home Furnishing,1st Step,1ststep,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,5699.0,28.95,296.0,False,found
 Instamart,Home Furnishing,A-WELL,awell,0.0,0.0,0.0,0.0,0.0,0.0001,1.0,1.0,83.0,0.28,16.0,False,found
@@ -2240,12 +2240,12 @@ Instamart,Jars Containers Holders,Wonderchef,wonderchef,0.32,0.33,0.17,0.12,0.03
 Instamart,Jars Containers Holders,Yera,yera,0.04,0.05,0.03,0.03,0.0045,0.0043,13.0,12.0,1420.0,4.81,89.0,False,found
 Instamart,Jars Containers Holders,Youbee,youbee,46.98,65.48,25.62,30.42,5.4004,5.5968,17.0,17.0,14.0,0.04,4.0,False,found
 Instamart,Jars Containers Holders,attro,attro,0.02,0.07,0.01,0.01,0.0028,0.006,1.0,1.0,23960.0,73.12,73.0,False,found
-Instamart,Jars Containers Holders,mtl,mtl,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3.0,,,,,not queried
+Instamart,Jars Containers Holders,mtl,mtl,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3.0,,,,,no selling listing
 Instamart,Kitchen Appliances,Agaro,agaro,133.6,133.02,79.14,72.65,8.5642,5.7338,27.0,27.0,489484.0,7374.62,500.0,True,found
 Instamart,Kitchen Appliances,American Micronic,americanmicronic,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,2845.0,213.63,15.0,False,found
 Instamart,Kitchen Appliances,Bajaj,bajaj,22.85,37.87,11.7,17.86,1.4648,1.6321,19.0,19.0,157760.0,2938.66,466.0,False,found
 Instamart,Kitchen Appliances,Borosil,borosil,0.23,0.35,0.14,0.19,0.0146,0.015,1.0,1.0,148240.0,1568.6,500.0,True,found
-Instamart,Kitchen Appliances,Butterfly,butterfly,12.52,14.91,6.55,7.24,0.8027,0.6426,3.0,3.0,89343.0,2038.82,235.0,False,found
+Instamart,Kitchen Appliances,Butterfly,butterfly,12.52,14.91,6.55,7.24,0.8027,0.6426,3.0,3.0,89337.0,2038.71,234.0,False,found
 Instamart,Kitchen Appliances,Crompton,crompton,21.61,54.27,11.94,24.74,1.3852,2.3392,2.0,2.0,212220.0,4077.61,500.0,True,found
 Instamart,Kitchen Appliances,Glen,glen,34.73,63.04,17.17,30.76,2.2265,2.7172,11.0,11.0,24191.0,1267.65,322.0,False,found
 Instamart,Kitchen Appliances,Havells,havells,10.91,21.71,4.42,7.88,0.6993,0.9356,13.0,13.0,279997.0,6602.92,500.0,True,found
@@ -2311,7 +2311,7 @@ Instamart,Kitchen Tools,Heart Home,hearthome,0.73,0.69,0.22,0.18,0.1044,0.0798,6
 Instamart,Kitchen Tools,Ireka Homes,irekahomes,0.59,1.31,0.39,0.45,0.0841,0.1519,1.0,1.0,1691.0,16.5,157.0,False,found
 Instamart,Kitchen Tools,Java,java,0.01,0.02,0.01,0.0,0.0021,0.0018,2.0,2.0,1317.0,3.97,10.0,False,found
 Instamart,Kitchen Tools,Joyo,joyo,1.36,1.64,0.76,1.01,0.1947,0.1909,2.0,2.0,641.0,10.52,65.0,False,found
-Instamart,Kitchen Tools,Klassic,klassic,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Kitchen Tools,Klassic,klassic,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,8807.0,26.2,43.0,False,found
 Instamart,Kitchen Tools,Kuber,kuber,0.58,0.83,0.2,0.25,0.0826,0.0969,10.0,10.0,,,,,no selling listing
 Instamart,Kitchen Tools,Melii,melii,0.02,0.08,0.01,0.04,0.0024,0.0088,1.0,1.0,88.0,0.43,22.0,False,found
 Instamart,Kitchen Tools,Nayasa,nayasa,0.0,0.0,0.0,0.0,0.0003,0.0002,1.0,1.0,46620.0,271.69,500.0,True,found
@@ -2636,86 +2636,86 @@ Instamart,Serveware,Wonderchef,wonderchef,0.37,0.18,0.2,0.09,0.3383,0.096,1.0,1.
 Instamart,Serveware,Youbee,youbee,10.56,11.05,7.15,6.35,9.596,5.8163,1.0,1.0,14.0,0.04,4.0,False,found
 Instamart,Serveware,attro,attro,0.21,0.46,0.09,0.14,0.1918,0.2442,2.0,2.0,23960.0,73.12,73.0,False,found
 Instamart,Sports & Gym,Adidas,adidas,0.01,0.03,0.0,0.01,0.0003,0.0013,2.0,2.0,52093.0,711.15,459.0,False,found
-Instamart,Sports & Gym,Allextreme,allextreme,0.0,,0.0,,0.0,,1.0,,,,,,not queried
-Instamart,Sports & Gym,Aptonia,aptonia,0.0,0.01,0.0,0.01,0.0002,0.0006,1.0,1.0,,,,,not queried
+Instamart,Sports & Gym,Allextreme,allextreme,0.0,,0.0,,0.0,,1.0,,15075.0,68.64,245.0,False,found
+Instamart,Sports & Gym,Aptonia,aptonia,0.0,0.01,0.0,0.01,0.0002,0.0006,1.0,1.0,,,,,no selling listing
 Instamart,Sports & Gym,Artengo,artengo,0.12,0.26,0.1,0.12,0.0071,0.0118,2.0,2.0,,,,,not queried
-Instamart,Sports & Gym,Babolat,babolat,0.0,,0.0,,0.0,,1.0,,,,,,not queried
+Instamart,Sports & Gym,Babolat,babolat,0.0,,0.0,,0.0,,1.0,,205.0,2.33,17.0,False,found
 Instamart,Sports & Gym,Betterhood,betterhood,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,9755.0,91.16,85.0,False,found
-Instamart,Sports & Gym,Bodyband,bodyband,0.12,1.07,0.04,0.26,0.0072,0.049,2.0,2.0,,,,,not queried
+Instamart,Sports & Gym,Bodyband,bodyband,0.12,1.07,0.04,0.26,0.0072,0.049,2.0,2.0,7231.0,22.86,40.0,False,found
 Instamart,Sports & Gym,Boldfit,boldfit,37.26,45.69,15.37,20.84,2.1665,2.0862,119.0,115.0,525202.0,2673.28,500.0,True,found
 Instamart,Sports & Gym,Btwin,btwin,4.04,6.01,3.22,4.68,0.2348,0.2746,2.0,2.0,,,,,not queried
-Instamart,Sports & Gym,Butterfly,butterfly,0.0,0.0,0.0,0.0,0.0,0.0002,1.0,1.0,89343.0,2038.82,235.0,False,found
-Instamart,Sports & Gym,Canaveral,canaveral,0.99,1.85,0.89,1.84,0.0576,0.0844,1.0,1.0,,,,,not queried
+Instamart,Sports & Gym,Butterfly,butterfly,0.0,0.0,0.0,0.0,0.0,0.0002,1.0,1.0,89337.0,2038.71,234.0,False,found
+Instamart,Sports & Gym,Canaveral,canaveral,0.99,1.85,0.89,1.84,0.0576,0.0844,1.0,1.0,,,,,no selling listing
 Instamart,Sports & Gym,Careforce,careforce,1.13,,0.29,,0.0659,,1.0,,,,,,no selling listing
-Instamart,Sports & Gym,Corength,corength,1.61,2.42,1.26,1.97,0.0938,0.1107,5.0,5.0,,,,,not queried
+Instamart,Sports & Gym,Corength,corength,1.61,2.42,1.26,1.97,0.0938,0.1107,5.0,5.0,,,,,no selling listing
 Instamart,Sports & Gym,Cosco,cosco,59.69,84.78,40.1,58.56,3.4702,3.8713,54.0,53.0,8707.0,50.34,355.0,False,found
 Instamart,Sports & Gym,Cult,cult,30.63,53.78,15.79,25.62,1.781,2.4557,22.0,22.0,81155.0,996.43,500.0,True,found
 Instamart,Sports & Gym,Decathlon,decathlon,3.17,0.95,2.84,0.7,0.1842,0.0434,6.0,4.0,811.0,6.03,59.0,False,found
 Instamart,Sports & Gym,Domyos,domyos,10.21,11.33,7.67,8.13,0.5939,0.5172,8.0,8.0,,,,,no selling listing
-Instamart,Sports & Gym,Dunlop,dunlop,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,,,,,not queried
+Instamart,Sports & Gym,Dunlop,dunlop,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,34.0,0.54,5.0,False,found
 Instamart,Sports & Gym,Elops,elops,0.39,1.53,0.31,0.63,0.0229,0.0699,2.0,2.0,,,,,not queried
-Instamart,Sports & Gym,FLX,flx,0.68,0.98,0.47,0.55,0.0395,0.0446,4.0,4.0,,,,,not queried
-Instamart,Sports & Gym,Fitbox Sports,fitboxsports,3.56,2.76,1.03,0.85,0.2067,0.1261,9.0,9.0,,,,,not queried
+Instamart,Sports & Gym,FLX,flx,0.68,0.98,0.47,0.55,0.0395,0.0446,4.0,4.0,,,,,no selling listing
+Instamart,Sports & Gym,Fitbox Sports,fitboxsports,3.56,2.76,1.03,0.85,0.2067,0.1261,9.0,9.0,14959.0,47.11,60.0,False,found
 Instamart,Sports & Gym,Forclaz,forclaz,0.04,0.03,0.04,0.02,0.0022,0.0014,1.0,1.0,,,,,not queried
 Instamart,Sports & Gym,Fovera,fovera,12.02,16.17,5.66,7.35,0.6991,0.7386,11.0,11.0,60609.0,586.81,291.0,False,found
-Instamart,Sports & Gym,GKI,gki,5.49,7.61,4.81,6.7,0.3193,0.3476,5.0,5.0,,,,,not queried
-Instamart,Sports & Gym,Greenland,greenland,0.01,0.02,0.0,0.01,0.0004,0.001,1.0,1.0,,,,,not queried
-Instamart,Sports & Gym,HRX,hrx,0.09,0.04,0.05,0.03,0.005,0.002,7.0,7.0,,,,,not queried
-Instamart,Sports & Gym,Head,head,0.0,0.01,0.0,0.0,0.0,0.0005,2.0,2.0,,,,,not queried
+Instamart,Sports & Gym,GKI,gki,5.49,7.61,4.81,6.7,0.3193,0.3476,5.0,5.0,929.0,9.58,15.0,False,found
+Instamart,Sports & Gym,Greenland,greenland,0.01,0.02,0.0,0.01,0.0004,0.001,1.0,1.0,,,,,no selling listing
+Instamart,Sports & Gym,HRX,hrx,0.09,0.04,0.05,0.03,0.005,0.002,7.0,7.0,8488.0,213.65,65.0,False,found
+Instamart,Sports & Gym,Head,head,0.0,0.01,0.0,0.0,0.0,0.0005,2.0,2.0,1967.0,28.13,148.0,False,found
 Instamart,Sports & Gym,Impetus,impetus,13.05,15.62,7.65,9.33,0.7588,0.7134,19.0,18.0,477.0,2.71,111.0,False,found
 Instamart,Sports & Gym,Impulse,impulse,4.94,21.18,1.28,5.0,0.2869,0.9673,9.0,9.0,14905.0,126.57,123.0,False,found
 Instamart,Sports & Gym,Jager-Smith,jagersmith,33.19,87.45,14.55,31.99,1.9297,3.9931,20.0,20.0,141.0,0.7,15.0,False,found
 Instamart,Sports & Gym,Jaspo,jaspo,89.0,105.04,34.39,46.0,5.1743,4.7962,36.0,36.0,30675.0,247.79,500.0,True,found
-Instamart,Sports & Gym,Kalenji,kalenji,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Sports & Gym,Kalenji,kalenji,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Instamart,Sports & Gym,Kiprun,kiprun,3.29,3.28,2.87,2.82,0.1915,0.1499,1.0,1.0,,,,,not queried
 Instamart,Sports & Gym,Kipsta,kipsta,7.27,9.73,6.61,8.63,0.4228,0.4442,4.0,4.0,440.0,3.71,36.0,False,found
-Instamart,Sports & Gym,Konex,konex,0.05,0.03,0.03,0.01,0.003,0.0013,1.0,1.0,,,,,not queried
-Instamart,Sports & Gym,Leeford,leeford,1.0,1.33,0.99,1.32,0.0579,0.0606,3.0,3.0,,,,,not queried
+Instamart,Sports & Gym,Konex,konex,0.05,0.03,0.03,0.01,0.003,0.0013,1.0,1.0,5759.0,16.77,44.0,False,found
+Instamart,Sports & Gym,Leeford,leeford,1.0,1.33,0.99,1.32,0.0579,0.0606,3.0,3.0,4584.0,18.2,147.0,False,found
 Instamart,Sports & Gym,Lifelong,lifelong,258.78,377.4,102.16,135.09,15.0452,17.2327,80.0,80.0,523081.0,7893.04,500.0,True,found
 Instamart,Sports & Gym,Link,link,0.0,0.0,0.0,0.0,0.0001,0.0,1.0,1.0,13082.0,42.39,268.0,False,found
-Instamart,Sports & Gym,Lumov,lumov,0.59,0.45,0.4,0.3,0.0344,0.0205,4.0,4.0,,,,,not queried
-Instamart,Sports & Gym,Marman,marman,5.48,7.49,2.86,3.88,0.3186,0.3419,17.0,17.0,,,,,not queried
-Instamart,Sports & Gym,Mayor,mayor,5.76,5.16,1.55,1.4,0.3347,0.2358,9.0,9.0,,,,,not queried
+Instamart,Sports & Gym,Lumov,lumov,0.59,0.45,0.4,0.3,0.0344,0.0205,4.0,4.0,719.0,6.7,12.0,False,found
+Instamart,Sports & Gym,Marman,marman,5.48,7.49,2.86,3.88,0.3186,0.3419,17.0,17.0,1020.0,4.27,85.0,False,found
+Instamart,Sports & Gym,Mayor,mayor,5.76,5.16,1.55,1.4,0.3347,0.2358,9.0,9.0,446.0,0.97,16.0,False,found
 Instamart,Sports & Gym,MetaShot,metashot,14.47,18.42,11.53,13.89,0.8414,0.841,1.0,1.0,1763.0,104.75,6.0,False,found
 Instamart,Sports & Gym,Nabaiji,nabaiji,25.33,40.96,21.82,33.85,1.4724,1.8701,17.0,17.0,,,,,no selling listing
 Instamart,Sports & Gym,Nike,nike,0.25,0.27,0.23,0.2,0.0144,0.0123,5.0,5.0,,,,,not queried
 Instamart,Sports & Gym,Nivia,nivia,148.02,183.18,95.88,115.74,8.6058,8.3645,54.0,53.0,128732.0,683.67,500.0,False,found
-Instamart,Sports & Gym,Outshock,outshock,1.27,2.09,1.07,1.74,0.0739,0.0954,1.0,1.0,,,,,not queried
+Instamart,Sports & Gym,Outshock,outshock,1.27,2.09,1.07,1.74,0.0739,0.0954,1.0,1.0,,,,,no selling listing
 Instamart,Sports & Gym,Oxelo,oxelo,3.11,1.03,2.05,0.92,0.1808,0.0469,1.0,1.0,,,,,not queried
 Instamart,Sports & Gym,Perfly,perfly,7.24,12.15,5.32,9.03,0.421,0.5546,6.0,6.0,,,,,not queried
-Instamart,Sports & Gym,Pletheon,pletheon,1.12,0.85,0.44,0.38,0.0648,0.0388,2.0,2.0,,,,,not queried
-Instamart,Sports & Gym,Pongori,pongori,3.07,3.77,2.16,2.55,0.1787,0.1721,2.0,2.0,,,,,not queried
-Instamart,Sports & Gym,Propcon,propcon,0.0,0.02,0.0,0.0,0.0,0.0007,1.0,1.0,,,,,not queried
+Instamart,Sports & Gym,Pletheon,pletheon,1.12,0.85,0.44,0.38,0.0648,0.0388,2.0,2.0,11635.0,48.01,19.0,False,found
+Instamart,Sports & Gym,Pongori,pongori,3.07,3.77,2.16,2.55,0.1787,0.1721,2.0,2.0,,,,,no selling listing
+Instamart,Sports & Gym,Propcon,propcon,0.0,0.02,0.0,0.0,0.0,0.0007,1.0,1.0,7891.0,10.89,13.0,False,found
 Instamart,Sports & Gym,Quechua,quechua,0.04,0.04,0.04,0.04,0.0023,0.0019,1.0,1.0,,,,,no selling listing
-Instamart,Sports & Gym,Rockrider,rockrider,0.34,0.7,0.24,0.34,0.0199,0.0319,1.0,1.0,,,,,not queried
+Instamart,Sports & Gym,Rockrider,rockrider,0.34,0.7,0.24,0.34,0.0199,0.0319,1.0,1.0,,,,,no selling listing
 Instamart,Sports & Gym,SG,sg,2.86,2.58,2.7,2.43,0.1664,0.1178,6.0,6.0,18386.0,179.63,500.0,True,found
-Instamart,Sports & Gym,SHIFTER,shifter,0.0,0.0,0.0,0.0,0.0,0.0,11.0,12.0,,,,,not queried
+Instamart,Sports & Gym,SHIFTER,shifter,0.0,0.0,0.0,0.0,0.0,0.0,11.0,12.0,1063.0,5.14,127.0,False,found
 Instamart,Sports & Gym,Sahyog Wellness,sahyogwellness,81.73,116.8,38.11,39.5,4.7519,5.3333,10.0,8.0,2530.0,10.91,107.0,False,found
-Instamart,Sports & Gym,Skullfit,skullfit,1.76,0.3,0.26,0.04,0.1021,0.0138,1.0,1.0,,,,,not queried
+Instamart,Sports & Gym,Skullfit,skullfit,1.76,0.3,0.26,0.04,0.1021,0.0138,1.0,1.0,20.0,0.06,1.0,False,found
 Instamart,Sports & Gym,Slovic,slovic,310.73,307.28,125.85,125.75,18.0657,14.031,79.0,78.0,103229.0,659.15,312.0,False,found
 Instamart,Sports & Gym,Speedo,speedo,4.39,9.49,3.84,7.24,0.255,0.4334,32.0,32.0,3496.0,49.28,500.0,True,found
-Instamart,Sports & Gym,Ss,ss,0.51,0.55,0.38,0.3,0.0296,0.0251,13.0,13.0,,,,,not queried
-Instamart,Sports & Gym,Sss,sss,0.01,0.01,0.0,0.01,0.0004,0.0004,1.0,1.0,,,,,not queried
-Instamart,Sports & Gym,Stag,stag,2.31,3.13,2.06,2.75,0.1341,0.1429,6.0,6.0,,,,,not queried
-Instamart,Sports & Gym,Stiga,stiga,0.75,0.88,0.66,0.78,0.0439,0.0403,6.0,6.0,,,,,not queried
+Instamart,Sports & Gym,Ss,ss,0.51,0.55,0.38,0.3,0.0296,0.0251,13.0,13.0,508.0,5.98,67.0,False,found
+Instamart,Sports & Gym,Sss,sss,0.01,0.01,0.0,0.01,0.0004,0.0004,1.0,1.0,,,,,no selling listing
+Instamart,Sports & Gym,Stag,stag,2.31,3.13,2.06,2.75,0.1341,0.1429,6.0,6.0,44.0,0.95,7.0,False,found
+Instamart,Sports & Gym,Stiga,stiga,0.75,0.88,0.66,0.78,0.0439,0.0403,6.0,6.0,89.0,2.98,8.0,False,found
 Instamart,Sports & Gym,Strauss,strauss,1.24,1.65,0.38,0.41,0.0723,0.0754,44.0,41.0,,,,,not queried
 Instamart,Sports & Gym,Tarmak,tarmak,0.05,0.03,0.04,0.02,0.0026,0.0013,6.0,2.0,,,,,not queried
 Instamart,Sports & Gym,Toyshine,toyshine,0.18,0.35,0.13,0.16,0.0102,0.0161,2.0,2.0,18119.0,93.85,500.0,True,found
-Instamart,Sports & Gym,Tripole,tripole,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Sports & Gym,Tripole,tripole,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,5229.0,126.54,91.0,False,found
 Instamart,Sports & Gym,Tynor,tynor,111.6,116.13,81.96,85.84,6.4886,5.3026,39.0,23.0,68286.0,420.29,500.0,True,found
 Instamart,Sports & Gym,Unbranded,unbranded,0.0,,0.0,,0.0,,1.0,,245.0,1.17,3.0,False,found
 Instamart,Sports & Gym,Unwynd,unwynd,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,762.0,1.86,32.0,False,found
-Instamart,Sports & Gym,Vector X,vectorx,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,,,,,not queried
-Instamart,Sports & Gym,Vicky,vicky,3.92,7.52,3.45,6.93,0.2278,0.3435,2.0,2.0,,,,,not queried
-Instamart,Sports & Gym,Vifitkit,vifitkit,0.05,0.39,0.01,0.1,0.003,0.0177,1.0,1.0,,,,,not queried
+Instamart,Sports & Gym,Vector X,vectorx,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,10169.0,55.14,500.0,True,found
+Instamart,Sports & Gym,Vicky,vicky,3.92,7.52,3.45,6.93,0.2278,0.3435,2.0,2.0,62.0,0.22,18.0,False,found
+Instamart,Sports & Gym,Vifitkit,vifitkit,0.05,0.39,0.01,0.1,0.003,0.0177,1.0,1.0,288.0,0.56,9.0,False,found
 Instamart,Sports & Gym,Voylla,voylla,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,3694.0,12.83,362.0,False,found
-Instamart,Sports & Gym,Watko,watko,0.34,1.09,0.28,0.91,0.0198,0.0496,2.0,2.0,,,,,not queried
+Instamart,Sports & Gym,Watko,watko,0.34,1.09,0.28,0.91,0.0198,0.0496,2.0,2.0,,,,,no selling listing
 Instamart,Sports & Gym,Wilson,wilson,4.59,8.35,3.67,6.53,0.267,0.3813,1.0,1.0,,,,,not queried
 Instamart,Sports & Gym,Wiselife,wiselife,13.0,17.9,7.95,10.78,0.756,0.8174,14.0,14.0,18968.0,151.76,291.0,False,found
 Instamart,Sports & Gym,Xtrim,xtrim,52.35,67.22,27.42,34.57,3.0439,3.0693,22.0,22.0,11874.0,67.12,41.0,False,found
 Instamart,Sports & Gym,Yonex,yonex,327.49,391.43,214.02,250.98,19.04,17.8736,12.0,12.0,65067.0,807.86,500.0,True,found
-Instamart,Sports & Gym,Zike,zike,2.21,1.95,0.74,0.64,0.1284,0.0888,6.0,7.0,,,,,not queried
-Instamart,Sports & Gym,silverage,silverage,0.0,,0.0,,0.0,,4.0,,,,,,not queried
+Instamart,Sports & Gym,Zike,zike,2.21,1.95,0.74,0.64,0.1284,0.0888,6.0,7.0,,,,,no selling listing
+Instamart,Sports & Gym,silverage,silverage,0.0,,0.0,,0.0,,4.0,,,,,,no selling listing
 Instamart,Storage & Organizers,Absorbia,absorbia,0.02,0.04,0.01,0.02,0.0014,0.0023,6.0,6.0,,,,,not queried
 Instamart,Storage & Organizers,Abzorb,abzorb,1.04,1.07,0.7,0.71,0.0785,0.057,4.0,4.0,144.0,0.34,3.0,False,found
 Instamart,Storage & Organizers,Artisyn,artisyn,0.01,0.02,0.0,0.0,0.0008,0.0008,2.0,2.0,,,,,no selling listing
@@ -2768,7 +2768,7 @@ Instamart,Storage & Organizers,Mr Toolman,mrtoolman,0.0,0.01,0.0,0.01,0.0003,0.0
 Instamart,Storage & Organizers,MrRight,mrright,0.47,0.49,0.43,0.45,0.0358,0.0264,3.0,3.0,,,,,no selling listing
 Instamart,Storage & Organizers,Nayasa,nayasa,2.49,4.25,1.73,3.34,0.1889,0.2273,6.0,6.0,46620.0,271.69,500.0,True,found
 Instamart,Storage & Organizers,Nestasia,nestasia,2.61,6.0,1.75,4.08,0.1976,0.3206,6.0,6.0,145810.0,995.63,500.0,True,found
-Instamart,Storage & Organizers,Nuovi,nuovi,0.02,0.02,0.02,0.02,0.0018,0.001,4.0,4.0,,,,,not queried
+Instamart,Storage & Organizers,Nuovi,nuovi,0.02,0.02,0.02,0.02,0.0018,0.001,4.0,4.0,9985.0,12.95,40.0,False,found
 Instamart,Storage & Organizers,Oye Happy,oyehappy,0.0,0.04,0.0,0.03,0.0,0.0019,5.0,5.0,6619.0,13.9,165.0,False,found
 Instamart,Storage & Organizers,PrettyKrafts,prettykrafts,122.29,167.34,67.2,85.02,9.2646,8.9488,21.0,20.0,58709.0,170.41,463.0,False,found
 Instamart,Storage & Organizers,Quace,quace,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,9997.0,25.36,103.0,False,found
@@ -2792,7 +2792,7 @@ Instamart,Storage & Organizers,Sun,sun,7.41,12.23,5.58,8.73,0.5615,0.6539,21.0,2
 Instamart,Storage & Organizers,Sy,sy,0.0,0.01,0.0,0.01,0.0,0.0003,1.0,1.0,,,,,no selling listing
 Instamart,Storage & Organizers,The Artment,theartment,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,no selling listing
 Instamart,Storage & Organizers,The Better Home,thebetterhome,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,21463.0,285.16,500.0,True,found
-Instamart,Storage & Organizers,The Clownfish,theclownfish,0.0,0.0,0.0,0.0,0.0,0.0,4.0,4.0,,,,,not queried
+Instamart,Storage & Organizers,The Clownfish,theclownfish,0.0,0.0,0.0,0.0,0.0,0.0,4.0,4.0,382.0,8.79,113.0,False,found
 Instamart,Storage & Organizers,Tied Ribbons,tiedribbons,0.06,0.02,0.02,0.0,0.0043,0.0008,3.0,3.0,86844.0,367.14,500.0,True,found
 Instamart,Storage & Organizers,Travalate,travalate,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,11900.0,63.98,112.0,False,found
 Instamart,Storage & Organizers,Unbranded,unbranded,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,245.0,1.17,3.0,False,found
@@ -2842,40 +2842,40 @@ Instamart,Travel And Luggage,American Tourister,americantourister,1.88,6.68,0.88
 Instamart,Travel And Luggage,Aristocrat,aristocrat,0.37,0.23,0.08,0.04,0.0822,0.0321,13.0,11.0,86038.0,1974.58,245.0,False,found
 Instamart,Travel And Luggage,Billebon,billebon,42.76,41.8,10.59,11.3,9.5017,5.7257,6.0,6.0,24234.0,76.53,126.0,False,found
 Instamart,Travel And Luggage,Branditude,branditude,26.51,37.57,6.01,8.93,5.8906,5.1462,3.0,3.0,,,,,no selling listing
-Instamart,Travel And Luggage,Daily Objects,dailyobjects,0.43,0.51,0.22,0.27,0.0956,0.0694,2.0,2.0,,,,,not queried
+Instamart,Travel And Luggage,Daily Objects,dailyobjects,0.43,0.51,0.22,0.27,0.0956,0.0694,2.0,2.0,,,,,no selling listing
 Instamart,Travel And Luggage,Eume,eume,1.38,1.21,0.47,0.43,0.3075,0.1653,2.0,2.0,1809.0,86.69,187.0,False,found
-Instamart,Travel And Luggage,Faces Canada,facescanada,0.04,0.02,0.04,0.02,0.0089,0.003,1.0,1.0,,,,,not queried
-Instamart,Travel And Luggage,GODS,gods,0.0,0.02,0.0,0.0,0.0,0.0023,1.0,1.0,,,,,not queried
+Instamart,Travel And Luggage,Faces Canada,facescanada,0.04,0.02,0.04,0.02,0.0089,0.003,1.0,1.0,,,,,no selling listing
+Instamart,Travel And Luggage,GODS,gods,0.0,0.02,0.0,0.0,0.0,0.0023,1.0,1.0,42.0,0.59,3.0,False,found
 Instamart,Travel And Luggage,Gubb,gubb,0.09,0.04,0.07,0.04,0.0201,0.0056,3.0,3.0,18352.0,31.38,208.0,False,found
 Instamart,Travel And Luggage,Jager-Smith,jagersmith,0.0,0.0,0.0,0.0,0.0,0.0003,1.0,1.0,141.0,0.7,15.0,False,found
-Instamart,Travel And Luggage,Lavie,lavie,0.01,0.0,0.0,0.0,0.0025,0.0,2.0,2.0,,,,,not queried
+Instamart,Travel And Luggage,Lavie,lavie,0.01,0.0,0.0,0.0,0.0025,0.0,2.0,2.0,34843.0,389.48,500.0,True,found
 Instamart,Travel And Luggage,Lazer,lazer,58.02,74.22,19.58,24.14,12.893,10.1665,8.0,8.0,69.0,0.33,13.0,False,found
 Instamart,Travel And Luggage,Mokobara,mokobara,25.14,49.81,11.88,21.43,5.586,6.8233,19.0,19.0,22895.0,1304.85,287.0,False,found
 Instamart,Travel And Luggage,Nasher Miles,nashermiles,89.63,176.62,16.06,29.78,19.9188,24.1949,31.0,31.0,2225.0,63.59,411.0,False,found
 Instamart,Travel And Luggage,Nu Republic,nurepublic,0.51,0.37,0.14,0.09,0.1125,0.0507,4.0,4.0,3773.0,28.27,29.0,False,found
 Instamart,Travel And Luggage,Oye Happy,oyehappy,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,6619.0,13.9,165.0,False,found
-Instamart,Travel And Luggage,Police,police,0.2,0.07,0.03,0.01,0.0438,0.0095,2.0,2.0,,,,,not queried
+Instamart,Travel And Luggage,Police,police,0.2,0.07,0.03,0.01,0.0438,0.0095,2.0,2.0,1700.0,25.12,84.0,False,found
 Instamart,Travel And Luggage,Provogue,provogue,6.96,6.31,3.09,3.03,1.5477,0.8649,9.0,9.0,,,,,not queried
 Instamart,Travel And Luggage,Quechua,quechua,0.02,0.0,0.02,0.0,0.0053,0.0,1.0,1.0,,,,,no selling listing
-Instamart,Travel And Luggage,Quillora,quillora,0.52,0.36,0.18,0.13,0.1163,0.0496,2.0,2.0,,,,,not queried
+Instamart,Travel And Luggage,Quillora,quillora,0.52,0.36,0.18,0.13,0.1163,0.0496,2.0,2.0,,,,,no selling listing
 Instamart,Travel And Luggage,Safari,safari,100.41,204.33,23.34,41.85,22.3128,27.99,27.0,25.0,274082.0,6956.69,371.0,False,found
 Instamart,Travel And Luggage,Sahyog Wellness,sahyogwellness,30.01,32.37,4.67,5.19,6.6688,4.4341,1.0,1.0,2530.0,10.91,107.0,False,found
 Instamart,Travel And Luggage,Samsonite,samsonite,1.5,2.21,1.26,1.95,0.3324,0.3034,10.0,10.0,,,,,not queried
 Instamart,Travel And Luggage,Skybags,skybags,0.0,0.0,0.0,0.0,0.0,0.0,6.0,5.0,41121.0,606.37,377.0,False,found
-Instamart,Travel And Luggage,Superdry,superdry,0.0,0.0,0.0,0.0,0.0,0.0,4.0,4.0,,,,,not queried
-Instamart,Travel And Luggage,Teakwood,teakwood,0.32,0.16,0.09,0.04,0.0721,0.0224,8.0,8.0,,,,,not queried
+Instamart,Travel And Luggage,Superdry,superdry,0.0,0.0,0.0,0.0,0.0,0.0,4.0,4.0,32.0,0.77,13.0,False,found
+Instamart,Travel And Luggage,Teakwood,teakwood,0.32,0.16,0.09,0.04,0.0721,0.0224,8.0,8.0,,,,,no selling listing
 Instamart,Travel And Luggage,Tommy Hilfiger,tommyhilfiger,8.19,13.82,4.43,8.23,1.8195,1.8925,14.0,14.0,,,,,not queried
 Instamart,Travel And Luggage,Trajectory,trajectory,0.07,0.11,0.05,0.08,0.0165,0.0146,3.0,3.0,14068.0,44.12,21.0,False,found
 Instamart,Travel And Luggage,Travalate,travalate,38.85,57.93,16.96,27.0,8.6328,7.9359,7.0,7.0,11900.0,63.98,112.0,False,found
-Instamart,Travel And Luggage,Travel Additions,traveladditions,0.47,1.45,0.19,0.53,0.1045,0.1985,5.0,5.0,,,,,not queried
+Instamart,Travel And Luggage,Travel Additions,traveladditions,0.47,1.45,0.19,0.53,0.1045,0.1985,5.0,5.0,,,,,no selling listing
 Instamart,Travel And Luggage,Travel Blue,travelblue,7.66,8.11,5.06,5.77,1.7018,1.1108,18.0,18.0,314.0,4.16,86.0,False,found
 Instamart,Travel And Luggage,Urban Jungle,urbanjungle,0.1,0.68,0.08,0.29,0.0224,0.0927,8.0,8.0,1813.0,82.46,104.0,False,found
 Instamart,Travel And Luggage,VIP,vip,0.51,0.69,0.1,0.12,0.1136,0.094,2.0,2.0,,,,,not queried
 Instamart,Travel And Luggage,Vega,vega,0.25,0.17,0.17,0.1,0.0552,0.0229,1.0,1.0,232639.0,1511.68,500.0,True,found
-Instamart,Travel And Luggage,Wiki,wiki,0.01,0.0,0.01,0.0,0.0029,0.0,2.0,2.0,,,,,not queried
+Instamart,Travel And Luggage,Wiki,wiki,0.01,0.0,0.01,0.0,0.0029,0.0,2.0,2.0,125.0,1.74,28.0,False,found
 Instamart,Travel And Luggage,Xtrim,xtrim,2.45,2.26,1.63,1.52,0.5436,0.3102,1.0,1.0,11874.0,67.12,41.0,False,found
 Instamart,Travel And Luggage,Zouk,zouk,3.31,6.04,1.43,2.45,0.7359,0.8273,1.0,1.0,61775.0,775.9,500.0,True,found
-Instamart,Travel And Luggage,varkaus,varkaus,0.08,0.21,0.06,0.15,0.0184,0.0283,1.0,1.0,,,,,not queried
+Instamart,Travel And Luggage,varkaus,varkaus,0.08,0.21,0.06,0.15,0.0184,0.0283,1.0,1.0,,,,,no selling listing
 Instamart,Utility & Tools,2OOLS,2ools,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,6074.0,5.84,17.0,False,found
 Instamart,Utility & Tools,Absorbia,absorbia,0.09,0.13,0.07,0.07,0.009,0.0111,4.0,4.0,,,,,not queried
 Instamart,Utility & Tools,Abzorb,abzorb,13.83,11.71,8.43,7.11,1.4113,0.9681,4.0,4.0,144.0,0.34,3.0,False,found
@@ -2964,7 +2964,7 @@ Instamart,Utility & Tools,Joyo,joyo,41.43,49.61,18.17,21.21,4.2279,4.1,4.0,4.0,6
 Instamart,Utility & Tools,KitchenAid,kitchenaid,0.02,0.07,0.02,0.07,0.0021,0.0062,1.0,1.0,,,,,not queried
 Instamart,Utility & Tools,Kloy,kloy,0.02,0.0,0.01,0.0,0.0021,0.0002,1.0,1.0,5741.0,7.82,19.0,False,found
 Instamart,Utility & Tools,Konquer Times,konquertimes,2.19,1.89,0.99,0.86,0.224,0.1559,1.0,1.0,17516.0,65.91,85.0,False,found
-Instamart,Utility & Tools,Kores,kores,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Kores,kores,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,8725.0,19.67,43.0,False,found
 Instamart,Utility & Tools,Kosher,kosher,0.79,0.86,0.48,0.51,0.0808,0.0708,1.0,1.0,,,,,not queried
 Instamart,Utility & Tools,Kuber,kuber,1.92,2.61,0.88,1.09,0.1954,0.2155,33.0,33.0,,,,,no selling listing
 Instamart,Utility & Tools,Lakme,lakme,0.06,0.04,0.05,0.03,0.0061,0.0037,4.0,4.0,518116.0,1213.56,500.0,False,found
@@ -3015,7 +3015,7 @@ Instamart,Utility & Tools,Soham Housewares,sohamhousewares,29.25,33.19,13.81,13.
 Instamart,Utility & Tools,Solara,solara,2.76,3.17,2.08,2.35,0.2818,0.262,1.0,1.0,72388.0,2969.91,141.0,False,found
 Instamart,Utility & Tools,Spaces,spaces,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1836.0,16.75,203.0,False,found
 Instamart,Utility & Tools,Spartan,spartan,3.2,4.02,1.07,1.36,0.3268,0.3326,18.0,18.0,18612.0,58.2,113.0,False,found
-Instamart,Utility & Tools,Stag,stag,0.3,0.41,0.3,0.41,0.0305,0.0341,1.0,1.0,,,,,not queried
+Instamart,Utility & Tools,Stag,stag,0.3,0.41,0.3,0.41,0.0305,0.0341,1.0,1.0,44.0,0.95,7.0,False,found
 Instamart,Utility & Tools,Stanley,stanley,27.49,38.87,15.12,22.88,2.8052,3.2123,53.0,53.0,40228.0,400.67,500.0,True,found
 Instamart,Utility & Tools,Staze,staze,0.02,0.04,0.01,0.03,0.0019,0.0031,3.0,3.0,13062.0,43.9,25.0,False,found
 Instamart,Utility & Tools,Steelgrip,steelgrip,2.52,3.25,2.48,2.98,0.2568,0.269,2.0,2.0,,,,,no selling listing
@@ -3025,7 +3025,7 @@ Instamart,Utility & Tools,Swastik Housewares,swastikhousewares,0.16,0.12,0.06,0.
 Instamart,Utility & Tools,Swiss Beauty,swissbeauty,1.59,1.06,1.51,1.05,0.1625,0.0873,10.0,10.0,190549.0,414.46,500.0,True,found
 Instamart,Utility & Tools,Taparia,taparia,0.23,0.52,0.18,0.41,0.0238,0.0433,18.0,18.0,,,,,not queried
 Instamart,Utility & Tools,Tencha,tencha,0.09,0.05,0.06,0.01,0.0089,0.0037,1.0,1.0,1371.0,8.68,17.0,False,found
-Instamart,Utility & Tools,The Clownfish,theclownfish,0.0,0.04,0.0,0.04,0.0,0.0032,2.0,2.0,,,,,not queried
+Instamart,Utility & Tools,The Clownfish,theclownfish,0.0,0.04,0.0,0.04,0.0,0.0032,2.0,2.0,382.0,8.79,113.0,False,found
 Instamart,Utility & Tools,Timberluxe,timberluxe,6.74,6.48,4.47,4.33,0.6877,0.5355,11.0,11.0,,,,,no selling listing
 Instamart,Utility & Tools,Tramontina,tramontina,1.25,1.87,0.83,1.31,0.128,0.1543,2.0,2.0,8773.0,234.03,306.0,False,found
 Instamart,Utility & Tools,Trisara,trisara,0.0,0.0,0.0,0.0,0.0003,0.0,1.0,1.0,,,,,not queried
@@ -3081,7 +3081,7 @@ Zepto,Bulbs & Lights,Desidiya,desidiya,1100.85,1687.68,150.47,225.11,37.5716,47.
 Zepto,Bulbs & Lights,Divine Vibes,divinevibes,0.01,0.0,0.01,0.0,0.0004,0.0,1.0,1.0,,,,,no selling listing
 Zepto,Bulbs & Lights,EcoLink,ecolink,2.85,3.79,1.75,2.27,0.0973,0.1074,6.0,6.0,1444.0,12.64,14.0,False,found
 Zepto,Bulbs & Lights,Eveready,eveready,94.29,90.74,43.27,42.44,3.2182,2.5706,11.0,12.0,142843.0,602.38,234.0,False,found
-Zepto,Bulbs & Lights,FanCode,fancode,0.1,0.1,0.03,0.03,0.0033,0.0028,1.0,1.0,,,,,not queried
+Zepto,Bulbs & Lights,FanCode,fancode,0.1,0.1,0.03,0.03,0.0033,0.0028,1.0,1.0,,,,,no selling listing
 Zepto,Bulbs & Lights,Forclaz,forclaz,0.82,0.0,0.46,0.0,0.0279,0.0,1.0,1.0,,,,,not queried
 Zepto,Bulbs & Lights,GM,gm,3.16,3.44,1.82,1.94,0.1077,0.0974,6.0,6.0,108514.0,475.57,279.0,False,found
 Zepto,Bulbs & Lights,Goldmedal,goldmedal,23.78,23.45,10.53,9.95,0.8115,0.6644,18.0,18.0,27712.0,114.68,393.0,False,found
@@ -3220,7 +3220,7 @@ Zepto,Drinkware & Bar,Crystal,crystal,1.53,2.08,1.11,1.19,0.4137,0.6295,2.0,2.0,
 Zepto,Drinkware & Bar,Curaa,curaa,0.01,0.0,0.0,0.0,0.003,0.0,1.0,1.0,,,,,no selling listing
 Zepto,Drinkware & Bar,Easysip,easysip,27.63,33.63,12.76,18.14,7.4673,10.1917,1.0,1.0,,,,,no selling listing
 Zepto,Drinkware & Bar,Eha,eha,13.5,12.21,8.62,8.78,3.6475,3.7003,20.0,21.0,30470.0,192.71,500.0,True,found
-Zepto,Drinkware & Bar,FanCode,fancode,0.01,0.01,0.01,0.01,0.004,0.0045,2.0,1.0,,,,,not queried
+Zepto,Drinkware & Bar,FanCode,fancode,0.01,0.01,0.01,0.01,0.004,0.0045,2.0,1.0,,,,,no selling listing
 Zepto,Drinkware & Bar,Femora,femora,2.28,6.08,1.68,4.06,0.6149,1.8423,16.0,18.0,9198.0,76.45,313.0,False,found
 Zepto,Drinkware & Bar,Frenchware,frenchware,1.78,1.5,1.24,1.04,0.4803,0.4536,1.0,1.0,16758.0,54.15,99.0,False,found
 Zepto,Drinkware & Bar,Glasafe,glasafe,0.41,0.32,0.13,0.11,0.1104,0.0972,2.0,2.0,332.0,3.25,42.0,False,found
@@ -3286,16 +3286,16 @@ Zepto,Gardening,Chumbak,chumbak,0.0,,0.0,,0.0,,1.0,,4706.0,39.44,315.0,False,fou
 Zepto,Gardening,Cinagro,cinagro,5.0,5.46,1.35,1.62,1.9227,1.9508,21.0,15.0,25941.0,76.89,193.0,False,found
 Zepto,Gardening,Daluci,daluci,1.11,1.31,0.65,0.87,0.4284,0.4664,4.0,4.0,128370.0,358.12,200.0,False,found
 Zepto,Gardening,Eha,eha,0.28,0.38,0.21,0.32,0.1058,0.1374,3.0,2.0,30470.0,192.71,500.0,True,found
-Zepto,Gardening,Garden Genie,gardengenie,11.85,10.24,8.06,7.71,4.5594,3.6574,32.0,27.0,,,,,not queried
+Zepto,Gardening,Garden Genie,gardengenie,11.85,10.24,8.06,7.71,4.5594,3.6574,32.0,27.0,6195.0,21.02,75.0,False,found
 Zepto,Gardening,Gardens Coir,gardenscoir,39.0,50.99,8.11,9.62,15.0001,18.2114,21.0,18.0,,,,,no selling listing
-Zepto,Gardening,Go Green,gogreen,0.03,0.04,0.03,0.04,0.0125,0.0142,3.0,3.0,,,,,not queried
+Zepto,Gardening,Go Green,gogreen,0.03,0.04,0.03,0.04,0.0125,0.0142,3.0,3.0,,,,,no selling listing
 Zepto,Gardening,Go Hooked,gohooked,0.37,0.24,0.12,0.09,0.142,0.0857,3.0,2.0,14256.0,76.91,62.0,False,found
-Zepto,Gardening,JetFire,jetfire,4.65,4.71,1.13,1.37,1.787,1.6823,16.0,15.0,,,,,not queried
+Zepto,Gardening,JetFire,jetfire,4.65,4.71,1.13,1.37,1.787,1.6823,16.0,15.0,,,,,no selling listing
 Zepto,Gardening,Kuber,kuber,5.37,4.67,1.48,1.33,2.065,1.6675,20.0,17.0,,,,,no selling listing
 Zepto,Gardening,Kyari,kyari,0.16,0.62,0.12,0.41,0.0598,0.2221,4.0,5.0,6996.0,28.67,297.0,False,found
-Zepto,Gardening,Leafy tales,leafytales,1.06,1.18,0.38,0.46,0.4065,0.4201,12.0,9.0,,,,,not queried
-Zepto,Gardening,Nature's Plus,naturesplus,0.12,0.0,0.11,0.0,0.0457,0.0018,1.0,1.0,,,,,not queried
-Zepto,Gardening,Nayra,nayra,1.29,1.57,0.51,0.75,0.4959,0.562,17.0,20.0,,,,,not queried
+Zepto,Gardening,Leafy tales,leafytales,1.06,1.18,0.38,0.46,0.4065,0.4201,12.0,9.0,2418.0,8.61,51.0,False,found
+Zepto,Gardening,Nature's Plus,naturesplus,0.12,0.0,0.11,0.0,0.0457,0.0018,1.0,1.0,,,,,no selling listing
+Zepto,Gardening,Nayra,nayra,1.29,1.57,0.51,0.75,0.4959,0.562,17.0,20.0,2864.0,12.36,70.0,False,found
 Zepto,Gardening,Nurturing Green,nurturinggreen,6.74,7.31,4.37,5.58,2.5924,2.6101,27.0,26.0,6529.0,28.79,128.0,False,found
 Zepto,Gardening,Peng Essentials,pengessentials,0.17,0.16,0.04,0.04,0.0639,0.0583,1.0,1.0,,,,,not queried
 Zepto,Gardening,Pot and Bloom,potandbloom,0.83,1.16,0.48,0.77,0.3187,0.4152,10.0,9.0,,,,,not queried
@@ -3304,9 +3304,9 @@ Zepto,Gardening,Se7en,se7en,0.01,0.01,0.0,0.01,0.0027,0.0025,1.0,1.0,1280.0,2.57
 Zepto,Gardening,Soham Housewares,sohamhousewares,0.04,0.0,0.02,0.0,0.014,0.0,2.0,1.0,8.0,0.02,3.0,False,found
 Zepto,Gardening,TrustBasket,trustbasket,132.28,143.95,48.32,54.24,50.8758,51.4107,55.0,53.0,52137.0,203.27,484.0,False,found
 Zepto,Gardening,Ugaoo,ugaoo,6.16,8.85,4.35,5.65,2.3697,3.1603,49.0,51.0,153777.0,560.55,500.0,True,found
-Zepto,Gardening,Unitedlys,unitedlys,1.72,1.31,1.41,1.16,0.6624,0.4694,1.0,1.0,,,,,not queried
+Zepto,Gardening,Unitedlys,unitedlys,1.72,1.31,1.41,1.16,0.6624,0.4694,1.0,1.0,7587.0,20.1,23.0,False,found
 Zepto,Gardening,Visko,visko,34.46,28.43,14.49,13.87,13.252,10.1547,77.0,74.0,94.0,0.23,31.0,False,found
-Zepto,Gardening,yoursplants,yoursplants,0.97,1.04,0.79,0.97,0.3744,0.3715,17.0,17.0,,,,,not queried
+Zepto,Gardening,yoursplants,yoursplants,0.97,1.04,0.79,0.97,0.3744,0.3715,17.0,17.0,24.0,0.09,9.0,False,found
 Zepto,Gas Stove & Accessories,Anjali,anjali,2.27,2.36,1.69,1.61,0.8115,1.0737,6.0,3.0,14592.0,75.76,233.0,False,found
 Zepto,Gas Stove & Accessories,Bajaj,bajaj,1.7,0.0,0.76,0.0,0.607,0.0,2.0,2.0,157760.0,2938.66,466.0,False,found
 Zepto,Gas Stove & Accessories,Chefman,chefman,1.65,1.32,0.57,0.5,0.5879,0.5983,2.0,2.0,,,,,not queried
@@ -3450,7 +3450,7 @@ Zepto,Home Decor,House of Festivals,houseoffestivals,8.78,0.11,3.94,0.05,0.9341,
 Zepto,Home Decor,IGP,igp,0.77,0.41,0.39,0.23,0.0824,0.0496,3.0,2.0,1993.0,10.17,151.0,False,found
 Zepto,Home Decor,Indianara,indianara,0.98,0.97,0.24,0.26,0.1046,0.1184,15.0,16.0,,,,,not queried
 Zepto,Home Decor,Iris,iris,89.87,33.79,65.52,28.6,9.5606,4.1207,43.0,41.0,20530.0,71.41,332.0,False,found
-Zepto,Home Decor,Jackinthebox,jackinthebox,0.04,0.11,0.03,0.08,0.0048,0.0135,4.0,4.0,,,,,not queried
+Zepto,Home Decor,Jackinthebox,jackinthebox,0.04,0.11,0.03,0.08,0.0048,0.0135,4.0,4.0,287.0,2.12,11.0,False,found
 Zepto,Home Decor,Kuber,kuber,0.82,0.28,0.43,0.13,0.0873,0.0343,8.0,6.0,,,,,no selling listing
 Zepto,Home Decor,Kuelox,kuelox,0.12,0.07,0.09,0.06,0.0131,0.0087,1.0,1.0,,,,,no selling listing
 Zepto,Home Decor,Lifelong,lifelong,1.0,0.26,0.25,0.06,0.1063,0.0318,1.0,1.0,523081.0,7893.04,500.0,True,found
@@ -3655,7 +3655,7 @@ Zepto,Household Utility,TrustBasket,trustbasket,0.03,0.06,0.01,0.03,0.0014,0.003
 Zepto,Household Utility,Usha,usha,0.52,0.0,0.41,0.0,0.0285,0.0,1.0,1.0,36872.0,1121.54,352.0,False,found
 Zepto,Household Utility,Uttam,uttam,2.06,0.64,1.06,0.38,0.1121,0.038,2.0,2.0,,,,,no selling listing
 Zepto,Household Utility,WD-40,wd40,36.47,38.25,31.58,33.58,1.982,2.2631,3.0,3.0,43253.0,670.54,29.0,False,found
-Zepto,Household Utility,Zike,zike,0.24,0.17,0.13,0.09,0.013,0.0101,1.0,1.0,,,,,not queried
+Zepto,Household Utility,Zike,zike,0.24,0.17,0.13,0.09,0.013,0.0101,1.0,1.0,,,,,no selling listing
 Zepto,Household Utility,autoguys,autoguys,0.41,0.47,0.24,0.3,0.0222,0.0277,3.0,5.0,1111.0,3.06,30.0,False,found
 Zepto,Household Utility,motorzee,motorzee,39.02,44.7,10.92,14.48,2.1207,2.645,2.0,2.0,,,,,no selling listing
 Zepto,Kitchen Aids,Ambition,ambition,0.0,0.0,0.0,0.0,0.0012,0.0,1.0,1.0,,,,,no selling listing
@@ -3692,7 +3692,7 @@ Zepto,Kitchen Appliances,Bajaj,bajaj,32.56,28.2,17.93,15.11,1.4036,1.2208,12.0,1
 Zepto,Kitchen Appliances,Balzano,balzano,2.05,3.19,0.89,1.32,0.0886,0.1383,4.0,4.0,,,,,not queried
 Zepto,Kitchen Appliances,Borosil,borosil,20.13,20.44,15.45,13.62,0.8675,0.885,10.0,10.0,148240.0,1568.6,500.0,True,found
 Zepto,Kitchen Appliances,Boss,boss,2.86,3.33,2.31,2.73,0.1233,0.1441,7.0,7.0,2296.0,100.72,87.0,False,found
-Zepto,Kitchen Appliances,Butterfly,butterfly,7.49,6.44,4.81,4.09,0.3229,0.2789,8.0,7.0,89343.0,2038.82,235.0,False,found
+Zepto,Kitchen Appliances,Butterfly,butterfly,7.49,6.44,4.81,4.09,0.3229,0.2789,8.0,7.0,89337.0,2038.71,234.0,False,found
 Zepto,Kitchen Appliances,Cello,cello,0.71,0.5,0.34,0.22,0.0307,0.0217,6.0,5.0,234321.0,1426.65,500.0,True,found
 Zepto,Kitchen Appliances,Cookwell,cookwell,39.55,35.77,14.5,12.09,1.7047,1.5487,1.0,1.0,33684.0,616.12,45.0,False,found
 Zepto,Kitchen Appliances,Crompton,crompton,30.01,21.86,15.31,11.1,1.2934,0.9464,10.0,10.0,212220.0,4077.61,500.0,True,found
@@ -3918,7 +3918,7 @@ Zepto,Lunch Boxes,Joyo,joyo,0.91,0.29,0.6,0.22,0.24,0.0865,1.0,1.0,641.0,10.52,6
 Zepto,Lunch Boxes,Larah,larah,0.27,,0.18,,0.0718,,7.0,,,,,,no selling listing
 Zepto,Lunch Boxes,Liza,liza,0.0,,0.0,,0.0,,1.0,,176.0,3.14,45.0,False,found
 Zepto,Lunch Boxes,Magnus,magnus,62.61,53.62,41.72,37.27,16.4763,16.2472,18.0,17.0,1570.0,19.73,124.0,False,found
-Zepto,Lunch Boxes,Marvel,marvel,0.02,,0.02,,0.0066,,1.0,,,,,,not queried
+Zepto,Lunch Boxes,Marvel,marvel,0.02,,0.02,,0.0066,,1.0,,5438.0,43.37,199.0,False,found
 Zepto,Lunch Boxes,Milton,milton,75.98,66.44,39.63,34.63,19.996,20.1337,22.0,21.0,594937.0,4450.52,500.0,True,found
 Zepto,Lunch Boxes,Nayasa,nayasa,5.16,1.76,3.98,1.52,1.3572,0.5336,4.0,4.0,46620.0,271.69,500.0,True,found
 Zepto,Lunch Boxes,Nestasia,nestasia,0.76,0.38,0.37,0.17,0.1987,0.1161,1.0,1.0,145810.0,995.63,500.0,True,found
@@ -3930,7 +3930,7 @@ Zepto,Lunch Boxes,Rabitat,rabitat,3.0,3.87,2.28,2.99,0.7882,1.1722,2.0,2.0,12578
 Zepto,Lunch Boxes,Roxx,roxx,0.01,,0.01,,0.0039,,1.0,,17.0,0.15,13.0,False,found
 Zepto,Lunch Boxes,Se7en,se7en,0.01,0.0,0.01,0.0,0.002,0.0009,2.0,1.0,1280.0,2.57,1.0,False,found
 Zepto,Lunch Boxes,Signoraware,signoraware,22.03,11.24,16.34,8.77,5.7986,3.4057,37.0,25.0,,,,,no selling listing
-Zepto,Lunch Boxes,Striders,striders,0.4,0.02,0.24,0.01,0.1055,0.0046,7.0,3.0,,,,,not queried
+Zepto,Lunch Boxes,Striders,striders,0.4,0.02,0.24,0.01,0.1055,0.0046,7.0,3.0,244.0,1.58,57.0,False,found
 Zepto,Lunch Boxes,Sugar Homeware,sugarhomeware,0.03,,0.01,,0.0074,,1.0,,,,,,not queried
 Zepto,Lunch Boxes,The Better Home,thebetterhome,4.26,5.81,1.0,1.52,1.1199,1.7617,2.0,2.0,21463.0,285.16,500.0,True,found
 Zepto,Lunch Boxes,Tintbox,tintbox,0.1,0.1,0.07,0.07,0.0251,0.029,1.0,1.0,1919.0,17.62,11.0,False,found
@@ -4003,7 +4003,7 @@ Zepto,Pooja & Worship Needs,Phool,phool,92.15,80.52,75.44,68.71,2.5813,2.7862,33
 Zepto,Pooja & Worship Needs,Pichai,pichai,14.66,2.9,5.46,1.36,0.4108,0.1004,13.0,9.0,,,,,no selling listing
 Zepto,Pooja & Worship Needs,Pranah,pranah,3.0,3.91,2.97,3.87,0.0841,0.1354,4.0,4.0,,,,,not queried
 Zepto,Pooja & Worship Needs,Pujashree,pujashree,89.0,104.06,59.73,78.68,2.4929,3.6008,76.0,75.0,467.0,1.45,55.0,False,found
-Zepto,Pooja & Worship Needs,Rangeela,rangeela,0.0,,0.0,,0.0001,,1.0,,,,,,not queried
+Zepto,Pooja & Worship Needs,Rangeela,rangeela,0.0,,0.0,,0.0001,,1.0,,,,,,no selling listing
 Zepto,Pooja & Worship Needs,Samsidhi,samsidhi,1.7,1.0,1.08,0.77,0.0477,0.0346,25.0,24.0,,,,,not queried
 Zepto,Pooja & Worship Needs,Sanskriti,sanskriti,0.39,0.07,0.18,0.04,0.011,0.0024,4.0,4.0,9.0,0.02,1.0,False,found
 Zepto,Pooja & Worship Needs,Satvik,satvik,53.58,70.08,25.73,40.54,1.5008,2.4249,50.0,52.0,504.0,2.06,68.0,False,found
@@ -4045,17 +4045,17 @@ Zepto,Pressure Cooker,Prestige,prestige,41.08,46.17,34.18,37.83,16.4336,18.469,1
 Zepto,Pressure Cooker,Snapple,snapple,4.7,4.94,2.54,2.97,1.8788,1.9771,1.0,2.0,,,,,not queried
 Zepto,Pressure Cooker,Vinod,vinod,1.69,1.0,1.33,0.75,0.6766,0.3998,5.0,4.0,,,,,not queried
 Zepto,Pressure Cooker,Wonderchef,wonderchef,13.3,18.57,7.38,9.57,5.3185,7.43,4.0,4.0,65401.0,974.17,446.0,False,found
-Zepto,Stationery & Crafts,Aditi Toys,adititoys,3.16,1.46,1.92,1.06,1.4371,0.6931,3.0,3.0,,,,,not queried
+Zepto,Stationery & Crafts,Aditi Toys,adititoys,3.16,1.46,1.92,1.06,1.4371,0.6931,3.0,3.0,2547.0,10.74,64.0,False,found
 Zepto,Stationery & Crafts,Apsara,apsara,0.0,0.02,0.0,0.02,0.0,0.009,2.0,2.0,30441.0,45.54,374.0,False,found
-Zepto,Stationery & Crafts,Bloomingo,bloomingo,,0.0,,0.0,,0.0,,1.0,,,,,not queried
+Zepto,Stationery & Crafts,Bloomingo,bloomingo,,0.0,,0.0,,0.0,,1.0,138.0,0.63,26.0,False,found
 Zepto,Stationery & Crafts,Chrome,chrome,0.02,0.0,0.01,0.0,0.008,0.0,1.0,1.0,,,,,not queried
 Zepto,Stationery & Crafts,Classmate,classmate,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,56467.0,109.78,208.0,False,found
-Zepto,Stationery & Crafts,Creativity for Kids,creativityforkids,5.29,6.44,4.84,5.77,2.4043,3.0686,9.0,9.0,,,,,not queried
+Zepto,Stationery & Crafts,Creativity for Kids,creativityforkids,5.29,6.44,4.84,5.77,2.4043,3.0686,9.0,9.0,,,,,no selling listing
 Zepto,Stationery & Crafts,DearJoy,dearjoy,0.01,,0.0,,0.0056,,1.0,,6841.0,33.63,45.0,False,found
 Zepto,Stationery & Crafts,Doms,doms,1.37,1.48,1.34,1.42,0.6236,0.703,5.0,4.0,,,,,not queried
-Zepto,Stationery & Crafts,Dreamland,dreamland,0.11,0.06,0.08,0.04,0.0497,0.0288,2.0,2.0,,,,,not queried
-Zepto,Stationery & Crafts,Einstein Box,einsteinbox,2.97,2.01,1.48,0.98,1.3479,0.9553,1.0,1.0,,,,,not queried
-Zepto,Stationery & Crafts,Ekta,ekta,4.06,5.5,2.83,3.71,1.844,2.6213,6.0,6.0,,,,,not queried
+Zepto,Stationery & Crafts,Dreamland,dreamland,0.11,0.06,0.08,0.04,0.0497,0.0288,2.0,2.0,2557.0,4.79,100.0,False,found
+Zepto,Stationery & Crafts,Einstein Box,einsteinbox,2.97,2.01,1.48,0.98,1.3479,0.9553,1.0,1.0,5831.0,40.73,27.0,False,found
+Zepto,Stationery & Crafts,Ekta,ekta,4.06,5.5,2.83,3.71,1.844,2.6213,6.0,6.0,465.0,1.57,26.0,False,found
 Zepto,Stationery & Crafts,Faber-Castell,fabercastell,8.89,5.79,6.45,5.5,4.0393,2.758,1.0,1.0,31196.0,64.37,500.0,True,found
 Zepto,Stationery & Crafts,Fablue,fablue,29.48,22.05,15.07,10.82,13.4004,10.4978,1.0,1.0,,,,,no selling listing
 Zepto,Stationery & Crafts,Fevicol,fevicol,0.01,0.13,0.01,0.12,0.0053,0.0636,3.0,3.0,,,,,not queried
@@ -4064,30 +4064,30 @@ Zepto,Stationery & Crafts,Fevicryl,fevicryl,0.65,0.55,0.51,0.47,0.2963,0.261,1.0
 Zepto,Stationery & Crafts,Fevikwik,fevikwik,0.0,0.12,0.0,0.12,0.0,0.057,2.0,2.0,14150.0,15.82,21.0,False,found
 Zepto,Stationery & Crafts,Fevistik,fevistik,0.0,0.02,0.0,0.02,0.0,0.0081,1.0,1.0,,,,,not queried
 Zepto,Stationery & Crafts,Funskool,funskool,14.0,14.01,10.98,11.24,6.3648,6.6696,15.0,15.0,,,,,not queried
-Zepto,Stationery & Crafts,Hamleys,hamleys,0.52,0.38,0.42,0.33,0.2361,0.1826,2.0,3.0,,,,,not queried
+Zepto,Stationery & Crafts,Hamleys,hamleys,0.52,0.38,0.42,0.33,0.2361,0.1826,2.0,3.0,532.0,5.66,17.0,False,found
 Zepto,Stationery & Crafts,Ilearnngrow,ilearnngrow,0.06,,0.04,,0.0268,,1.0,,130.0,0.91,18.0,False,found
 Zepto,Stationery & Crafts,Imagimake,imagimake,25.67,27.84,21.4,22.69,11.6698,13.2583,32.0,31.0,37122.0,212.7,222.0,False,found
-Zepto,Stationery & Crafts,Jackinthebox,jackinthebox,4.1,3.38,3.38,2.88,1.8631,1.6097,27.0,24.0,,,,,not queried
-Zepto,Stationery & Crafts,JoGenii,jogenii,0.48,0.13,0.43,0.12,0.216,0.0615,3.0,3.0,,,,,not queried
-Zepto,Stationery & Crafts,Kalakaram,kalakaram,0.01,0.05,0.01,0.04,0.005,0.0215,1.0,1.0,,,,,not queried
+Zepto,Stationery & Crafts,Jackinthebox,jackinthebox,4.1,3.38,3.38,2.88,1.8631,1.6097,27.0,24.0,287.0,2.12,11.0,False,found
+Zepto,Stationery & Crafts,JoGenii,jogenii,0.48,0.13,0.43,0.12,0.216,0.0615,3.0,3.0,,,,,no selling listing
+Zepto,Stationery & Crafts,Kalakaram,kalakaram,0.01,0.05,0.01,0.04,0.005,0.0215,1.0,1.0,2194.0,13.15,25.0,False,found
 Zepto,Stationery & Crafts,Kidara,kidara,4.62,4.43,1.53,1.47,2.1011,2.1095,2.0,2.0,860.0,2.07,5.0,False,found
-Zepto,Stationery & Crafts,Kitsters,kitsters,0.04,0.04,0.03,0.04,0.0162,0.0194,3.0,3.0,,,,,not queried
-Zepto,Stationery & Crafts,Kriiddaank,kriiddaank,0.58,0.55,0.36,0.31,0.2624,0.2619,1.0,1.0,,,,,not queried
-Zepto,Stationery & Crafts,Legend of Toys,legendoftoys,0.47,0.64,0.25,0.37,0.2144,0.3039,1.0,1.0,,,,,not queried
+Zepto,Stationery & Crafts,Kitsters,kitsters,0.04,0.04,0.03,0.04,0.0162,0.0194,3.0,3.0,146.0,0.74,3.0,False,found
+Zepto,Stationery & Crafts,Kriiddaank,kriiddaank,0.58,0.55,0.36,0.31,0.2624,0.2619,1.0,1.0,850.0,2.82,73.0,False,found
+Zepto,Stationery & Crafts,Legend of Toys,legendoftoys,0.47,0.64,0.25,0.37,0.2144,0.3039,1.0,1.0,,,,,no selling listing
 Zepto,Stationery & Crafts,M-Seal,mseal,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,59.0,0.04,2.0,False,found
-Zepto,Stationery & Crafts,Millennium,millennium,0.02,0.01,0.02,0.01,0.0076,0.0035,1.0,1.0,,,,,not queried
+Zepto,Stationery & Crafts,Millennium,millennium,0.02,0.01,0.02,0.01,0.0076,0.0035,1.0,1.0,,,,,no selling listing
 Zepto,Stationery & Crafts,Physics Wallah,physicswallah,10.66,11.31,5.64,6.19,4.8446,5.386,2.0,2.0,,,,,not queried
-Zepto,Stationery & Crafts,Play-Doh,playdoh,0.39,0.4,0.34,0.34,0.1785,0.1894,1.0,1.0,,,,,not queried
-Zepto,Stationery & Crafts,Rangeela,rangeela,0.07,0.07,0.06,0.06,0.0306,0.0337,2.0,2.0,,,,,not queried
-Zepto,Stationery & Crafts,Ratnas,ratnas,13.42,13.1,9.53,10.11,6.1012,6.2378,45.0,46.0,,,,,not queried
-Zepto,Stationery & Crafts,Skillmatics,skillmatics,8.92,8.78,6.59,6.46,4.0545,4.1803,11.0,8.0,,,,,not queried
-Zepto,Stationery & Crafts,Smartivity,smartivity,0.34,0.06,0.27,0.04,0.1531,0.0283,3.0,3.0,,,,,not queried
+Zepto,Stationery & Crafts,Play-Doh,playdoh,0.39,0.4,0.34,0.34,0.1785,0.1894,1.0,1.0,742.0,2.56,5.0,False,found
+Zepto,Stationery & Crafts,Rangeela,rangeela,0.07,0.07,0.06,0.06,0.0306,0.0337,2.0,2.0,,,,,no selling listing
+Zepto,Stationery & Crafts,Ratnas,ratnas,13.42,13.1,9.53,10.11,6.1012,6.2378,45.0,46.0,,,,,no selling listing
+Zepto,Stationery & Crafts,Skillmatics,skillmatics,8.92,8.78,6.59,6.46,4.0545,4.1803,11.0,8.0,43504.0,293.27,112.0,False,found
+Zepto,Stationery & Crafts,Smartivity,smartivity,0.34,0.06,0.27,0.04,0.1531,0.0283,3.0,3.0,29441.0,220.76,51.0,False,found
 Zepto,Stationery & Crafts,Steelgrip,steelgrip,0.03,0.17,0.03,0.15,0.0142,0.0824,1.0,1.0,,,,,no selling listing
-Zepto,Stationery & Crafts,Sterling,sterling,0.03,0.0,0.02,0.0,0.0137,0.0,4.0,3.0,,,,,not queried
+Zepto,Stationery & Crafts,Sterling,sterling,0.03,0.0,0.02,0.0,0.0137,0.0,4.0,3.0,,,,,no selling listing
 Zepto,Stationery & Crafts,Toyshine,toyshine,63.03,58.55,24.04,25.08,28.6477,27.8822,15.0,15.0,18119.0,93.85,500.0,True,found
-Zepto,Stationery & Crafts,Webby,webby,0.99,1.35,0.62,0.8,0.4515,0.6422,5.0,5.0,,,,,not queried
-Zepto,Stationery & Crafts,Wembley,wembley,9.42,10.9,4.99,5.72,4.2805,5.1897,8.0,5.0,,,,,not queried
-Zepto,Stationery & Crafts,Youreka,youreka,0.02,0.03,0.02,0.02,0.0112,0.0119,1.0,1.0,,,,,not queried
+Zepto,Stationery & Crafts,Webby,webby,0.99,1.35,0.62,0.8,0.4515,0.6422,5.0,5.0,2336.0,10.08,93.0,False,found
+Zepto,Stationery & Crafts,Wembley,wembley,9.42,10.9,4.99,5.72,4.2805,5.1897,8.0,5.0,40326.0,250.65,232.0,False,found
+Zepto,Stationery & Crafts,Youreka,youreka,0.02,0.03,0.02,0.02,0.0112,0.0119,1.0,1.0,2.0,0.01,2.0,False,found
 Zepto,Steel Utensils,Anjali,anjali,1.31,1.61,0.93,1.36,0.5687,0.8451,12.0,9.0,14592.0,75.76,233.0,False,found
 Zepto,Steel Utensils,BAY6,bay6,8.11,5.41,2.95,2.27,3.5243,2.8497,13.0,15.0,,,,,no selling listing
 Zepto,Steel Utensils,BLACKCARROT,blackcarrot,0.81,0.75,0.23,0.26,0.352,0.3922,1.0,2.0,233.0,2.73,70.0,False,found

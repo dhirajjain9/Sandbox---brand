@@ -1,0 +1,8 @@
+brand,verdict
+Klassic,"same company - diyas, urlis, decor (seller ETrade Online, which also sells Nayra); kept"
+Nayra,"same company - metal plant stands (sellers ETrade Online, NAYRA HOUSE WARE); kept"
+Johnson,"same company - H&R Johnson bathroomware (toilets, faucets), matches quick-commerce Bathroom Essentials; kept. Note: owned by Prism Johnson, a listed company - exclusion is the user's call"
+Sss,"different companies (hearing-aid parts, wax pencils, blades); quick-commerce Sss is Sports & Gym; excluded"
+Sterling,different company (shoe racks); quick-commerce Sterling is Stationery & Crafts; excluded
+"Marvel, CIR, Head, Police, Action, Genie, Ss, Dreamland, Krama, Wiki, Ekta, Mayor, Stag, Reach, Aastha, Majik, GODS, Win, Shape, Premium, Vicky, Zebra, Submarine",not checked: outside the target as mostly non-home on Amazon
+"Genius, Go Green, Vipin, mtl, Rooted, Greenland, Millennium, Bio, Avro, Cock, Edd, Kalas, Mata, Trans",no selling listing under the exact name; in alias_check_pending.tsv

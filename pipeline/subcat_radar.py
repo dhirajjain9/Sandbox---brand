@@ -36,6 +36,7 @@ W2_BANDS = "data/raw/helium10/wave2/partA_bands2"
 W2_BANDED = ["Wall Decor", "Showpieces & Figurines", "Vases", "Artificial Flowers", "Candles", "Clocks", "Photo Frames",
              "Wall Lamps", "LED Bulbs", "Party Decorations", "Gift Hampers", "Night Lights"]
 W3 = "data/raw/helium10/wave3/partA_final"
+W4 = "data/raw/helium10/wave4/partA_final"
 CAT_MARKET = "runs/_categories/category_market.csv"
 QC_MATCH = "runs/_taxonomy/qcom_amazon_match.csv"
 QC_RCA = "data/raw/gobblecube/rca_JulOct.csv.gz"
@@ -61,6 +62,31 @@ QC_NAME_RULES = {
     "Home Safety & Security": r"\bsafe locker|digital safe|smoke detector|fire extinguisher|door alarm|security alarm",
     "Deity Idols & Frames": r"\bidol|murti|god photo|deity|bhagwan",
     "Pooja Thalis & Sets": r"pooja thali|puja thali|aarti thali|thali set"}
+# Gardening (wave 4). The leaf matcher ran before these sub-categories existed: in the gardening aisles live potted
+# plants had gone to Artificial Plants and fresh rose/carnation bouquets to Artificial Flowers, and outside them gym and
+# disposable gloves had gone to Gardening Tools and lotus seeds (pooja) to Live Plants. Products in a gardening aisle are
+# matched by name (first rule wins; None = no home sub-category, e.g. fresh-cut flowers); products elsewhere keep a
+# gardening sub-category only if the name says gardening; fresh bouquets never count as Artificial Flowers.
+QC_GARDEN_AISLE = r"garden|plant"
+QC_ARTIFICIAL = r"artificial|fake|faux|crochet|satin|plastic flower|paper flower|ribbon|everlasting|preserved"
+QC_FRESH_FLOWERS = r"bouquet|\broses?\b|carnation|orchid|lil(y|ies)\b|gerbera|tulip|single flower|flower box|flower basket"
+QC_GARDEN_RULES = [
+    ("Plant Stands", r"plant stand|pot stand|planter stand|plant rack"),
+    ("Soil, Fertiliser & Plant Care", r"soil|fertili|compost|coco ?peat|cocopeat|manure|neem|potting mix|perlite|vermi|plant food|"
+                                      r"pesticide|insecticide|fungicide|growth promoter|sprayer|bone meal|epsom|mulch|plant tonic|booster"),
+    ("Seeds & Bulbs", r"\bseeds?\b|\bbulbs?\b"),
+    ("Plant Supports & Trellises", r"trellis|plant support|support stick|stake|netting|plant clip|garden net"),
+    ("Watering Equipment", r"watering|\bhose|sprinkler|drip|nozzle|spray gun"),
+    ("Gardening Tools", r"trowel|pruner|pruning|shears?\b|cutter|rake|gloves|garden tool|gardening tool|weeder|digger|khurpi|cultivator|tool set|tool kit"),
+    ("Grow Kits & Grow Lights", r"grow kit|grow light|hydroponic|germination|growing kit|diy kit"),
+    ("Garden Decor & Solar Lights", r"pebble|solar|statue|figurine|wind chime|fountain|garden decor|gnome|garden light"),
+    ("Hanging & Railing Planters", r"hanging|railing"),
+    ("Artificial Flowers", QC_ARTIFICIAL),
+    (None, QC_FRESH_FLOWERS),
+    ("Live Plants", r"\bplants?\b|bamboo|succulent|cactus|bonsai|palm\b|sansevieria|aglaonema|tulsi|money plant|snake plant|"
+                    r"jade|peace lily|syngonium|pothos|philodendron|zz\b|rubber plant|areca|croton|anthurium"),
+    ("Flower Pots & Planters", r"\bpots?\b|planter|grow bag|gamla|plant bag|saucer")]
+QC_GARDEN_NAME = r"garden|plant|soil|seed|pot\b|planter|compost|fertili|trowel|pruner|hose|sprinkler|watering|cocopeat|bulb"
 DEFAULT_MEANINGFUL_RS_YR = 1e7   # no Parameters tab in the workbook: Rs 1 Cr a year
 OUTPUT_NAMES = ["Demand Size", "Momentum", "Qcomm Traction", "Price Resilience", "Room to Win", "Economics"]
 
@@ -321,7 +347,7 @@ def verify(model=None, path=WB, n_show=8):
 # ------------------------------------------------------------------------------------------------ our Amazon data
 def group_map():
     gm = {}
-    for w in (1, 2, 3):
+    for w in (1, 2, 3, 4):
         gm.update(json.load(open(f"runs/_target/waves/wave{w}_subcats.json")))
     cm = pd.read_csv(CAT_MARKET)
     gm.update(cm.drop_duplicates("subcategory").set_index("subcategory").group.to_dict())
@@ -360,12 +386,13 @@ def load_amazon():
         d["sub_category"] = names.get(_slug(label), label)
         d["wave"] = 2
         parts.append(d)
-    for f in sorted(glob.glob(os.path.join(W3, "w3_cat_*.csv"))):
-        label = os.path.basename(f)[len("w3_cat_"):-4]
-        d = pd.read_csv(f, low_memory=False)
-        d["sub_category"] = names.get(_slug(label), label)
-        d["wave"] = 3
-        parts.append(d)
+    for w, folder in ((3, W3), (4, W4)):
+        for f in sorted(glob.glob(os.path.join(folder, f"w{w}_cat_*.csv"))):
+            label = os.path.basename(f)[len(f"w{w}_cat_"):-4]
+            d = pd.read_csv(f, low_memory=False)
+            d["sub_category"] = names.get(_slug(label), label)
+            d["wave"] = w
+            parts.append(d)
     cols = ["sub_category", "wave", "ASIN", "Title", "Brand", "Category", "Subcategory", "Price", "ASIN Sales", "ASIN Revenue",
             "Sales Year Over Year (%)", "Last Year Sales", "Sales Trend (90 days) (%)", "Price Trend (90 days) (%)",
             "Listing Age (Months)", "Weight", "Review Count", "Reviews Rating", "snapshot"]
@@ -471,6 +498,20 @@ def load_qcom(a):
         free = p.sub_category.isna() | ((p.method == "model") & (sc_name != "Deity Idols & Frames"))
         hit = free & p.name.astype(str).str.contains(pat, case=False, regex=True)
         p.loc[hit, "sub_category"] = sc_name
+    import re as _re
+    name = p.name.astype(str).str.lower()
+    garden_subs = {s for s, _ in QC_GARDEN_RULES if s and s != "Artificial Flowers"}
+    in_aisle = p.Category.astype(str).str.contains(QC_GARDEN_AISLE, case=False, regex=True)
+    def garden_rule(n):
+        for s, pat in QC_GARDEN_RULES:
+            if _re.search(pat, n):
+                return s
+        return None
+    p.loc[in_aisle, "sub_category"] = name[in_aisle].map(garden_rule)
+    stray = ~in_aisle & p.sub_category.isin(garden_subs) & ~name.str.contains(QC_GARDEN_NAME, regex=True)
+    p.loc[stray, "sub_category"] = np.nan
+    fresh = (p.sub_category == "Artificial Flowers") & name.str.contains(QC_FRESH_FLOWERS, regex=True) & ~name.str.contains(QC_ARTIFICIAL, regex=True)
+    p.loc[fresh, "sub_category"] = np.nan
     cov = {"qcom_sales_total": p.sales.sum(), "qcom_sales_matched_leaf": p.loc[p.method.isin(["rule", "model"]), "sales"].sum(),
            "qcom_sales_mapped": p.loc[p.sub_category.notna(), "sales"].sum(),
            "leaves_matched": p.loc[p.method.isin(["rule", "model"]), "amazon_leaf"].nunique(),

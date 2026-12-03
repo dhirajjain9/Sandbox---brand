@@ -14,92 +14,93 @@ Model: `data/raw/models/Subcategory_Radar_Sandbox.xlsx` (settings, scales, floor
 - Air Purifiers: engine 71.1 / - / 20.0 / 93.4 / 55.2 / 96.0 | Low priority #7; workbook 71.1 / - / 20.0 / 93.4 / 55.2 / 96.0 | Low priority #7
 - Water Heaters & Geysers: engine 87.9 / - / 20.0 / 79.6 / 44.9 / 91.3 | Low priority #8; workbook 87.9 / - / 20.0 / 79.6 / 44.9 / 91.3 | Low priority #8
 
-- LibreOffice recalculated the filled workbook: vs the Python engine (workbook semantics), tier mismatches 0, rank mismatches 0, output-score mismatches 0 over 112 sub-categories; Summary top 5 = Candles, Bedsheets, Artificial Flowers, Flasks & Thermos, Table Linen.
+- LibreOffice recalculated the filled workbook: vs the Python engine (workbook semantics), tier mismatches 0, rank mismatches 0, output-score mismatches 0 over 123 sub-categories; Summary top 5 = Electric Kettles, Bedsheets, Flasks & Thermos, Candles, Table Linen.
 
 ## Tier counts
 
-- Low priority: 100
-- Worth a look: 11
+- Low priority: 108
+- Worth a look: 13
 - Priority: 1
+- Below size gate: 1
 
 ## Top 25
 
 | # | Sub-category | Group | Demand | Momentum | Qcomm | Price res. | Room | Economics | Cleared | Tier | Rs Cr/mo |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Candles | Home Decor & Gifting | 65 | 75 | 80 | 60 | 63 | 36 | 5/6 | Priority | 14.8 |
-| 2 | Bedsheets | Home Furnishing | 90 | 67 | 89 | 35 | 92 | 51 | 4/6 | Worth a look | 47.5 |
-| 3 | Artificial Flowers | Home Decor & Gifting | 78 | 66 | 85 | 41 | 76 | 39 | 4/6 | Worth a look | 20.2 |
-| 4 | Flasks & Thermos | Kitchen Storage & Bottles | 86 | 66 | 63 | 53 | 50 | 64 | 4/6 | Worth a look | 41.2 |
-| 5 | Table Linen | Home Furnishing | 66 | 77 | 61 | 43 | 82 | 51 | 4/6 | Worth a look | 15.9 |
-| 6 | Air Fryers | Appliances | 83 | 79 | 51 | 64 | 37 | 63 | 4/6 | Worth a look | 129.9 |
-| 7 | Air Purifiers | Appliances | 72 | 75 | 32 | 84 | 42 | 67 | 4/6 | Worth a look | 111.9 |
-| 8 | Electric Kettles | Appliances | 79 | 63 | 65 | 35 | 68 | 59 | 4/6 | Worth a look | 30.9 |
-| 9 | Pillows | Home Furnishing | 74 | 62 | 69 | 27 | 71 | 54 | 4/6 | Worth a look | 25.1 |
-| 10 | Induction Cooktops | Appliances | 75 | 63 | 60 | 49 | 35 | 63 | 4/6 | Worth a look | 47.2 |
-| 11 | Water Purifiers | Appliances | 77 | 61 | 14 | 87 | 35 | 63 | 4/6 | Worth a look | 130.7 |
-| 12 | Kitchen Chimneys | Appliances | 61 | 76 | 0 | 62 | 14 | 64 | 4/6 | Worth a look | 46.1 |
-| 13 | Curtains | Home Furnishing | 72 | 83 | 67 | 55 | 58 | 53 | 3/6 | Low priority | 21.6 |
-| 14 | Kitchen Storage Containers | Kitchen Storage & Bottles | 93 | 34 | 79 | 39 | 96 | 40 | 3/6 | Low priority | 51.4 |
-| 15 | Mixer Grinders | Appliances | 87 | 33 | 59 | 80 | 57 | 61 | 3/6 | Low priority | 110.7 |
-| 16 | Serveware | Kitchen & Dining | 86 | 35 | 77 | 46 | 86 | 45 | 3/6 | Low priority | 31.8 |
-| 17 | Kitchen Tools & Utensils | Kitchen & Dining | 95 | 36 | 79 | 29 | 91 | 42 | 3/6 | Low priority | 54.3 |
-| 18 | Bakeware | Kitchen & Dining | 82 | 38 | 90 | 43 | 80 | 35 | 3/6 | Low priority | 22.1 |
-| 19 | Showpieces & Figurines | Home Decor & Gifting | 67 | 49 | 59 | 56 | 74 | 62 | 3/6 | Low priority | 18.8 |
-| 20 | Party Decorations | Home Decor & Gifting | 53 | 93 | 67 | 65 | 38 | 48 | 3/6 | Low priority | 11.1 |
-| 21 | Mops & Mopping Supplies | Cleaning & Household | 80 | 21 | 84 | 75 | 52 | 48 | 3/6 | Low priority | 25.7 |
-| 22 | Bath Towels | Home Furnishing | 73 | 60 | 92 | 25 | 64 | 42 | 3/6 | Low priority | 18.3 |
-| 23 | Vacuum Cleaners | Appliances | 80 | 45 | 40 | 77 | 34 | 65 | 3/6 | Low priority | 151.2 |
-| 24 | Water Bottles | Kitchen Storage & Bottles | 86 | 35 | 75 | 31 | 66 | 46 | 3/6 | Low priority | 30.2 |
-| 25 | Pooja Supplies | Pooja | 89 | 17 | 96 | 44 | 64 | 29 | 3/6 | Low priority | 29.6 |
+| 1 | Electric Kettles | Appliances | 81 | 62 | 67 | 35 | 68 | 60 | 5/6 | Priority | 30.9 |
+| 2 | Bedsheets | Home Furnishing | 91 | 66 | 90 | 35 | 93 | 53 | 4/6 | Worth a look | 47.5 |
+| 3 | Flasks & Thermos | Kitchen Storage & Bottles | 88 | 65 | 65 | 53 | 50 | 65 | 4/6 | Worth a look | 41.2 |
+| 4 | Candles | Home Decor & Gifting | 69 | 75 | 82 | 60 | 64 | 37 | 4/6 | Worth a look | 14.8 |
+| 5 | Table Linen | Home Furnishing | 69 | 76 | 63 | 42 | 83 | 52 | 4/6 | Worth a look | 15.9 |
+| 6 | Air Fryers | Appliances | 84 | 78 | 52 | 63 | 37 | 63 | 4/6 | Worth a look | 129.9 |
+| 7 | Air Purifiers | Appliances | 73 | 74 | 33 | 84 | 41 | 66 | 4/6 | Worth a look | 111.9 |
+| 8 | Showpieces & Figurines | Home Decor & Gifting | 70 | 48 | 61 | 55 | 73 | 63 | 4/6 | Worth a look | 18.8 |
+| 9 | Pillows | Home Furnishing | 76 | 61 | 70 | 26 | 72 | 55 | 4/6 | Worth a look | 25.1 |
+| 10 | Artificial Flowers | Home Decor & Gifting | 67 | 65 | 65 | 39 | 77 | 40 | 4/6 | Worth a look | 14.5 |
+| 11 | Induction Cooktops | Appliances | 77 | 63 | 61 | 48 | 35 | 63 | 4/6 | Worth a look | 47.2 |
+| 12 | Water Purifiers | Appliances | 79 | 60 | 16 | 87 | 36 | 63 | 4/6 | Worth a look | 130.7 |
+| 13 | Irons | Appliances | 79 | 29 | 65 | 66 | 34 | 61 | 4/6 | Worth a look | 31.0 |
+| 14 | Kitchen Chimneys | Appliances | 62 | 75 | 0 | 61 | 15 | 64 | 4/6 | Worth a look | 46.1 |
+| 15 | Curtains | Home Furnishing | 74 | 83 | 69 | 55 | 59 | 54 | 3/6 | Low priority | 21.6 |
+| 16 | Kitchen Storage Containers | Kitchen Storage & Bottles | 94 | 33 | 79 | 38 | 96 | 39 | 3/6 | Low priority | 51.3 |
+| 17 | Mixer Grinders | Appliances | 88 | 32 | 59 | 80 | 58 | 61 | 3/6 | Low priority | 110.7 |
+| 18 | Serveware | Kitchen & Dining | 87 | 35 | 77 | 45 | 86 | 45 | 3/6 | Low priority | 31.8 |
+| 19 | Kitchen Tools & Utensils | Kitchen & Dining | 95 | 36 | 79 | 28 | 91 | 42 | 3/6 | Low priority | 54.1 |
+| 20 | Party Decorations | Home Decor & Gifting | 57 | 93 | 69 | 64 | 39 | 48 | 3/6 | Low priority | 11.1 |
+| 21 | Bakeware | Kitchen & Dining | 84 | 37 | 90 | 42 | 81 | 36 | 3/6 | Low priority | 22.1 |
+| 22 | Mops & Mopping Supplies | Cleaning & Household | 82 | 22 | 84 | 75 | 54 | 49 | 3/6 | Low priority | 25.7 |
+| 23 | Bath Towels | Home Furnishing | 76 | 59 | 92 | 24 | 65 | 42 | 3/6 | Low priority | 18.3 |
+| 24 | Bathroom Fixtures | Bath & Laundry | 72 | 50 | 46 | 58 | 65 | 60 | 3/6 | Low priority | 22.1 |
+| 25 | Mugs | Kitchen & Dining | 62 | 38 | 77 | 57 | 77 | 39 | 3/6 | Low priority | 13.9 |
 
 ## Data coverage per metric (sub-categories with a value, of 112; ranked ones in brackets)
 
 | Metric | Name | With value | Note |
 |---|---|---|---|
-| 1a | Monthly revenue | 112 (112) | Amazon 30 days + quick commerce Sep-Oct monthly average |
-| 1b | Monthly units | 112 (112) | Amazon units + quick-commerce est. units (sales / selling price) |
+| 1a | Monthly revenue | 123 (122) | Amazon 30 days + quick commerce Sep-Oct monthly average |
+| 1b | Monthly units | 123 (122) | Amazon units + quick-commerce est. units (sales / selling price) |
 | 1c | Monthly search volume | 0 (0) | no source: blank |
-| 2a | Revenue growth, year on year | 112 (112) | listings with non-zero Sales YoY %: revenue / implied last-year revenue - 1 |
-| 2b | Revenue growth, last 3 months | 112 (112) | PROXY: Sales Trend (90 days) %, same aggregation |
+| 2a | Revenue growth, year on year | 123 (122) | listings with non-zero Sales YoY %: revenue / implied last-year revenue - 1 |
+| 2b | Revenue growth, last 3 months | 123 (122) | PROXY: Sales Trend (90 days) %, same aggregation |
 | 2c | Search trend (12 months) | 0 (0) | no source: blank |
-| 2d | Revenue from SKUs under 12 months old | 112 (112) | Listing Age < 12 months |
+| 2d | Revenue from SKUs under 12 months old | 123 (122) | Listing Age < 12 months |
 | 2e | Breakout SKUs | 0 (0) | no source: blank |
 | 2f | Top-SKU turnover | 0 (0) | no source: blank |
-| 3a | Qcomm platforms selling it | 112 (112) | platforms with mapped sales > 0 |
-| 3b | Qcomm share of revenue | 112 (112) |  |
-| 3f | Qcomm monthly revenue | 112 (112) |  |
-| 3g | Qcomm presence incl. broader aisle | 112 (112) | max(3a, platforms selling the aisle of the mapped products; group aisle when none map) |
+| 3a | Qcomm platforms selling it | 122 (121) | platforms with mapped sales > 0 |
+| 3b | Qcomm share of revenue | 122 (121) |  |
+| 3f | Qcomm monthly revenue | 122 (121) |  |
+| 3g | Qcomm presence incl. broader aisle | 123 (122) | max(3a, platforms selling the aisle of the mapped products; group aisle when none map) |
 | 3c | Qcomm growth | 0 (0) | no source: blank |
 | 3d | Restocks per slot per week | 0 (0) | no source: blank |
-| 3e | Format fit | 112 (112) | share of SKUs <= 3 kg (no max weight in the workbook; Black Box weight in pounds) |
-| 4h | Price paid vs median listing | 112 (112) | Amazon revenue / units / median listing price |
-| 4a | Price–sales link | 112 (112) | Spearman, price vs units, top 100 SKUs by revenue |
-| 4b | Premium share of revenue | 112 (112) |  |
-| 4c | Average price trend | 112 (112) | PROXY: Price Trend (90 days) %, same aggregation; not 3 months vs a year earlier |
+| 3e | Format fit | 123 (122) | share of SKUs <= 3 kg (no max weight in the workbook; Black Box weight in pounds) |
+| 4h | Price paid vs median listing | 123 (122) | Amazon revenue / units / median listing price |
+| 4a | Price–sales link | 123 (122) | Spearman, price vs units, top 100 SKUs by revenue |
+| 4b | Premium share of revenue | 123 (122) |  |
+| 4c | Average price trend | 123 (122) | PROXY: Price Trend (90 days) %, same aggregation; not 3 months vs a year earlier |
 | 4d | Average discount vs MRP | 0 (0) | no source: blank |
 | 4e | Sale-event lift | 0 (0) | no source: blank |
-| 4f | Branded share of revenue | 112 (112) | brand not Generic / blank |
+| 4f | Branded share of revenue | 123 (122) | brand not Generic / blank |
 | 4g | Branded search share | 0 (0) | no source: blank |
-| 5f | Brands selling | 112 (112) | non-generic brands with sales |
-| 5g | Leading brand share | 112 (112) |  |
-| 5b | Top-5 brand share | 112 (112) |  |
-| 5a | Brands of meaningful size | 112 (112) | brands with 30-day revenue x 12 >= Rs 1 Cr (no Parameters tab in the workbook) |
+| 5f | Brands selling | 123 (122) | non-generic brands with sales |
+| 5g | Leading brand share | 123 (122) |  |
+| 5b | Top-5 brand share | 123 (122) |  |
+| 5a | Brands of meaningful size | 123 (122) | brands with 30-day revenue x 12 >= Rs 1 Cr (no Parameters tab in the workbook) |
 | 5c | Meaningful brands with a D2C site | 0 (0) | no source: blank |
 | 5d | New-brand success | 0 (0) | no source: blank |
-| 5e | Price bands with demand | 112 (112) | bands <0.6x, 0.6-1x, 1-1.6x, >1.6x median price with >= 10% of revenue |
-| 6a | Average selling price | 112 (112) | (Amazon + qcom revenue) / (Amazon + qcom units) |
+| 5e | Price bands with demand | 123 (122) | bands <0.6x, 0.6-1x, 1-1.6x, >1.6x median price with >= 10% of revenue |
+| 6a | Average selling price | 123 (122) | (Amazon + qcom revenue) / (Amazon + qcom units) |
 | 6b | Damage and defect complaints | 0 (0) | no source: blank |
-| 6c | Average package weight | 112 (112) | order-weighted, kg |
+| 6c | Average package weight | 123 (122) | order-weighted, kg |
 | 6d | Ad intensity | 0 (0) | no source: blank |
 
 ## Caveats
 
 - **Festive window.** Amazon covers the 30 days to 26 Nov (wave 1) / 2 Dec (waves 2-3), right after Diwali; quick commerce is the Sep-Oct 2026 monthly average. Size and growth carry festive lift, unevenly by sub-category (gifting, decor, lights).
 - **Sales floors differ.** Wave 1 exports keep listings selling 5+ a month (20+ for Bakeware, Mugs, Glasses, Bottles, Flasks, Lunch Boxes, Spice; 50+ for Kitchen Tools, Storage Containers); waves 2-3 keep 20+. Brand counts (5f, 5a), price bands and medians are not fully like for like across waves; wave-1 sub-categories at floor 5 show more small brands and listings.
-- **Quick-commerce mapping.** Rs 665 Cr a month of quick-commerce sales in the export; 69% is matched to an Amazon leaf (528 leaves) and 59% lands on one of our sub-categories (324 leaves). 112 of 112 sub-categories have mapped quick-commerce sales; for the other 0 the quick-commerce metrics 3a/3b/3f are left blank (3g still uses the group's aisle). The leaf-to-sub-category map takes the sub-category holding most of that leaf's Amazon revenue. Quick-commerce units are estimated as sales / selling price.
-- **Blank vs zero.** The workbook's own formulas treat blank platform revenue as 0 (3a = 0 platforms, 3b = 0%, 3f = Rs 0) whenever Amazon revenue exists, so the filled workbook scores those 0 sub-categories with zeros. Scoring them as zeros (workbook behaviour) instead of blank changes the tier of 0 sub-categories.
+- **Quick-commerce mapping.** Rs 665 Cr a month of quick-commerce sales in the export; 69% is matched to an Amazon leaf (528 leaves) and 59% lands on one of our sub-categories (342 leaves). 122 of 112 sub-categories have mapped quick-commerce sales; for the other 1 the quick-commerce metrics 3a/3b/3f are left blank (3g still uses the group's aisle). The leaf-to-sub-category map takes the sub-category holding most of that leaf's Amazon revenue. Quick-commerce units are estimated as sales / selling price.
+- **Blank vs zero.** The workbook's own formulas treat blank platform revenue as 0 (3a = 0 platforms, 3b = 0%, 3f = Rs 0) whenever Amazon revenue exists, so the filled workbook scores those 1 sub-categories with zeros. Scoring them as zeros (workbook behaviour) instead of blank changes the tier of 0 sub-categories.
 - **Proxies and growth aggregation.** 2b uses Black Box Sales Trend (90 days) and 4c Price Trend (90 days), not 3-month-vs-3-month history. 2a, 2b and 4c are aggregated as revenue now / implied base revenue - 1, where each listing's base is its revenue / (1 + its %): the growth of the listing set, weighted by revenue. A plain revenue-weighted mean of the listing %s (columns *_wmean_raw in radar_inputs.csv) is dominated by a few listings at +1,000% to +400,000% (pooled listing YoY: median +17%, 99th percentile +4,100%) and gives a median sub-category YoY of +150%; the aggregate gives +16%. 2a covers only listings reporting a non-zero YoY (new listings have none); coverage in 2a_coverage.
 - **Not filled (no source yet):** 1c, 2c, 2e, 2f, 3c, 3d, 4d, 4e, 4g, 5c, 5d, 6b, 6d. Their weights drop out of each output's average, so Momentum rests on 2a/2b/2d and Economics on 6a/6c.
 - **Brands.** Brand names case-folded; Generic / blank / (no brand) count as unbranded and are excluded from 5f, 5g, 5b, 5a.
-- **Revenue check vs runs/_categories/category_market.csv:** 112 sub-categories compared; median difference +0.0%, 112 within 3%, largest Cutlery +1.2%; total Rs 2,090 Cr vs Rs 2,090 Cr.
+- **Revenue check vs runs/_categories/category_market.csv:** 123 sub-categories compared; median difference +0.0%, 123 within 3%, largest Cutlery +1.2%; total Rs 2,119 Cr vs Rs 2,119 Cr.
 - Data-quality ASIN exclusions (pipeline/data_quality.json) applied; wave 2 products seen only on 27 Nov are excluded.
