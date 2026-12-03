@@ -1,0 +1,444 @@
+brand,key,why,top5_in_subcategories,benchmark_for,subcategories_selling,category_revenue_cr_month,main_group,brand_pull_done,brand_pull_capped_500,amazon_30d_lakh_brand_pull,to_extract,likely_capped,batch
+Aquaguard,aquaguard,Excluded: Established (workbook),1,Water Purifiers #1 (34%),3,43.61,Appliances,no,False,,True,True,B03
+Native by UC,nativebyuc,Not on our lists,1,Water Purifiers #2 (25%),3,32.69,Appliances,no,False,,True,True,B05
+A. O. Smith,aosmith,Excluded: Established (workbook),1,Water Heaters / Geysers #2 (17%),2,24.88,Appliances,no,False,,True,True,B08
+Sujata,sujata,Excluded: Established (workbook),1,Mixer Grinders #1 (18%),15,22.33,Appliances,no,False,,True,True,B09
+Faber,faber,Not on our lists,1,Kitchen Chimneys #1 (36%),12,22.14,Appliances,no,False,,True,True,B10
+ELICA,elica,Not on our lists,2,Kitchen Chimneys #2 (36%); Gas Stoves #3 (7%),3,19.89,Appliances,no,False,,True,True,B11
+amazon basics,amazonbasics,Not on our lists,9,"Home Safety & Security #2 (13%); Ladders #3 (16%); Cloth Drying Stands #2 (11%); Curtains #5 (6%); Clothes Covers & Storage Bags #3 (7%); Drawer & Wardrobe Organisers #4 (6%); Foil, Cling Wrap & Baking Paper #2 (22%); Bathroom Hardware #5 (3%); Shower Curtains & Rods #3 (10%)",68,18.51,Home Improvement & Tools,no,False,,True,True,B26
+Amazon Brand - Solimo,amazonbrandsolimo,Not on our lists,7,Kitchen Storage Containers #1 (9%); Comforters & Quilts #1 (23%); Clocks #2 (10%); Laundry Baskets & Bags #1 (30%); Tissues & Paper Towels #4 (8%); Flower Pots & Planters #3 (6%); Photo Frames #3 (5%),51,17.75,Kitchen Storage & Bottles,no,False,,True,True,B39
+V-Guard,vguard,Excluded: Established (workbook),2,Water Heaters / Geysers #5 (10%); Table & Pedestal Fans #2 (12%),14,17.11,Appliances,no,False,,True,True,B12
+Ninja,ninja,Not on our lists,1,Air Fryers #3 (11%),1,13.21,Appliances,no,False,,True,True,B14
+BonKaso,bonkaso,Not on our lists,7,Ladders #2 (27%); Mops & Mopping Supplies #5 (8%); Shelves & Drawer Units #1 (9%); Plant Stands #3 (11%); Ironing Boards & Accessories #5 (5%); Flower Pots & Planters #2 (9%); Hanging & Railing Planters #2 (15%),20,9.67,Home Improvement & Tools,no,False,,True,True,B27
+IBELL,ibell,Not on our lists,5,Induction Cooktops #4 (7%); Power Tools #3 (7%); Sandwich Makers #3 (14%); Oven Toaster Grills #5 (7%); Hand Tools & Tool Kits #5 (3%),27,8.76,Appliances,no,False,,True,True,B15
+Amazon Brand – Presto!,amazonbrandpresto,Not on our lists,4,Garbage Bags #1 (47%); Tissues & Paper Towels #3 (13%); Mops & Mopping Supplies #4 (11%); Cleaning Cloths & Dusters #3 (6%),9,8.08,Cleaning & Household,no,False,,True,True,B21
+Pureit,pureit,Not on our lists,1,Water Purifiers #5 (6%),1,7.71,Appliances,no,False,,True,True,B16
+Story@Home,storyhome,In target list,5,Curtains #1 (14%); Bedsheets #1 (8%); Sofa Covers #5 (5%); Shower Curtains & Rods #2 (18%); Bath Towels #5 (5%),16,7.27,Home Furnishing,no,False,,True,True,B24
+DeLonghi,delonghi,Not on our lists,1,Coffee Makers #1 (39%),1,7.12,Appliances,no,False,,True,True,B17
+Coway,coway,Excluded: Established (workbook),0,,1,6.21,Appliances,no,False,,True,True,B18
+Murphy,murphy,Not on our lists,2,Wall Lamps #1 (47%); Ceiling Lights #3 (7%),4,5.85,Lighting & Electricals,no,False,,True,True,B45
+Godrej Security Solutions,godrejsecuritysolutions,Excluded: Established (workbook),1,Home Safety & Security #1 (23%),2,5.21,Home Improvement & Tools,no,False,,True,True,B28
+Kuber Industries,kuberindustries,Not on our lists,4,Clothes Covers & Storage Bags #5 (4%); Storage Boxes & Baskets #2 (5%); Laundry Baskets & Bags #3 (8%); Buckets & Bowls #1 (23%),37,5.05,Storage & Organisation,no,False,,True,True,B46
+Vinod,vinod,Not on our lists,2,Kadhais & Woks #1 (15%); Tawas & Griddles #5 (4%),11,4.61,Kitchen & Dining,no,False,,True,True,B35
+Godrej Locking Solutions and Systems,godrejlockingsolutionsandsystems,Not on our lists,3,Door Hardware & Locks #1 (35%); Home Safety & Security #4 (7%); Cabinet & Furniture Hardware #3 (6%),3,4.55,Home Improvement & Tools,no,False,,True,True,B29
+MILTON Pro cook,miltonprocook,Not on our lists,1,Cookware Sets #2 (14%),6,4.39,Kitchen & Dining,no,False,,True,True,B36
+Go24 pexpo,go24pexpo,Not on our lists,2,Flasks & Thermos #3 (9%); Water Bottles #3 (6%),2,4.36,Kitchen Storage & Bottles,no,False,,True,True,B44
+La Opala,laopala,Excluded: Established (workbook),1,Dinner Sets #1 (27%),4,4.05,Kitchen & Dining,no,False,,True,True,B37
+Polycab,polycab,Excluded: Established (workbook),0,,2,3.34,Appliances,no,False,,True,True,B20
+Rico,rico,Not on our lists,1,Juicers #4 (8%),6,2.54,Appliances,no,False,,True,False,B48
+Hindware,hindware,Excluded: Established (workbook),1,Bathroom Fixtures #2 (10%),6,2.41,Bath & Laundry,no,False,,True,False,B48
+Titan,titan,Not on our lists,1,Clocks #1 (16%),1,2.35,Home Decor & Gifting,no,False,,True,False,B53
+Panasonic,panasonic,Excluded: Established (workbook),1,Rice Cookers #3 (11%),11,2.32,Appliances,no,False,,True,False,B48
+Treo,treo,Excluded: Established (workbook),0,,9,2.11,Kitchen Storage & Bottles,no,False,,True,False,B62
+LAVNA,lavna,Not on our lists,1,Home Safety & Security #3 (9%),2,2.08,Home Improvement & Tools,no,False,,True,False,B57
+CÜRAA,craa,Not on our lists,1,Spice Racks & Organisers #1 (23%),4,2.02,Kitchen Storage & Bottles,no,False,,True,False,B62
+Nilkamal,nilkamal,Not on our lists,1,Shoe Racks #2 (9%),5,2.01,Storage & Organisation,no,False,,True,False,B65
+Spotzero By Milton,spotzerobymilton,Not on our lists,1,Mops & Mopping Supplies #2 (14%),8,1.89,Cleaning & Household,no,False,,True,False,B49
+FLIPZON,flipzon,Not on our lists,1,Ironing Boards & Accessories #4 (7%),6,1.78,Storage & Organisation,no,False,,True,False,B66
+VRB Dec,vrbdec,Not on our lists,2,Artificial Flowers #3 (7%); Candles #3 (6%),14,1.74,Home Decor & Gifting,no,False,,True,False,B53
+Ingco,ingco,Not on our lists,1,Power Tools #4 (7%),3,1.67,Home Improvement & Tools,no,False,,True,False,B58
+CareFoam,carefoam,Not on our lists,1,Pillows #5 (8%),3,1.58,Home Furnishing,no,False,,True,False,B56
+Taparia,taparia,Excluded: Established (workbook),1,Hand Tools & Tool Kits #2 (8%),5,1.48,Home Improvement & Tools,no,False,,True,False,B58
+PulGos,pulgos,Not on our lists,2,Decorative Lamps #1 (30%); Hangers #5 (6%),16,1.48,Storage & Organisation,no,False,,True,False,B66
+Barebeauty,barebeauty,Not on our lists,1,Wallpaper & Wall Stickers #1 (26%),4,1.47,Home Improvement & Tools,no,False,,True,False,B58
+Homehop,homehop,Not on our lists,1,Garden Decor & Solar Lights #1 (32%),3,1.43,Gardening,no,False,,True,False,B50
+Om Shanthi POOJA MADE PURE,omshanthipoojamadepure,Not on our lists,2,"Pooja Supplies #1 (15%); Pooja Lamps, Diyas & Bells #4 (5%)",3,1.41,Pooja,no,False,,True,False,B64
+Outlay Home,outlayhome,Not on our lists,1,Sofa Covers #3 (10%),4,1.3,Home Furnishing,no,False,,True,False,B56
+Misamo Enterprise,misamoenterprise,Not on our lists,1,Kitchen Tools & Utensils #5 (2%),4,1.2,Kitchen & Dining,no,False,,True,False,B60
+DeckUp,deckup,Not on our lists,1,Shoe Racks #3 (8%),1,1.17,Storage & Organisation,no,False,,True,False,B66
+Nespresso,nespresso,Not on our lists,1,Coffee Makers #5 (6%),1,1.13,Appliances,no,False,,True,False,B48
+VOLO,volo,Not on our lists,2,Door Hardware & Locks #3 (9%); Cabinet & Furniture Hardware #2 (9%),8,1.08,Home Improvement & Tools,no,False,,True,False,B58
+IFFCO URBAN GARDENS,iffcourbangardens,Not on our lists,1,"Soil, Fertiliser & Plant Care #2 (12%)",4,1.07,Gardening,no,False,,True,False,B51
+Shri & Sam,shrisam,Not on our lists,1,Dinner Sets #4 (6%),7,1.06,Kitchen & Dining,no,False,,True,False,B60
+O-Zone,ozone,Excluded: Established (workbook),1,Home Safety & Security #5 (5%),2,1.03,Home Improvement & Tools,no,False,,True,False,B58
+HOOBRO,hoobro,Not on our lists,1,Shoe Racks #4 (6%),3,1.0,Storage & Organisation,no,False,,True,False,B66
+GLOBOMOTIVE,globomotive,Not on our lists,1,Electrical Accessories #2 (11%),2,1.0,Home Improvement & Tools,no,False,,True,False,B58
+Shreeji Creations,shreejicreations,Not on our lists,1,"Pooja Lamps, Diyas & Bells #2 (7%)",1,0.98,Pooja,no,False,,True,False,B64
+SELVEL Giving shape to life!,selvelgivingshapetolife,Not on our lists,1,Serveware #5 (3%),2,0.96,Kitchen & Dining,no,False,,True,False,B60
+TRIDENT,trident,Not on our lists,1,Bath Towels #1 (14%),1,0.96,Home Furnishing,no,False,,True,False,B56
+LUXEOASIS,luxeoasis,Not on our lists,1,Decorative Trays & Bowls #2 (18%),1,0.89,Home Decor & Gifting,no,False,,True,False,B54
+Kleenest,kleenest,Not on our lists,1,"Scrubs, Sponges & Brushes #3 (10%)",1,0.88,Cleaning & Household,no,False,,True,False,B49
+Perch,perch,Excluded: Established (workbook),0,,5,0.88,Kitchen Storage & Bottles,no,False,,True,False,B63
+LAPO,lapo,Not on our lists,1,Cabinet & Furniture Hardware #1 (10%),6,0.86,Home Improvement & Tools,no,False,,True,False,B58
+Bodhi House,bodhihouse,Not on our lists,1,Dinner Sets #5 (6%),4,0.82,Kitchen & Dining,no,False,,True,False,B60
+The Artment your artistic apartment,theartmentyourartisticapartment,Not on our lists,1,Storage Boxes & Baskets #1 (7%),3,0.79,Storage & Organisation,no,False,,True,False,B66
+Zureni,zureni,Not on our lists,1,Brooms & Dustpans #1 (22%),7,0.78,Cleaning & Household,no,False,,True,False,B49
+INDIAN ART VILLA,indianartvilla,Not on our lists,1,Glasses #2 (6%),10,0.78,Kitchen & Dining,no,False,,True,False,B61
+DODGE 'N WOLVES,dodgenwolves,Not on our lists,1,"Scrubs, Sponges & Brushes #4 (8%)",4,0.76,Cleaning & Household,no,False,,True,False,B49
+SMARTTEX,smarttex,Not on our lists,1,Shelves & Drawer Units #3 (7%),2,0.76,Storage & Organisation,no,False,,True,False,B66
+EMBOX,embox,Not on our lists,1,Extension Boards #4 (10%),3,0.74,Lighting & Electricals,no,False,,True,False,B63
+CABLET,cablet,Not on our lists,1,Extension Boards #3 (12%),1,0.74,Lighting & Electricals,no,False,,True,False,B64
+Nippon Paint,nipponpaint,Excluded: Established (workbook),1,Paint & Painting Tools #1 (21%),3,0.72,Home Improvement & Tools,no,False,,True,False,B58
+Clay Craft,claycraft,Not on our lists,1,Mugs #2 (7%),5,0.7,Kitchen & Dining,no,False,,True,False,B61
+Rushwak,rushwak,Not on our lists,1,"Scrubs, Sponges & Brushes #5 (3%)",8,0.68,Cleaning & Household,no,False,,True,False,B49
+Godrej,godrej,Excluded: Established (workbook),1,Door Hardware & Locks #4 (7%),3,0.67,Home Improvement & Tools,no,False,,True,False,B58
+CURATED CART,curatedcart,Not on our lists,1,Bakeware #4 (4%),6,0.67,Kitchen & Dining,no,False,,True,False,B61
+SPHINX,sphinx,Not on our lists,1,Vases #3 (11%),5,0.66,Home Decor & Gifting,no,False,,True,False,B54
+SHARP,sharp,Excluded: Established (workbook),0,,2,0.65,Appliances,no,False,,True,False,B48
+HOMEKART,homekart,Not on our lists,1,Comforters & Quilts #4 (5%),4,0.65,Home Furnishing,no,False,,True,False,B56
+Xtore,xtore,Not on our lists,1,Showpieces & Figurines #4 (3%),5,0.6,Home Decor & Gifting,no,False,,True,False,B54
+YETI,yeti,Not on our lists,1,Toilet Brushes #1 (21%),2,0.59,Bath & Laundry,no,False,,True,False,B48
+Asian Paints,asianpaints,Excluded: Listed: Asian Paints,1,Paint & Painting Tools #2 (14%),4,0.57,Home Improvement & Tools,no,False,,True,False,B59
+Alpine Willow,alpinewillow,Not on our lists,1,Pooja Mandir & Chowki #2 (10%),2,0.57,Pooja,no,False,,True,False,B64
+ANCHOR,anchor,Excluded: Established (workbook),0,,5,0.55,Home Improvement & Tools,no,False,,True,False,B59
+BLOOMBUDDY,bloombuddy,Not on our lists,1,"Soil, Fertiliser & Plant Care #4 (7%)",1,0.54,Gardening,no,False,,True,False,B51
+UN1QUE,un1que,Not on our lists,1,Electrical Accessories #5 (5%),3,0.54,Home Improvement & Tools,no,False,,True,False,B59
+HOMETHREADS,homethreads,Not on our lists,1,Carpets & Rugs #3 (4%),4,0.52,Home Furnishing,no,False,,True,False,B56
+CamPure,campure,Not on our lists,1,Pooja Supplies #3 (10%),1,0.52,Pooja,no,False,,True,False,B64
+Jaquar,jaquar,Excluded: Established (workbook),0,,6,0.51,Bath & Laundry,no,False,,True,False,B48
+fancymart,fancymart,Not on our lists,1,Artificial Flowers #5 (4%),1,0.47,Home Decor & Gifting,no,False,,True,False,B54
+ZELKEY,zelkey,Not on our lists,1,Bakeware #1 (6%),2,0.47,Kitchen & Dining,no,False,,True,False,B61
+KAI,kai,Not on our lists,1,Kitchen Knives #3 (9%),3,0.46,Kitchen & Dining,no,False,,True,False,B61
+Braun,braun,Excluded: Established (workbook),0,,3,0.46,Appliances,no,False,,True,False,B48
+Balwaan Krishi,balwaankrishi,Not on our lists,1,"Soil, Fertiliser & Plant Care #5 (6%)",2,0.45,Gardening,no,False,,True,False,B51
+Malabar Gold & Diamonds,malabargolddiamonds,Not on our lists,1,Pooja Supplies #4 (9%),1,0.44,Pooja,no,False,,True,False,B64
+SARAL HOME EASY LIVING,saralhomeeasyliving,Not on our lists,1,Carpets & Rugs #2 (7%),5,0.43,Home Furnishing,no,False,,True,False,B56
+STAR-SPANGLED,starspangled,Not on our lists,1,Night Lights #4 (5%),1,0.41,Lighting & Electricals,no,False,,True,False,B64
+ArtX,artx,Not on our lists,1,Wall Decor #2 (6%),2,0.41,Home Decor & Gifting,no,False,,True,False,B54
+CROCODILE,crocodile,Not on our lists,1,Kitchen Fixtures #4 (5%),1,0.39,Home Improvement & Tools,no,False,,True,False,B59
+kotart,kotart,Not on our lists,1,Wall Decor #1 (6%),3,0.39,Home Decor & Gifting,no,False,,True,False,B54
+The Spiritual Living,thespiritualliving,Not on our lists,1,Pooja Thalis & Sets #3 (12%),6,0.37,Home Decor & Gifting,no,False,,True,False,B54
+Dr. Fixit,drfixit,Excluded: Listed: Pidilite,1,Paint & Painting Tools #3 (11%),1,0.37,Home Improvement & Tools,no,False,,True,False,B59
+CHISELCHANT,chiselchant,Not on our lists,1,Pooja Mandir & Chowki #5 (8%),1,0.37,Pooja,no,False,,True,False,B64
+anciently,anciently,Not on our lists,1,Pooja Supplies #5 (3%),4,0.36,Pooja,no,False,,True,False,B65
+GO STORE,gostore,Not on our lists,1,Choppers & Graters #2 (5%),4,0.36,Kitchen & Dining,no,False,,True,False,B61
+hardoll,hardoll,Not on our lists,1,Garden Decor & Solar Lights #3 (9%),2,0.35,Gardening,no,False,,True,False,B51
+ROLLYWARE,rollyware,Not on our lists,1,Hangers #4 (8%),8,0.35,Storage & Organisation,no,False,,True,False,B66
+Habere India-All the Cultures Fabricating India,habereindiaalltheculturesfabricatingindia,Not on our lists,1,Gift Hampers #2 (11%),13,0.35,Home Furnishing,no,False,,True,False,B56
+Bmado,bmado,Not on our lists,1,Choppers & Graters #3 (5%),6,0.34,Kitchen & Dining,no,False,,True,False,B61
+HAPPY HOMES,happyhomes,Not on our lists,1,Kitchen Fixtures #5 (4%),1,0.34,Home Improvement & Tools,no,False,,True,False,B59
+Livin'luxe,livinluxe,Not on our lists,1,Wall Decor #3 (6%),2,0.33,Home Decor & Gifting,no,False,,True,False,B54
+ULOM,ulom,Not on our lists,1,Doormats #5 (7%),3,0.33,Home Furnishing,no,False,,True,False,B57
+NETANY,netany,Not on our lists,1,Squeegees & Wipers #2 (16%),1,0.33,Cleaning & Household,no,False,,True,False,B49
+FESTEL,festel,Not on our lists,1,Gardening Tools #1 (16%),2,0.32,Gardening,no,False,,True,False,B51
+ZEBRONICS,zebronics,Excluded: Established (workbook),0,,3,0.31,Lighting & Electricals,no,False,,True,False,B64
+Casa De Amor,casadeamor,Not on our lists,1,Grow Kits & Grow Lights #3 (7%),6,0.3,Gardening,no,False,,True,False,B51
+katbite,katbite,Not on our lists,1,Bakeware #3 (4%),1,0.28,Kitchen & Dining,no,False,,True,False,B61
+F8WARES,f8wares,Not on our lists,1,Cleaning Gloves #4 (7%),5,0.26,Cleaning & Household,no,False,,True,False,B49
+wolpin,wolpin,Not on our lists,1,Wallpaper & Wall Stickers #5 (2%),20,0.26,Home Improvement & Tools,no,False,,True,False,B59
+ELLA,ella,Not on our lists,1,Garbage Bags #5 (3%),3,0.26,Cleaning & Household,no,False,,True,False,B49
+Sharpex,sharpex,Not on our lists,1,Gardening Tools #2 (8%),5,0.26,Gardening,no,False,,True,False,B51
+ALBY,alby,Not on our lists,1,Laundry Baskets & Bags #4 (4%),2,0.25,Storage & Organisation,no,False,,True,False,B66
+Clyton,clyton,Not on our lists,1,Toilet Brushes #3 (11%),2,0.25,Bath & Laundry,no,False,,True,False,B49
+StyleX Store,stylexstore,Not on our lists,1,Flower Pots & Planters #4 (6%),5,0.24,Gardening,no,False,,True,False,B51
+Green Soul,greensoul,Excluded: Established (workbook),0,,1,0.24,Storage & Organisation,no,False,,True,False,B66
+SAF,saf,Not on our lists,1,Wall Decor #4 (4%),4,0.23,Home Decor & Gifting,no,False,,True,False,B55
+CentraLit,centralit,Not on our lists,1,Wall Hooks & Key Holders #5 (2%),4,0.23,Storage & Organisation,no,False,,True,False,B66
+Monte Carlo,montecarlo,Excluded: Listed: Monte Carlo Fashions,0,,4,0.22,Home Furnishing,no,False,,True,False,B57
+S.J ORGANICS,sjorganics,Not on our lists,1,Grow Kits & Grow Lights #4 (6%),3,0.22,Gardening,no,False,,True,False,B51
+amazelo cart,amazelocart,Not on our lists,1,Doormats #2 (9%),2,0.22,Home Furnishing,no,False,,True,False,B57
+FIG,fig,Not on our lists,1,Table Lamps #5 (6%),2,0.22,Lighting & Electricals,no,False,,True,False,B64
+Hmcity,hmcity,Not on our lists,1,Garden Decor & Solar Lights #4 (6%),1,0.22,Gardening,no,False,,True,False,B52
+Duracell,duracell,Excluded: Established (workbook),0,,1,0.21,Home Improvement & Tools,no,False,,True,False,B59
+garbnoire,garbnoire,Not on our lists,1,Watering Equipment #2 (7%),1,0.2,Gardening,no,False,,True,False,B52
+JENTOKA,jentoka,Not on our lists,1,Wallpaper & Wall Stickers #3 (4%),1,0.2,Home Improvement & Tools,no,False,,True,False,B59
+Q1 Beads,q1beads,Not on our lists,1,Wall Hooks & Key Holders #4 (2%),4,0.18,Storage & Organisation,no,False,,True,False,B67
+ORGANIC BAZAR,organicbazar,Not on our lists,1,Flower Pots & Planters #5 (6%),1,0.18,Gardening,no,False,,True,False,B52
+AIR O MATIC,airomatic,Not on our lists,1,Buckets & Bowls #2 (12%),9,0.17,Cleaning & Household,no,False,,True,False,B49
+AntarYuga,antaryuga,Not on our lists,1,Wall Decor #5 (3%),1,0.17,Home Decor & Gifting,no,False,,True,False,B55
+THE UNIQUE DESIGNS,theuniquedesigns,Not on our lists,1,Vases #4 (4%),3,0.17,Home Decor & Gifting,no,False,,True,False,B55
+Contigo,contigo,Excluded: Listed: Newell Brands,0,,3,0.17,Kitchen Storage & Bottles,no,False,,True,False,B63
+Cartini,cartini,Not on our lists,1,Kitchen Knives #5 (3%),4,0.16,Kitchen & Dining,no,False,,True,False,B61
+Eopzo,eopzo,Not on our lists,1,Cleaning Gloves #3 (9%),3,0.16,Cleaning & Household,no,False,,True,False,B50
+GRANOTONE,granotone,Not on our lists,1,Paint & Painting Tools #4 (5%),1,0.16,Home Improvement & Tools,no,False,,True,False,B59
+Udyanika,udyanika,Not on our lists,1,Gardening Tools #3 (7%),2,0.16,Gardening,no,False,,True,False,B52
+Stuthi Arts,stuthiarts,Not on our lists,1,Photo Frames #2 (6%),1,0.15,Home Decor & Gifting,no,False,,True,False,B55
+Elephant Shield,elephantshield,Not on our lists,1,Paint & Painting Tools #5 (5%),1,0.15,Home Improvement & Tools,no,False,,True,False,B60
+Leafly,leafly,Not on our lists,1,Watering Equipment #4 (5%),2,0.15,Gardening,no,False,,True,False,B52
+SUNBIRD,sunbird,Not on our lists,1,Wallpaper & Wall Stickers #4 (3%),4,0.15,Home Improvement & Tools,no,False,,True,False,B60
+Lock & Lock,locklock,Excluded: Listed: Lock & Lock (KRX),0,,2,0.14,Kitchen Storage & Bottles,no,False,,True,False,B63
+KORREL SEEDS,korrelseeds,Not on our lists,2,Hanging & Railing Planters #3 (11%); Seeds & Bulbs #3 (7%),7,0.14,Gardening,no,False,,True,False,B52
+"Bombay Greens ; Sow, grow, eat, repeat",bombaygreenssowgroweatrepeat,Not on our lists,1,Hanging & Railing Planters #4 (11%),3,0.14,Gardening,no,False,,True,False,B52
+Zeiss,zeiss,Excluded: Established (workbook),0,,1,0.13,Cleaning & Household,no,False,,True,False,B50
+Scotch,scotch,Excluded: Listed: 3M,0,,2,0.13,Kitchen & Dining,no,False,,True,False,B62
+DSV Standard,dsvstandard,Not on our lists,1,Squeegees & Wipers #4 (6%),1,0.11,Cleaning & Household,no,False,,True,False,B50
+NAKHRAHUB,nakhrahub,Not on our lists,1,Photo Frames #5 (4%),1,0.11,Home Decor & Gifting,no,False,,True,False,B55
+Rarejoy,rarejoy,Not on our lists,1,Gift Hampers #3 (11%),2,0.1,Kitchen & Dining,no,False,,True,False,B62
+STARFRIT,starfrit,Not on our lists,1,Choppers & Graters #5 (3%),1,0.1,Kitchen & Dining,no,False,,True,False,B62
+UMD,umd,Not on our lists,1,Brooms & Dustpans #4 (4%),2,0.08,Cleaning & Household,no,False,,True,False,B50
+KitchAntique,kitchantique,Not on our lists,1,Cutlery #3 (4%),3,0.08,Kitchen & Dining,no,False,,True,False,B62
+DUKAAN,dukaan,Not on our lists,1,Squeegees & Wipers #5 (4%),3,0.08,Cleaning & Household,no,False,,True,False,B50
+Green warrior,greenwarrior,Not on our lists,1,Grow Kits & Grow Lights #1 (17%),1,0.07,Gardening,no,False,,True,False,B52
+Montavo,montavo,Not on our lists,1,Cutlery #5 (4%),2,0.07,Kitchen & Dining,no,False,,True,False,B62
+Sleepyhead,sleepyhead,Excluded: Established (workbook),0,,3,0.07,Home Furnishing,no,False,,True,False,B57
+Balzano,balzano,Excluded: Established (workbook),0,,3,0.07,Appliances,no,False,,True,False,B48
+AMRUTAM,amrutam,Not on our lists,1,Deity Idols & Frames #1 (22%),1,0.06,Pooja,no,False,,True,False,B65
+SAI PRASEEDA,saipraseeda,Not on our lists,1,Plant Supports & Trellises #5 (7%),5,0.06,Gardening,no,False,,True,False,B52
+Fluortronix Luminance of Imagination,fluortronixluminanceofimagination,Not on our lists,1,Grow Kits & Grow Lights #2 (9%),2,0.06,Gardening,no,False,,True,False,B52
+Navagraha,navagraha,Not on our lists,1,Plant Supports & Trellises #4 (9%),1,0.05,Gardening,no,False,,True,False,B53
+pTron,ptron,Excluded: Listed: Palred Technologies,0,,3,0.05,Home Furnishing,no,False,,True,False,B57
+plantogallery,plantogallery,Not on our lists,1,Seeds & Bulbs #2 (12%),2,0.05,Gardening,no,False,,True,False,B53
+Bhimonee Decor,bhimoneedecor,Not on our lists,1,Pooja Thalis & Sets #2 (17%),3,0.05,Pooja,no,False,,True,False,B65
+Folkulture,folkulture,Excluded: Roll-up: Mensa Brands,0,,4,0.04,Home Furnishing,no,False,,True,False,B57
+Nike,nike,Excluded: Listed: Nike,0,,2,0.04,Kitchen Storage & Bottles,no,False,,True,False,B63
+Urban Gardens,urbangardens,Not on our lists,1,Seeds & Bulbs #4 (7%),1,0.03,Gardening,no,False,,True,False,B53
+Kaameri Bazaar,kaameribazaar,Not on our lists,1,Gift Hampers #5 (5%),3,0.03,Home Decor & Gifting,no,False,,True,False,B55
+Virasit,virasit,Not on our lists,1,Deity Idols & Frames #3 (13%),1,0.03,Pooja,no,False,,True,False,B65
+KitchenAid,kitchenaid,Excluded: Established (workbook),0,,4,0.02,Kitchen & Dining,no,False,,True,False,B62
+Greenkin,greenkin,Not on our lists,1,Live Plants #4 (3%),2,0.02,Gardening,no,False,,True,False,B53
+SIRI DECORE,siridecore,Not on our lists,1,Gift Hampers #4 (6%),2,0.02,Home Decor & Gifting,no,False,,True,False,B55
+BOSI Leaf,bosileaf,Not on our lists,1,Seeds & Bulbs #5 (5%),1,0.02,Gardening,no,False,,True,False,B53
+BHAKTI LEHAR - Premium Range Of Pooja Accessories,bhaktileharpremiumrangeofpoojaaccessories,Not on our lists,1,Deity Idols & Frames #4 (5%),3,0.02,Pooja,no,False,,True,False,B65
+Abana Homes,abanahomes,Not on our lists,1,Live Plants #5 (2%),1,0.02,Gardening,no,False,,True,False,B53
+OPENBEAUTY,openbeauty,Not on our lists,1,Grow Kits & Grow Lights #5 (5%),1,0.02,Gardening,no,False,,True,False,B53
+Pidilite,pidilite,Excluded: Established (workbook),0,,1,0.01,Home Improvement & Tools,no,False,,True,False,B60
+3M,3m,Excluded: Listed: 3M,0,,1,0.01,Home Improvement & Tools,no,False,,True,False,B60
+Pranah,pranah,Excluded: Established (workbook),0,,2,0.01,Home Decor & Gifting,no,False,,True,False,B55
+Portico New York,porticonewyork,Excluded: Established (workbook),0,,1,0.01,Home Furnishing,no,False,,True,False,B57
+PITAMBARI,pitambari,Excluded: Established (well-known),0,,1,0.01,Pooja,no,False,,True,False,B65
+ESTAILO,estailo,Not on our lists,1,Pooja Thalis & Sets #5 (6%),1,0.0,Pooja,no,False,,True,False,B65
+Nataraj,nataraj,Excluded: Established (well-known),0,,1,0.0,Home Improvement & Tools,no,False,,True,False,B60
+AsahiKASEI,asahikasei,Excluded: Listed: Asahi Kasei,0,,1,0.0,Cleaning & Household,no,False,,True,False,B50
+Cif,cif,Excluded: Listed: Hindustan Unilever,0,,1,0.0,Cleaning & Household,no,False,,True,False,B50
+Air Wick,airwick,Excluded: Established (workbook),0,,1,0.0,Home Decor & Gifting,no,False,,True,False,B55
+PHILIPS,philips,Excluded: Established (workbook),13,Air Fryers #1 (37%); Air Purifiers #2 (18%); Irons #1 (46%); Mixer Grinders #4 (9%); Induction Cooktops #2 (21%); Vacuum Cleaners #4 (5%); LED Bulbs #1 (32%); Hand Blenders #1 (19%); Room Heaters #3 (10%); Juicers #5 (6%); Toasters #1 (32%); LED Strips #5 (7%); String & Fairy Lights #5 (4%),26,113.8,Appliances,yes,True,21128.26,True,True,B01
+ECOVACS,ecovacs,Excluded: Established (workbook),1,Vacuum Cleaners #1 (44%),2,64.84,Appliances,yes,False,6941.2,False,False,
+Prestige,prestige,Excluded: Established (workbook),9,Pressure Cookers #1 (30%); Induction Cooktops #1 (30%); Mixer Grinders #5 (9%); Gas Stoves #1 (17%); Tawas & Griddles #1 (22%); Cookware Sets #3 (13%); Rice Cookers #1 (24%); Electric Kettles #5 (5%); Sandwich Makers #2 (15%),21,59.98,Kitchen & Dining,yes,True,6657.63,True,True,B30
+Havells,havells,Excluded: Established (workbook),4,Water Heaters / Geysers #1 (18%); Ceiling Fans #4 (11%); Room Heaters #1 (30%); Irons #2 (9%),28,50.21,Appliances,yes,True,6602.92,True,True,B02
+MILTON,milton,Not on our lists,9,Flasks & Thermos #1 (40%); Electric Kettles #1 (24%); Water Bottles #1 (25%); Lunch Boxes #1 (26%); Serveware #1 (22%); Sandwich Makers #1 (29%); Kitchen Storage Containers #4 (5%); Rice Cookers #5 (10%); Glasses #4 (5%),26,47.84,Kitchen Storage & Bottles,yes,True,4450.52,True,True,B38
+atomberg,atomberg,Not on our lists,4,Ceiling Fans #1 (37%); Water Purifiers #4 (7%); Juicers #3 (15%); Table & Pedestal Fans #1 (23%),7,45.57,Appliances,yes,False,5211.6,False,False,
+Crompton,crompton,Excluded: Established (workbook),3,Water Heaters / Geysers #3 (15%); Ceiling Fans #2 (14%); LED Bulbs #5 (7%),23,34.83,Appliances,yes,True,4077.61,True,True,B04
+dreame,dreame,Not on our lists,1,Vacuum Cleaners #2 (20%),2,29.27,Appliances,yes,False,2975.11,False,False,
+Pigeon,pigeon,Not on our lists,8,Pressure Cookers #3 (14%); Induction Cooktops #3 (11%); Air Fryers #5 (3%); Electric Kettles #2 (12%); Rice Cookers #2 (21%); Cookware Sets #5 (7%); Kitchen Knives #4 (6%); Toasters #3 (8%),31,28.64,Appliances,yes,True,3567.38,True,True,B06
+SOLARA,solara,In target list,4,Air Fryers #2 (16%); Juicers #2 (22%); Tawas & Griddles #4 (8%); Water Bottles #4 (4%),13,28.02,Appliances,yes,False,2969.91,False,False,
+Orient Electric,orientelectric,Not on our lists,6,Water Heaters / Geysers #4 (11%); Ceiling Fans #3 (13%); Room Heaters #2 (13%); Irons #4 (7%); LED Bulbs #4 (9%); Table & Pedestal Fans #4 (9%),10,27.99,Appliances,yes,False,2938.66,False,False,
+Bajaj,bajaj,Excluded: Established (workbook),4,Irons #3 (9%); Table & Pedestal Fans #3 (9%); Room Heaters #5 (6%); Toasters #2 (16%),21,26.9,Appliances,yes,False,2938.66,False,False,
+AGARO,agaro,Not on our lists,6,Power Tools #1 (26%); Oven Toaster Grills #2 (25%); Electric Kettles #3 (8%); Coffee Makers #2 (9%); Rice Cookers #4 (11%); Kitchen Knives #2 (10%),36,25.11,Appliances,yes,True,7374.62,True,True,B07
+Hawkins,hawkins,Not on our lists,4,Pressure Cookers #2 (26%); Tawas & Griddles #2 (19%); Induction Cooktops #5 (4%); Cookware Sets #4 (7%),11,22.61,Kitchen & Dining,yes,True,3100.84,True,True,B31
+Honeywell,honeywell,Not on our lists,1,Air Purifiers #1 (20%),3,21.89,Appliances,yes,False,2554.61,False,False,
+KENT,kent,Not on our lists,3,Water Purifiers #3 (11%); Hand Blenders #5 (7%); Toasters #5 (6%),14,19.31,Appliances,yes,False,2077.41,False,False,
+Inalsa,inalsa,Not on our lists,2,Air Fryers #4 (9%); Hand Blenders #2 (18%),11,17.1,Appliances,yes,False,2321.72,False,False,
+Bosch,bosch,Excluded: Established (workbook),3,Mixer Grinders #3 (10%); Power Tools #2 (14%); Hand Tools & Tool Kits #1 (11%),12,16.46,Appliances,yes,True,12031.57,True,True,B13
+Preethi,preethi,Not on our lists,1,Mixer Grinders #2 (15%),8,16.19,Appliances,yes,False,1719.58,False,False,
+Butterfly,butterfly,Excluded: Established (workbook),1,Pressure Cookers #4 (14%),11,15.64,Kitchen & Dining,yes,False,2038.71,False,False,
+Lifelong,lifelong,Excluded: Established (workbook),2,Gas Stoves #4 (7%); Ironing Boards & Accessories #3 (8%),60,14.16,Kitchen & Dining,yes,True,7893.04,True,True,B32
+Dyson,dyson,Not on our lists,1,Air Purifiers #4 (11%),3,13.66,Appliances,yes,False,2098.14,False,False,
+LONGWAY,longway,In target list,1,Ceiling Fans #5 (5%),14,13.19,Appliances,yes,False,1369.48,False,False,
+Plantex,plantex,Not on our lists,6,Ladders #1 (30%); Bathroom Hardware #1 (28%); Bathroom Fixtures #3 (8%); Kitchen Fixtures #2 (8%); Door Hardware & Locks #5 (6%); Cabinet & Furniture Hardware #4 (6%),17,13.13,Home Improvement & Tools,yes,False,2438.48,False,False,
+XIAOMI,xiaomi,Excluded: Established (workbook),1,Air Purifiers #3 (12%),1,12.72,Appliances,yes,False,13768.98,False,False,
+CELLO,cello,Excluded: Established (workbook),5,Water Bottles #2 (13%); Dinner Sets #2 (18%); Kitchen Storage Containers #2 (7%); Serveware #3 (5%); Lunch Boxes #4 (5%),28,12.42,Kitchen Storage & Bottles,yes,True,1426.65,True,True,B40
+Borosil,borosil,Excluded: Established (workbook),5,Flasks & Thermos #2 (9%); Lunch Boxes #2 (13%); Sandwich Makers #4 (6%); Mugs #4 (5%); Glasses #5 (5%),29,11.66,Kitchen Storage & Bottles,yes,True,1568.6,True,True,B41
+Desidiya,desidiya,In target list,6,"LED Strips #1 (34%); String & Fairy Lights #1 (24%); Party Decorations #1 (25%); Night Lights #2 (11%); Pooja Lamps, Diyas & Bells #5 (4%); Ceiling Lights #2 (7%)",9,10.88,Lighting & Electricals,yes,False,1380.54,False,False,
+CUCKOO,cuckoo,Not on our lists,1,Air Purifiers #5 (10%),2,10.87,Appliances,yes,False,1093.86,False,False,
+Qubo,qubo,Excluded: Established (workbook),2,Electrical Accessories #1 (14%); Door Hardware & Locks #2 (10%),4,10.42,Appliances,yes,False,2075.51,False,False,
+Glen,glen,Excluded: Established (well-known),3,Gas Stoves #2 (11%); Kitchen Chimneys #5 (5%); Oven Toaster Grills #4 (8%),13,10.35,Appliances,yes,False,1267.65,False,False,
+SEZNIK,seznik,Not on our lists,1,Vacuum Cleaners #3 (7%),1,10.3,Appliances,yes,False,1426.79,False,False,
+Eureka Forbes,eurekaforbes,Excluded: Established (workbook),1,Vacuum Cleaners #5 (4%),4,9.37,Appliances,yes,False,1062.4,False,False,
+BEYOND BY MUKUNDA FOODS,beyondbymukundafoods,Not on our lists,2,Kitchen Chimneys #3 (12%); Gas Stoves #5 (7%),2,8.98,Appliances,yes,False,899.54,False,False,
+One94Store,one94store,Not on our lists,6,Night Lights #1 (30%); LED Strips #3 (13%); String & Fairy Lights #2 (19%); Party Decorations #2 (20%); Wall Lamps #3 (5%); Decorative Lamps #2 (18%),9,8.69,Lighting & Electricals,yes,False,1394.32,False,False,
+Wakefit,wakefit,Not on our lists,3,Mattress Protectors #1 (39%); Pillows #1 (13%); Shower Curtains & Rods #5 (5%),14,7.83,Home Furnishing,yes,True,6149.87,True,True,B23
+Nestasia,nestasia,Not on our lists,6,Kitchen Tools & Utensils #1 (5%); Kitchen Storage Containers #3 (5%); Flasks & Thermos #5 (4%); Serveware #2 (5%); Mugs #3 (6%); Glasses #3 (6%),21,7.56,Kitchen & Dining,yes,True,995.63,True,True,B33
+BERGNER,bergner,Not on our lists,3,Cookware Sets #1 (18%); Pressure Cookers #5 (3%); Kadhais & Woks #2 (12%),15,7.4,Kitchen & Dining,yes,True,942.64,True,True,B34
+Livpure,livpure,Not on our lists,1,Kitchen Chimneys #4 (5%),2,6.7,Appliances,yes,False,735.52,False,False,
+BSB HOME,bsbhome,Not on our lists,3,Bedsheets #2 (8%); Blankets & Dohars #1 (17%); Comforters & Quilts #2 (21%),11,6.43,Home Furnishing,yes,False,853.48,False,False,
+COOKWELL,cookwell,Excluded: Established (workbook),1,Electric Kettles #4 (6%),4,6.11,Appliances,yes,False,616.12,False,False,
+Morphy Richards,morphyrichards,Not on our lists,2,Oven Toaster Grills #1 (29%); Toasters #4 (6%),13,6.09,Appliances,yes,False,746.33,False,False,
+Gesto,gesto,Not on our lists,3,"LED Strips #2 (21%); Pooja Lamps, Diyas & Bells #1 (8%); Pooja Mandir & Chowki #3 (9%)",14,5.93,Lighting & Electricals,yes,False,1320.76,False,False,
+CADLEC,cadlec,In target list,1,Oven Toaster Grills #3 (10%),8,5.21,Appliances,yes,False,521.27,False,False,
+Wonderchef,wonderchef,Not on our lists,1,Coffee Makers #4 (7%),24,5.12,Appliances,yes,False,974.17,False,False,
+The Indus Valley,theindusvalley,Not on our lists,2,Tawas & Griddles #3 (9%); Kadhais & Woks #3 (10%),9,4.97,Kitchen & Dining,yes,False,905.78,False,False,
+Sumeet,sumeet,In target list,3,Kitchen Storage Containers #5 (4%); Spice Racks & Organisers #2 (18%); Kadhais & Woks #5 (7%),14,4.88,Kitchen Storage & Bottles,yes,True,587.85,True,True,B42
+USHA,usha,Not on our lists,2,Irons #5 (5%); Room Heaters #4 (8%),16,4.85,Appliances,yes,False,1121.54,False,False,
+kuvings,kuvings,Not on our lists,1,Juicers #1 (22%),2,4.74,Appliances,yes,False,568.08,False,False,
+House of Quirk,houseofquirk,In target list,3,Flasks & Thermos #4 (6%); Sofa Covers #4 (7%); Storage Boxes & Baskets #4 (4%),21,4.73,Kitchen Storage & Bottles,yes,True,743.18,True,True,B43
+Scotch-Brite,scotchbrite,Not on our lists,6,"Mops & Mopping Supplies #3 (13%); Scrubs, Sponges & Brushes #2 (15%); Squeegees & Wipers #1 (25%); Brooms & Dustpans #3 (17%); Cleaning Gloves #2 (17%); Toilet Brushes #4 (6%)",10,4.7,Cleaning & Household,yes,False,625.86,False,False,
+waterscience,waterscience,Not on our lists,1,Bathroom Fixtures #1 (21%),3,4.54,Bath & Laundry,yes,False,561.3,False,False,
+Robustt,robustt,In target list,6,"Plant Stands #1 (19%); Shelves & Drawer Units #4 (7%); Cleaning Gloves #1 (37%); Foil, Cling Wrap & Baking Paper #1 (25%); Dustbins #2 (8%); Bathroom Accessories #5 (3%)",19,4.51,Cleaning & Household,yes,True,1216.69,True,True,B22
+Happer,happer,In target list,2,Ironing Boards & Accessories #1 (43%); Cloth Drying Stands #3 (8%),3,4.24,Storage & Organisation,yes,False,554.7,False,False,
+HomeStrap,homestrap,In target list,2,Clothes Covers & Storage Bags #1 (19%); Hangers #1 (12%),12,4.18,Storage & Organisation,yes,True,676.0,True,True,B47
+LiMETRO STEEL,limetrosteel,In target list,1,Cloth Drying Stands #1 (22%),5,4.08,Storage & Organisation,yes,False,410.09,False,False,
+Trance Home Linen,trancehomelinen,In target list,3,Mattress Protectors #2 (14%); Bedsheets #4 (4%); Blankets & Dohars #5 (6%),7,3.95,Home Furnishing,yes,False,464.5,False,False,
+BEHOMA,behoma,Not on our lists,3,Showpieces & Figurines #2 (8%); Decorative Trays & Bowls #1 (22%); Vases #1 (23%),12,3.91,Home Decor & Gifting,yes,False,676.03,False,False,
+JD FRESH,jdfresh,In target list,4,Shelves & Drawer Units #2 (9%); Candles #4 (5%); Gardening Tools #4 (7%); Shower Curtains & Rods #4 (5%),26,3.87,Storage & Organisation,yes,False,827.37,False,False,
+Kohler,kohler,Excluded: Established (workbook),2,Kitchen Fixtures #1 (25%); Bathroom Fixtures #4 (8%),3,3.76,Home Improvement & Tools,yes,False,631.13,False,False,
+wipro,wipro,Excluded: Established (workbook),1,Sandwich Makers #5 (6%),19,3.65,Appliances,yes,True,956.88,True,True,B19
+Halonix,halonix,Not on our lists,1,LED Bulbs #2 (20%),7,3.43,Lighting & Electricals,yes,False,446.5,False,False,
+Urban Space,urbanspace,In target list,1,Curtains #2 (13%),5,3.38,Home Furnishing,yes,True,443.59,True,True,B25
+Gala,gala,Not on our lists,4,Mops & Mopping Supplies #1 (15%); Brooms & Dustpans #2 (20%); Squeegees & Wipers #3 (14%); Toilet Brushes #2 (12%),7,3.25,Cleaning & Household,yes,False,390.09,False,False,
+MY ARMOR,myarmor,Not on our lists,2,Pillows #2 (13%); Mattress Protectors #5 (6%),8,3.13,Home Furnishing,yes,False,453.82,False,False,
+Dev Aastha,devaastha,Not on our lists,1,Showpieces & Figurines #1 (20%),3,3.11,Home Decor & Gifting,yes,False,430.35,False,False,
+Portronics,portronics,Excluded: Established (workbook),2,Extension Boards #1 (17%); Table & Pedestal Fans #5 (7%),6,2.99,Appliances,yes,True,4744.79,True,False,B48
+WARMEO,warmeo,In target list,2,Lunch Boxes #3 (11%); Serveware #4 (4%),4,2.96,Kitchen Storage & Bottles,yes,False,294.69,False,False,
+haus & kinder,hauskinder,Not on our lists,1,Bedsheets #3 (7%),8,2.96,Home Furnishing,yes,True,529.9,True,False,B55
+Lukzer,lukzer,In target list,2,Drawer & Wardrobe Organisers #1 (12%); Shelves & Drawer Units #5 (7%),10,2.93,Storage & Organisation,yes,False,989.43,False,False,
+Beco,beco,Not on our lists,3,Tissues & Paper Towels #2 (18%); Garbage Bags #4 (5%); Bakeware #5 (3%),3,2.91,Cleaning & Household,yes,False,1215.79,False,False,
+HOKIPO,hokipo,In target list,2,Sofa Covers #1 (18%); Doormats #4 (8%),22,2.91,Home Furnishing,yes,False,445.24,False,False,
+Cloth Fusion,clothfusion,Not on our lists,2,Blankets & Dohars #3 (8%); Table Linen #2 (5%),8,2.89,Home Furnishing,yes,False,340.16,False,False,
+Stahl,stahl,In target list,1,Kadhais & Woks #4 (7%),7,2.89,Kitchen & Dining,yes,False,371.1,False,False,
+Origami,origami,Not on our lists,1,Tissues & Paper Towels #1 (23%),3,2.88,Cleaning & Household,yes,False,344.99,False,False,
+FLYNGO,flyngo,Not on our lists,3,Party Decorations #3 (8%); Night Lights #3 (9%); Storage Boxes & Baskets #5 (4%),13,2.79,Home Decor & Gifting,yes,False,548.16,False,False,
+Happi Planet,happiplanet,Not on our lists,1,"Scrubs, Sponges & Brushes #1 (29%)",2,2.77,Cleaning & Household,yes,False,645.51,False,False,
+LINENWALAS,linenwalas,Not on our lists,1,Curtains #3 (12%),6,2.69,Home Furnishing,yes,False,272.89,False,False,
+EVEREADY,eveready,Excluded: Established (workbook),1,LED Bulbs #3 (17%),8,2.63,Lighting & Electricals,yes,False,602.38,False,False,
+Clazkit,clazkit,In target list,1,Kitchen Tools & Utensils #2 (4%),13,2.61,Kitchen & Dining,yes,False,303.39,False,False,
+SATYAM KRAFT,satyamkraft,Not on our lists,4,Candles #2 (11%); Artificial Flowers #2 (8%); Pooja Mandir & Chowki #4 (8%); Gift Hampers #1 (46%),12,2.61,Home Decor & Gifting,yes,True,400.96,True,False,B53
+STITCHNEST,stitchnest,In target list,2,Sofa Covers #2 (14%); Cushion Covers #1 (6%),4,2.56,Home Furnishing,yes,False,254.32,False,False,
+CraftVatika,craftvatika,In target list,6,"Pooja Lamps, Diyas & Bells #3 (6%); Pooja Mandir & Chowki #1 (12%); Showpieces & Figurines #5 (3%); Decorative Trays & Bowls #3 (5%); Decorative Lamps #3 (9%); Deity Idols & Frames #2 (19%)",16,2.54,Pooja,yes,False,752.12,False,False,
+Larah by BOROSIL,larahbyborosil,Not on our lists,1,Dinner Sets #3 (16%),5,2.49,Kitchen & Dining,yes,False,226.15,False,False,
+VAS COLLECTIONS,vascollections,Not on our lists,2,Blankets & Dohars #2 (11%); Comforters & Quilts #3 (7%),7,2.32,Home Furnishing,yes,False,292.1,False,False,
+HASTHIP,hasthip,Not on our lists,4,Watering Equipment #5 (4%); Cabinet & Furniture Hardware #5 (4%); Gardening Tools #5 (6%); Plant Supports & Trellises #2 (12%),58,2.31,Home Improvement & Tools,yes,False,995.03,False,False,
+AYKA,ayka,Not on our lists,3,Mattress Protectors #3 (10%); Cushion Covers #4 (4%); Comforters & Quilts #5 (4%),5,2.3,Home Furnishing,yes,False,394.73,False,False,
+DALUCI,daluci,In target list,2,Wall Hooks & Key Holders #2 (16%); Bathroom Hardware #3 (4%),14,2.29,Storage & Organisation,yes,False,358.12,False,False,
+XERGY,xergy,In target list,3,String & Fairy Lights #3 (11%); Party Decorations #4 (8%); Garden Decor & Solar Lights #2 (12%),9,2.29,Lighting & Electricals,yes,False,353.69,False,False,
+ishro home,ishrohome,Not on our lists,2,Carpets & Rugs #1 (31%); Doormats #1 (10%),6,2.27,Home Furnishing,yes,False,376.23,False,False,
+SOLSTICE,solstice,Not on our lists,1,Clothes Covers & Storage Bags #2 (16%),3,2.25,Storage & Organisation,yes,False,224.89,False,False,
+Shalimar,shalimar,In target list,2,Garbage Bags #2 (22%); Cleaning Gloves #5 (4%),3,2.14,Cleaning & Household,yes,False,300.98,False,False,
+Basil,basil,Not on our lists,1,Lunch Boxes #5 (5%),3,2.13,Kitchen Storage & Bottles,yes,False,215.94,False,False,
+UGAOO,ugaoo,Not on our lists,4,"Soil, Fertiliser & Plant Care #1 (20%); Live Plants #1 (29%); Watering Equipment #3 (6%); Seeds & Bulbs #1 (23%)",9,2.11,Gardening,yes,True,560.55,True,False,B50
+Nayasa,nayasa,In target list,3,Dustbins #4 (8%); Bathroom Accessories #4 (3%); Buckets & Bowls #5 (4%),17,2.06,Kitchen Storage & Bottles,yes,True,271.69,True,False,B62
+HOMEMONDE,homemonde,In target list,1,Curtains #4 (11%),8,2.06,Home Furnishing,yes,True,284.5,True,False,B56
+BOXJOY,boxjoy,Not on our lists,1,Shoe Racks #1 (11%),7,2.05,Storage & Organisation,yes,False,326.69,False,False,
+STANLEY,stanley,Excluded: Established (workbook),1,Hand Tools & Tool Kits #3 (8%),5,2.03,Home Improvement & Tools,yes,True,400.67,True,False,B58
+GANESH,ganesh,In target list,2,Kitchen Tools & Utensils #4 (3%); Choppers & Graters #1 (16%),11,1.97,Kitchen & Dining,yes,False,208.23,False,False,
+Bathla,bathla,In target list,2,Ladders #5 (5%); Ironing Boards & Accessories #2 (11%),3,1.95,Storage & Organisation,yes,False,317.16,False,False,
+VERVENIX,vervenix,Not on our lists,1,Candles #1 (17%),7,1.91,Home Decor & Gifting,yes,False,412.74,False,False,
+SleepyCat,sleepycat,Not on our lists,1,Pillows #4 (8%),5,1.9,Home Furnishing,yes,False,945.02,False,False,
+HOUZA,houza,Not on our lists,2,Ladders #4 (8%); Kitchen Fixtures #3 (5%),5,1.87,Home Improvement & Tools,yes,False,261.17,False,False,
+Hamilton Beach,hamiltonbeach,Excluded: Established (well-known),0,,6,1.82,Appliances,yes,False,351.35,False,False,
+Homerz,homerz,Not on our lists,1,Table Linen #1 (8%),6,1.81,Home Furnishing,yes,True,240.67,True,False,B56
+NUTRIPRO,nutripro,Not on our lists,1,Hand Blenders #3 (17%),3,1.77,Appliances,yes,False,924.9,False,False,
+Homesake,homesake,In target list,1,Table Lamps #1 (18%),10,1.7,Lighting & Electricals,yes,False,279.31,False,False,
+nexlev,nexlev,Not on our lists,1,Power Tools #5 (5%),5,1.69,Home Improvement & Tools,yes,False,292.8,False,False,
+AYSIS,aysis,Not on our lists,1,Drawer & Wardrobe Organisers #2 (7%),3,1.68,Storage & Organisation,yes,False,190.28,False,False,
+The Better Home,thebetterhome,Excluded: Roll-up: GlobalBees,1,Water Bottles #5 (4%),25,1.66,Kitchen Storage & Bottles,yes,True,285.16,True,False,B63
+EXVITO,exvito,Not on our lists,1,Drawer & Wardrobe Organisers #3 (6%),3,1.63,Storage & Organisation,yes,False,236.53,False,False,
+FOVERA,fovera,Not on our lists,1,Pillows #3 (9%),1,1.59,Home Furnishing,yes,False,586.81,False,False,
+DECOMIZER,decomizer,Not on our lists,2,Bedsheets #5 (4%); Carpets & Rugs #4 (3%),6,1.58,Home Furnishing,yes,False,221.77,False,False,
+Yellow Weaves,yellowweaves,Not on our lists,1,Cushion Covers #3 (5%),13,1.57,Home Furnishing,yes,False,273.93,False,False,
+COSTAR,costar,Not on our lists,1,Electrical Accessories #3 (9%),3,1.57,Appliances,yes,False,295.52,False,False,
+VANTRO,vantro,Not on our lists,1,Coffee Makers #3 (7%),2,1.56,Appliances,yes,False,274.99,False,False,
+GM,gm,Not on our lists,1,Extension Boards #2 (15%),9,1.56,Lighting & Electricals,yes,False,475.57,False,False,
+GADDA CO,gaddaco,In target list,1,Mattress Protectors #4 (9%),5,1.56,Home Furnishing,yes,False,156.8,False,False,
+NYRWANA,nyrwana,Not on our lists,3,Mugs #1 (8%); Table Lamps #2 (11%); Decorative Lamps #5 (8%),9,1.55,Kitchen & Dining,yes,False,181.23,False,False,
+Ezee,ezee,Not on our lists,2,"Garbage Bags #3 (13%); Foil, Cling Wrap & Baking Paper #4 (9%)",3,1.55,Cleaning & Household,yes,False,1.53,False,False,
+Xech,xech,In target list,1,Wall Lamps #4 (3%),7,1.53,Appliances,yes,False,269.64,False,False,
+MoonlitDreams,moonlitdreams,In target list,1,LED Strips #4 (10%),7,1.48,Lighting & Electricals,yes,False,220.54,False,False,
+TIED RIBBONS,tiedribbons,In target list,4,Decorative Trays & Bowls #5 (5%); Vases #5 (4%); Decorative Lamps #4 (8%); Cutlery #4 (4%),16,1.43,Home Decor & Gifting,yes,True,367.14,True,False,B54
+TrustBasket,trustbasket,Not on our lists,3,"Soil, Fertiliser & Plant Care #3 (12%); Plant Stands #5 (6%); Hanging & Railing Planters #5 (7%)",8,1.43,Gardening,yes,False,203.27,False,False,
+The Purple Tree,thepurpletree,Not on our lists,1,String & Fairy Lights #4 (9%),9,1.42,Lighting & Electricals,yes,False,262.35,False,False,
+ARISTO,aristo,Not on our lists,1,Storage Boxes & Baskets #3 (4%),6,1.42,Kitchen Storage & Bottles,yes,False,202.54,False,False,
+Orpat,orpat,Not on our lists,1,Hand Blenders #4 (8%),5,1.34,Appliances,yes,False,147.15,False,False,
+Encasa XO,encasaxo,Not on our lists,1,Table Linen #4 (4%),11,1.24,Home Furnishing,yes,False,135.05,False,False,
+Ajanta Quartz,ajantaquartz,Not on our lists,1,Clocks #3 (8%),3,1.23,Home Decor & Gifting,yes,False,130.63,False,False,
+RiverSoft,riversoft,In target list,1,Bathroom Fixtures #5 (6%),3,1.22,Bath & Laundry,yes,False,155.84,False,False,
+Collectible India,collectibleindia,Not on our lists,2,Showpieces & Figurines #3 (4%); Deity Idols & Frames #5 (5%),6,1.21,Home Decor & Gifting,yes,False,259.76,False,False,
+KOLORR,kolorr,Not on our lists,3,Dustbins #1 (10%); Bathroom Accessories #3 (4%); Buckets & Bowls #3 (8%),7,1.2,Cleaning & Household,yes,False,164.05,False,False,
+Divyakosh,divyakosh,Not on our lists,1,Artificial Flowers #4 (7%),7,1.18,Home Decor & Gifting,yes,False,640.93,False,False,
+Zollyss,zollyss,Not on our lists,2,Bathroom Accessories #2 (4%); Buckets & Bowls #4 (7%),18,1.18,Bath & Laundry,yes,False,209.9,False,False,
+HealthSense,healthsense,Not on our lists,1,Kitchen Tools & Utensils #3 (3%),2,1.16,Kitchen & Dining,yes,False,471.8,False,False,
+Command,command,Not on our lists,1,Wall Hooks & Key Holders #1 (19%),1,1.15,Storage & Organisation,yes,False,309.1,False,False,
+JIALTO,jialto,In target list,1,Wall Hooks & Key Holders #3 (7%),6,1.15,Home Improvement & Tools,yes,False,269.33,False,False,
+PrimeWorld,primeworld,Not on our lists,1,Glasses #1 (11%),5,1.13,Kitchen & Dining,yes,False,105.7,False,False,
+Dekorly,dekorly,Not on our lists,1,Artificial Flowers #1 (10%),1,1.12,Home Decor & Gifting,yes,False,117.03,False,False,
+homWell,homwell,Not on our lists,1,Cloth Drying Stands #4 (7%),1,1.11,Storage & Organisation,yes,False,129.63,False,False,
+ecofynd,ecofynd,In target list,2,Plant Stands #2 (13%); Plant Supports & Trellises #1 (16%),16,1.1,Gardening,yes,True,196.17,True,False,B50
+ALOXE,aloxe,Not on our lists,2,Shoe Racks #5 (5%); Bathroom Accessories #1 (5%),4,1.08,Storage & Organisation,yes,False,148.64,False,False,
+Mevigo,mevigo,Not on our lists,1,Drawer & Wardrobe Organisers #5 (6%),3,1.0,Storage & Organisation,yes,False,138.59,False,False,
+Synergy,synergy,Not on our lists,1,Cloth Drying Stands #5 (6%),1,0.99,Storage & Organisation,yes,False,190.92,False,False,
+ShineXPro,shinexpro,Not on our lists,1,Cleaning Cloths & Dusters #1 (17%),1,0.98,Cleaning & Household,yes,False,603.56,False,False,
+PrettyKrafts,prettykrafts,Not on our lists,1,Laundry Baskets & Bags #2 (12%),12,0.95,Storage & Organisation,yes,False,170.41,False,False,
+Victorinox,victorinox,Not on our lists,2,Kitchen Knives #1 (16%); Choppers & Graters #4 (5%),4,0.92,Kitchen & Dining,yes,False,117.88,False,False,
+Mumma's LIFE,mummaslife,In target list,1,Dustbins #3 (8%),9,0.9,Cleaning & Household,yes,False,109.94,False,False,
+Cycle,cycle,Excluded: Established (workbook),1,Incense & Dhoop #1 (11%),6,0.9,Pooja,yes,False,139.9,False,False,
+STAR WORK,starwork,Not on our lists,1,Hangers #3 (9%),14,0.89,Storage & Organisation,yes,False,208.48,False,False,
+Art Street,artstreet,Not on our lists,1,Photo Frames #1 (30%),7,0.87,Home Decor & Gifting,yes,False,96.29,False,False,
+ELTON,elton,Not on our lists,1,Wallpaper & Wall Stickers #2 (16%),1,0.86,Home Improvement & Tools,yes,False,111.93,False,False,
+Eha,eha,In target list,1,Flower Pots & Planters #1 (12%),11,0.84,Gardening,yes,True,192.71,True,False,B51
+AERYS,aerys,Not on our lists,1,Clocks #5 (4%),5,0.83,Home Decor & Gifting,yes,False,130.43,False,False,
+Softouch,softouch,Excluded: Established (workbook),1,Tissues & Paper Towels #5 (6%),4,0.82,Cleaning & Household,yes,False,395.62,False,False,
+MANGALAM,mangalam,Not on our lists,1,Pooja Supplies #2 (14%),3,0.82,Pooja,yes,False,87.38,False,False,
+Hallstatt,hallstatt,Not on our lists,1,Cleaning Cloths & Dusters #2 (8%),3,0.81,Cleaning & Household,yes,False,133.0,False,False,
+CRAFTEL,craftel,Not on our lists,1,Clocks #4 (5%),1,0.79,Home Decor & Gifting,yes,False,96.75,False,False,
+SITTELLA,sittella,Not on our lists,1,Shower Curtains & Rods #1 (26%),6,0.79,Bath & Laundry,yes,False,140.11,False,False,
+Groeien,groeien,In target list,1,Wall Lamps #2 (6%),4,0.78,Lighting & Electricals,yes,False,85.47,False,False,
+FREEMANS,freemans,In target list,1,Hand Tools & Tool Kits #4 (4%),1,0.77,Home Improvement & Tools,yes,False,98.93,False,False,
+Smart Saver,smartsaver,In target list,1,Clothes Covers & Storage Bags #4 (6%),1,0.77,Storage & Organisation,yes,False,100.42,False,False,
+iSTAR,istar,Not on our lists,1,Bathroom Hardware #2 (4%),5,0.76,Bath & Laundry,yes,False,82.64,False,False,
+Signature,signature,In target list,1,Blankets & Dohars #4 (6%),3,0.76,Home Furnishing,yes,False,105.24,False,False,
+eCraftIndia,ecraftindia,In target list,1,Decorative Trays & Bowls #4 (5%),8,0.73,Home Decor & Gifting,yes,True,137.33,True,False,B54
+ExclusiveLane,exclusivelane,In target list,1,Spice Racks & Organisers #4 (3%),18,0.71,Kitchen Storage & Bottles,yes,True,133.0,True,False,B63
+HEELIUM,heelium,Not on our lists,1,Bath Towels #2 (10%),1,0.7,Home Furnishing,yes,True,157.8,True,False,B56
+Boldfit,boldfit,Excluded: Established (workbook),0,,4,0.68,Kitchen Storage & Bottles,yes,True,2673.28,True,False,B63
+Welspun,welspun,Excluded: Established (well-known),0,,6,0.65,Home Furnishing,yes,False,87.81,False,False,
+AKWAY,akway,In target list,1,Ceiling Lights #4 (6%),7,0.65,Lighting & Electricals,yes,False,99.97,False,False,
+PUREZENTO,purezento,Not on our lists,1,Vases #2 (20%),2,0.64,Home Decor & Gifting,yes,False,76.27,False,False,
+Oslen,oslen,Not on our lists,1,Bathroom Hardware #4 (3%),3,0.64,Bath & Laundry,yes,False,66.64,False,False,
+Senego,senego,Not on our lists,1,Table Linen #3 (5%),10,0.64,Home Furnishing,yes,False,113.24,False,False,
+Urban Plant,urbanplant,In target list,1,Plant Stands #4 (8%),5,0.63,Gardening,yes,False,67.15,False,False,
+swanart,swanart,Not on our lists,1,Ceiling Lights #1 (11%),1,0.63,Lighting & Electricals,yes,False,107.95,False,False,
+Webelkart,webelkart,Not on our lists,1,Pooja Thalis & Sets #4 (12%),9,0.62,Home Decor & Gifting,yes,False,78.18,False,False,
+MPL MANGO,mplmango,Not on our lists,2,Dustbins #5 (7%); Laundry Baskets & Bags #5 (4%),2,0.62,Cleaning & Household,yes,False,126.57,False,False,
+Tapo,tapo,Excluded: Established (workbook),1,Electrical Accessories #4 (6%),3,0.61,Home Improvement & Tools,yes,False,102.05,False,False,
+Ikea,ikea,Excluded: Established (workbook),0,,48,0.57,Kitchen & Dining,yes,True,151.97,True,False,B61
+MAXOSHINE,maxoshine,Not on our lists,1,Bath Towels #3 (5%),2,0.57,Home Furnishing,yes,False,110.43,False,False,
+Lexton,lexton,Not on our lists,1,Table Lamps #4 (6%),6,0.57,Lighting & Electricals,yes,False,60.71,False,False,
+Parage,parage,In target list,1,Cutlery #2 (12%),6,0.56,Kitchen & Dining,yes,False,115.7,False,False,
+Party Propz,partypropz,Excluded: Established (workbook),1,Party Decorations #5 (5%),7,0.55,Home Decor & Gifting,yes,False,119.9,False,False,
+ElastPro,elastpro,In target list,1,Table Linen #5 (4%),1,0.53,Home Furnishing,yes,False,57.38,False,False,
+Goldmedal,goldmedal,Excluded: Established (workbook),0,,12,0.53,Lighting & Electricals,yes,False,114.68,False,False,
+Femora,femora,In target list,1,Mugs #5 (5%),8,0.52,Kitchen & Dining,yes,False,76.45,False,False,
+Go Hooked,gohooked,In target list,1,Hanging & Railing Planters #1 (19%),14,0.52,Storage & Organisation,yes,False,76.91,False,False,
+Clasiko,clasiko,In target list,1,Cushion Covers #2 (5%),3,0.5,Home Furnishing,yes,False,63.0,False,False,
+WEWEL,wewel,In target list,1,Hangers #2 (10%),2,0.48,Storage & Organisation,yes,False,0.41,False,False,
+DSH CRAFTING YOUR CURIOSITY,dshcraftingyourcuriosity,Not on our lists,1,Incense & Dhoop #4 (6%),7,0.46,Pooja,yes,False,85.96,False,False,
+Ambrane,ambrane,Excluded: Established (workbook),1,Extension Boards #5 (7%),2,0.45,Lighting & Electricals,yes,False,2495.86,False,False,
+PROSPERRO LUMO,prosperrolumo,Not on our lists,1,Candles #5 (5%),1,0.43,Home Decor & Gifting,yes,False,42.08,False,False,
+CINAGRO,cinagro,In target list,1,Watering Equipment #1 (10%),6,0.43,Gardening,yes,False,76.89,False,False,
+Mangaldeep,mangaldeep,Not on our lists,1,Incense & Dhoop #2 (8%),1,0.43,Pooja,yes,False,43.75,False,False,
+Furnistitchs,furnistitchs,Not on our lists,1,Cushion Covers #5 (4%),4,0.43,Home Furnishing,yes,False,45.55,False,False,
+Toy Imagine,toyimagine,Not on our lists,1,Night Lights #5 (4%),4,0.42,Lighting & Electricals,yes,False,704.47,False,False,
+HOMEFOIL,homefoil,Not on our lists,1,"Foil, Cling Wrap & Baking Paper #3 (18%)",2,0.41,Cleaning & Household,yes,False,41.48,False,False,
+JAYPEE,jaypee,Excluded: Established (workbook),0,,6,0.41,Kitchen & Dining,yes,False,47.73,False,False,
+Lamp master,lampmaster,Not on our lists,1,Ceiling Lights #5 (6%),2,0.38,Lighting & Electricals,yes,False,47.47,False,False,
+Dr Trust,drtrust,Excluded: Established (well-known),0,,3,0.38,Appliances,yes,False,619.17,False,False,
+UrbanLeaf,urbanleaf,Not on our lists,1,Bath Towels #4 (5%),4,0.37,Home Furnishing,yes,False,41.74,False,False,
+Sadhna.co,sadhnaco,Not on our lists,1,Incense & Dhoop #3 (7%),1,0.37,Pooja,yes,False,40.71,False,False,
+Hafele,hafele,Excluded: Established (workbook),0,,8,0.37,Appliances,yes,False,101.61,False,False,
+Btag,btag,In target list,1,Garden Decor & Solar Lights #5 (5%),3,0.36,Gardening,yes,False,96.58,False,False,
+PureBake,purebake,Not on our lists,1,Bakeware #2 (4%),2,0.35,Kitchen & Dining,yes,False,37.17,False,False,
+FNS,fns,In target list,1,Cutlery #1 (20%),2,0.34,Kitchen & Dining,yes,False,44.23,False,False,
+Fulminare,fulminare,Not on our lists,1,Cleaning Cloths & Dusters #5 (4%),2,0.33,Cleaning & Household,yes,False,120.34,False,False,
+FILLISKA,filliska,In target list,1,Wall Lamps #5 (3%),2,0.33,Lighting & Electricals,yes,False,70.1,False,False,
+Mush,mush,Excluded: Roll-up: GlobalBees,0,,2,0.32,Home Furnishing,yes,False,55.7,False,False,
+SOFTSPUN,softspun,Not on our lists,1,Cleaning Cloths & Dusters #4 (6%),2,0.32,Cleaning & Household,yes,False,165.85,False,False,
+Oddy Uniwraps,oddyuniwraps,Not on our lists,1,"Foil, Cling Wrap & Baking Paper #5 (7%)",2,0.27,Cleaning & Household,yes,False,32.89,False,False,
+ZOCI VOCI,zocivoci,In target list,1,Table Lamps #3 (7%),3,0.26,Lighting & Electricals,yes,False,63.04,False,False,
+Judge,judge,Excluded: Established (workbook),0,,11,0.26,Kitchen & Dining,yes,False,48.97,False,False,
+Nirmalaya,nirmalaya,Not on our lists,1,Incense & Dhoop #5 (5%),2,0.25,Pooja,yes,False,37.53,False,False,
+NutriBullet,nutribullet,Excluded: Established (workbook),0,,1,0.23,Appliances,yes,False,169.69,False,False,
+AVIAS,avias,In target list,1,Spice Racks & Organisers #5 (3%),6,0.22,Kitchen Storage & Bottles,yes,False,35.36,False,False,
+Flair,flair,Excluded: Established (workbook),0,,4,0.22,Kitchen Storage & Bottles,yes,False,82.93,False,False,
+MEKIT,mekit,Not on our lists,1,Spice Racks & Organisers #3 (4%),1,0.21,Kitchen Storage & Bottles,yes,False,20.71,False,False,
+Onlymat,onlymat,In target list,1,Doormats #3 (9%),1,0.21,Home Furnishing,yes,False,20.62,False,False,
+Purav Light,puravlight,Not on our lists,1,Carpets & Rugs #5 (3%),4,0.2,Home Furnishing,yes,False,27.95,False,False,
+Kleeno,kleeno,Not on our lists,1,Toilet Brushes #5 (5%),3,0.19,Bath & Laundry,yes,False,25.98,False,False,
+EXALT,exalt,In target list,1,Plant Supports & Trellises #3 (11%),4,0.19,Gardening,yes,False,18.42,False,False,
+CULT,cult,Excluded: Established (workbook),0,,2,0.14,Kitchen Storage & Bottles,yes,True,996.43,True,False,B63
+TP-Link,tplink,Excluded: Established (well-known),0,,1,0.14,Home Improvement & Tools,yes,False,1377.66,False,False,
+KYARI,kyari,Not on our lists,1,Live Plants #2 (15%),6,0.13,Gardening,yes,False,28.67,False,False,
+ArtzFolio,artzfolio,Not on our lists,1,Photo Frames #4 (4%),2,0.12,Home Decor & Gifting,yes,False,12.39,False,False,
+TYNOR,tynor,Excluded: Established (well-known),0,,1,0.08,Home Furnishing,yes,True,420.29,True,False,B57
+Nurturing Green,nurturinggreen,Not on our lists,1,Live Plants #3 (6%),3,0.07,Gardening,yes,False,28.79,False,False,
+CHAND SURAJ,chandsuraj,In target list,1,Brooms & Dustpans #5 (3%),1,0.06,Cleaning & Household,yes,False,6.66,False,False,
+fnp,fnp,Excluded: Established (well-known),0,,7,0.05,Home Furnishing,yes,False,10.04,False,False,
+Jockey,jockey,Excluded: Established (workbook),0,,1,0.05,Home Furnishing,yes,False,1454.57,False,False,
+Aksharveda,aksharveda,In target list,1,Pooja Thalis & Sets #1 (36%),3,0.05,Pooja,yes,False,27.33,False,False,
+MuscleBlaze,muscleblaze,Excluded: Established (workbook),0,,2,0.04,Kitchen Storage & Bottles,yes,False,2612.74,False,False,
+Voltas Beko,voltasbeko,Excluded: Established (workbook),0,,3,0.04,Appliances,yes,False,695.66,False,False,
+Spaces,spaces,Excluded: Established (workbook),0,,2,0.04,Home Furnishing,yes,False,16.75,False,False,
+Ariete,ariete,Excluded: Listed: De'Longhi,0,,3,0.04,Appliances,yes,False,7.03,False,False,
+Patanjali,patanjali,Excluded: Established (workbook),0,,3,0.03,Pooja,yes,True,556.95,True,False,B65
+IGP,igp,Excluded: Established (well-known),0,,3,0.03,Kitchen & Dining,yes,False,10.17,False,False,
+Decathlon,decathlon,Excluded: Established (workbook),0,,1,0.02,Home Furnishing,yes,False,6.03,False,False,
+Astrotalk,astrotalk,Excluded: Established (workbook),0,,3,0.02,Pooja,yes,False,97.4,False,False,
+MOKOBARA,mokobara,Excluded: Established (well-known),0,,1,0.02,Storage & Organisation,yes,False,1304.85,False,False,
+Lazer,lazer,Excluded: Established (workbook),0,,1,0.0,Storage & Organisation,yes,False,0.33,False,False,
+Liberty,liberty,Excluded: Established (well-known),0,,1,0.0,Pooja,yes,True,732.81,True,False,B65
+Astroyogi,astroyogi,Excluded: Established (well-known),0,,1,0.0,Home Decor & Gifting,yes,False,2.42,False,False,
+Raymond,raymond,Excluded: Established (workbook),0,,1,0.0,Home Furnishing,yes,True,99.67,True,False,B57
+Playstation,playstation,Excluded: Established (workbook),0,,1,0.0,Kitchen & Dining,yes,False,64.28,False,False,
+Sanjeev Kapoor,sanjeevkapoor,Excluded: Established (workbook),0,,2,0.0,Kitchen Storage & Bottles,yes,False,1.03,False,False,
+adidas,adidas,Excluded: Established (well-known),0,,1,0.0,Kitchen Storage & Bottles,yes,False,711.15,False,False,
+ZOUK,zouk,Excluded: Established (well-known),0,,1,0.0,Kitchen Storage & Bottles,yes,True,775.9,True,False,B63
+Faber-Castell,fabercastell,Excluded: Established (workbook),0,,1,0.0,Home Improvement & Tools,yes,True,64.37,True,False,B60
+VEGA,vega,Excluded: Established (well-known),0,,1,0.0,Kitchen & Dining,yes,True,1511.68,True,False,B62
