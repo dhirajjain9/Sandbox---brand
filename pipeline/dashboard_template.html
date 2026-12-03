@@ -183,6 +183,9 @@ tr.rdet td { background: var(--bg-alt); font-size: 13px; }
 .obars .t b.ok { background: var(--good); }
 .obars .t::after { content: ""; position: absolute; left: 60%; top: -3px; bottom: -3px; border-left: 2px solid var(--line60); }
 .obars .v { text-align: right; font-variant-numeric: tabular-nums; }
+.strip i { cursor: help; }
+.rtip { position: absolute; z-index: 50; background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; box-shadow: 0 6px 24px rgba(0,0,0,.14); font-size: 13px; line-height: 1.4; pointer-events: none; }
+.rtip p { margin: 0 0 4px; } .rtip p:last-child { margin: 0; }
 .stiles { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 18px; }
 .stiles .f { background: var(--tile); border-radius: 16px; padding: 14px 16px; cursor: pointer; border: 2px solid transparent; }
 .stiles .f[aria-pressed="true"] { border-color: var(--ink); }
@@ -898,6 +901,7 @@ async function sourcing() {
 
 /* Radar: the Subcategory Radar scores (radar.json) */
 let RJ = null;
+const short = ["Demand", "Momentum", "Quick comm.", "Price resilience", "Room to win", "Economics"];
 const rfil = { tier: "", group: "", q: "", sort: "rank" };
 const RLAB = { "2a": ["Sales growth, year on year", "pct"], "2d": ["Revenue from products under 12 months old", "pct"], "3b": ["Quick-commerce share of revenue", "pct"],
   "3e": ["Share of products 3 kg or less", "pct"], "4h": ["Price paid vs median listing", "x"], "4a": ["Price–sales link (rank correlation)", "r"],
@@ -905,13 +909,67 @@ const RLAB = { "2a": ["Sales growth, year on year", "pct"], "2d": ["Revenue from
   "5b": ["Top-5 brand share", "pct"], "5a": ["Brands above ₹1 Cr a year", "int"], "5e": ["Price bands holding 10%+ of revenue (of 4)", "int"],
   "6a": ["Average selling price", "rs"], "6c": ["Average package weight", "kg"] };
 const rfmt = (v, k) => v == null ? "—" : k === "pct" ? Math.round(v * 100) + "%" : k === "x" ? v.toFixed(2) + "x" : k === "r" ? v.toFixed(2) : k === "rs" ? "₹" + Math.round(v).toLocaleString("en-IN") : k === "kg" ? v.toFixed(1) + " kg" : Math.round(v).toLocaleString("en-IN");
+
+/* Hover explanations for the six checks: which metrics lift or hold back each score */
+const RWHY = {
+  "1a": v => `sells ${v >= 1e7 ? "₹" + (v / 1e7).toFixed(1) + " Cr" : "₹" + Math.round(v / 1e5) + " lakh"} a month`,
+  "1b": v => `${v >= 1e5 ? (v / 1e5).toFixed(1) + " lakh" : Math.round(v).toLocaleString("en-IN")} units a month`,
+  "2a": v => `sales ${v >= 0 ? "up" : "down"} ${Math.abs(Math.round(v * 100))}% on a year ago`,
+  "2b": v => `sales ${v >= 0 ? "up" : "down"} ${Math.abs(Math.round(v * 100))}% over the last 90 days`,
+  "2d": v => `${Math.round(v * 100)}% of sales from products under a year old`,
+  "3b": v => `${Math.round(v * 100)}% of sales on quick commerce`,
+  "3f": v => `₹${(v / 1e7).toFixed(1)} Cr a month on quick commerce`,
+  "3e": v => `${Math.round(v * 100)}% of products are 3 kg or less (fit for dark stores)`,
+  "4h": v => `buyers pay ${v.toFixed(2)}x the median listed price`,
+  "4a": v => v < -0.2 ? `cheaper products sell clearly more (price–sales link ${v.toFixed(2)})` : v > 0.1 ? `pricier products sell as well or better (link ${v.toFixed(2)})` : `price barely decides sales (link ${v.toFixed(2)})`,
+  "4b": v => `${Math.round(v * 100)}% of sales above the median price`,
+  "4c": v => `prices ${v >= 0 ? "up" : "down"} ${Math.abs(v * 100).toFixed(1)}% over 90 days`,
+  "4f": v => `${Math.round(v * 100)}% of sales go to branded products`,
+  "5f": v => `${Math.round(v)} brands selling`,
+  "5g": v => `the top brand holds ${Math.round(v * 100)}%`,
+  "5b": v => `the top 5 brands hold ${Math.round(v * 100)}%`,
+  "5a": v => `${Math.round(v)} brands above ₹1 Cr a year`,
+  "5e": v => `${Math.round(v)} of 4 price bands carry real demand`,
+  "6a": v => `average price ₹${Math.round(v).toLocaleString("en-IN")}`,
+  "6c": v => `average package ${v.toFixed(1)} kg`,
+};
+const RQ = { "Demand Size": ["Is it big enough?", "big", "small"], "Momentum": ["Is it growing?", "growing", "flat or slowing"],
+  "Qcomm Traction": ["Is it moving on quick commerce?", "strong on quick commerce", "weak on quick commerce"],
+  "Price Resilience": ["Do better products win, not just cheaper ones?", "better products win", "price-led"],
+  "Room to Win": ["Is there room for a new brand?", "open to new brands", "crowded at the top"], "Economics": ["Can it make money once shipped?", "healthy economics", "thin economics"] };
+function rwhy(r, j) {
+  const o = RJ.outs[j], v = r.scores[j], q = RQ[o] || [o, "strong", "weak"];
+  if (v == null) return `${short[j]}: no data yet. ${q[0]}`;
+  const ms = (RJ.mets || []).filter(x => x.out === o && r.s && r.s[x.id] != null && r.m[x.id] != null && RWHY[x.id]);
+  const ph = x => `${RWHY[x.id](r.m[x.id])} (better than ${Math.round(r.s[x.id])}% of sub-categories)`;
+  const pw = x => `${RWHY[x.id](r.m[x.id])} (worse than ${100 - Math.round(r.s[x.id])}% of sub-categories)`;
+  const up = ms.filter(x => r.s[x.id] >= 60).sort((a, b) => r.s[b.id] * b.w - r.s[a.id] * a.w).slice(0, 2);
+  const dn = ms.filter(x => r.s[x.id] < 40).sort((a, b) => r.s[a.id] / a.w - r.s[b.id] / b.w).slice(0, 2);
+  const head = `${short[j]} ${Math.round(v)}: ${r.clear[j] ? "cleared" : "not cleared"} (bar 60). ${q[0]} ${v >= 60 ? "Yes: " + q[1] : v >= 40 ? "Middling" : "No: " + q[2]}.`;
+  const lines = [head];
+  if (up.length) lines.push("Helps: " + up.map(ph).join("; ") + ".");
+  if (dn.length) lines.push("Holds it back: " + dn.map(pw).join("; ") + ".");
+  if (!up.length && !dn.length && ms.length) lines.push("Mid-table on " + ms.map(x => RWHY[x.id](r.m[x.id])).slice(0, 2).join("; ") + ".");
+  return lines.join("\n");
+}
+let rtip = null;
+function rtipShow(el, txt) {
+  if (!rtip) { rtip = document.createElement("div"); rtip.className = "rtip"; rtip.setAttribute("role", "tooltip"); document.body.appendChild(rtip); }
+  rtip.innerHTML = txt.split("\n").map((l, i) => i ? `<p>${esc(l)}</p>` : `<p><b>${esc(l)}</b></p>`).join("");
+  rtip.hidden = false;
+  const b = el.getBoundingClientRect(), w = Math.min(340, innerWidth - 24);
+  rtip.style.width = w + "px";
+  rtip.style.left = Math.max(12, Math.min(innerWidth - w - 12, b.left + b.width / 2 - w / 2)) + "px";
+  const below = b.bottom + 8 + rtip.offsetHeight < innerHeight;
+  rtip.style.top = (below ? b.bottom + 8 : b.top - 8 - rtip.offsetHeight) + scrollY + "px";
+}
+const rtipHide = () => { if (rtip) rtip.hidden = true; };
 async function radar() {
   app.innerHTML = `<section class="hero wrap"><p class="eyebrow">Radar</p><h1 class="headline">Where to hunt.</h1></section><div class="wrap"><p class="muted">Loading…</p></div>`;
   if (!RJ) { try { RJ = await (await fetch("radar.json", { cache: "no-cache" })).json(); } catch (e) { RJ = { outs: [], rows: [] }; } }
   const all = RJ.rows, tiers = ["Priority", "Worth a look", "Low priority", "Below size gate"];
   const cnt = t => all.filter(r => r.tier === t).length;
   const groups = [...new Set(all.map(r => r.group))].sort();
-  const short = ["Demand", "Momentum", "Quick comm.", "Price resilience", "Room to win", "Economics"];
   const cr = v => v == null ? "—" : "₹" + (v >= 100 ? v.toFixed(0) : v.toFixed(1)) + " Cr";
   app.innerHTML = `<section class="hero wrap" style="padding-bottom:8px"><p class="eyebrow">Radar</p><h1 class="headline">Where to hunt.</h1>
     <p class="sub">Every sub-category we have sized, scored on six checks: is it big, growing, moving on quick commerce, rewarding better products, open to new brands, and able to make money once shipped.</p></section>
@@ -927,7 +985,7 @@ async function radar() {
         <span><i class="sw" style="border:1px dashed var(--line)"></i>no data</span><span>dashed line = 60</span>
         <span><i class="sw" style="background:var(--bar)"></i>Amazon</span><span><i class="sw" style="background:var(--chg)"></i>quick commerce</span></div>
       <div id="rtbl"></div>
-      <p class="fine" style="margin-top:14px">${esc(RJ.note || "")} A check is cleared (green) at 60 or more. Priority = 5 of 6 checks cleared, Worth a look = 4 of 6 (scaled to checks with data). Brands = brands with sales on Amazon; growth = Amazon sales vs a year earlier. Click a row for the scores and metrics.</p>
+      <p class="fine" style="margin-top:14px">${esc(RJ.note || "")} A check is cleared (green) at 60 or more. Priority = 5 of 6 checks cleared, Worth a look = 4 of 6 (scaled to checks with data). Brands = brands with sales on Amazon; growth = Amazon sales vs a year earlier. Hover a check's bar for why it scored that way; click a row for the scores and metrics.</p>
     </section>`;
   const draw = () => {
     const tot = r => (r.amz || 0) + (r.qc || 0);
@@ -937,7 +995,7 @@ async function radar() {
     const mx = Math.max(...all.map(tot), 1);
     const pill = t => `<span class="pill ${t === "Priority" ? "good" : "neutral"}" style="${t === "Worth a look" ? "color:var(--accent)" : ""}">${esc(t)}</span>`;
     const strip = r => `<span class="strip" role="img" aria-label="${r.scores.map((v, j) => `${short[j]} ${v == null ? "no data" : Math.round(v)}`).join(", ")}">${r.scores.map((v, j) =>
-      `<i class="${v == null ? "na" : r.clear[j] ? "ok" : ""}" title="${esc(short[j])}: ${v == null ? "no data" : Math.round(v) + (r.clear[j] ? " (cleared)" : "")}">${v == null ? "" : `<b style="height:${Math.max(4, v)}%"></b>`}</i>`).join("")}</span>`;
+      `<i class="${v == null ? "na" : r.clear[j] ? "ok" : ""}" data-why="${esc(r.slug)}|${j}" tabindex="0">${v == null ? "" : `<b style="height:${Math.max(4, v)}%"></b>`}</i>`).join("")}</span>`;
     const size = r => `<div class="sizebar"><div style="display:flex;width:${Math.max(3, 110 * tot(r) / mx)}px">${r.amz ? `<span style="flex:${r.amz}"></span>` : ""}${r.qc ? `<span class="qc" style="flex:${r.qc}"></span>` : ""}</div><em>${cr(tot(r))}</em></div>`;
     const pct = v => v == null ? "—" : Math.round(v * 100) + "%";
     const yoy = v => v == null ? "—" : (v >= 0 ? "+" : "") + Math.round(v * 100) + "%";
@@ -950,11 +1008,16 @@ async function radar() {
         <td class="num small">${r.m["5f"] == null ? "—" : Math.round(r.m["5f"])}</td><td class="num small">${pct(r.m["5g"])}<span class="fine note">${esc(r.leader || "")}</span></td>
         <td class="num small" style="white-space:nowrap">${rfmt(r.m["6a"], "rs")}</td><td class="num small">${yoy(r.m["2a"])}</td></tr>
         <tr class="rdet" id="rd-${esc(r.slug)}" hidden><td></td><td colspan="8">
-          <div class="obars">${r.scores.map((v, j) => `<span>${esc(short[j])}</span><div class="t">${v == null ? "" : `<b class="${r.clear[j] ? "ok" : ""}" style="width:${v}%"></b>`}</div><span class="v">${v == null ? "—" : Math.round(v)}</span>`).join("")}</div>
+          <div class="obars">${r.scores.map((v, j) => `<span data-why="${esc(r.slug)}|${j}" tabindex="0" style="cursor:help;text-decoration:underline dotted var(--ink-3)">${esc(short[j])}</span><div class="t">${v == null ? "" : `<b class="${r.clear[j] ? "ok" : ""}" style="width:${v}%"></b>`}</div><span class="v">${v == null ? "—" : Math.round(v)}</span>`).join("")}</div>
           <div class="fine" style="margin-bottom:8px">Amazon ${cr(r.amz)} + quick commerce ${r.qc ? cr(r.qc) : "₹0"} a month. The line marks 60, the bar to clear a check.</div>
           <div class="rgrid">${Object.entries(RLAB).map(([k, [lab, f]]) => `<div>${esc(lab)}: <b>${rfmt(r.m[k], f)}</b></div>`).join("")}
           ${(c => c ? `<div><a href="#/category/${esc(c.slug)}">Brands in ${esc(c.name)} ›</a></div>` : "")(CATS.find(c => c.subs.some(s => s.slug === r.slug)))}</div></td></tr>`).join("")}</tbody></table></div>`;
     document.querySelectorAll("tr.rrow").forEach(tr => tr.onclick = () => { const d = document.getElementById("rd-" + tr.dataset.i); d.hidden = !d.hidden; });
+    document.querySelectorAll("[data-why]").forEach(el => {
+      const [sl, j] = el.dataset.why.split("|"), r = all.find(x => x.slug === sl);
+      const show = () => rtipShow(el, rwhy(r, +j));
+      el.onmouseenter = show; el.onfocus = show; el.onmouseleave = rtipHide; el.onblur = rtipHide;
+    });
   };
   draw();
   document.querySelectorAll("[data-rt]").forEach(x => x.onclick = () => { rfil.tier = rfil.tier === x.dataset.rt ? "" : x.dataset.rt;

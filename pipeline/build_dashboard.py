@@ -198,7 +198,12 @@ def radar_json():
     sc, ip = pd.read_csv(f), pd.read_csv(g).set_index("subcategory")
     n = lambda v, d=3: None if pd.isna(v) else round(float(v), d)
     outs = ["Demand Size", "Momentum", "Qcomm Traction", "Price Resilience", "Room to Win", "Economics"]
-    keep = ["2a", "2d", "3b", "3e", "4h", "4a", "4b", "4f", "5f", "5g", "5b", "5a", "5e", "6a", "6c"]
+    keep = ["1a", "1b", "2a", "2b", "2d", "3b", "3f", "3e", "4h", "4a", "4b", "4c", "4f", "5f", "5g", "5b", "5a", "5e", "6a", "6c"]
+    try:  # which metrics feed each check, with the weights in use (workbook + WEIGHT_OVERRIDES), for the hover explanations
+        from pipeline import subcat_radar
+        mets = [{"id": x["id"], "out": x["output"], "w": x["weight"]} for x in subcat_radar.ours(subcat_radar.read_model())["metrics"] if x["weight"] > 0]
+    except Exception:
+        mets = None
     rows = []
     for _, r in sc.iterrows():
         i = ip.loc[r.subcategory]
@@ -208,8 +213,10 @@ def radar_json():
                      "amz": n(i.amazon_revenue / 1e7, 2), "qc": n(((i.blinkit_revenue if pd.notna(i.blinkit_revenue) else 0) + (i.zepto_revenue if pd.notna(i.zepto_revenue) else 0)
                                                                   + (i.instamart_revenue if pd.notna(i.instamart_revenue) else 0)) / 1e7, 2),
                      "wave": n(i.wave, 0), "leader": None if pd.isna(i.leading_brand) else str(i.leading_brand),
-                     "m": {k: n(i[k], 4) for k in keep}})
-    return {"outs": outs, "rows": rows,
+                     "m": {k: n(i[k], 4) for k in keep}, "s": {k: n(r["s_" + k], 0) for k in keep}})
+    if mets is None and (OUT / "radar.json").exists():  # workbook not on this machine: keep the last metric map
+        mets = json.loads((OUT / "radar.json").read_text()).get("mets")
+    return {"outs": outs, "rows": rows, "mets": mets,
             "note": "Subcategory Radar (the team's model, data/raw/models/Subcategory_Radar_Sandbox.xlsx; weights, thresholds and tiers read from it). "
                     "Amazon: Helium 10 Black Box, every listing selling 20+ a month (wave 1: 5, 20 or 50), 30 days to 26 Nov-2 Dec 2026. "
                     "Quick commerce: GobbleCube, Sep-Oct 2026 average, matched to Amazon categories by product name. Scores rank each sub-category against the others (100 = best). "
