@@ -190,6 +190,32 @@ def sourcing_json():
                     "Both periods include the festive season."}
 
 
+def radar_json():
+    """Subcategory Radar scores (runs/_radar), written as radar.json for the Radar page."""
+    f, g = ROOT / "runs" / "_radar" / "radar_scores.csv", ROOT / "runs" / "_radar" / "radar_inputs.csv"
+    if not (f.exists() and g.exists()):
+        return None
+    sc, ip = pd.read_csv(f), pd.read_csv(g).set_index("subcategory")
+    n = lambda v, d=3: None if pd.isna(v) else round(float(v), d)
+    outs = ["Demand Size", "Momentum", "Qcomm Traction", "Price Resilience", "Room to Win", "Economics"]
+    keep = ["2a", "2d", "3b", "3e", "4h", "4a", "4b", "4f", "5f", "5g", "5b", "5a", "5e", "6a", "6c"]
+    rows = []
+    for _, r in sc.iterrows():
+        i = ip.loc[r.subcategory]
+        rows.append({"name": r.subcategory, "slug": slug(r.subcategory), "group": r.group, "tier": r.tier, "rank": n(r["rank"], 0),
+                     "cleared": n(r.checks_cleared, 0), "scored": n(r.outputs_scored, 0), "avg": n(r.average_score, 1),
+                     "scores": [n(r[o], 1) for o in outs], "clear": [n(r["clear_" + o], 0) for o in outs],
+                     "amz": n(i.amazon_revenue / 1e7, 2), "qc": n(((i.blinkit_revenue if pd.notna(i.blinkit_revenue) else 0) + (i.zepto_revenue if pd.notna(i.zepto_revenue) else 0)
+                                                                  + (i.instamart_revenue if pd.notna(i.instamart_revenue) else 0)) / 1e7, 2),
+                     "wave": n(i.wave, 0), "leader": None if pd.isna(i.leading_brand) else str(i.leading_brand),
+                     "m": {k: n(i[k], 4) for k in keep}})
+    return {"outs": outs, "rows": rows,
+            "note": "Subcategory Radar (the team's model, data/raw/models/Subcategory_Radar_Sandbox.xlsx; weights, thresholds and tiers read from it). "
+                    "Amazon: Helium 10 Black Box, every listing selling 20+ a month (wave 1: 5, 20 or 50), 30 days to 26 Nov-2 Dec 2026. "
+                    "Quick commerce: GobbleCube, Sep-Oct 2026 average, matched to Amazon categories by product name. Scores rank each sub-category against the others (100 = best). "
+                    "19 of 35 metrics have data; search, complaints, ads, D2C and quick-commerce growth are still blank. Festive window."}
+
+
 def main():
     data = [{**load(b), **customer_quality(b)} for b in BRANDS]
     changes = []
@@ -210,6 +236,10 @@ def main():
     if sj:
         (OUT / "sourcing.json").write_text(json.dumps(sj, ensure_ascii=False, separators=(",", ":")))
         print(f"wrote sourcing.json ({len(sj['rows']):,} brands)")
+    rj = radar_json()
+    if rj:
+        (OUT / "radar.json").write_text(json.dumps(rj, ensure_ascii=False, separators=(",", ":")))
+        print(f"wrote radar.json ({len(rj['rows'])} sub-categories)")
     qj = qcom_json()
     if qj:
         (OUT / "qcom.json").write_text(json.dumps(qj, ensure_ascii=False, separators=(",", ":")))

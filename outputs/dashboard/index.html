@@ -158,6 +158,13 @@ select.sort { appearance: none; -webkit-appearance: none; border: 1px solid var(
 .sfilters select, .sfilters input { height: 40px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink); padding: 0 12px; font: inherit; font-size: 14px; }
 .sfilters label { font-size: 14px; display: flex; gap: 6px; align-items: center; }
 .flag { display: inline-block; font-size: 11px; font-weight: 600; color: var(--chg); background: var(--chg-soft); border-radius: 6px; padding: 1px 6px; margin-left: 6px; white-space: nowrap; }
+.rcell { text-align: center; font-variant-numeric: tabular-nums; font-size: 13px; border-radius: 8px; }
+.rcell.ok { background: var(--good-soft); color: var(--good); font-weight: 600; }
+.rcell.na { color: var(--ink-3, var(--ink-2)); }
+tr.rrow { cursor: pointer; }
+tr.rdet td { background: var(--bg-alt); font-size: 13px; }
+.rgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 6px 18px; padding: 6px 2px; }
+.rgrid b { font-weight: 600; }
 .stiles { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 18px; }
 .stiles .f { background: var(--tile); border-radius: 16px; padding: 14px 16px; cursor: pointer; border: 2px solid transparent; }
 .stiles .f[aria-pressed="true"] { border-color: var(--ink); }
@@ -276,6 +283,7 @@ footer { border-top: 1px solid var(--hair); margin-top: 72px; padding: 22px 0 90
   <nav aria-label="Main">
     <a href="#/" data-nav="home">Brands</a>
     <a href="#/categories" data-nav="categories">Categories</a>
+    <a href="#/radar" data-nav="radar">Radar</a>
     <a href="#/sourcing" data-nav="sourcing">Sourcing</a>
     <a href="#/qcom" data-nav="qcom">Quick commerce</a>
     <a href="#/compare" data-nav="compare">Compare</a>
@@ -869,6 +877,57 @@ async function sourcing() {
   on("sq", "q", "oninput"); on("scat", "cat"); on("sout", "outreach"); on("sown", "owner"); on("ssort", "sort"); on("sund", "under");
 }
 
+/* Radar: the Subcategory Radar scores (radar.json) */
+let RJ = null;
+const rfil = { tier: "", group: "", q: "" };
+const RLAB = { "2a": ["Sales growth, year on year", "pct"], "2d": ["Revenue from products under 12 months old", "pct"], "3b": ["Quick-commerce share of revenue", "pct"],
+  "3e": ["Share of products 3 kg or less", "pct"], "4h": ["Price paid vs median listing", "x"], "4a": ["Price–sales link (rank correlation)", "r"],
+  "4b": ["Revenue above the median price", "pct"], "4f": ["Branded share of revenue", "pct"], "5f": ["Brands selling", "int"], "5g": ["Leading brand share", "pct"],
+  "5b": ["Top-5 brand share", "pct"], "5a": ["Brands above ₹1 Cr a year", "int"], "5e": ["Price bands holding 10%+ of revenue (of 4)", "int"],
+  "6a": ["Average selling price", "rs"], "6c": ["Average package weight", "kg"] };
+const rfmt = (v, k) => v == null ? "—" : k === "pct" ? Math.round(v * 100) + "%" : k === "x" ? v.toFixed(2) + "x" : k === "r" ? v.toFixed(2) : k === "rs" ? "₹" + Math.round(v).toLocaleString("en-IN") : k === "kg" ? v.toFixed(1) + " kg" : Math.round(v).toLocaleString("en-IN");
+async function radar() {
+  app.innerHTML = `<section class="hero wrap"><p class="eyebrow">Radar</p><h1 class="headline">Where to hunt.</h1></section><div class="wrap"><p class="muted">Loading…</p></div>`;
+  if (!RJ) { try { RJ = await (await fetch("radar.json", { cache: "no-cache" })).json(); } catch (e) { RJ = { outs: [], rows: [] }; } }
+  const all = RJ.rows, tiers = ["Priority", "Worth a look", "Low priority", "Below size gate"];
+  const cnt = t => all.filter(r => r.tier === t).length;
+  const groups = [...new Set(all.map(r => r.group))].sort();
+  const short = ["Demand", "Momentum", "Quick comm.", "Price resilience", "Room to win", "Economics"];
+  const cr = v => v == null ? "—" : "₹" + (v >= 100 ? v.toFixed(0) : v.toFixed(1)) + " Cr";
+  app.innerHTML = `<section class="hero wrap" style="padding-bottom:8px"><p class="eyebrow">Radar</p><h1 class="headline">Where to hunt.</h1>
+    <p class="sub">Every sub-category we have sized, scored on six checks: is it big, growing, moving on quick commerce, rewarding better products, open to new brands, and able to make money once shipped.</p></section>
+    <section class="section wrap" style="padding-top:12px">
+      <div class="stiles" style="grid-template-columns:repeat(4,1fr)">${tiers.map(t => `<div class="f" data-rt="${esc(t)}" aria-pressed="${rfil.tier === t}"><b>${cnt(t)}</b><span>${esc(t)}</span></div>`).join("")}</div>
+      <div class="sfilters">
+        <input id="rq" placeholder="Find a sub-category" value="${esc(rfil.q)}" aria-label="Find a sub-category">
+        <select id="rgrp" aria-label="Group"><option value="">All groups</option>${groups.map(g => `<option ${g === rfil.group ? "selected" : ""}>${esc(g)}</option>`).join("")}</select>
+      </div>
+      <div id="rtbl"></div>
+      <p class="fine" style="margin-top:14px">${esc(RJ.note || "")} A check is cleared (green) at 60 or more. Priority = 5 of 6 checks cleared, Worth a look = 4 of 6 (scaled to checks with data). Click a row for its metrics.</p>
+    </section>`;
+  const draw = () => {
+    const L = all.filter(r => (!rfil.tier || r.tier === rfil.tier) && (!rfil.group || r.group === rfil.group) && (!rfil.q || r.name.toLowerCase().includes(rfil.q.toLowerCase())))
+      .sort((a, b) => (a.rank ?? 1e9) - (b.rank ?? 1e9));
+    const pill = t => `<span class="pill ${t === "Priority" ? "good" : t === "Worth a look" ? "neutral" : "neutral"}" style="${t === "Worth a look" ? "color:var(--accent)" : ""}">${esc(t)}</span>`;
+    document.getElementById("rtbl").innerHTML = `<p class="small muted" style="margin:16px 0 0">${L.length} sub-categories</p>
+      <div class="tbl-wrap"><table><thead><tr><th class="num">#</th><th>Sub-category</th><th>Tier</th>${short.map(s => `<th class="num" style="text-align:center">${s}</th>`).join("")}<th class="num">Amazon a month</th><th class="num">Quick comm. a month</th></tr></thead>
+      <tbody>${L.map((r, i) => `<tr class="rrow" data-i="${esc(r.slug)}"><td class="num small">${r.rank ?? "—"}</td>
+        <td>${esc(r.name)}<span class="fine note">${esc(r.group)} · wave ${r.wave}</span></td><td>${pill(r.tier)}<span class="fine note">${r.cleared ?? 0} of ${r.scored ?? 0} cleared</span></td>
+        ${r.scores.map((s, j) => `<td class="rcell ${s == null ? "na" : r.clear[j] ? "ok" : ""}">${s == null ? "—" : Math.round(s)}</td>`).join("")}
+        <td class="num small" style="white-space:nowrap">${cr(r.amz)}</td><td class="num small" style="white-space:nowrap">${r.qc ? cr(r.qc) : "—"}</td></tr>
+        <tr class="rdet" id="rd-${esc(r.slug)}" hidden><td></td><td colspan="${short.length + 4}"><div class="rgrid">
+          ${Object.entries(RLAB).map(([k, [lab, f]]) => `<div>${esc(lab)}: <b>${rfmt(r.m[k], f)}</b></div>`).join("")}
+          <div>Leading brand: <b>${esc(r.leader || "—")}</b></div>
+          ${(c => c ? `<div><a href="#/category/${esc(c.slug)}">Brands in ${esc(c.name)} ›</a></div>` : "")(CATS.find(c => c.subs.some(s => s.slug === r.slug)))}</div></td></tr>`).join("")}</tbody></table></div>`;
+    document.querySelectorAll("tr.rrow").forEach(tr => tr.onclick = () => { const d = document.getElementById("rd-" + tr.dataset.i); d.hidden = !d.hidden; });
+  };
+  draw();
+  document.querySelectorAll("[data-rt]").forEach(x => x.onclick = () => { rfil.tier = rfil.tier === x.dataset.rt ? "" : x.dataset.rt;
+    document.querySelectorAll("[data-rt]").forEach(y => y.setAttribute("aria-pressed", y.dataset.rt === rfil.tier)); draw(); });
+  document.getElementById("rq").oninput = e => { rfil.q = e.target.value; draw(); };
+  document.getElementById("rgrp").onchange = e => { rfil.group = e.target.value; draw(); };
+}
+
 /* Router */
 function route() {
   const h = location.hash.replace(/^#\/?/, "");
@@ -880,6 +939,7 @@ function route() {
   else if (page === "categories") categoriesIndex();
   else if (page === "category") category(arg);
   else if (page === "sourcing") sourcing();
+  else if (page === "radar") radar();
   else if (page === "qcom") (arg ? qcomCat(arg) : qcomIndex());
   else home();
   syncTray();
