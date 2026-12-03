@@ -14,44 +14,44 @@ Model: `data/raw/models/Subcategory_Radar_Sandbox.xlsx` (settings, scales, floor
 - Air Purifiers: engine 71.1 / - / 20.0 / 93.4 / 55.2 / 96.0 | Low priority #7; workbook 71.1 / - / 20.0 / 93.4 / 55.2 / 96.0 | Low priority #7
 - Water Heaters & Geysers: engine 87.9 / - / 20.0 / 79.6 / 44.9 / 91.3 | Low priority #8; workbook 87.9 / - / 20.0 / 79.6 / 44.9 / 91.3 | Low priority #8
 
-- LibreOffice recalculated the filled workbook: vs the Python engine (workbook semantics), tier mismatches 0, rank mismatches 0, output-score mismatches 0 over 123 sub-categories; Summary top 5 = Electric Kettles, Bedsheets, Flasks & Thermos, Candles, Table Linen.
+- LibreOffice recalculated the filled workbook: vs the Python engine (workbook semantics), tier mismatches 0, rank mismatches 0, output-score mismatches 0 over 123 sub-categories; Summary top 5 = Flasks & Thermos, Candles, Electric Kettles, Bedsheets, Table Linen.
 
 ## Tier counts
 
-- Low priority: 108
-- Worth a look: 13
-- Priority: 1
+- Low priority: 107
+- Worth a look: 12
+- Priority: 3
 - Below size gate: 1
 
 ## Top 25
 
 | # | Sub-category | Group | Demand | Momentum | Qcomm | Price res. | Room | Economics | Cleared | Tier | Rs Cr/mo |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Electric Kettles | Appliances | 81 | 62 | 67 | 35 | 68 | 60 | 5/6 | Priority | 30.9 |
-| 2 | Bedsheets | Home Furnishing | 91 | 66 | 90 | 35 | 93 | 53 | 4/6 | Worth a look | 47.5 |
-| 3 | Flasks & Thermos | Kitchen Storage & Bottles | 88 | 65 | 65 | 53 | 50 | 65 | 4/6 | Worth a look | 41.2 |
-| 4 | Candles | Home Decor & Gifting | 69 | 75 | 82 | 60 | 64 | 37 | 4/6 | Worth a look | 14.8 |
-| 5 | Table Linen | Home Furnishing | 69 | 76 | 63 | 42 | 83 | 52 | 4/6 | Worth a look | 15.9 |
-| 6 | Air Fryers | Appliances | 84 | 78 | 52 | 63 | 37 | 63 | 4/6 | Worth a look | 129.9 |
-| 7 | Air Purifiers | Appliances | 73 | 74 | 33 | 84 | 41 | 66 | 4/6 | Worth a look | 111.9 |
-| 8 | Showpieces & Figurines | Home Decor & Gifting | 70 | 48 | 61 | 55 | 73 | 63 | 4/6 | Worth a look | 18.8 |
+| 1 | Flasks & Thermos | Kitchen Storage & Bottles | 88 | 65 | 65 | 65 | 50 | 65 | 5/6 | Priority | 41.2 |
+| 2 | Candles | Home Decor & Gifting | 69 | 75 | 82 | 67 | 64 | 37 | 5/6 | Priority | 14.8 |
+| 3 | Electric Kettles | Appliances | 81 | 62 | 67 | 40 | 68 | 60 | 5/6 | Priority | 30.9 |
+| 4 | Bedsheets | Home Furnishing | 91 | 66 | 90 | 39 | 93 | 53 | 4/6 | Worth a look | 47.5 |
+| 5 | Table Linen | Home Furnishing | 69 | 76 | 63 | 38 | 83 | 52 | 4/6 | Worth a look | 15.9 |
+| 6 | Air Fryers | Appliances | 84 | 78 | 52 | 66 | 37 | 63 | 4/6 | Worth a look | 129.9 |
+| 7 | Air Purifiers | Appliances | 73 | 74 | 33 | 77 | 41 | 66 | 4/6 | Worth a look | 111.9 |
+| 8 | Showpieces & Figurines | Home Decor & Gifting | 70 | 48 | 61 | 47 | 73 | 63 | 4/6 | Worth a look | 18.8 |
 | 9 | Pillows | Home Furnishing | 76 | 61 | 70 | 26 | 72 | 55 | 4/6 | Worth a look | 25.1 |
-| 10 | Artificial Flowers | Home Decor & Gifting | 67 | 65 | 65 | 39 | 77 | 40 | 4/6 | Worth a look | 14.5 |
-| 11 | Induction Cooktops | Appliances | 77 | 63 | 61 | 48 | 35 | 63 | 4/6 | Worth a look | 47.2 |
-| 12 | Water Purifiers | Appliances | 79 | 60 | 16 | 87 | 36 | 63 | 4/6 | Worth a look | 130.7 |
-| 13 | Irons | Appliances | 79 | 29 | 65 | 66 | 34 | 61 | 4/6 | Worth a look | 31.0 |
-| 14 | Kitchen Chimneys | Appliances | 62 | 75 | 0 | 61 | 15 | 64 | 4/6 | Worth a look | 46.1 |
-| 15 | Curtains | Home Furnishing | 74 | 83 | 69 | 55 | 59 | 54 | 3/6 | Low priority | 21.6 |
-| 16 | Kitchen Storage Containers | Kitchen Storage & Bottles | 94 | 33 | 79 | 38 | 96 | 39 | 3/6 | Low priority | 51.3 |
-| 17 | Mixer Grinders | Appliances | 88 | 32 | 59 | 80 | 58 | 61 | 3/6 | Low priority | 110.7 |
-| 18 | Serveware | Kitchen & Dining | 87 | 35 | 77 | 45 | 86 | 45 | 3/6 | Low priority | 31.8 |
-| 19 | Kitchen Tools & Utensils | Kitchen & Dining | 95 | 36 | 79 | 28 | 91 | 42 | 3/6 | Low priority | 54.1 |
-| 20 | Party Decorations | Home Decor & Gifting | 57 | 93 | 69 | 64 | 39 | 48 | 3/6 | Low priority | 11.1 |
-| 21 | Bakeware | Kitchen & Dining | 84 | 37 | 90 | 42 | 81 | 36 | 3/6 | Low priority | 22.1 |
-| 22 | Mops & Mopping Supplies | Cleaning & Household | 82 | 22 | 84 | 75 | 54 | 49 | 3/6 | Low priority | 25.7 |
-| 23 | Bath Towels | Home Furnishing | 76 | 59 | 92 | 24 | 65 | 42 | 3/6 | Low priority | 18.3 |
-| 24 | Bathroom Fixtures | Bath & Laundry | 72 | 50 | 46 | 58 | 65 | 60 | 3/6 | Low priority | 22.1 |
-| 25 | Mugs | Kitchen & Dining | 62 | 38 | 77 | 57 | 77 | 39 | 3/6 | Low priority | 13.9 |
+| 10 | Mugs | Kitchen & Dining | 62 | 38 | 77 | 61 | 77 | 39 | 4/6 | Worth a look | 13.9 |
+| 11 | Induction Cooktops | Appliances | 77 | 63 | 61 | 51 | 35 | 63 | 4/6 | Worth a look | 47.2 |
+| 12 | Artificial Flowers | Home Decor & Gifting | 67 | 65 | 65 | 32 | 77 | 40 | 4/6 | Worth a look | 14.5 |
+| 13 | Water Purifiers | Appliances | 79 | 60 | 16 | 85 | 36 | 63 | 4/6 | Worth a look | 130.7 |
+| 14 | Irons | Appliances | 79 | 29 | 65 | 67 | 34 | 61 | 4/6 | Worth a look | 31.0 |
+| 15 | Kitchen Chimneys | Appliances | 62 | 75 | 0 | 73 | 15 | 64 | 4/6 | Worth a look | 46.1 |
+| 16 | Curtains | Home Furnishing | 74 | 83 | 69 | 60 | 59 | 54 | 3/6 | Low priority | 21.6 |
+| 17 | Serveware | Kitchen & Dining | 87 | 35 | 77 | 48 | 86 | 45 | 3/6 | Low priority | 31.8 |
+| 18 | Kitchen Storage Containers | Kitchen Storage & Bottles | 94 | 33 | 79 | 37 | 96 | 39 | 3/6 | Low priority | 51.3 |
+| 19 | Mixer Grinders | Appliances | 88 | 32 | 59 | 78 | 58 | 61 | 3/6 | Low priority | 110.7 |
+| 20 | Bakeware | Kitchen & Dining | 84 | 37 | 90 | 44 | 81 | 36 | 3/6 | Low priority | 22.1 |
+| 21 | Party Decorations | Home Decor & Gifting | 57 | 93 | 69 | 63 | 39 | 48 | 3/6 | Low priority | 11.1 |
+| 22 | Mops & Mopping Supplies | Cleaning & Household | 82 | 22 | 84 | 76 | 54 | 49 | 3/6 | Low priority | 25.7 |
+| 23 | Kitchen Tools & Utensils | Kitchen & Dining | 95 | 36 | 79 | 21 | 91 | 42 | 3/6 | Low priority | 54.1 |
+| 24 | Bath Towels | Home Furnishing | 76 | 59 | 92 | 20 | 65 | 42 | 3/6 | Low priority | 18.3 |
+| 25 | Pooja Lamps, Diyas & Bells | Pooja | 64 | 81 | 23 | 34 | 95 | 46 | 3/6 | Low priority | 14.1 |
 
 ## Data coverage per metric (sub-categories with a value, of 112; ranked ones in brackets)
 
