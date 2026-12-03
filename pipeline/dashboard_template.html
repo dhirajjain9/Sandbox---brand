@@ -296,6 +296,63 @@ footer { border-top: 1px solid var(--hair); margin-top: 72px; padding: 22px 0 90
   .hero { padding-top: 48px; }
   .tray .names { max-width: 38vw; }
 }
+/* Phone layout (<= 760px): two-row header, compact hero, static filters, table rows as cards, tap-to-explain */
+@media (max-width: 760px) {
+  .wrap { padding: 0 16px; }
+  .gnav .wrap { flex-wrap: wrap; height: auto; padding-top: 10px; gap: 0; }
+  .gnav .mark { width: 100%; }
+  .gnav nav { width: 100%; margin-left: 0; gap: 4px; padding: 4px 0 2px; font-size: 14px;
+    -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); }
+  .gnav nav a { padding: 8px 10px; border-radius: 980px; }
+  .gnav nav a:first-child { padding-left: 0; }
+  .gnav nav a[aria-current="page"] { background: var(--bg-alt); padding-left: 10px; }
+  .controls { position: static; }
+  .chips { -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); }
+  .hero { padding: 28px 0 18px; }
+  .headline { font-size: 34px; }
+  .sub { font-size: 17px; }
+  .eyebrow { font-size: 15px; }
+  .stats { margin-top: 22px; gap: 18px 28px; }
+  .stat b { font-size: 30px; }
+  .group { padding-top: 28px; }
+  .tile { min-height: 0; padding: 22px 20px 18px; }
+  .rgrid { grid-template-columns: 1fr; }
+  .obars { max-width: none; }
+  select.sort { flex: 1 1 140px; }
+  footer { margin-top: 40px; }
+  /* table rows as cards */
+  .cards { font-size: 14px; }
+  .cards thead { display: none; }
+  .cards, .cards tbody, .cards tr, .cards td { display: block; }
+  .cards tr { display: grid; gap: 8px 10px; padding: 14px 16px; border-bottom: 1px solid var(--hair); }
+  .cards td { padding: 0; border: 0; text-align: left !important; min-width: 0 !important; }
+  .cards td[data-l]::before { content: attr(data-l); display: block; font-size: 11px; color: var(--ink-3); margin-bottom: 1px; }
+  .cards .note { display: block; }
+  /* Radar */
+  .rtable tr.rrow { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-areas: "name name name tier" "strip strip size size" "b s p g"; }
+  .rtable td.rk { display: none; }
+  .rtable td.nm { grid-area: name; font-weight: 600; }
+  .rtable td.nm::before { content: attr(data-rank) ". "; color: var(--ink-3); font-weight: 500; }
+  .rtable td.nm .note { font-weight: 400; }
+  .rtable td.tr { grid-area: tier; text-align: right !important; }
+  .rtable td.st { grid-area: strip; }
+  .rtable td.sz { grid-area: size; align-self: center; }
+  .rtable td.sz .sizebar { min-width: 0; }
+  .rtable td.c5 { grid-area: b; } .rtable td.c6 { grid-area: s; } .rtable td.c7 { grid-area: p; } .rtable td.c8 { grid-area: g; }
+  .rtable .strip { height: 38px; gap: 6px; }
+  .rtable .strip i { width: 16px; height: 38px; }
+  .rtable .strip::after { bottom: 22.8px; }
+  .rtable tr.rdet[hidden] { display: none; }
+  .rtable tr.rdet { display: block; padding: 4px 16px 16px; background: var(--bg-alt); }
+  .rtable tr.rdet td:first-child { display: none; }
+  /* Sourcing */
+  .stable tr { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-areas: "brand brand scr" "cat cat stat" "wb amz qc"; }
+  .stable td.c0 { grid-area: brand; font-weight: 600; } .stable td.c0 .note { font-weight: 400; }
+  .stable td.c1 { grid-area: cat; } .stable td.c2 { grid-area: stat; }
+  .stable td.c3 { grid-area: wb; } .stable td.c4 { grid-area: amz; } .stable td.c5 { grid-area: qc; }
+  .stable td.c6 { grid-area: scr; text-align: right !important; }
+}
+.rtip.tap { pointer-events: auto; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 </head>
@@ -880,15 +937,15 @@ async function sourcing() {
     L.sort((a, b) => sfil.sort === "file" ? (b.file_total_cr || 0) - (a.file_total_cr || 0) : sfil.sort === "ratio" ? (b.amz_ratio || 0) - (a.amz_ratio || 0) : best(b) - best(a));
     const rows = L.slice(0, sfil.n);
     document.getElementById("stbl").innerHTML = `<p class="small muted" style="margin:16px 0 0">${L.length.toLocaleString("en-IN")} brands</p>
-      <div class="tbl-wrap"><table><thead><tr><th>Brand</th><th>Category</th><th>Status · outreach</th><th class="num">Workbook ARR<br><span class="fine">Amazon · Qcom</span></th><th class="num">Our Amazon ARR</th><th class="num">Our Qcom ARR<br><span class="fine">B · I · Z</span></th><th>Screen</th></tr></thead>
+      <div class="tbl-wrap"><table class="cards stable"><thead><tr><th>Brand</th><th>Category</th><th>Status · outreach</th><th class="num">Workbook ARR<br><span class="fine">Amazon · Qcom</span></th><th class="num">Our Amazon ARR</th><th class="num">Our Qcom ARR<br><span class="fine">B · I · Z</span></th><th>Screen</th></tr></thead>
       <tbody>${rows.map(r => { const fq = (r.file_blinkit_cr || 0) + (r.file_instamart_cr || 0) + (r.file_zepto_cr || 0);
-        return `<tr><td>${esc(r.brand)}${r.owner ? `<span class="fine note">Owner ${esc(r.owner)}</span>` : ""}</td>
-        <td class="small">${esc(r.secondary || "")}<span class="fine note">${esc(r.subcategory || "")}</span></td>
-        <td class="small">${esc(r.status || "")}<span class="fine note">${esc(r.outreach || "No outreach yet")}${r.skip_reason ? " · " + esc(r.skip_reason) : ""}</span></td>
-        <td class="num small">${cr(r.file_amazon_cr)}<span class="fine note">${cr(fq)}</span></td>
-        <td class="num small">${r.amz_full_status === "no selling listing" ? '<span class="fine">None selling</span>' : cr(r.amz_full_cr)}${r.amz_12m_cr ? `<span class="fine note">12 months: ${cr(r.amz_12m_cr)}</span>` : ""}${r.amz_coverage && !String(r.amz_coverage).startsWith("complete") ? `<span class="fine note">${esc(r.amz_coverage)}</span>` : ""}${r.amz_ratio >= 3 ? `<span class="flag">${r.amz_ratio >= 100 ? "100x+" : Math.round(r.amz_ratio) + "x"} workbook</span>` : ""}</td>
-        <td class="num small">${cr(r.qc_total_cr)}${r.qc_total_cr != null ? `<span class="fine note">${[r.qc_blinkit_cr, r.qc_instamart_cr, r.qc_zepto_cr].map(v => v == null ? "—" : v.toFixed(1)).join(" · ")}</span>` : ""}</td>
-        <td class="small">${r.screen_key ? `<a href="#/brand/${esc(r.screen_key)}">${esc(r.screen_verdict)} ›</a>` : '<span class="fine">—</span>'}</td></tr>`; }).join("")}</tbody></table></div>
+        return `<tr><td class="c0">${esc(r.brand)}${r.owner ? `<span class="fine note">Owner ${esc(r.owner)}</span>` : ""}</td>
+        <td class="small c1">${esc(r.secondary || "")}<span class="fine note">${esc(r.subcategory || "")}</span></td>
+        <td class="small c2">${esc(r.status || "")}<span class="fine note">${esc(r.outreach || "No outreach yet")}${r.skip_reason ? " · " + esc(r.skip_reason) : ""}</span></td>
+        <td class="num small c3" data-l="Workbook ARR">${cr(r.file_amazon_cr)}<span class="fine note">${cr(fq)}</span></td>
+        <td class="num small c4" data-l="Our Amazon ARR">${r.amz_full_status === "no selling listing" ? '<span class="fine">None selling</span>' : cr(r.amz_full_cr)}${r.amz_12m_cr ? `<span class="fine note">12 months: ${cr(r.amz_12m_cr)}</span>` : ""}${r.amz_coverage && !String(r.amz_coverage).startsWith("complete") ? `<span class="fine note">${esc(r.amz_coverage)}</span>` : ""}${r.amz_ratio >= 3 ? `<span class="flag">${r.amz_ratio >= 100 ? "100x+" : Math.round(r.amz_ratio) + "x"} workbook</span>` : ""}</td>
+        <td class="num small c5" data-l="Our Qcom ARR">${cr(r.qc_total_cr)}${r.qc_total_cr != null ? `<span class="fine note">${[r.qc_blinkit_cr, r.qc_instamart_cr, r.qc_zepto_cr].map(v => v == null ? "—" : v.toFixed(1)).join(" · ")}</span>` : ""}</td>
+        <td class="small c6">${r.screen_key ? `<a href="#/brand/${esc(r.screen_key)}">${esc(r.screen_verdict)} ›</a>` : '<span class="fine">—</span>'}</td></tr>`; }).join("")}</tbody></table></div>
       ${L.length > sfil.n ? `<p style="margin-top:14px"><a href="#" id="smore">Show all ${L.length.toLocaleString("en-IN")} ›</a></p>` : ""}`;
     const m = document.getElementById("smore"); if (m) m.onclick = e => { e.preventDefault(); sfil.n = 1e6; draw(); };
   };
@@ -968,7 +1025,10 @@ function rtipShow(el, txt) {
   const below = b.bottom + 8 + rtip.offsetHeight < innerHeight;
   rtip.style.top = (below ? b.bottom + 8 : b.top - 8 - rtip.offsetHeight) + scrollY + "px";
 }
-const rtipHide = () => { if (rtip) rtip.hidden = true; };
+const rtipHide = () => { if (rtip) { rtip.hidden = true; rtip.dataset.for = ""; } };
+const TOUCH = () => matchMedia("(hover: none)").matches;
+document.addEventListener("click", e => { if (TOUCH() && rtip && !rtip.hidden && !e.target.closest("[data-why]")) rtipHide(); });
+addEventListener("hashchange", rtipHide);
 async function radar() {
   app.innerHTML = `<section class="hero wrap"><p class="eyebrow">Radar</p><h1 class="headline">Where to hunt.</h1></section><div class="wrap"><p class="muted">Loading…</p></div>`;
   if (!RJ) { try { RJ = await (await fetch("radar.json", { cache: "no-cache" })).json(); } catch (e) { RJ = { outs: [], rows: [] }; } }
@@ -978,7 +1038,7 @@ async function radar() {
   const cr = v => v == null ? "—" : "₹" + (v >= 100 ? v.toFixed(0) : v.toFixed(1)) + " Cr";
   app.innerHTML = `<section class="hero wrap" style="padding-bottom:8px"><p class="eyebrow">Radar</p><h1 class="headline">Where to hunt.</h1>
     <p class="sub">Every sub-category we have sized, scored on six checks: is it big, growing, moving on quick commerce, rewarding better products, open to new brands, and able to make money once shipped.</p></section>
-    <section class="section wrap" style="padding-top:12px">
+    <section class="section wrap wide" style="padding-top:12px">
       <div class="stiles four">${tiers.map(t => `<div class="f" data-rt="${esc(t)}" aria-pressed="${rfil.tier === t}"><b>${cnt(t)}</b><span>${esc(t)}</span></div>`).join("")}</div>
       <div class="sfilters">
         <input id="rq" placeholder="Find a sub-category" value="${esc(rfil.q)}" aria-label="Find a sub-category">
@@ -990,7 +1050,7 @@ async function radar() {
         <span><i class="sw" style="border:1px dashed var(--line)"></i>no data</span><span>dashed line = 60</span>
         <span><i class="sw" style="background:var(--bar)"></i>Amazon</span><span><i class="sw" style="background:var(--chg)"></i>quick commerce</span></div>
       <div id="rtbl"></div>
-      <p class="fine" style="margin-top:14px">${esc(RJ.note || "")} A check is cleared (green) at 60 or more. Priority = 5 of 6 checks cleared, Worth a look = 4 of 6 (scaled to checks with data). Brands = brands with sales on Amazon; growth = Amazon sales vs a year earlier. Hover a check's bar for why it scored that way; click a row for the scores and metrics.</p>
+      <p class="fine" style="margin-top:14px">${esc(RJ.note || "")} A check is cleared (green) at 60 or more. Priority = 5 of 6 checks cleared, Worth a look = 4 of 6 (scaled to checks with data). Brands = brands with sales on Amazon; growth = Amazon sales vs a year earlier. Hover (or tap, on a phone) a check's bar for why it scored that way; click a row for the scores and metrics.</p>
     </section>`;
   const draw = () => {
     const tot = r => (r.amz || 0) + (r.qc || 0);
@@ -1005,13 +1065,13 @@ async function radar() {
     const pct = v => v == null ? "—" : Math.round(v * 100) + "%";
     const yoy = v => v == null ? "—" : (v >= 0 ? "+" : "") + Math.round(v * 100) + "%";
     document.getElementById("rtbl").innerHTML = `<p class="small muted" style="margin:16px 0 0">${L.length} sub-categories</p>
-      <div class="tbl-wrap"><table><thead><tr><th class="num">#</th><th>Sub-category</th><th>Tier</th><th title="Six checks, left to right: ${short.join(", ")}">Six checks</th>
+      <div class="tbl-wrap"><table class="cards rtable"><thead><tr><th class="num">#</th><th>Sub-category</th><th>Tier</th><th title="Six checks, left to right: ${short.join(", ")}">Six checks</th>
       <th>Size a month</th><th class="num">Brands</th><th class="num">Top brand's share</th><th class="num">Avg price</th><th class="num">Growth YoY</th></tr></thead>
-      <tbody>${L.map(r => `<tr class="rrow" data-i="${esc(r.slug)}" style="cursor:pointer"><td class="num small">${r.rank ?? "—"}</td>
-        <td style="min-width:150px">${esc(r.name)}<span class="fine note">${esc(r.group)}</span></td><td>${pill(r.tier)}<span class="fine note">${r.cleared ?? 0} of ${r.scored ?? 0} cleared</span></td>
-        <td>${strip(r)}</td><td>${size(r)}</td>
-        <td class="num small">${r.m["5f"] == null ? "—" : Math.round(r.m["5f"])}</td><td class="num small">${pct(r.m["5g"])}<span class="fine note">${esc(r.leader || "")}</span></td>
-        <td class="num small" style="white-space:nowrap">${rfmt(r.m["6a_asp"], "rs")}</td><td class="num small">${yoy(r.m["2a"])}</td></tr>
+      <tbody>${L.map(r => `<tr class="rrow" data-i="${esc(r.slug)}" style="cursor:pointer"><td class="num small rk">${r.rank ?? "—"}</td>
+        <td class="nm" data-rank="${r.rank ?? "—"}" style="min-width:150px">${esc(r.name)}<span class="fine note">${esc(r.group)}</span></td><td class="tr">${pill(r.tier)}<span class="fine note">${r.cleared ?? 0} of ${r.scored ?? 0} cleared</span></td>
+        <td class="st">${strip(r)}</td><td class="sz">${size(r)}</td>
+        <td class="num small c5" data-l="Brands">${r.m["5f"] == null ? "—" : Math.round(r.m["5f"])}</td><td class="num small c6" data-l="Top brand">${pct(r.m["5g"])}<span class="fine note">${esc(r.leader || "")}</span></td>
+        <td class="num small c7" data-l="Avg price" style="white-space:nowrap">${rfmt(r.m["6a_asp"], "rs")}</td><td class="num small c8" data-l="Growth YoY">${yoy(r.m["2a"])}</td></tr>
         <tr class="rdet" id="rd-${esc(r.slug)}" hidden><td></td><td colspan="8">
           <div class="obars">${r.scores.map((v, j) => `<span data-why="${esc(r.slug)}|${j}" tabindex="0" style="cursor:help;text-decoration:underline dotted var(--ink-3)">${esc(short[j])}</span><div class="t">${v == null ? "" : `<b class="${r.clear[j] ? "ok" : ""}" style="width:${v}%"></b>`}</div><span class="v">${v == null ? "—" : Math.round(v)}</span>`).join("")}</div>
           <div class="fine" style="margin-bottom:8px">Amazon ${cr(r.amz)} + quick commerce ${r.qc ? cr(r.qc) : "₹0"} a month. The line marks 60, the bar to clear a check.</div>
@@ -1021,7 +1081,8 @@ async function radar() {
     document.querySelectorAll("[data-why]").forEach(el => {
       const [sl, j] = el.dataset.why.split("|"), r = all.find(x => x.slug === sl);
       const show = () => rtipShow(el, rwhy(r, +j));
-      el.onmouseenter = show; el.onfocus = show; el.onmouseleave = rtipHide; el.onblur = rtipHide;
+      el.onmouseenter = show; el.onfocus = show; el.onmouseleave = el.onblur = () => { if (!TOUCH()) rtipHide(); };
+      el.onclick = e => { if (!TOUCH()) return; e.stopPropagation(); if (rtip && !rtip.hidden && rtip.dataset.for === el.dataset.why) rtipHide(); else { show(); rtip.dataset.for = el.dataset.why; } };
     });
   };
   draw();
@@ -1047,6 +1108,8 @@ function route() {
   else if (page === "qcom") (arg ? qcomCat(arg) : qcomIndex());
   else home();
   syncTray();
+  const cur = document.querySelector('.gnav nav a[aria-current="page"]');
+  if (cur) cur.scrollIntoView({ block: "nearest", inline: "center" });
   window.scrollTo({ top: 0 });
 }
 addEventListener("hashchange", route);
