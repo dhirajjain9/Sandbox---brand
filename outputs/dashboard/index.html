@@ -165,12 +165,31 @@ tr.rrow { cursor: pointer; }
 tr.rdet td { background: var(--bg-alt); font-size: 13px; }
 .rgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 6px 18px; padding: 6px 2px; }
 .rgrid b { font-weight: 600; }
+.strip { display: inline-flex; gap: 4px; align-items: flex-end; height: 30px; position: relative; padding: 0 2px; }
+.strip::after { content: ""; position: absolute; left: 0; right: 0; bottom: 18px; border-top: 1px dashed var(--ink-3); opacity: .7; }
+.strip i { display: block; width: 9px; height: 30px; background: var(--track); border-radius: 3px; position: relative; overflow: hidden; }
+.strip i b { position: absolute; left: 0; right: 0; bottom: 0; background: var(--bar-dim); border-radius: 3px 3px 0 0; }
+.strip i.ok b { background: var(--good); }
+.strip i.na { background: transparent; border: 1px dashed var(--line); }
+.slegend { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; font-size: 12.5px; color: var(--ink-2); margin-top: 14px; }
+.slegend .sw { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+.sizebar { display: flex; align-items: center; gap: 8px; min-width: 150px; }
+.sizebar span { display: block; height: 8px; border-radius: 4px; background: var(--bar); }
+.sizebar span.qc { background: var(--chg); }
+.sizebar em { font-style: normal; font-size: 13px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.obars { display: grid; grid-template-columns: max-content 1fr 34px; gap: 6px 10px; align-items: center; max-width: 520px; padding: 6px 2px 10px; }
+.obars .t { height: 10px; background: var(--track); border-radius: 5px; position: relative; }
+.obars .t b { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 5px; background: var(--bar-dim); }
+.obars .t b.ok { background: var(--good); }
+.obars .t::after { content: ""; position: absolute; left: 60%; top: -3px; bottom: -3px; border-left: 2px solid var(--line60); }
+.obars .v { text-align: right; font-variant-numeric: tabular-nums; }
 .stiles { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 18px; }
 .stiles .f { background: var(--tile); border-radius: 16px; padding: 14px 16px; cursor: pointer; border: 2px solid transparent; }
 .stiles .f[aria-pressed="true"] { border-color: var(--ink); }
 .stiles .f b { display: block; font-size: 24px; font-weight: 700; }
 .stiles .f span { font-size: 12px; color: var(--ink-2); }
-@media (max-width: 900px) { .stiles { grid-template-columns: repeat(2, 1fr); } }
+.stiles.four { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 900px) { .stiles, .stiles.four { grid-template-columns: repeat(2, 1fr); } }
 .qtiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; margin-top: 18px; }
 .qtile { background: var(--tile); border-radius: 18px; padding: 18px 20px; color: inherit; display: block; }
 .qtile:hover { background: var(--tile-hover); text-decoration: none; }
@@ -879,7 +898,7 @@ async function sourcing() {
 
 /* Radar: the Subcategory Radar scores (radar.json) */
 let RJ = null;
-const rfil = { tier: "", group: "", q: "" };
+const rfil = { tier: "", group: "", q: "", sort: "rank" };
 const RLAB = { "2a": ["Sales growth, year on year", "pct"], "2d": ["Revenue from products under 12 months old", "pct"], "3b": ["Quick-commerce share of revenue", "pct"],
   "3e": ["Share of products 3 kg or less", "pct"], "4h": ["Price paid vs median listing", "x"], "4a": ["Price–sales link (rank correlation)", "r"],
   "4b": ["Revenue above the median price", "pct"], "4f": ["Branded share of revenue", "pct"], "5f": ["Brands selling", "int"], "5g": ["Leading brand share", "pct"],
@@ -897,27 +916,43 @@ async function radar() {
   app.innerHTML = `<section class="hero wrap" style="padding-bottom:8px"><p class="eyebrow">Radar</p><h1 class="headline">Where to hunt.</h1>
     <p class="sub">Every sub-category we have sized, scored on six checks: is it big, growing, moving on quick commerce, rewarding better products, open to new brands, and able to make money once shipped.</p></section>
     <section class="section wrap" style="padding-top:12px">
-      <div class="stiles" style="grid-template-columns:repeat(4,1fr)">${tiers.map(t => `<div class="f" data-rt="${esc(t)}" aria-pressed="${rfil.tier === t}"><b>${cnt(t)}</b><span>${esc(t)}</span></div>`).join("")}</div>
+      <div class="stiles four">${tiers.map(t => `<div class="f" data-rt="${esc(t)}" aria-pressed="${rfil.tier === t}"><b>${cnt(t)}</b><span>${esc(t)}</span></div>`).join("")}</div>
       <div class="sfilters">
         <input id="rq" placeholder="Find a sub-category" value="${esc(rfil.q)}" aria-label="Find a sub-category">
         <select id="rgrp" aria-label="Group"><option value="">All groups</option>${groups.map(g => `<option ${g === rfil.group ? "selected" : ""}>${esc(g)}</option>`).join("")}</select>
+        <select id="rsort" aria-label="Sort">${[["rank", "Sort: Radar rank"], ["size", "Sort: size"], ["brands", "Sort: number of brands"], ["growth", "Sort: growth"]].map(([v, l]) => `<option value="${v}" ${v === (rfil.sort || "rank") ? "selected" : ""}>${l}</option>`).join("")}</select>
       </div>
+      <div class="slegend"><span><b style="color:var(--ink)">Six checks</b>, left to right: ${short.join(" · ")}</span>
+        <span><i class="sw" style="background:var(--good)"></i>cleared (60+)</span><span><i class="sw" style="background:var(--bar-dim)"></i>not cleared</span>
+        <span><i class="sw" style="border:1px dashed var(--line)"></i>no data</span><span>dashed line = 60</span>
+        <span><i class="sw" style="background:var(--bar)"></i>Amazon</span><span><i class="sw" style="background:var(--chg)"></i>quick commerce</span></div>
       <div id="rtbl"></div>
-      <p class="fine" style="margin-top:14px">${esc(RJ.note || "")} A check is cleared (green) at 60 or more. Priority = 5 of 6 checks cleared, Worth a look = 4 of 6 (scaled to checks with data). Click a row for its metrics.</p>
+      <p class="fine" style="margin-top:14px">${esc(RJ.note || "")} A check is cleared (green) at 60 or more. Priority = 5 of 6 checks cleared, Worth a look = 4 of 6 (scaled to checks with data). Brands = brands with sales on Amazon; growth = Amazon sales vs a year earlier. Click a row for the scores and metrics.</p>
     </section>`;
   const draw = () => {
+    const tot = r => (r.amz || 0) + (r.qc || 0);
+    const key = { rank: r => r.rank ?? 1e9, size: r => -tot(r), brands: r => -(r.m["5f"] ?? -1), growth: r => -(r.m["2a"] ?? -9) }[rfil.sort || "rank"];
     const L = all.filter(r => (!rfil.tier || r.tier === rfil.tier) && (!rfil.group || r.group === rfil.group) && (!rfil.q || r.name.toLowerCase().includes(rfil.q.toLowerCase())))
-      .sort((a, b) => (a.rank ?? 1e9) - (b.rank ?? 1e9));
-    const pill = t => `<span class="pill ${t === "Priority" ? "good" : t === "Worth a look" ? "neutral" : "neutral"}" style="${t === "Worth a look" ? "color:var(--accent)" : ""}">${esc(t)}</span>`;
+      .sort((a, b) => key(a) - key(b));
+    const mx = Math.max(...all.map(tot), 1);
+    const pill = t => `<span class="pill ${t === "Priority" ? "good" : "neutral"}" style="${t === "Worth a look" ? "color:var(--accent)" : ""}">${esc(t)}</span>`;
+    const strip = r => `<span class="strip" role="img" aria-label="${r.scores.map((v, j) => `${short[j]} ${v == null ? "no data" : Math.round(v)}`).join(", ")}">${r.scores.map((v, j) =>
+      `<i class="${v == null ? "na" : r.clear[j] ? "ok" : ""}" title="${esc(short[j])}: ${v == null ? "no data" : Math.round(v) + (r.clear[j] ? " (cleared)" : "")}">${v == null ? "" : `<b style="height:${Math.max(4, v)}%"></b>`}</i>`).join("")}</span>`;
+    const size = r => `<div class="sizebar"><div style="display:flex;width:${Math.max(3, 110 * tot(r) / mx)}px">${r.amz ? `<span style="flex:${r.amz}"></span>` : ""}${r.qc ? `<span class="qc" style="flex:${r.qc}"></span>` : ""}</div><em>${cr(tot(r))}</em></div>`;
+    const pct = v => v == null ? "—" : Math.round(v * 100) + "%";
+    const yoy = v => v == null ? "—" : (v >= 0 ? "+" : "") + Math.round(v * 100) + "%";
     document.getElementById("rtbl").innerHTML = `<p class="small muted" style="margin:16px 0 0">${L.length} sub-categories</p>
-      <div class="tbl-wrap"><table><thead><tr><th class="num">#</th><th>Sub-category</th><th>Tier</th>${short.map(s => `<th class="num" style="text-align:center">${s}</th>`).join("")}<th class="num">Amazon a month</th><th class="num">Quick comm. a month</th></tr></thead>
-      <tbody>${L.map((r, i) => `<tr class="rrow" data-i="${esc(r.slug)}"><td class="num small">${r.rank ?? "—"}</td>
-        <td>${esc(r.name)}<span class="fine note">${esc(r.group)} · wave ${r.wave}</span></td><td>${pill(r.tier)}<span class="fine note">${r.cleared ?? 0} of ${r.scored ?? 0} cleared</span></td>
-        ${r.scores.map((s, j) => `<td class="rcell ${s == null ? "na" : r.clear[j] ? "ok" : ""}">${s == null ? "—" : Math.round(s)}</td>`).join("")}
-        <td class="num small" style="white-space:nowrap">${cr(r.amz)}</td><td class="num small" style="white-space:nowrap">${r.qc ? cr(r.qc) : "—"}</td></tr>
-        <tr class="rdet" id="rd-${esc(r.slug)}" hidden><td></td><td colspan="${short.length + 4}"><div class="rgrid">
-          ${Object.entries(RLAB).map(([k, [lab, f]]) => `<div>${esc(lab)}: <b>${rfmt(r.m[k], f)}</b></div>`).join("")}
-          <div>Leading brand: <b>${esc(r.leader || "—")}</b></div>
+      <div class="tbl-wrap"><table><thead><tr><th class="num">#</th><th>Sub-category</th><th>Tier</th><th title="Six checks, left to right: ${short.join(", ")}">Six checks</th>
+      <th>Size a month</th><th class="num">Brands</th><th class="num">Top brand's share</th><th class="num">Avg price</th><th class="num">Growth YoY</th></tr></thead>
+      <tbody>${L.map(r => `<tr class="rrow" data-i="${esc(r.slug)}" style="cursor:pointer"><td class="num small">${r.rank ?? "—"}</td>
+        <td style="min-width:150px">${esc(r.name)}<span class="fine note">${esc(r.group)}</span></td><td>${pill(r.tier)}<span class="fine note">${r.cleared ?? 0} of ${r.scored ?? 0} cleared</span></td>
+        <td>${strip(r)}</td><td>${size(r)}</td>
+        <td class="num small">${r.m["5f"] == null ? "—" : Math.round(r.m["5f"])}</td><td class="num small">${pct(r.m["5g"])}<span class="fine note">${esc(r.leader || "")}</span></td>
+        <td class="num small" style="white-space:nowrap">${rfmt(r.m["6a"], "rs")}</td><td class="num small">${yoy(r.m["2a"])}</td></tr>
+        <tr class="rdet" id="rd-${esc(r.slug)}" hidden><td></td><td colspan="8">
+          <div class="obars">${r.scores.map((v, j) => `<span>${esc(short[j])}</span><div class="t">${v == null ? "" : `<b class="${r.clear[j] ? "ok" : ""}" style="width:${v}%"></b>`}</div><span class="v">${v == null ? "—" : Math.round(v)}</span>`).join("")}</div>
+          <div class="fine" style="margin-bottom:8px">Amazon ${cr(r.amz)} + quick commerce ${r.qc ? cr(r.qc) : "₹0"} a month. The line marks 60, the bar to clear a check.</div>
+          <div class="rgrid">${Object.entries(RLAB).map(([k, [lab, f]]) => `<div>${esc(lab)}: <b>${rfmt(r.m[k], f)}</b></div>`).join("")}
           ${(c => c ? `<div><a href="#/category/${esc(c.slug)}">Brands in ${esc(c.name)} ›</a></div>` : "")(CATS.find(c => c.subs.some(s => s.slug === r.slug)))}</div></td></tr>`).join("")}</tbody></table></div>`;
     document.querySelectorAll("tr.rrow").forEach(tr => tr.onclick = () => { const d = document.getElementById("rd-" + tr.dataset.i); d.hidden = !d.hidden; });
   };
@@ -926,6 +961,7 @@ async function radar() {
     document.querySelectorAll("[data-rt]").forEach(y => y.setAttribute("aria-pressed", y.dataset.rt === rfil.tier)); draw(); });
   document.getElementById("rq").oninput = e => { rfil.q = e.target.value; draw(); };
   document.getElementById("rgrp").onchange = e => { rfil.group = e.target.value; draw(); };
+  document.getElementById("rsort").onchange = e => { rfil.sort = e.target.value; draw(); };
 }
 
 /* Router */
