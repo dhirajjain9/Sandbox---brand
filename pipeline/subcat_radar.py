@@ -51,10 +51,10 @@ DEFAULT_QC_MAX_KG = 3.0          # no Qcomm max weight in the workbook
 # quick-commerce sales scores 0 on Qcomm Traction. Applied to our data run (the workbook itself is unchanged; set the
 # two weights to 0 there to match).
 # User decision (3 Dec 2026): Price Resilience re-weighted to five ideas. 4a price-sales link 0.30; premium share
-# 0.20 (4b 0.15 + 4h 0.05, the two overlap at 0.82); discount dependence 0.15 (4d 0.10 + 4e 0.05); price trend 4c 0.25;
-# brand pull 0.10 (4g; 4f branded share dropped: 98-100% almost everywhere, so its rank only spreads noise).
+# 0.20 (4b 0.15 + 4h 0.05, the two overlap at 0.82); discount dependence 0.25 (4d 0.15 + 4e 0.10); price trend 4c 0.10;
+# brand pull 0.15 (4g; 4f branded share dropped: 98-100% almost everywhere, so its rank only spreads noise).
 WEIGHT_OVERRIDES = {"3a": 0.0, "3g": 0.0,
-                    "4a": 0.30, "4b": 0.15, "4h": 0.05, "4d": 0.10, "4e": 0.05, "4c": 0.25, "4f": 0.0, "4g": 0.10}
+                    "4a": 0.30, "4b": 0.15, "4h": 0.05, "4d": 0.15, "4e": 0.10, "4c": 0.10, "4f": 0.0, "4g": 0.15}
 QC_PRESENCE_FLAG = True
 # sub-categories built from title searches or empty Amazon nodes have no Amazon leaf for the quick-commerce matcher to
 # point at; their quick-commerce products are matched by name (only products not already mapped elsewhere)
