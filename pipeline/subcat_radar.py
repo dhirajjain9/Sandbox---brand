@@ -45,6 +45,22 @@ PLATFORMS = ["Blinkit", "Zepto", "Instamart"]
 GENERIC = {"", "generic", "(no brand)", "no brand", "unbranded", "nan"}
 LB_TO_KG = 0.45359237
 DEFAULT_QC_MAX_KG = 3.0          # no Qcomm max weight in the workbook
+# User decision (3 Dec 2026): "Platforms selling it" (3a) and "Presence incl. broader aisle" (3g) are nearly the same
+# for every sub-category, so they carry no weight; presence becomes a flag instead: a sub-category with no
+# quick-commerce sales scores 0 on Qcomm Traction. Applied to our data run (the workbook itself is unchanged; set the
+# two weights to 0 there to match).
+WEIGHT_OVERRIDES = {"3a": 0.0, "3g": 0.0}
+QC_PRESENCE_FLAG = True
+# sub-categories built from title searches or empty Amazon nodes have no Amazon leaf for the quick-commerce matcher to
+# point at; their quick-commerce products are matched by name (only products not already mapped elsewhere)
+QC_NAME_RULES = {
+    "Sofa Covers": r"sofa cover|sofa slipcover|couch cover|sofa protector|diwan set|divan set|diwan cover|divan cover",
+    "Shoe Racks": r"shoe rack|shoe stand|shoe organi[sz]er|shoe cabinet|chappal stand",
+    "Ceiling Lights": r"ceiling light|ceiling lamp|panel light|chandelier|pendant light|hanging light|jhoomar",
+    "Decorative Lamps": r"decorative lamp|lantern|moon lamp|salt lamp|table lamp shade",
+    "Home Safety & Security": r"\bsafe locker|digital safe|smoke detector|fire extinguisher|door alarm|security alarm",
+    "Deity Idols & Frames": r"\bidol|murti|god photo|deity|bhagwan",
+    "Pooja Thalis & Sets": r"pooja thali|puja thali|aarti thali|thali set"}
 DEFAULT_MEANINGFUL_RS_YR = 1e7   # no Parameters tab in the workbook: Rs 1 Cr a year
 OUTPUT_NAMES = ["Demand Size", "Momentum", "Qcomm Traction", "Price Resilience", "Room to Win", "Economics"]
 
@@ -180,10 +196,12 @@ def calc(subs, snap, other, model):
     return pd.DataFrame(rows)
 
 
-def score(c, model):
-    """Port of the Scores tab: metric scores, output scores, checks cleared, tier, rank."""
+def score(c, model, qc_flag=False):
+    """Port of the Scores tab: metric scores, output scores, checks cleared, tier, rank. qc_flag: a sub-category with
+    no quick-commerce revenue (3f blank or 0) scores 0 on Qcomm Traction (user decision, 3 Dec 2026)."""
     st = model["settings"]
     c = c.reset_index(drop=True).copy()
+    qc_absent = ~(pd.to_numeric(c["3f"], errors="coerce").fillna(0) > 0).values if qc_flag else None
     ranked = c.ranked == 1
     out = c[["subcat_id", "subcategory", "group", "status", "ranked"]].copy()
     for m in model["metrics"]:
@@ -216,9 +234,11 @@ def score(c, model):
         den = (has * w).sum(1)
         num_ = np.nansum(np.where(has, S, 0) * w, 1)
         val = np.where(den == 0, np.nan, num_ / np.where(den == 0, 1, den))
+        if qc_flag and o == "Qcomm Traction":
+            val = np.where(qc_absent, 0.0, val)
         val[~ranked.values] = np.nan
         out[o] = val
-        out["clear_" + o] = np.where(np.isnan(val), np.nan, (val >= model["outputs"][o]["threshold"]).astype(float))
+        out["clear_" + o] = np.where(np.isnan(val), np.nan, (val >= model["outputs"][o]["threshold"] - 1e-9).astype(float))  # tolerance: Excel rounds 59.99999999999999 to 60
     O = out[model["output_order"]].values.astype(float)
     CL = out[["clear_" + o for o in model["output_order"]]].values.astype(float)
     out["outputs_scored"] = (~np.isnan(O)).sum(1)
@@ -438,12 +458,19 @@ def load_qcom(a):
     r = r.merge(sz, left_on=["Platform", "Category", "month"], right_on=["platform", "category", "month"], how="left")
     r["sales"] = r["Est. Category Share SP"] / 100 * r.size_sp_cr * 1e7
     r["units"] = r.sales / r.SP.where(r.SP > 0)
-    p = (r.groupby(["Platform", "Product ID", "Category"]).agg(sales=("sales", "sum"), units=("units", "sum")).reset_index())
+    p = (r.groupby(["Platform", "Product ID", "Category"]).agg(sales=("sales", "sum"), units=("units", "sum"),
+                                                               name=("Product Name", "first")).reset_index())
     p[["sales", "units"]] = p[["sales", "units"]] / len(QC_MONTHS)  # monthly average (absent month = 0 share)
     p = p.merge(m[["platform", "product_id", "amazon_leaf", "method"]], left_on=["Platform", "Product ID"],
                 right_on=["platform", "product_id"], how="left")
     p["sub_category"] = p.amazon_leaf.map(leaf.sub_category)
     p.loc[~p.method.isin(["rule", "model"]), "sub_category"] = np.nan
+    for sc_name, pat in QC_NAME_RULES.items():  # name fallback for sub-categories the leaf matcher cannot reach
+        # a clear product name beats the matcher's model guess (sofa covers had gone to Table Cloths / Comforters,
+        # shoe racks to Shelf Units); idols stay where wave 2 counted them (Showpieces & Figurines)
+        free = p.sub_category.isna() | ((p.method == "model") & (sc_name != "Deity Idols & Frames"))
+        hit = free & p.name.astype(str).str.contains(pat, case=False, regex=True)
+        p.loc[hit, "sub_category"] = sc_name
     cov = {"qcom_sales_total": p.sales.sum(), "qcom_sales_matched_leaf": p.loc[p.method.isin(["rule", "model"]), "sales"].sum(),
            "qcom_sales_mapped": p.loc[p.sub_category.notna(), "sales"].sum(),
            "leaves_matched": p.loc[p.method.isin(["rule", "model"]), "amazon_leaf"].nunique(),
@@ -512,13 +539,23 @@ def build_raw(model, qcom_missing="blank"):
     return subs, snap, other, am, cov, leafmap, has_qc
 
 
-def run_engine(subs, snap, other, model, has_qc=None, qcom_missing="blank"):
+def run_engine(subs, snap, other, model, has_qc=None, qcom_missing="blank", qc_flag=False):
     c = calc(subs, snap.replace({np.nan: None}), other.replace({np.nan: None}), model)
     if qcom_missing == "blank" and has_qc is not None:
         no = ~has_qc.values
         for k in ["3a", "3b", "3f"]:
             c.loc[no, k] = None
-    return c, score(c, model)
+    return c, score(c, model, qc_flag)
+
+
+def ours(model):
+    """The model as applied to our data: workbook settings plus WEIGHT_OVERRIDES."""
+    import copy
+    m = copy.deepcopy(model)
+    for x in m["metrics"]:
+        if x["id"] in WEIGHT_OVERRIDES:
+            x["weight"] = WEIGHT_OVERRIDES[x["id"]]
+    return m
 
 
 # ---------------------------------------------------------------------------------------------- filled workbook
@@ -541,6 +578,11 @@ def write_filled(subs, snap, other, model, focus, path):
                 elif isinstance(v, (np.floating,)):
                     v = float(v)
                 ws.cell(first_row + i, j + 1).value = v
+    ct2 = wb["CT_Mid_to_Output"]
+    for r in range(5, ct2.max_row + 1):
+        mm = re.match(r"\s*(\d[a-z])\s*·", str(ct2.cell(r, 1).value or ""))
+        if mm and mm.group(1) in WEIGHT_OVERRIDES:
+            ct2.cell(r, 2).value = WEIGHT_OVERRIDES[mm.group(1)]
     fill(wb["Raw_Subcategories"], subs, 2, SUB_COLS)
     fill(wb["Raw_Snapshot"], snap, 2, SNAP_COLS)
     fill(wb["Raw_Other_Metrics"], other, 3, ["subcat_id", "subcategory"] + OTHER_IDS)
@@ -687,8 +729,9 @@ def main():
     if not ok:
         print("WARNING: engine does not reproduce the workbook; continuing so the differences can be inspected")
     subs, snap, other, am, cov, leafmap, has_qc = build_raw(model)
-    c, sc = run_engine(subs, snap, other, model, has_qc, "blank")
-    cz, scz = run_engine(subs, snap, other, model, None, "zero")
+    mo = ours(model)
+    c, sc = run_engine(subs, snap, other, mo, has_qc, "blank", QC_PRESENCE_FLAG)
+    cz, scz = run_engine(subs, snap, other, mo, None, "zero")  # workbook formulas: zeros, no presence flag
     os.makedirs(OUT, exist_ok=True)
     ids = [m["id"] for m in model["metrics"]]
     inputs = c[["subcat_id", "subcategory", "group", "status", "monthly_revenue"] + ids].copy()
@@ -717,7 +760,7 @@ def main():
                  + (f" ({', '.join(mt.loc[mt.tier != mt.tier_zero, 'subcategory'].head(8))})." if nd else "."))
     focus = scores.sort_values("rank").subcategory.iloc[0]
     path = f"{OUT}/Subcategory_Radar_filled.xlsx"
-    write_filled(subs, snap, other, model, focus, path)
+    write_filled(subs, snap, other, mo, focus, path)
     lo = libreoffice_check(path, scz)
     print(lo)
     open(f"{OUT}/radar_summary.md", "w").write(summary_md(model, sc.merge(c[["subcat_id", "monthly_revenue"]], on="subcat_id"),

@@ -52,7 +52,11 @@ product-level Black Box rows (waves 1-3) + quick commerce mapped via runs/_taxon
 summary, Subcategory_Radar_filled.xlsx = the user's workbook with our data, formulas recalculate to the same result).
 Engine reproduces the workbook's own Scores tab exactly. 19 of 35 metrics filled; search, complaints, ads, D2C, qcom
 growth/restocks still blank. Growth metrics use revenue / implied base - 1 (raw listing % means are unusable).
-3 Dec run: Priority 3 (Air Purifiers, Air Fryers, Candles), Worth a look 14, Low priority 93, below gate 2.
+Quick-commerce check (user decision, 3 Dec): 3a platforms and 3g broader-aisle presence carry weight 0
+(WEIGHT_OVERRIDES in pipeline/subcat_radar.py; the workbook itself still has the old weights) and presence is a flag:
+no quick-commerce sales = 0 on Qcomm Traction. Unmatched sub-categories (Sofa Covers, Shoe Racks, Ceiling Lights, ...)
+get quick-commerce products by name (QC_NAME_RULES), overriding the matcher's model guesses.
+Current run: Priority 1 (Candles), Worth a look 11, Low priority 100; Qcomm cleared by 38% (was 71%).
 
 ## Sourcing universe (the team's brand list)
 
