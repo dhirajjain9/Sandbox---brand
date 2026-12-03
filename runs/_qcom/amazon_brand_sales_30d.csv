@@ -32,7 +32,7 @@ ailkin,Ailkin,Ailkin,114.0,16705.0,100.0,0.0,Electronics,,116.81,False,found
 aime,Aime,,,,,,,,,,no selling listing
 airganic,Airganic,AIRGANIC,25.0,6021.0,100.0,40.0,Car & Motorbike,,18.02,False,found
 airveda,Airveda,Airveda,4.0,38.0,100.0,0.0,Industrial & Scientific,,5.2,False,found
-airwick,Air Wick,,,,,,,,,,not queried
+airwick,Air Wick,Air Wick,14.0,1634.0,100.0,5.0,Health & Personal Care,,12.47,False,found
 ajanta,Ajanta,Ajanta,48.0,29437.0,90.0,100.0,Home & Kitchen,10.25,76.52,False,found
 ajjas,ajjas,ajjas,5.0,2641.0,100.0,0.0,Electronics,,62.78,False,found
 akaar,akaar,Akaar,117.0,1684.0,100.0,93.0,Home & Kitchen,,4.4,False,found
@@ -88,7 +88,7 @@ artisyn,Artisyn,,,,,,,,,,no selling listing
 artofpuja,Art of Puja,ART OF PUJA,13.0,104.0,100.0,100.0,Home & Kitchen,,0.47,False,found
 artstreet,Art Street,Art Street,117.0,19680.0,94.0,100.0,Home & Kitchen,8.98,96.29,False,found
 artypillar,artypillar,,,,,,,,,,no selling listing
-asahikasei,Asahi Kasei,,,,,,,,,,not queried
+asahikasei,Asahi Kasei,AsahiKASEI,2.0,184.0,100.0,0.0,Health & Personal Care,,0.28,False,found
 asian,Asian,,,,,,,,,,not queried
 asianaura,Asian Aura,ASIAN AURA,123.0,3539.0,62.0,100.0,Home & Kitchen,,9.43,False,found
 asianpaints,Asian Paints,,,,,,,,,,not queried
@@ -253,7 +253,7 @@ chokhat,chokhat,,,,,,,,,,not queried
 chrome,Chrome,,,,,,,,,,not queried
 chuk,Chuk,,,,,,,,,,no selling listing
 chumbak,Chumbak,Chumbak,315.0,4706.0,23.0,100.0,Home & Kitchen,,39.44,False,found
-cif,Cif,,,,,,,,,,not queried
+cif,Cif,Cif,18.0,18164.0,100.0,0.0,Health & Personal Care,,43.69,False,found
 cinagro,Cinagro,CINAGRO,193.0,25941.0,56.0,100.0,Outdoor Living,,76.89,False,found
 cir,CIR,CIR,11.0,7356.0,100.0,0.0,Health & Personal Care,,35.8,False,found
 citizen,Citizen,Citizen,246.0,12539.0,0.0,,,,127.11,False,found
@@ -393,12 +393,12 @@ ecoright,EcoRight,EcoRight,119.0,1957.0,0.0,,,,12.6,False,found
 ecosense,ECO Sense,ECO SENSE,22.0,68.0,100.0,95.0,Home & Kitchen,,0.33,False,found
 ecosoul,Eco Soul,ECO SOUL,55.0,8134.0,43.0,35.0,Health & Personal Care,,22.57,False,found
 ecovacs,Ecovacs,ECOVACS,49.0,19622.0,98.0,100.0,Home & Kitchen,,6941.2,False,found
-ecraftindia,eCraftIndia,eCraftIndia,500.0,45191.0,57.0,100.0,Home & Kitchen,,137.33,True,found
+ecraftindia,eCraftIndia,eCraftIndia,504.0,41530.0,68.0,98.0,Home & Kitchen,,129.28,True,found
 edd,Edd,,,,,,,,,,no selling listing
 edenbrooks,Eden & Brooks,Eden & Brooks,2.0,3.0,100.0,100.0,Home & Kitchen,,0.01,False,found
 eduwation,Eduwation,Eduwation,10.0,1610.0,100.0,100.0,Home & Kitchen,,10.54,False,found
 eduway,Eduway,Eduway,315.0,9216.0,100.0,35.0,Home & Kitchen,,39.24,False,found
-eha,Eha,Eha,500.0,30470.0,45.0,100.0,Home & Kitchen,,192.71,True,found
+eha,Eha,Eha,689.0,30617.0,70.0,98.0,Home & Kitchen,,194.01,True,found
 einsteinbox,Einstein Box,EINSTEIN BOX,27.0,5831.0,100.0,0.0,Toys & Games,,40.73,False,found
 ekam,Ekam,EKAM,48.0,14852.0,93.0,100.0,Home & Kitchen,,45.85,False,found
 ekdodhai,EK DO Dhai,,,,,,,,,,not queried
@@ -603,7 +603,7 @@ harrypotter,Harry Potter,Harry Potter,6.0,13.0,100.0,0.0,Office Products,,0.37,F
 hashwow,HashWOW,HashWOW,33.0,545.0,39.0,100.0,Home & Kitchen,,2.17,False,found
 hausen,Hausen,,,,,,,,,,not queried
 hauser,Hauser,Hauser,200.0,39813.0,0.0,,,,66.96,False,found
-hauskinder,Haus & Kinder,haus & kinder,500.0,48121.0,66.0,100.0,Home & Kitchen,,529.9,True,found
+hauskinder,Haus & Kinder,haus & kinder,661.0,48106.0,89.0,82.0,Home & Kitchen,,544.81,True,found
 hausofbars,Haus of Bars,,,,,,,,,,not queried
 havells,Havells,Havells,538.0,269880.0,90.0,90.0,Home & Kitchen,,6224.28,True,found
 hawkins,Hawkins,Hawkins,502.0,148169.0,86.0,100.0,Home & Kitchen,,2889.63,True,found
@@ -1104,7 +1104,7 @@ poshio,Poshio,Poshio,37.0,584.0,100.0,95.0,Outdoor Living,,7.7,False,found
 potandbloom,Pot and Bloom,,,,,,,,,,not queried
 powermax,Powermax,,,,,,,,,,no selling listing
 prakritii,Prakritii,,,,,,,,,,no selling listing
-pranah,Pranah,,,,,,,,,,not queried
+pranah,Pranah,Pranah,8.0,129.0,100.0,100.0,Home & Kitchen,,0.71,False,found
 pranayskleanup,Pranay's Kleanup,PRANAY'S KLEANUP,18.0,128.0,100.0,100.0,Home Improvement,,0.4,False,found
 preethi,Preethi,Preethi,100.0,38637.0,98.0,100.0,Home & Kitchen,,1719.58,False,found
 premier,Premier,PREMIER,200.0,26460.0,38.0,4.0,Health & Personal Care,,78.02,False,found
@@ -1198,7 +1198,7 @@ rusabl,Rusabl,Rusabl,47.0,9443.0,100.0,80.0,Home & Kitchen,,26.54,False,found
 rush,Rush,,,,,,,,,,no selling listing
 saaj,Saaj,,,,,,,,,,no selling listing
 sacredheartcrafts,Sacredheart Crafts,,,,,,,,,,no selling listing
-saf,Saf,,,,,,,,,,not queried
+saf,Saf,SAF,436.0,10736.0,100.0,100.0,Home & Kitchen,,34.86,False,found
 safari,Safari,Safari,371.0,274082.0,0.0,,,,6956.69,False,found
 saffron,Saffron,SaFFron,12.0,23.0,0.0,,,,0.47,False,found
 sahyogwellness,Sahyog Wellness,Sahyog Wellness,107.0,2530.0,6.0,100.0,Home & Kitchen,,10.91,False,found
@@ -1221,7 +1221,7 @@ sarte,sarte,SARTE,160.0,20243.0,100.0,0.0,Car & Motorbike,,57.99,False,found
 sashaaworld,Sashaa World,SASHAA WORLD,238.0,1825.0,100.0,100.0,Home & Kitchen,,11.87,False,found
 sassoon,Sassoon,Sassoon,352.0,990.0,100.0,89.0,Home & Kitchen,,5.02,False,found
 satvik,Satvik,SATVIK,68.0,504.0,28.0,74.0,Home Improvement,,2.06,False,found
-satyamkraft,Satyam Kraft,SATYAM KRAFT,500.0,100459.0,73.0,100.0,Home & Kitchen,,400.96,True,found
+satyamkraft,Satyam Kraft,SATYAM KRAFT,528.0,93172.0,87.0,96.0,Home & Kitchen,,382.35,True,found
 savemore,SaveMore,,,,,,,,,,no selling listing
 savlon,Savlon,Savlon,30.0,80040.0,100.0,0.0,Health & Personal Care,,164.31,False,found
 savyahome,Savya Home,SAVYA HOME,1.0,1.0,100.0,100.0,Home & Kitchen,,0.0,False,found
@@ -1451,14 +1451,14 @@ thewhitewillow,The White Willow,The White Willow,62.0,6610.0,48.0,100.0,Home & K
 thewishingchair,The Wishing Chair,,,,,,,,,,not queried
 thewoodwhite,The Wood White,,,,,,,,,,no selling listing
 tiara,Tiara,Tiara,30.0,3461.0,100.0,99.0,Home & Kitchen,,7.43,False,found
-tiedribbons,Tied Ribbons,TIED RIBBONS,500.0,86844.0,45.0,93.0,Home & Kitchen,,367.14,True,found
+tiedribbons,Tied Ribbons,TIED RIBBONS,666.0,81821.0,76.0,91.0,Home & Kitchen,,344.0,True,found
 timalfi,Timalfi,Timalfi,14.0,1169.0,100.0,100.0,Home & Kitchen,,6.96,False,found
 timberluxe,Timberluxe,,,,,,,,,,no selling listing
 tinkersquad,Tinker Squad,,,,,,,,,,no selling listing
 tintbox,Tintbox,Tintbox,11.0,1919.0,96.0,100.0,Home & Kitchen,4.66,17.62,False,found
 tinums,Tinums,,,,,,,,,,no selling listing
 tirumala,Tirumala,,,,,,,,,,no selling listing
-titan,Titan,,,,,,,,,,not queried
+titan,Titan,Titan,183.0,47643.0,100.0,4.0,Watches,,1836.48,False,found
 tiyutraditions,Tiyu Traditions,,,,,,,,,,no selling listing
 toffeecoffeeroasters,Toffee Coffee Roasters,Toffee Coffee Roasters,44.0,552.0,100.0,0.0,Grocery & Gourmet Foods,,3.66,False,found
 tombow,Tombow,Tombow,211.0,1680.0,100.0,58.0,Home & Kitchen,,6.3,False,found
@@ -1507,7 +1507,7 @@ twomoustaches,Two Moustaches,Two Moustaches,466.0,6422.0,100.0,100.0,Home & Kitc
 tygot,Tygot,Tygot,41.0,30105.0,100.0,0.0,Electronics,,146.21,False,found
 tynor,Tynor,TYNOR,500.0,68286.0,2.0,100.0,Home & Kitchen,,420.29,True,found
 tyohaar,Tyohaar,TYOHAAR,4.0,9.0,100.0,100.0,Home & Kitchen,,0.06,False,found
-ugaoo,Ugaoo,UGAOO,500.0,153777.0,41.0,100.0,Outdoor Living,,560.55,True,found
+ugaoo,Ugaoo,UGAOO,612.0,147487.0,46.0,94.0,Outdoor Living,,539.6,True,found
 ullas,Ullas,ULLAS,3.0,6.0,100.0,21.0,Health & Personal Care,,0.03,False,found
 ultracarepro,Ultracare PRO,UltraCare PRO,25.0,3031.0,0.0,,,,50.76,False,found
 ultrawrap,Ultra Wrap,,,,,,,,,,not queried
@@ -1654,7 +1654,7 @@ zebronics,Zebronics,,,,,,,,,,not queried
 zedak,Zedak,,,,,,,,,,no selling listing
 zedblack,Zed Black,Zed Black,54.0,2879.0,100.0,100.0,Home & Kitchen,,6.9,False,found
 zeel,Zeel,ZEEL,94.0,3340.0,0.0,,,,45.61,False,found
-zeiss,Zeiss,,,,,,,,,,not queried
+zeiss,Zeiss,Zeiss,18.0,9886.0,100.0,39.0,Health & Personal Care,,28.55,False,found
 zenker,Zenker,,,,,,,,,,no selling listing
 zep,Zep+,,,,,,,,,,no selling listing
 zepbake,zepbake,,,,,,,,,,no selling listing
@@ -2018,7 +2018,7 @@ linenwalas,LINENWALAS,LINENWALAS,199.0,25163.0,84.0,100.0,Home & Kitchen,9.33,27
 ionix,IONIX,IONIX,72.0,24085.0,17.0,100.0,Home & Kitchen,20.78,261.89,False,found
 edt,EDT,,,,,,,,,,not queried
 artzfolio,ArtzFolio,ArtzFolio,12.0,3217.0,84.0,100.0,Home & Kitchen,0.76,12.39,False,found
-trident,TRIDENT,,,,,,,,,,not queried
+trident,TRIDENT,TRIDENT,96.0,11592.0,100.0,90.0,Home & Kitchen,,57.32,False,found
 houseofvipa,HOUSE OF VIPA,HOUSE OF VIPA,23.0,12703.0,68.0,100.0,Home Improvement,5.16,43.4,False,found
 qlect,QLECT,QLECT,44.0,29146.0,49.0,100.0,Home & Kitchen,13.09,200.62,False,found
 goodwilltech,GoodWill Tech,GoodWill Tech,6.0,592.0,70.0,100.0,Home & Kitchen,0.37,3.7,False,found
@@ -2141,7 +2141,7 @@ eurowrap,EUROWRAP,,,,,,,,,,not queried
 steam,STEAM,,,,,,,,,,not queried
 divya,DIVYA,DIVYA,9.0,2850.0,51.0,100.0,Home & Kitchen,4.95,69.46,False,found
 craftinger,Craftinger,,,,,,,,,,not queried
-vrbdec,VRB Dec,,,,,,,,,,not queried
+vrbdec,VRB Dec,VRB Dec,307.0,66610.0,100.0,94.0,Home & Kitchen,,212.16,False,found
 alton,ALTON,,,,,,,,,,not queried
 uhudcrafts,UHUD CRAFTS,UHUD CRAFTS,30.0,16692.0,16.0,100.0,Home & Kitchen,6.64,61.6,False,found
 yeti,YETI,YETI,23.0,2722.0,100.0,48.0,Health & Personal Care,,22.34,False,found
@@ -2385,7 +2385,7 @@ tablemagic,TABLE MAGIC,TABLE MAGIC,62.0,5360.0,0.0,,,10.83,100.49,False,found
 gripit,Gripit,,,,,,,,,,not queried
 rivermoor,Rivermoor,Rivermoor,49.0,13156.0,89.0,100.0,Home & Kitchen,0.0,60.26,False,found
 benjamin,BENJAMIN,,,,,,,,,,not queried
-sphinx,SPHINX,,,,,,,,,,not queried
+sphinx,SPHINX,SPHINX,307.0,26453.0,100.0,99.0,Home & Kitchen,,62.26,False,found
 gugaly,GUGALY,,,,,,,,,,not queried
 maizicsmarthome,Maizic Smarthome,,,,,,,,,,not queried
 urbanwipemagic,UrbanWipe Magic,,,,,,,,,,not queried
@@ -2404,8 +2404,8 @@ noir,NOIR,,,,,,,,,,not queried
 rajasthancrafts,Rajasthan Crafts,Rajasthan Crafts,14.0,1334.0,11.0,100.0,Home & Kitchen,0.9,12.75,False,found
 technoviewfull,TECHNOVIEW Full,,,,,,,,,,not queried
 nortek,Nortek,Nortek,12.0,1557.0,0.0,,,2.3,25.41,False,found
-xtore,Xtore,,,,,,,,,,not queried
-fancymart,fancymart,,,,,,,,,,not queried
+xtore,Xtore,Xtore,285.0,11530.0,100.0,84.0,Home & Kitchen,,85.96,False,found
+fancymart,fancymart,fancymart,187.0,14120.0,100.0,100.0,Home & Kitchen,,38.63,False,found
 saudeepindia,SAUDEEP INDIA,SAUDEEP INDIA,45.0,22095.0,86.0,100.0,Home & Kitchen,2.9,90.69,False,found
 jisulife,JISULIFE,JISULIFE,7.0,151.0,0.0,,,0.65,6.43,False,found
 organizemee,OrganizeMee,OrganizeMee,28.0,11486.0,81.0,100.0,Home & Kitchen,8.62,82.25,False,found
@@ -2499,7 +2499,7 @@ odart,OD ART,OD ART,9.0,15.0,0.0,,,0.08,2.81,False,found
 zero,ZERO,,,,,,,,,,not queried
 patpat,PATPAT,,,,,,,,,,not queried
 sunbird,SUNBIRD,,,,,,,,,,not queried
-luxeoasis,LUXEOASIS,,,,,,,,,,not queried
+luxeoasis,LUXEOASIS,LUXEOASIS,4.0,362.0,100.0,100.0,Home & Kitchen,,3.16,False,found
 woodiography,woodiography,woodiography,18.0,1711.0,88.0,100.0,Home & Kitchen,1.39,30.84,False,found
 hannea,HANNEA,,,,,,,,,,not queried
 xenotystrong,XENOTY Strong,,,,,,,,,,not queried
@@ -2536,7 +2536,7 @@ blissbells,blissbells,blissbells,22.0,1218.0,71.0,100.0,Home & Kitchen,4.6,21.69
 aquax,AQUAX,,,,,,,,,,no selling listing
 humanhydro,Human Hydro,Human Hydro,15.0,1874.0,100.0,100.0,Home & Kitchen,2.13,17.05,False,found
 raymox,RAYMOX,,,,,,,,,,not queried
-carefoamcervical,CareFoam Cervical,CareFoam Cervical,138.0,39568.0,48.0,100.0,Home & Kitchen,23.56,322.55,False,found
+carefoamcervical,CareFoam Cervical,CareFoam Cervical,68.0,9114.0,65.0,100.0,Home & Kitchen,7.6,86.02,False,found
 windowerano,windowera No,,,,,,,,,,not queried
 rangbhar,RANGBHAR,RANGBHAR,72.0,11233.0,86.0,100.0,Home & Kitchen,5.9,95.67,False,found
 vendola,Vendola,Vendola,41.0,8881.0,89.0,100.0,Home & Kitchen,1.63,44.66,False,found
@@ -2669,7 +2669,7 @@ csm,C.S.M,,,,,,,,,,not queried
 amitasha,Amitasha,,,,,,,,,,not queried
 zurenibr01,Zureni BR-01,,,,,,,,,,not queried
 raydrop,RAYDROP,,,,,,,,,,not queried
-eopzo,Eopzo,,,,,,,,,,not queried
+eopzo,Eopzo,Eopzo,43.0,3185.0,100.0,99.0,Home Improvement,,9.75,False,found
 hoffen,HOFFEN,,,,,,,,,,not queried
 jovi,Jovi,,,,,,,,,,not queried
 topchef,Top Chef,Top Chef,13.0,2898.0,97.0,100.0,Home & Kitchen,1.2,9.76,False,found
@@ -2679,7 +2679,7 @@ karban,KARBAN,KARBAN,9.0,237.0,87.0,100.0,Home & Kitchen,0.0,32.54,False,found
 urbanbed,UrbanBed,UrbanBed,30.0,211.0,3.0,100.0,Home & Kitchen,1.42,10.46,False,found
 circle,CIRCLE,,,,,,,,,,not queried
 copelle,Copelle,,,,,,,,,,not queried
-hmcity,Hmcity,,,,,,,,,,not queried
+hmcity,Hmcity,Hmcity,3.0,3957.0,100.0,100.0,Outdoor Living,,22.15,False,found
 groznol,GROZNOL,,,,,,,,,,not queried
 enosilla,Enosilla,Enosilla,7.0,307.0,0.0,,,0.53,13.03,False,found
 fortunetarpaulin,FORTUNE Tarpaulin,,,,,,,,,,not queried
