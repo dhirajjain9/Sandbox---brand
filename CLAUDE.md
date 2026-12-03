@@ -44,6 +44,16 @@ sub-categories only. WAVE 2 (2 Dec): brand pulls COMPLETE (152 found, 121 no mat
 WAVE 3 COMPLETE (2 Dec): brand pulls 122 found, 154 no match in target (no-match list in alias_check_pending.tsv; Maybelline/Lakme aliases). Categories: 42 sub-categories (Pooja 6, Cleaning & Household 11 incl. new Tissues & Paper Towels, Storage & Organisation 10 incl. Ironing Boards, Bath & Laundry 5, Home Improvement & Tools 10), every listing selling 20+ a month, built by `python -m pipeline.wave3_route` (routes keyword and whole-node searches by Amazon Subcategory; Amazon's HPC > Pooja Supplies node routed by title; Bathroom Fixtures vs Hardware split by subcategory; drops products already in waves 1-2: 986 deity idols stay in wave 2 Showpieces & Figurines, butter paper in wave 1 Bakeware) then category_wave with wave3_subcats.json. Cloth Drying Stands keyword file (#87) never uploaded; drying racks come from Laundry Organization. Not pulled (offered): HPC > Household Supplies > cleaners, dishwashing, laundry, air fresheners, pest control. Data quality: `pipeline/data_quality.json` lists ASINs with implausible Helium 10 estimates (Robustt glove bulk packs, Rs 34 Cr), dropped in amazon_brand_sales and category_wave; it also holds the wave 3 brand-name check exclusions (12 common-name brands that are other companies, e.g. Plush, Roots, Century, Giri; unrelated products of Maruti, Pyramid, Everyday, Ambica, Moksh; runs/_target/waves/wave3_brand_name_checks.csv). Sales-estimate review across waves 1-3: runs/_target/waves/suspect_estimates_reviewed.csv (only Robustt implausible; wave 1 robot vacuums, Rs 103 Cr of Vacuum Cleaners' Rs 147 Cr, are high and unverified, kept). Open: Harrison (padlocks) listed under Cleaning - user to confirm.
 Roles: we do data and diligence; outreach decisions belong to the outreach team.
 
+## Subcategory Radar (sub-category scoring model, added 3 Dec)
+
+User's model `data/raw/models/Subcategory_Radar_Sandbox.xlsx` (gitignored; control towers = weights, thresholds, floors,
+ceilings, size gate, tiers, read at run time). `python -m pipeline.subcat_radar` scores our 112 wave sub-categories from
+product-level Black Box rows (waves 1-3) + quick commerce mapped via runs/_taxonomy; writes runs/_radar/ (inputs, scores,
+summary, Subcategory_Radar_filled.xlsx = the user's workbook with our data, formulas recalculate to the same result).
+Engine reproduces the workbook's own Scores tab exactly. 19 of 35 metrics filled; search, complaints, ads, D2C, qcom
+growth/restocks still blank. Growth metrics use revenue / implied base - 1 (raw listing % means are unusable).
+3 Dec run: Priority 3 (Air Purifiers, Air Fryers, Candles), Worth a look 14, Low priority 93, below gate 2.
+
 ## Sourcing universe (the team's brand list)
 
 `runs/_sourcing/universe.csv`, from the team's CH dashboard workbook (`data/raw/sourcing/`, gitignored):
