@@ -54,7 +54,42 @@ DEFAULT_QC_MAX_KG = 3.0          # no Qcomm max weight in the workbook
 # 0.20 (4b 0.15 + 4h 0.05, the two overlap at 0.82); discount dependence 0.25 (4d 0.15 + 4e 0.10); price trend 4c 0.10;
 # brand pull 0.15 (4g; 4f branded share dropped: 98-100% almost everywhere, so its rank only spreads noise).
 WEIGHT_OVERRIDES = {"3a": 0.0, "3g": 0.0,
-                    "4a": 0.30, "4b": 0.15, "4h": 0.05, "4d": 0.15, "4e": 0.10, "4c": 0.10, "4f": 0.0, "4g": 0.15}
+                    "4a": 0.30, "4b": 0.15, "4h": 0.05, "4d": 0.15, "4e": 0.10, "4c": 0.10, "4f": 0.0, "4g": 0.15,
+                    "6a": 0.20, "6c": 0.25, "6b": 0.30, "6d": 0.25}
+# User decision (3 Dec 2026): Economics redesigned. Price (6a, higher better) and weight (6c, lower better) moved
+# together and cancelled out (rank scores correlate -0.8). Now: 6a = ticket size, a band score (100 for an average
+# price of Rs 500-3,000, falling on a log scale to 0 at Rs 150 and Rs 10,000), Fixed scale 0-100; 6c = freight burden,
+# kg shipped per Rs 1,000 of selling price (lower better, Rank). 6b damage/returns 0.30 and 6d ad intensity 0.25 have
+# no data yet, so today 6a and 6c count 0.20/0.45 = 44% and 0.25/0.45 = 56%.
+TICKET_BAND = (150.0, 500.0, 3000.0, 10000.0)
+METRIC_OVERRIDES = {
+    "6a": {"name": "Ticket size (Rs 500-3,000 band)", "scale": "Fixed", "floor": 0.0, "ceiling": 100.0, "lower_better": False,
+           "built": "Band score of average selling price: 100 inside Rs 500-3,000, log-linear to 0 at Rs 150 and Rs 10,000"},
+    "6c": {"name": "Freight burden", "scale": "Rank", "lower_better": True,
+           "built": "Order-weighted package weight (kg) per Rs 1,000 of average selling price"}}
+
+
+def ticket_band(asp):
+    """Ticket-size band score 0-100 from average selling price (array or scalar)."""
+    lo0, lo1, hi1, hi0 = np.log10(TICKET_BAND)
+    lp = np.log10(np.asarray(asp, dtype=float))
+    v = np.where(lp < lo1, (lp - lo0) / (lo1 - lo0), np.where(lp > hi1, (hi0 - lp) / (hi0 - hi1), 1.0))
+    return np.clip(v, 0, 1) * 100
+
+
+def economics_inputs(c):
+    """Turn calc's 6a (ASP) and 6c (kg) into the redesigned inputs; keeps ASP and kg as 6a_asp / 6c_kg."""
+    c = c.copy()
+    asp = pd.to_numeric(c["6a"], errors="coerce")
+    kg = pd.to_numeric(c["6c"], errors="coerce")
+    c["6a_asp"], c["6c_kg"] = asp, kg
+    c["6a"] = pd.Series(ticket_band(asp.where(asp > 0)), index=c.index).where(asp > 0)
+    c["6c"] = (kg / asp * 1000).where(asp > 0)
+    c["6a"] = c["6a"].astype(object).where(c["6a"].notna(), None)
+    c["6c"] = c["6c"].astype(object).where(c["6c"].notna(), None)
+    return c
+
+
 QC_PRESENCE_FLAG = True
 # sub-categories built from title searches or empty Amazon nodes have no Amazon leaf for the quick-commerce matcher to
 # point at; their quick-commerce products are matched by name (only products not already mapped elsewhere)
@@ -586,6 +621,8 @@ def build_raw(model, qcom_missing="blank"):
 
 def run_engine(subs, snap, other, model, has_qc=None, qcom_missing="blank", qc_flag=False):
     c = calc(subs, snap.replace({np.nan: None}), other.replace({np.nan: None}), model)
+    if model.get("economics_v2"):
+        c = economics_inputs(c)
     if qcom_missing == "blank" and has_qc is not None:
         no = ~has_qc.values
         for k in ["3a", "3b", "3f"]:
@@ -600,6 +637,10 @@ def ours(model):
     for x in m["metrics"]:
         if x["id"] in WEIGHT_OVERRIDES:
             x["weight"] = WEIGHT_OVERRIDES[x["id"]]
+        for k, v in METRIC_OVERRIDES.get(x["id"], {}).items():
+            if k != "built":
+                x[k] = v
+    m["economics_v2"] = True
     return m
 
 
@@ -628,6 +669,27 @@ def write_filled(subs, snap, other, model, focus, path):
         mm = re.match(r"\s*(\d[a-z])\s*·", str(ct2.cell(r, 1).value or ""))
         if mm and mm.group(1) in WEIGHT_OVERRIDES:
             ct2.cell(r, 2).value = WEIGHT_OVERRIDES[mm.group(1)]
+    if model.get("economics_v2"):  # Economics redesign: CT_Raw_to_Mid rows and the Calc 6a (ticket-size band) formula
+        ct1 = wb["CT_Raw_to_Mid"]
+        h1 = {str(ct1.cell(4, cc).value): cc for cc in range(1, ct1.max_column + 1) if ct1.cell(4, cc).value}
+        for r in range(5, ct1.max_row + 1):
+            o = METRIC_OVERRIDES.get(str(ct1.cell(r, h1["ID"]).value))
+            if not o:
+                continue
+            ct1.cell(r, h1["Mid metric"]).value = o["name"]
+            ct1.cell(r, h1["How it's built"]).value = o["built"]
+            ct1.cell(r, h1["Direction (fixed)"]).value = "Lower is better" if o["lower_better"] else "Higher is better"
+            ct1.cell(r, h1["Scale"]).value = o["scale"]
+            if o["scale"] == "Fixed":
+                ct1.cell(r, h1["Floor (Fixed)"]).value, ct1.cell(r, h1["Ceiling (Fixed)"]).value = o["floor"], o["ceiling"]
+        cw = wb["Calc"]
+        col = next(cc for cc in range(1, cw.max_column + 1) if str(cw.cell(4, cc).value or "").startswith("6a"))
+        cw.cell(4, col).value = "6a Ticket size (band score)"
+        a, b, cc_, d = TICKET_BAND
+        for r in range(5, 5 + len(subs)):
+            asp = f"Q{r}/R{r}"
+            cw.cell(r, col).value = (f'=IF(AND(R{r}>0,N(Q{r})>0),100*MAX(0,MIN(1,IF({asp}<{b:g},(LOG10({asp})-LOG10({a:g}))/(LOG10({b:g})-LOG10({a:g})),'
+                                     f'IF({asp}>{cc_:g},(LOG10({d:g})-LOG10({asp}))/(LOG10({d:g})-LOG10({cc_:g})),1)))),"")')
     fill(wb["Raw_Subcategories"], subs, 2, SUB_COLS)
     fill(wb["Raw_Snapshot"], snap, 2, SNAP_COLS)
     fill(wb["Raw_Other_Metrics"], other, 3, ["subcat_id", "subcategory"] + OTHER_IDS)
@@ -731,7 +793,7 @@ def summary_md(model, sc, inputs, cov, leafmap, verify_lines, lo_line, mode_diff
              "4f": "brand not Generic / blank", "5f": "non-generic brands with sales", "5g": "", "5b": "",
              "5a": "brands with 30-day revenue x 12 >= Rs 1 Cr (no Parameters tab in the workbook)",
              "5e": "bands <0.6x, 0.6-1x, 1-1.6x, >1.6x median price with >= 10% of revenue",
-             "6a": "(Amazon + qcom revenue) / (Amazon + qcom units)", "6c": "order-weighted, kg"}
+             "6a": "ticket-size band score (100 at Rs 500-3,000 average price, (Amazon + qcom revenue) / units)", "6c": "freight burden: order-weighted kg per Rs 1,000 of average price"}
     ranked = sc.ranked == 1
     for m in model["metrics"]:
         v = pd.to_numeric(inputs[m["id"]], errors="coerce")
@@ -759,7 +821,7 @@ def summary_md(model, sc, inputs, cov, leafmap, verify_lines, lo_line, mode_diff
           "(pooled listing YoY: median +17%, 99th percentile +4,100%) and gives a median sub-category YoY of +150%; the aggregate "
           "gives +16%. 2a covers only listings reporting a non-zero YoY (new listings have none); coverage in 2a_coverage.",
           "- **Not filled (no source yet):** 1c, 2c, 2e, 2f, 3c, 3d, 4d, 4e, 4g, 5c, 5d, 6b, 6d. Their weights drop out of each "
-          "output's average, so Momentum rests on 2a/2b/2d and Economics on 6a/6c.",
+          "output's average, so Momentum rests on 2a/2b/2d and Economics on 6a ticket size (44%) and 6c freight burden (56%).",
           "- **Brands.** Brand names case-folded; Generic / blank / (no brand) count as unbranded and are excluded from 5f, 5g, 5b, 5a.",
           f"- **Revenue check vs runs/_categories/category_market.csv:** {cm_check}",
           "- Data-quality ASIN exclusions (pipeline/data_quality.json) applied; wave 2 products seen only on 27 Nov are excluded."]
@@ -779,7 +841,7 @@ def main():
     cz, scz = run_engine(subs, snap, other, mo, None, "zero")  # workbook formulas: zeros, no presence flag
     os.makedirs(OUT, exist_ok=True)
     ids = [m["id"] for m in model["metrics"]]
-    inputs = c[["subcat_id", "subcategory", "group", "status", "monthly_revenue"] + ids].copy()
+    inputs = c[["subcat_id", "subcategory", "group", "status", "monthly_revenue"] + ids + ["6a_asp", "6c_kg"]].copy()
     extra = am.set_index("subcat_id")[["wave", "amazon_revenue", "amazon_units", "listings", "median_price", "leading_brand",
                                        "blinkit_revenue", "zepto_revenue", "instamart_revenue", "qcomm_units", "qcom_products",
                                        "aisle_platforms", "2a_coverage", "2a_wmean_raw", "2b_coverage", "2b_wmean_raw", "4c_wmean_raw", "2d_coverage",
@@ -805,7 +867,9 @@ def main():
                  + (f" ({', '.join(mt.loc[mt.tier != mt.tier_zero, 'subcategory'].head(8))})." if nd else "."))
     focus = scores.sort_values("rank").subcategory.iloc[0]
     path = f"{OUT}/Subcategory_Radar_filled.xlsx"
-    write_filled(subs, snap, other, mo, focus, path)
+    other_wb = other.copy()  # Economics redesign: the workbook's 6c input is kg per Rs 1,000 (6a's band is a Calc formula)
+    other_wb["6c"] = other_wb.subcat_id.map(c.set_index("subcat_id")["6c"])
+    write_filled(subs, snap, other_wb, mo, focus, path)
     lo = libreoffice_check(path, scz)
     print(lo)
     open(f"{OUT}/radar_summary.md", "w").write(summary_md(model, sc.merge(c[["subcat_id", "monthly_revenue"]], on="subcat_id"),

@@ -199,6 +199,7 @@ def radar_json():
     n = lambda v, d=3: None if pd.isna(v) else round(float(v), d)
     outs = ["Demand Size", "Momentum", "Qcomm Traction", "Price Resilience", "Room to Win", "Economics"]
     keep = ["1a", "1b", "2a", "2b", "2d", "3b", "3f", "3e", "4h", "4a", "4b", "4c", "4f", "5f", "5g", "5b", "5a", "5e", "6a", "6c"]
+    extra = [k for k in ["6a_asp", "6c_kg"] if k in ip.columns]  # Economics redesign: raw price and weight behind the 6a/6c scores
     try:  # which metrics feed each check, with the weights in use (workbook + WEIGHT_OVERRIDES), for the hover explanations
         from pipeline import subcat_radar
         mets = [{"id": x["id"], "out": x["output"], "w": x["weight"]} for x in subcat_radar.ours(subcat_radar.read_model())["metrics"] if x["weight"] > 0]
@@ -213,7 +214,7 @@ def radar_json():
                      "amz": n(i.amazon_revenue / 1e7, 2), "qc": n(((i.blinkit_revenue if pd.notna(i.blinkit_revenue) else 0) + (i.zepto_revenue if pd.notna(i.zepto_revenue) else 0)
                                                                   + (i.instamart_revenue if pd.notna(i.instamart_revenue) else 0)) / 1e7, 2),
                      "wave": n(i.wave, 0), "leader": None if pd.isna(i.leading_brand) else str(i.leading_brand),
-                     "m": {k: n(i[k], 4) for k in keep}, "s": {k: n(r["s_" + k], 0) for k in keep}})
+                     "m": {k: n(i[k], 4) for k in keep + extra}, "s": {k: n(r["s_" + k], 0) for k in keep}})
     if mets is None and (OUT / "radar.json").exists():  # workbook not on this machine: keep the last metric map
         mets = json.loads((OUT / "radar.json").read_text()).get("mets")
     return {"outs": outs, "rows": rows, "mets": mets,

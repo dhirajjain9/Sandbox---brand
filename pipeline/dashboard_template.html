@@ -907,7 +907,7 @@ const RLAB = { "2a": ["Sales growth, year on year", "pct"], "2d": ["Revenue from
   "3e": ["Share of products 3 kg or less", "pct"], "4h": ["Price paid vs median listing", "x"], "4a": ["Price–sales link (rank correlation)", "r"],
   "4b": ["Revenue above the median price", "pct"], "4f": ["Branded share of revenue", "pct"], "5f": ["Brands selling", "int"], "5g": ["Leading brand share", "pct"],
   "5b": ["Top-5 brand share", "pct"], "5a": ["Brands above ₹1 Cr a year", "int"], "5e": ["Price bands holding 10%+ of revenue (of 4)", "int"],
-  "6a": ["Average selling price", "rs"], "6c": ["Average package weight", "kg"] };
+  "6a_asp": ["Average selling price", "rs"], "6c_kg": ["Average package weight", "kg"], "6c": ["Freight burden (kg per ₹1,000 of price)", "kg"] };
 const rfmt = (v, k) => v == null ? "—" : k === "pct" ? Math.round(v * 100) + "%" : k === "x" ? v.toFixed(2) + "x" : k === "r" ? v.toFixed(2) : k === "rs" ? "₹" + Math.round(v).toLocaleString("en-IN") : k === "kg" ? v.toFixed(1) + " kg" : Math.round(v).toLocaleString("en-IN");
 
 /* Hover explanations for the six checks: which metrics lift or hold back each score */
@@ -930,8 +930,12 @@ const RWHY = {
   "5b": v => `the top 5 brands hold ${Math.round(v * 100)}%`,
   "5a": v => `${Math.round(v)} brands above ₹1 Cr a year`,
   "5e": v => `${Math.round(v)} of 4 price bands carry real demand`,
-  "6a": v => `average price ₹${Math.round(v).toLocaleString("en-IN")}`,
-  "6c": v => `average package ${v.toFixed(1)} kg`,
+  "6a": (v, r) => { const a = r && r.m["6a_asp"]; if (a == null) return `ticket-size score ${Math.round(v)}`;
+    const p = "₹" + Math.round(a).toLocaleString("en-IN");
+    return a < 500 ? `average price ${p}, below the ₹500–3,000 sweet spot (too small a ticket to carry shipping and ads)`
+      : a > 3000 ? `average price ${p}, above the ₹500–3,000 sweet spot (big-ticket: fewer buyers, more returns and service)`
+      : `average price ${p}, inside the ₹500–3,000 sweet spot`; },
+  "6c": (v, r) => `${v.toFixed(1)} kg shipped per ₹1,000 of price${r && r.m["6c_kg"] != null ? " (average package " + r.m["6c_kg"].toFixed(1) + " kg)" : ""}`,
 };
 const RQ = { "Demand Size": ["Is it big enough?", "big", "small"], "Momentum": ["Is it growing?", "growing", "flat or slowing"],
   "Qcomm Traction": ["Is it moving on quick commerce?", "strong on quick commerce", "weak on quick commerce"],
@@ -941,8 +945,9 @@ function rwhy(r, j) {
   const o = RJ.outs[j], v = r.scores[j], q = RQ[o] || [o, "strong", "weak"];
   if (v == null) return `${short[j]}: no data yet. ${q[0]}`;
   const ms = (RJ.mets || []).filter(x => x.out === o && r.s && r.s[x.id] != null && r.m[x.id] != null && RWHY[x.id]);
-  const ph = x => `${RWHY[x.id](r.m[x.id])} (better than ${Math.round(r.s[x.id])}% of sub-categories)`;
-  const pw = x => `${RWHY[x.id](r.m[x.id])} (worse than ${100 - Math.round(r.s[x.id])}% of sub-categories)`;
+  const fixed = new Set(["6a"]);  /* band scores, not ranks: no "better than X%" */
+  const ph = x => `${RWHY[x.id](r.m[x.id], r)}${fixed.has(x.id) ? "" : ` (better than ${Math.round(r.s[x.id])}% of sub-categories)`}`;
+  const pw = x => `${RWHY[x.id](r.m[x.id], r)}${fixed.has(x.id) ? "" : ` (worse than ${100 - Math.round(r.s[x.id])}% of sub-categories)`}`;
   const up = ms.filter(x => r.s[x.id] >= 60).sort((a, b) => r.s[b.id] * b.w - r.s[a.id] * a.w).slice(0, 2);
   const dn = ms.filter(x => r.s[x.id] < 40).sort((a, b) => r.s[a.id] / a.w - r.s[b.id] / b.w).slice(0, 2);
   const head = `${short[j]} ${Math.round(v)}: ${r.clear[j] ? "cleared" : "not cleared"} (bar 60). ${q[0]} ${v >= 60 ? "Yes: " + q[1] : v >= 40 ? "Middling" : "No: " + q[2]}.`;
@@ -1006,7 +1011,7 @@ async function radar() {
         <td style="min-width:150px">${esc(r.name)}<span class="fine note">${esc(r.group)}</span></td><td>${pill(r.tier)}<span class="fine note">${r.cleared ?? 0} of ${r.scored ?? 0} cleared</span></td>
         <td>${strip(r)}</td><td>${size(r)}</td>
         <td class="num small">${r.m["5f"] == null ? "—" : Math.round(r.m["5f"])}</td><td class="num small">${pct(r.m["5g"])}<span class="fine note">${esc(r.leader || "")}</span></td>
-        <td class="num small" style="white-space:nowrap">${rfmt(r.m["6a"], "rs")}</td><td class="num small">${yoy(r.m["2a"])}</td></tr>
+        <td class="num small" style="white-space:nowrap">${rfmt(r.m["6a_asp"], "rs")}</td><td class="num small">${yoy(r.m["2a"])}</td></tr>
         <tr class="rdet" id="rd-${esc(r.slug)}" hidden><td></td><td colspan="8">
           <div class="obars">${r.scores.map((v, j) => `<span data-why="${esc(r.slug)}|${j}" tabindex="0" style="cursor:help;text-decoration:underline dotted var(--ink-3)">${esc(short[j])}</span><div class="t">${v == null ? "" : `<b class="${r.clear[j] ? "ok" : ""}" style="width:${v}%"></b>`}</div><span class="v">${v == null ? "—" : Math.round(v)}</span>`).join("")}</div>
           <div class="fine" style="margin-bottom:8px">Amazon ${cr(r.amz)} + quick commerce ${r.qc ? cr(r.qc) : "₹0"} a month. The line marks 60, the bar to clear a check.</div>
