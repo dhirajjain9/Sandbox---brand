@@ -1,0 +1,1248 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Chapter Fit Sandbox</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an instrument panel. Sticky app bar + tab strip, one working view at a time, wide tables scroll inside their own frames. */
+:root {
+  --bg: #F3F5F4; --surface: #FFFFFF; --surface-2: #ECF0EE; --ink: #13201B; --muted: #5B6B65; --line: #D8DFDC;
+  --accent: #1F4FD8; --accent-soft: #E3EAFC; --accent-ink: #FFFFFF;
+  --good: #1D8758; --warn: #B07A12; --bad: #C13A28;
+  --q-sell: #2C7A69; --q-money: #B0522C; --q-last: #4759A5;
+  --f-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --f-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --r: 8px;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0E1412; --surface: #151D1A; --surface-2: #1C2622; --ink: #E6ECE9; --muted: #92A29C; --line: #293531;
+  --accent: #86A2FF; --accent-soft: #1E2A4A; --accent-ink: #0E1412;
+  --good: #4CC28A; --warn: #E0AE48; --bad: #EF6F5C;
+  --q-sell: #5FC2AC; --q-money: #E99069; --q-last: #93A5EE; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0E1412; --surface: #151D1A; --surface-2: #1C2622; --ink: #E6ECE9; --muted: #92A29C; --line: #293531;
+  --accent: #86A2FF; --accent-soft: #1E2A4A; --accent-ink: #0E1412;
+  --good: #4CC28A; --warn: #E0AE48; --bad: #EF6F5C;
+  --q-sell: #5FC2AC; --q-money: #E99069; --q-last: #93A5EE; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 14px; line-height: 1.45; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface); }
+.wrap { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); max-width: 1440px; margin: 0 auto; }
+h1, h2, h3 { font-family: var(--f-display); font-weight: 600; margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+h2 { font-size: 20px; } h3 { font-size: 15px; }
+.num, td.v, .mono { font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
+.muted { color: var(--muted); }
+.label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 600; }
+button, select, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* App bar */
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 9; background: var(--surface); border-bottom: 1px solid var(--line); }
+.bar-top { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding-block: 12px 8px; }
+.brandmark { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
+.brandmark h1 { font-size: 18px; }
+.brandmark .tag { font-size: 11px; padding: 2px 8px; border-radius: 99px; background: var(--surface-2); color: var(--muted); white-space: nowrap; }
+.bar-actions { margin-left: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.focus { display: flex; align-items: center; gap: 6px; }
+.status { font-size: 12px; color: var(--muted); display: flex; align-items: center; gap: 6px; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--muted); flex: none; }
+.dot.ok { background: var(--good); } .dot.dirty { background: var(--warn); }
+.btn { border: 1px solid var(--line); background: var(--surface); padding: 6px 12px; border-radius: 6px; font-weight: 500; font-size: 13px; }
+.btn:hover { border-color: var(--muted); }
+.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.btn.primary:disabled { opacity: .45; cursor: default; }
+.btn.ghost { border-color: transparent; background: transparent; color: var(--muted); }
+.btn.small { padding: 3px 9px; font-size: 12px; }
+select.sel { border: 1px solid var(--line); background: var(--surface); border-radius: 6px; padding: 5px 8px; font-weight: 500; }
+.tabs { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+.tabs a { padding: 9px 14px; color: var(--muted); text-decoration: none; font-weight: 500; border-bottom: 2px solid transparent; white-space: nowrap; font-size: 13px; }
+.tabs a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--accent); }
+.tabs a:hover { color: var(--ink); }
+
+main { padding-block: 20px 48px; display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr); }
+main > * { min-width: 0; }
+.note { font-size: 12.5px; color: var(--muted); background: var(--surface-2); border-radius: var(--r); padding: 10px 14px; }
+.note b { color: var(--ink); font-weight: 600; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); }
+.panel-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding: 14px 16px 10px; }
+.panel-h p { margin: 0; font-size: 12.5px; color: var(--muted); flex-basis: 100%; }
+.scroll { overflow-x: auto; }
+
+/* Focus card */
+.focus-card { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 0; }
+.fc-side { padding: 18px 20px; border-right: 1px solid var(--line); display: grid; gap: 14px; align-content: start; }
+.fc-name { font-family: var(--f-display); font-size: 28px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.1; }
+.tier { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 99px; font-weight: 600; font-size: 13px; width: max-content; }
+.tier.strong { background: color-mix(in oklab, var(--good) 16%, var(--surface)); color: var(--good); }
+.tier.look { background: color-mix(in oklab, var(--warn) 18%, var(--surface)); color: var(--warn); }
+.tier.pass { background: color-mix(in oklab, var(--bad) 14%, var(--surface)); color: var(--bad); }
+.kv { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; font-size: 13px; }
+.kv dt { color: var(--muted); } .kv dd { margin: 0; text-align: right; font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
+.fc-bars { padding: 18px 20px; display: grid; gap: 12px; }
+.ob { display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr) 72px; gap: 12px; align-items: center; }
+.ob-name { font-weight: 500; font-size: 13px; display: flex; gap: 8px; align-items: center; min-width: 0; }
+.ob-name span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qdot { width: 8px; height: 8px; border-radius: 2px; flex: none; }
+.q-sell { background: var(--q-sell); } .q-money { background: var(--q-money); } .q-last { background: var(--q-last); }
+.track { position: relative; height: 10px; background: var(--surface-2); border-radius: 99px; }
+.fill { position: absolute; inset: 0 auto 0 0; border-radius: 99px; }
+.thr { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--ink); opacity: .55; }
+.ob-val { display: flex; justify-content: flex-end; gap: 6px; align-items: center; }
+.chip { font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 4px; letter-spacing: .02em; white-space: nowrap; }
+.chip.clear { color: var(--good); background: color-mix(in oklab, var(--good) 14%, var(--surface)); }
+.chip.miss { color: var(--bad); background: color-mix(in oklab, var(--bad) 12%, var(--surface)); }
+.must { font-size: 10px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); border: 1px solid currentColor; border-radius: 4px; padding: 0 5px; }
+
+/* Tables */
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { padding: 7px 10px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: middle; }
+thead th { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 600; background: var(--surface); position: sticky; top: 0; white-space: nowrap; }
+th.b, td.b { text-align: center; min-width: 92px; }
+th.b.focus-col, td.b.focus-col { background: color-mix(in oklab, var(--accent) 6%, transparent); }
+tr.grp td { background: var(--surface-2); font-weight: 600; }
+tr.click { cursor: pointer; } tr.click td:first-child { white-space: nowrap; } tr.click:hover td { background: color-mix(in oklab, var(--accent) 4%, transparent); }
+tr.sub td { font-size: 12.5px; color: var(--muted); }
+tr.sub td:first-child { padding-left: 28px; }
+tr.total td { font-weight: 600; border-bottom: 2px solid var(--line); }
+.sc { display: inline-flex; flex-direction: column; align-items: center; min-width: 64px; padding: 3px 8px; border-radius: 6px; }
+.sc b { font-family: var(--f-mono); font-weight: 500; font-size: 13px; font-variant-numeric: tabular-nums; }
+.sc i { font-style: normal; font-size: 11px; color: var(--muted); font-family: var(--f-mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.caret { display: inline-block; width: 14px; color: var(--muted); transition: transform .15s; }
+tr.open .caret { transform: rotate(90deg); }
+.in-name { font-weight: 500; }
+.in-meta { font-size: 11.5px; color: var(--muted); }
+.ed { width: 78px; padding: 4px 6px; border: 1px solid color-mix(in oklab, var(--accent) 35%, var(--line)); background: color-mix(in oklab, var(--accent) 5%, var(--surface)); border-radius: 5px; font-family: var(--f-mono); font-size: 12.5px; text-align: right; font-variant-numeric: tabular-nums; }
+.ed.w { width: 62px; }
+select.ed { width: auto; text-align: left; font-family: var(--f-body); }
+.ed:hover { border-color: var(--accent); }
+.wt-bad { color: var(--bad); font-weight: 600; }
+.wt-ok { color: var(--muted); }
+.jump { display: flex; flex-wrap: wrap; gap: 6px; }
+.jump a { font-size: 12px; text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid var(--line); padding: 4px 10px; border-radius: 99px; }
+.jump a:hover { border-color: var(--accent); }
+
+/* Output cards */
+.ocards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 620px), 1fr)); gap: 16px; }
+.ctrl { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; font-size: 12.5px; color: var(--muted); }
+.ctrl label { display: flex; align-items: center; gap: 6px; }
+.toggle { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.toggle button { border: 0; background: var(--surface); padding: 3px 10px; font-size: 12px; color: var(--muted); }
+.toggle button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+
+/* Data cards */
+.dgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 14px; }
+.dcard { padding: 16px; display: grid; gap: 10px; align-content: start; }
+.dcard h3 { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.badge { font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 99px; white-space: nowrap; }
+.badge.sample { background: var(--surface-2); color: var(--muted); }
+.badge.live { background: color-mix(in oklab, var(--good) 15%, var(--surface)); color: var(--good); }
+.badge.local { background: color-mix(in oklab, var(--warn) 16%, var(--surface)); color: var(--warn); }
+.dstats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.dstats div { background: var(--surface-2); border-radius: 6px; padding: 6px 8px; }
+.dstats b { display: block; font-family: var(--f-mono); font-weight: 500; font-variant-numeric: tabular-nums; }
+.dstats span { font-size: 11px; color: var(--muted); }
+.cols { font-family: var(--f-mono); font-size: 11.5px; color: var(--muted); line-height: 1.6; word-break: break-word; }
+details summary { cursor: pointer; font-size: 12.5px; color: var(--muted); }
+.drow { display: flex; flex-wrap: wrap; gap: 8px; }
+.err { color: var(--bad); font-size: 12.5px; }
+.okmsg { color: var(--good); font-size: 12.5px; }
+.filebtn { position: relative; overflow: hidden; }
+.filebtn input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+
+/* Parameters */
+.params { display: grid; gap: 0; }
+.prow { display: grid; grid-template-columns: minmax(0, 1fr) 120px; gap: 8px 16px; align-items: center; padding: 10px 16px; border-top: 1px solid var(--line); }
+.prow p { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+.prow .ed { width: 100%; }
+.preset { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; padding: 10px 16px; border-top: 1px solid var(--line); }
+.preset input.txt { border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; background: var(--surface); min-width: 0; flex: 1; }
+.toast { position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 8px 14px; border-radius: 6px; font-size: 13px; z-index: 20; }
+.loading { padding: 40px 0; text-align: center; color: var(--muted); }
+
+
+/* Two-pane editors */
+.split { display: grid; grid-template-columns: minmax(0, 270px) minmax(0, 1fr); gap: 20px; align-items: start; }
+.side { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 104px); display: grid; gap: 14px; max-height: calc(100vh - 124px); overflow-y: auto; padding-right: 2px; }
+.side h4 { margin: 0 0 4px; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; display: flex; gap: 6px; align-items: center; }
+.navlist { display: grid; gap: 2px; }
+.navlist button { display: flex; justify-content: space-between; align-items: center; gap: 8px; text-align: left; border: 1px solid transparent; background: transparent; padding: 7px 10px; border-radius: 6px; font-size: 13px; }
+.navlist button:hover { background: var(--surface); border-color: var(--line); }
+.navlist button[aria-current="true"] { background: var(--surface); border-color: var(--accent); }
+.navlist .nm { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pill { font-family: var(--f-mono); font-size: 12px; padding: 1px 7px; border-radius: 5px; font-variant-numeric: tabular-nums; flex: none; }
+.ptitle { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; }
+.ptitle h2 { font-size: 22px; }
+.lead { margin: 6px 0 0; color: var(--muted); max-width: 70ch; }
+.brandrow { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.bchip { display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 6px; padding: 4px 4px 4px 10px; font-size: 12.5px; background: var(--surface); }
+.bchip.me { border-color: var(--accent); }
+.icard { padding: 16px; display: grid; gap: 12px; border-top: 1px solid var(--line); }
+.icard:first-of-type { border-top: 0; }
+.ihead { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.ihead .in-name { font-size: 14.5px; font-weight: 600; }
+.info-btn { width: 20px; height: 20px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--muted); font: 600 11px/1 var(--f-mono); display: inline-grid; place-items: center; padding: 0; }
+.info-btn[aria-expanded="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.infobox { background: var(--surface-2); border-radius: 6px; padding: 10px 12px; font-size: 13px; display: grid; gap: 4px; max-width: 80ch; }
+.infobox b { font-weight: 600; }
+.dirb { font-size: 11.5px; font-weight: 600; color: var(--muted); background: var(--surface-2); border-radius: 99px; padding: 2px 9px; white-space: nowrap; }
+.src { font-size: 12px; color: var(--muted); }
+.icontrols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 220px); gap: 16px 24px; align-items: center; }
+.range { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: center; }
+.rtrack { position: relative; height: 34px; }
+.rbar { position: absolute; left: 0; right: 0; top: 14px; height: 6px; border-radius: 99px; }
+.rbar.up { background: linear-gradient(90deg, color-mix(in oklab, var(--bad) 55%, var(--surface)), color-mix(in oklab, var(--warn) 55%, var(--surface)), color-mix(in oklab, var(--good) 55%, var(--surface))); }
+.rbar.down { background: linear-gradient(90deg, color-mix(in oklab, var(--good) 55%, var(--surface)), color-mix(in oklab, var(--warn) 55%, var(--surface)), color-mix(in oklab, var(--bad) 55%, var(--surface))); }
+.bd { position: absolute; top: 11px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: var(--muted); border: 2px solid var(--surface); }
+.bd.me { background: var(--accent); width: 14px; height: 14px; margin-left: -7px; top: 10px; z-index: 2; }
+.bd.off::after { content: ""; position: absolute; inset: -4px; border: 1px dashed var(--muted); border-radius: 50%; }
+.bdl { position: absolute; top: -3px; transform: translateX(-50%); font-size: 10.5px; color: var(--accent); font-weight: 600; white-space: nowrap; }
+.rend { display: grid; gap: 2px; justify-items: center; }
+.rend span { font-size: 10px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.rend .ed { width: 76px; text-align: center; }
+.rend .ed:disabled { opacity: .6; }
+.imp { display: grid; gap: 4px; }
+.imp-top { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
+.imp-top b { color: var(--ink); font-family: var(--f-mono); font-weight: 500; }
+input[type="range"] { width: 100%; accent-color: var(--accent); }
+.iscores { display: flex; flex-wrap: wrap; gap: 6px; }
+.iscores .sc { flex-direction: row; gap: 6px; padding: 3px 8px; }
+.iscores .sc .bn { font-size: 11.5px; color: var(--muted); }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { border: 0; background: var(--surface); padding: 3px 10px; font-size: 12px; color: var(--muted); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.explain { font-size: 12.5px; color: var(--muted); grid-column: 1 / -1; margin-top: -4px; }
+.explain b { color: var(--ink); font-weight: 600; }
+.ob-wrap { display: grid; gap: 4px; }
+.axis { position: relative; height: 44px; margin: 6px 0 4px; }
+.axis .rbar { top: 20px; background: var(--surface-2); }
+.axis .zone { position: absolute; top: 20px; height: 6px; right: 0; border-radius: 0 99px 99px 0; background: color-mix(in oklab, var(--good) 35%, var(--surface)); }
+.axis .bd { top: 17px; }
+.axis .bd.me { top: 16px; }
+.axis .tick { position: absolute; top: 12px; height: 22px; width: 2px; background: var(--ink); margin-left: -1px; }
+.axis .tl { position: absolute; top: 34px; transform: translateX(-50%); font-size: 10.5px; color: var(--muted); font-family: var(--f-mono); }
+.axis .bdl { top: 0; }
+
+/* Explore */
+.opills { display: flex; flex-wrap: wrap; gap: 6px; }
+.opills button { border: 1px solid var(--line); background: var(--surface); padding: 6px 12px; border-radius: 99px; font-size: 13px; display: flex; gap: 8px; align-items: center; }
+.opills button[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.xgrid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.drv { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 150px) 48px; gap: 6px 12px; align-items: center; padding: 8px 16px; border-top: 1px solid var(--line); }
+.drv .sbar { height: 8px; background: var(--surface-2); border-radius: 99px; position: relative; }
+.drv .sbar i { position: absolute; inset: 0 auto 0 0; border-radius: 99px; background: var(--ink); opacity: .7; }
+.drv .nm { font-size: 13px; }
+.drv .nm small { display: block; color: var(--muted); font-size: 11.5px; }
+.drv .whatif { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: center; font-size: 12px; color: var(--muted); }
+.drv.changed { background: color-mix(in oklab, var(--accent) 6%, transparent); }
+.bigscore { display: flex; align-items: baseline; gap: 10px; }
+.bigscore b { font-family: var(--f-display); font-size: 44px; font-weight: 600; line-height: 1; }
+.bigscore .arrow { color: var(--muted); font-size: 20px; }
+.ask { display: grid; gap: 10px; padding: 0 16px 16px; }
+.ask textarea { width: 100%; min-height: 76px; resize: vertical; border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; background: var(--surface); font: inherit; }
+.sugg { display: flex; flex-wrap: wrap; gap: 6px; }
+.sugg button { border: 1px dashed var(--line); background: transparent; border-radius: 99px; padding: 3px 10px; font-size: 12px; color: var(--muted); text-align: left; }
+.sugg button:hover { border-color: var(--accent); color: var(--ink); }
+.answer { font-size: 13.5px; line-height: 1.55; background: var(--surface-2); border-radius: 6px; padding: 12px 14px; }
+.answer p { margin: 0 0 8px; } .answer p:last-child { margin: 0; }
+.answer ul { margin: 0 0 8px; padding-left: 18px; }
+.answer .q { font-weight: 600; margin-bottom: 6px; }
+
+@media (max-width: 900px) {
+  .split, .xgrid { grid-template-columns: minmax(0, 1fr); }
+  .side { position: static; max-height: none; }
+  .navlist { grid-auto-flow: column; grid-auto-columns: max-content; overflow-x: auto; }
+  .icontrols { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 760px) {
+  .focus-card { grid-template-columns: 1fr; }
+  .fc-side { border-right: 0; border-bottom: 1px solid var(--line); }
+  .ob { grid-template-columns: minmax(0, 1fr) 70px; }
+  .ob .track { grid-column: 1 / -1; grid-row: 2; }
+  .bar-actions { margin-left: 0; width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+<header class="bar">
+  <div class="wrap bar-top">
+    <div class="brandmark"><h1>Chapter Fit Sandbox</h1><span class="tag" id="dataTag">Sample data</span></div>
+    <div class="bar-actions">
+      <label class="focus"><span class="label">Assessing</span><select class="sel" id="focusBrand" aria-label="Brand under assessment"></select></label>
+      <span class="status" id="status"><span class="dot"></span><span>Loading</span></span>
+      <button class="btn ghost" id="discardBtn" hidden>Discard</button>
+      <button class="btn primary" id="saveBtn" disabled>Save for everyone</button>
+    </div>
+  </div>
+  <nav class="wrap tabs" aria-label="Views">
+    <a href="#results" data-v="results">Results</a>
+    <a href="#explore" data-v="explore">Explore</a>
+    <a href="#inputs" data-v="inputs">Raw → Mid</a>
+    <a href="#outputs" data-v="outputs">Mid → Output</a>
+    <a href="#data" data-v="data">Data</a>
+    <a href="#parameters" data-v="parameters">Parameters</a>
+  </nav>
+</header>
+<main class="wrap" id="view"><div class="loading">Loading sample data…</div></main>
+<div class="toast" id="toast" hidden></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+<script>
+/* ===== Model engine: raw data -> SKU calc -> inputs -> mid -> outputs ===== */
+const Engine = (() => {
+  const SOURCES = [
+    { key: "marketplace", name: "Marketplace scan", via: "Helium 10 / Keepa / scraper vendor", grain: "One row per listing (platform x SKU)",
+      cols: "pull_date platform brand sku_id sku_title category sub_category variant_count listing_date price mrp coupon_days avg_rating rating_count low_star_share issue_share bought_past_month helium_units bsr search_rank sponsored_share sellers buybox seller_neg weight_kg volume_l material out_of_stock copycats".split(" ") },
+    { key: "weekly", name: "Marketplace weekly scans", via: "Scraper vendor, weekly refresh", grain: "One row per listing per weekly scan",
+      cols: "pull_date week platform brand sku_id rating_count bsr price in_stock".split(" ") },
+    { key: "keepa", name: "Keepa history (Amazon)", via: "Keepa", grain: "One row per Amazon SKU per month",
+      cols: "month month_no brand sku_id bsr price new_ratings sale_month".split(" ") },
+    { key: "qcomm", name: "Qcomm scan", via: "GobbleCube / 42Signals / scraper", grain: "One row per platform x pincode x SKU per weekly scan",
+      cols: "pull_date week platform city pincode brand sku_id listed in_stock price mrp search_rank sponsored".split(" ") },
+    { key: "qcomm_category", name: "Qcomm category view", via: "GobbleCube / 42Signals", grain: "One row per platform x brand",
+      cols: "pull_date platform brand skus_listed pack_sizes ad_sov category_share".split(" ") },
+    { key: "d2c", name: "D2C website scan", via: "Brand website", grain: "One row per brand",
+      cols: "pull_date brand website catalogue_size sold_out new_launches sitewide_sales sale_discount cod_available cod_fee free_ship_threshold".split(" ") },
+    { key: "traffic", name: "Traffic and search", via: "Similarweb, Google Trends", grain: "One row per brand",
+      cols: "pull_date brand web_visits visits_growth paid_share organic_share branded_trend category_trend".split(" ") },
+    { key: "ads_social", name: "Ads and social", via: "Meta Ad Library, Instagram", grain: "One row per brand",
+      cols: "pull_date brand meta_ads google_ads avg_ad_run ig_followers follower_growth engagement influencer_collabs".split(" ") },
+  ];
+
+  // [id, name, source, how, unit, dir, floor, ceil, weight, fmt]
+  const MIDS = [
+    { n: 2, name: "Hero SKU count", note: "Number of hero SKUs, by volume or by growth", out: 1, inputs: [
+      ["2a","Hero SKUs by volume","Marketplace","SKUs with rating count at or above X","count","Higher",0,10,0.5,"int"],
+      ["2b","Hero SKUs by growth","Weekly scans","SKUs with 4-week order growth at or above Y","count","Higher",0,6,0.5,"int"]]},
+    { n: 3, name: "Hero SKU momentum", note: "How fast hero SKUs are climbing and how high they rank", out: 1, inputs: [
+      ["3a","Order growth of hero SKUs","Weekly scans","New ratings last 4 weeks vs prior 4 weeks","%","Higher",0,0.3,0.4,"pct"],
+      ["3b","Bestseller rank improvement of heroes","Weekly scans","Rank change from oldest to latest scan","%","Higher",-0.1,0.3,0.25,"pct"],
+      ["3c","Search rank of heroes","Marketplace","Average position on category keyword searches","rank","Lower",1,30,0.2,"dec1"],
+      ["3d","Share of heroes launched in last 12 months","Marketplace","New hero SKUs / all hero SKUs","%","Higher",0,0.5,0.15,"pct"]]},
+    { n: 4, name: "Traction persistence", note: "Months hero SKUs have held a top position, against category trend", out: 2, inputs: [
+      ["4a","Months heroes held top rank (of 12)","Keepa","Months with bestseller rank at or below the top-rank cut-off","months","Higher",0,12,0.5,"dec1"],
+      ["4b","Average age of hero SKUs","Marketplace","Months since listing date","months","Higher",6,48,0.2,"dec1"],
+      ["4c","Brand growth vs category growth","Keepa, Traffic","Brand ratings growth (recent vs earlier half-year) minus category search trend","pp","Higher",-0.1,0.3,0.3,"pct"]]},
+    { n: 5, name: "Paid dependence", note: "Scores higher when less demand is bought through ads", out: 2, inputs: [
+      ["5a","Marketplace sponsored share","Marketplace","Average sponsored share of placements","%","Lower",0.1,0.6,0.3,"pct"],
+      ["5b","Qcomm sponsored share","Qcomm","Sponsored placements / listed slots","%","Lower",0.05,0.5,0.15,"pct"],
+      ["5c","Qcomm ad share of voice","Qcomm category","Average where listed","%","Lower",0.05,0.4,0.15,"pct"],
+      ["5d","Active ads (Meta + Google)","Ads and social","Count of live ads","count","Lower",20,300,0.2,"int"],
+      ["5e","Paid share of web traffic","Traffic","Traffic source mix","%","Lower",0.1,0.5,0.2,"pct"]]},
+    { n: 6, name: "Brand and content pull", note: "Whether customers seek the brand out, and whether it has a content engine", out: 2, inputs: [
+      ["6a","Branded search trend (12m)","Traffic","Google Trends, branded terms","%","Higher",-0.1,0.4,0.25,"pct"],
+      ["6b","Monthly web visits","Traffic","Similarweb","visits","Higher",50000,1500000,0.2,"big"],
+      ["6c","Web visits growth (3m)","Traffic","Similarweb","%","Higher",-0.1,0.3,0.1,"pct"],
+      ["6d","Instagram followers","Ads and social","Followers","count","Higher",50000,1000000,0.1,"big"],
+      ["6e","Engagement rate","Ads and social","Engagement per post / followers","%","Higher",0.005,0.04,0.15,"pct1"],
+      ["6f","Influencer collaborations (90 days)","Ads and social","Creator collaborations","count","Higher",0,60,0.2,"int"]]},
+    { n: 7, name: "Qcomm reach", note: "How widely the brand is listed and in stock on quick commerce", out: 3, inputs: [
+      ["7a","Platforms listed on","Qcomm category","Platforms with at least one SKU listed","count","Higher",0,3,0.2,"int"],
+      ["7b","Share of SKU x pincode slots listed","Qcomm","Latest scan","%","Higher",0.1,0.8,0.3,"pct"],
+      ["7c","In-stock rate where listed","Qcomm","Latest scan","%","Higher",0.5,0.95,0.25,"pct"],
+      ["7d","SKUs listed per platform","Qcomm category","Average across platforms","count","Higher",0,10,0.15,"dec1"],
+      ["7e","Format fit","Marketplace","Share of SKUs at or under the Qcomm max weight","%","Higher",0.2,0.8,0.1,"pct"]]},
+    { n: 8, name: "Qcomm velocity", note: "How fast products move where listed", out: 3, inputs: [
+      ["8a","Restocks per listed slot per week","Qcomm","Out-of-stock to in-stock between scans","rate","Higher",0,0.3,0.4,"dec2"],
+      ["8b","Qcomm search rank","Qcomm","Average category search position where listed","rank","Lower",1,20,0.25,"dec1"],
+      ["8c","Qcomm category share","Qcomm category","Average where listed","%","Higher",0,0.2,0.35,"pct"]]},
+    { n: 9, name: "Bad experience rate", note: "Scores higher when fewer customers have product or delivery problems", out: 4, inputs: [
+      ["9a","Share of 1-2 star ratings","Marketplace","Weighted by rating count","%","Lower",0.05,0.25,0.3,"pct"],
+      ["9b","Review issue share","Marketplace","Damage, defect or wrong item mentions, weighted by rating count","%","Lower",0.02,0.15,0.3,"pct"],
+      ["9c","Average rating","Marketplace","Weighted by rating count","stars","Higher",3.6,4.5,0.2,"dec2"],
+      ["9d","Seller negative feedback","Marketplace","Average across listings","%","Lower",0.01,0.1,0.15,"pct"],
+      ["9e","COD fee on D2C site","D2C","A COD fee nudges customers to prepay, lowering RTO","₹","Higher",0,50,0.05,"int"]]},
+    { n: 10, name: "Discount dependence", note: "Scores higher when sales rely less on discounts", out: 5, inputs: [
+      ["10a","Marketplace discount vs MRP","Marketplace","Average of 1 - price / MRP","%","Lower",0.15,0.6,0.3,"pct"],
+      ["10b","Coupon / deal days per month","Marketplace","Average across listings","days","Lower",2,20,0.15,"dec1"],
+      ["10c","D2C sitewide sales (90 days)","D2C","Sale events","count","Lower",0,8,0.1,"int"],
+      ["10d","D2C average sale discount","D2C","Sitewide discount depth","%","Lower",0.1,0.5,0.1,"pct"],
+      ["10e","Qcomm discount vs MRP","Qcomm","Listed slots","%","Lower",0.1,0.5,0.1,"pct"],
+      ["10f","Sale-event volume lift","Keepa","New ratings in sale months / normal months","x","Lower",1.2,3.5,0.25,"mult"]]},
+    { n: 11, name: "Price position", note: "Whether the brand prices above peers and controls its own price", out: 5, inputs: [
+      ["11a","Price index vs sub-category average","Marketplace","Price / average price of all brands in the same sub-category","index","Higher",0.7,1.3,0.4,"dec2"],
+      ["11b","Buy Box held by brand","Marketplace","Share of listings","%","Higher",0.5,1,0.3,"pct"],
+      ["11c","Sellers per listing","Marketplace","Average","count","Lower",1,8,0.15,"dec1"],
+      ["11d","Qcomm vs marketplace price gap","Qcomm, Marketplace","Absolute gap, SKUs on both","%","Lower",0,0.15,0.15,"pct1"]]},
+    { n: 12, name: "Demand concentration", note: "Scores higher when demand is less concentrated", out: 6, inputs: [
+      ["12a","Top SKU share of est. orders","Calculated","Largest SKU / brand total","%","Lower",0.1,0.6,0.35,"pct"],
+      ["12b","Top 3 SKUs share of est. orders","Calculated","Top three SKUs / brand total","%","Lower",0.3,0.9,0.2,"pct"],
+      ["12c","Largest marketplace share","Calculated","Biggest platform's share of est. orders","%","Lower",0.5,0.95,0.2,"pct"],
+      ["12d","D2C catalogue size","D2C","SKUs on brand website","count","Higher",20,300,0.15,"int"],
+      ["12e","New launches (90 days)","D2C","New products launched","count","Higher",0,15,0.1,"int"]]},
+    { n: 13, name: "Copy exposure", note: "Scores higher when fewer near-identical listings compete", out: 6, inputs: [
+      ["13a","Copycat listings per hero SKU","Marketplace","Average across hero listings","count","Lower",0,30,1.0,"dec1"]]},
+  ];
+
+  const OUTPUTS = [
+    { n: 1, name: "SKU Spikiness", group: "sell", must: false, mids: [[2, 0.4], [3, 0.6]] },
+    { n: 2, name: "Demand Durability", group: "sell", must: false, mids: [[4, 0.4], [5, 0.3], [6, 0.3]] },
+    { n: 3, name: "Qcomm Traction", group: "sell", must: false, mids: [[7, 0.5], [8, 0.5]] },
+    { n: 4, name: "Customer Quality Signal", group: "money", must: true, mids: [[9, 1.0]] },
+    { n: 5, name: "Pricing Power", group: "money", must: true, mids: [[10, 0.5], [11, 0.5]] },
+    { n: 6, name: "Concentration Risk", group: "last", must: false, mids: [[2, 0.2], [12, 0.5], [13, 0.3]] },
+  ];
+
+  const SETTINGS = [
+    ["cal", "Orders per rating", 15, "num", "Rating-to-order calibration. From Chapter's own brands; educated assumption for now"],
+    ["heroX", "Hero SKU: minimum rating count (X)", 10000, "num", "A SKU is a hero if its total rating count reaches this..."],
+    ["heroY", "Hero SKU: minimum 4-week order growth (Y)", 0.2, "pct", "...or if its 4-week order growth reaches this"],
+    ["heroMin", "Hero SKU: minimum new ratings for growth test", 100, "num", "Stops tiny SKUs qualifying on % growth alone"],
+    ["topRank", "Top-rank cut-off (bestseller rank)", 100, "num", "Keepa months count as top rank at or below this"],
+    ["qMaxKg", "Qcomm format fit: max package weight (kg)", 3, "num", "SKUs at or below this weight count as Qcomm-suitable"],
+    ["tierStrong", "Strong fit at or above (clears)", 5, "num", ""],
+    ["tierLook", "Worth a look at or above (clears)", 4, "num", ""],
+    ["wR", "Order estimate blend: rating-based", 0.5, "pct", "Weight on new ratings x orders per rating"],
+    ["wH", "Order estimate blend: Helium 10", 0.3, "pct", "Amazon only; rating-based used where missing"],
+    ["wB", "Order estimate blend: 'Bought in past month' badge", 0.2, "pct", "Amazon only; rating-based used where missing"],
+  ];
+
+  const DIR = {}, INPUT = {};
+  MIDS.forEach(m => m.inputs.forEach(i => { DIR[i[0]] = i[5]; INPUT[i[0]] = { id: i[0], name: i[1], source: i[2], how: i[3], unit: i[4], dir: i[5], fmt: i[9], mid: m.n }; }));
+
+  const INFO = {
+    "2a": ["Count of SKUs whose total ratings across platforms reach X (set in Parameters).", "Several proven best-sellers means traction is not a one-product fluke."],
+    "2b": ["SKUs whose estimated orders grew at least Y% in the last 4 weeks vs the 4 before.", "Shows new products catching on right now, not only old stars."],
+    "3a": ["Combined order growth of hero SKUs, last 4 weeks vs the previous 4, estimated from new ratings.", "The core spike signal: are the best sellers accelerating?"],
+    "3b": ["How much hero SKUs' bestseller rank improved between the oldest and latest weekly scan.", "Rank is relative to competitors, so it confirms growth is beating the category."],
+    "3c": ["Average position of hero SKUs when shoppers search category keywords (1 is the top).", "Higher placement means more organic discovery and sales."],
+    "3d": ["Share of hero SKUs launched in the last 12 months.", "Shows the brand can keep creating new winners."],
+    "4a": ["Average number of the last 12 months hero SKUs spent at or above the top-rank cut-off (Keepa history).", "Long stays near the top separate lasting demand from a one-off spike."],
+    "4b": ["Average months since hero SKUs were first listed.", "Older heroes still selling well means demand has stood the test of time."],
+    "4c": ["Brand ratings growth (recent half-year vs earlier half) minus category search growth.", "Positive means the brand is growing faster than its category, not just riding it."],
+    "5a": ["Average share of the brand's marketplace search placements that are paid ads.", "Heavy ad reliance means sales may fall when spend stops."],
+    "5b": ["Share of the brand's Qcomm search slots that are sponsored.", "Same check on quick commerce: how much visibility is bought."],
+    "5c": ["Brand's share of all sponsored slots in the Qcomm category.", "A large ad presence can inflate visibility that would not hold without spend."],
+    "5d": ["Number of live ads on Meta and Google.", "More ads usually means more bought demand."],
+    "5e": ["Share of website visits that come from paid ads.", "A low paid share means people come to the brand on their own."],
+    "6a": ["Change in Google searches for the brand name over 12 months.", "Rising branded search means growing awareness and pull."],
+    "6b": ["Monthly visits to the brand's website (Similarweb).", "Scale of direct interest in the brand outside marketplaces."],
+    "6c": ["Change in website visits over the last 3 months.", "Momentum of direct interest in the brand."],
+    "6d": ["Instagram followers.", "Size of the audience the brand can reach without paying."],
+    "6e": ["Average engagement per post relative to followers.", "Shows whether the audience actually cares, not just follows."],
+    "6f": ["Creator collaborations in the last 90 days.", "Content pull: a brand creators want to feature, the direction Chapter wants its brands to go."],
+    "7a": ["Number of Qcomm platforms tracked that list at least one of the brand's SKUs.", "Breadth of presence across Blinkit, Zepto and Instamart."],
+    "7b": ["Share of tracked SKU x pincode combinations where the brand is listed, latest scan.", "How many dark stores actually carry the brand."],
+    "7c": ["Share of listed slots that are in stock, latest scan.", "A listing only helps if the product can be bought."],
+    "7d": ["Average number of SKUs listed per Qcomm platform.", "A deeper range on Qcomm captures more baskets."],
+    "7e": ["Share of the brand's SKUs at or under the Qcomm max package weight (set in Parameters).", "Bulky products struggle in dark stores; this shows how much of the range suits Qcomm."],
+    "8a": ["How often listed slots go from out of stock back to in stock between weekly scans.", "Qcomm shows no sales counts; frequent restocks suggest products are selling through."],
+    "8b": ["Average category search position on Qcomm where listed (1 is the top).", "Better placement drives impulse purchases."],
+    "8c": ["Brand's share of Qcomm category sales, from vendor data.", "A direct measure of how much of the Qcomm category the brand wins."],
+    "9a": ["Share of ratings that are 1 or 2 stars, weighted by rating count.", "Unhappy customers predict returns and weak repeat purchase."],
+    "9b": ["Share of reviews mentioning damage, defects or wrong items.", "These problems drive returns and RTO, which leak revenue."],
+    "9c": ["Average star rating, weighted by rating count.", "Overall customer satisfaction."],
+    "9d": ["Share of negative seller feedback about delivery, packaging or service.", "A proxy for fulfilment problems that lead to returns."],
+    "9e": ["Fee charged for cash on delivery on the brand's own website.", "A COD fee pushes customers to prepay, which lowers RTO."],
+    "10a": ["Average discount off MRP on marketplaces.", "Deep everyday discounts suggest the product cannot sell at full price."],
+    "10b": ["Days per month with coupons or deals running.", "Constant promotions suggest discount-led demand."],
+    "10c": ["Number of sitewide sales on the brand's website in the last 90 days.", "Frequent sales train customers to wait for discounts."],
+    "10d": ["Average discount during D2C sitewide sales.", "Depth of discounting on the brand's own channel."],
+    "10e": ["Average discount off MRP on Qcomm.", "Discount reliance on quick commerce."],
+    "10f": ["Sales in big sale-event months compared with normal months (Keepa).", "A big jump means demand depends on discounts."],
+    "11a": ["Brand's price compared with the average price in its sub-category.", "Selling above peers without losing volume signals pricing power and margin room."],
+    "11b": ["Share of listings where the brand itself wins the Buy Box.", "If resellers win it, they set the price and can erode it."],
+    "11c": ["Average number of sellers on each listing.", "Many sellers means price competition on the brand's own products."],
+    "11d": ["Absolute price gap between Qcomm and marketplace for the same SKU.", "Large gaps suggest the brand is not controlling price across channels."],
+    "12a": ["Share of estimated orders from the brand's single biggest SKU.", "Reliance on one product is fragile."],
+    "12b": ["Share of estimated orders from the top 3 SKUs.", "The same check across the top of the range."],
+    "12c": ["Share of estimated orders from the biggest marketplace.", "Dependence on one platform exposes the brand to a listing or fee change."],
+    "12d": ["Number of products on the brand's website.", "A broader range spreads demand."],
+    "12e": ["New products launched in the last 90 days.", "Shows the brand can extend beyond its current heroes."],
+    "13a": ["Average number of near-identical competing listings per hero SKU.", "Easily copied heroes face price pressure and lose share."],
+  };
+  const OUT_INFO = {
+    1: ["Are hero SKUs climbing fast on marketplaces right now?", "Rewards brands with several best-sellers whose orders and ranks are rising."],
+    2: ["Has traction held for months, and is it earned rather than bought?", "Rewards long-lasting top ranks, low ad dependence and real brand pull."],
+    3: ["Is the brand listed, in stock and moving on quick commerce?", "Rewards wide dark-store coverage, good stock and signs of sell-through."],
+    4: ["Are customers happy, and do products arrive as promised?", "Rewards good ratings, few damage or defect complaints and low fulfilment issues. Must-clear by default."],
+    5: ["Can the brand hold price without heavy discounting?", "Rewards shallow discounts, a premium to peers and control over its own price. Must-clear by default."],
+    6: ["Does the business rest on one SKU, channel or easily copied product?", "Rewards demand spread across products and platforms, and heroes that are hard to copy."],
+  };
+
+  // Effective share of each input in each output (mid share x input share)
+  function shares(cfg) {
+    const out = {};
+    OUTPUTS.forEach(o => {
+      const oc = cfg.outputs[o.n], mt = o.mids.reduce((s, [n]) => s + (+oc.w[n] || 0), 0) || 1;
+      const mids = o.mids.map(([n]) => ({ n, share: (+oc.w[n] || 0) / mt }));
+      const inputs = [];
+      mids.forEach(({ n, share }) => {
+        const m = MIDS.find(x => x.n === n), it = m.inputs.reduce((s, i) => s + (+cfg.inputs[i[0]].w || 0), 0) || 1;
+        m.inputs.forEach(i => inputs.push({ id: i[0], mid: n, share: share * (+cfg.inputs[i[0]].w || 0) / it }));
+      });
+      out[o.n] = { mids, inputs };
+    });
+    return out;
+  }
+  function explain(R, cfg, b, n) {
+    const sh = shares(cfg)[n], o = OUTPUTS.find(x => x.n === n), s = R.OS[b][n], thr = +cfg.outputs[n].threshold;
+    const rows = sh.inputs.filter(x => x.share > 0).map(x => ({ ...x, score: R.IS[b][x.id], name: INPUT[x.id].name }));
+    const strong = rows.filter(x => x.score >= 65).sort((a, c) => c.share * c.score - a.share * a.score).slice(0, 3);
+    const weak = rows.filter(x => x.score < 45).sort((a, c) => c.share * (100 - c.score) - a.share * (100 - a.score)).slice(0, 3);
+    return { strong, weak, score: s, clear: s >= thr, thr, name: o.name };
+  }
+  function defaults() {
+    const inputs = {}, mids = {}, outputs = {}, settings = {};
+    MIDS.forEach(m => m.inputs.forEach(i => { inputs[i[0]] = { dir: i[5], scale: "Fixed", floor: i[6], ceil: i[7], w: i[8] }; }));
+    OUTPUTS.forEach(o => { outputs[o.n] = { must: o.must, threshold: 60, w: Object.fromEntries(o.mids.map(([n, w]) => [n, w])) }; });
+    SETTINGS.forEach(s => settings[s[0]] = s[2]);
+    return { inputs, outputs, settings };
+  }
+
+  // ---------- helpers ----------
+  const N = v => (v === "" || v == null || v === undefined || Number.isNaN(+v)) ? null : +v;
+  const sum = a => a.reduce((s, x) => s + (x || 0), 0);
+  const avg = a => { const b = a.filter(x => x != null && !Number.isNaN(x)); return b.length ? sum(b) / b.length : null; };
+  const div = (a, b) => (b ? a / b : null);
+  const groupBy = (rows, f) => { const m = new Map(); rows.forEach(r => { const k = f(r); if (!m.has(k)) m.set(k, []); m.get(k).push(r); }); return m; };
+  const days = (a, b) => (new Date(a) - new Date(b)) / 864e5;
+
+  function compute(D, cfg, over) {
+    const S = cfg.settings;
+    const mp = D.marketplace || [], wk = D.weekly || [], kp = D.keepa || [], qc = D.qcomm || [], qcat = D.qcomm_category || [];
+    const brands = [...new Set(mp.map(r => r.brand))].filter(Boolean);
+    const byBrand = (rows) => groupBy(rows, r => r.brand);
+    const one = (rows, b, col) => { const r = rows.find(x => x.brand === b); return r ? N(r[col]) : null; };
+
+    // weekly index
+    const wIdx = groupBy(wk, r => r.platform + "|" + r.sku_id);
+    const weeks = wk.map(r => N(r.week)).filter(x => x != null);
+    const wMax = weeks.length ? Math.max(...weeks) : 8, wMin = weeks.length ? Math.min(...weeks) : 0, wMid = Math.round((wMax + wMin) / 2);
+    const kIdx = groupBy(kp, r => r.sku_id);
+    const qListed = qc.filter(r => N(r.listed) === 1);
+    const qPriceIdx = groupBy(qListed, r => r.sku_id);
+    const subAvg = new Map([...groupBy(mp, r => r.sub_category)].map(([k, rs]) => [k, avg(rs.map(r => N(r.price)))]));
+
+    // ---- SKU calc (mirrors the Calc_SKU tab) ----
+    const seen = new Set();
+    const L = mp.map(r => {
+      const ws = wIdx.get(r.platform + "|" + r.sku_id) || [];
+      const at = (w, col) => sum(ws.filter(x => N(x.week) === w).map(x => N(x[col])));
+      const rc8 = at(wMax, "rating_count"), rc4 = at(wMid, "rating_count"), rc0 = at(wMin, "rating_count");
+      const new4 = rc8 - rc4, prev4 = rc4 - rc0;
+      const inst = sum(ws.filter(x => N(x.week) > wMid).map(x => N(x.in_stock))) / Math.max(1, wMax - wMid);
+      const est_r = new4 * S.cal * 30 / 28 / Math.max(inst, 0.25);
+      const est_h = N(r.helium_units) ?? est_r, est_b = N(r.bought_past_month) ?? est_r;
+      const wsum = (S.wR + S.wH + S.wB) || 1;
+      const est = (S.wR * est_r + S.wH * est_h + S.wB * est_b) / wsum;
+      const bsr0 = at(wMin, "bsr"), bsr8 = at(wMax, "bsr");
+      const ks = kIdx.get(r.sku_id) || [];
+      const isAmz = r.platform === "Amazon";
+      const sale = ks.filter(k => N(k.sale_month) === 1).map(k => N(k.new_ratings)), norm = ks.filter(k => N(k.sale_month) === 0).map(k => N(k.new_ratings));
+      const lift = isAmz && sale.length && norm.length && avg(norm) ? avg(sale) / avg(norm) : 1;
+      const qp = avg((qPriceIdx.get(r.sku_id) || []).map(x => N(x.price)));
+      const price = N(r.price), mrp = N(r.mrp);
+      const prim = !seen.has(r.sku_id); seen.add(r.sku_id);
+      const age = days(r.pull_date, r.listing_date) / 30.4;
+      return {
+        r, plat: r.platform, brand: r.brand, sku: r.sku_id, prim, rc8, new4, prev4, inst, est_r, est_h, est_b, est,
+        grow: div(new4, prev4) != null ? new4 / prev4 - 1 : 0,
+        bsr_chg: bsr8 ? bsr0 / bsr8 - 1 : 0,
+        top_m: isAmz ? ks.filter(k => N(k.bsr) != null && N(k.bsr) <= S.topRank).length : 0,
+        age, newsku: age < 12 ? 1 : 0, lift,
+        disc: mrp ? 1 - price / mrp : 0,
+        pidx: subAvg.get(r.sub_category) ? price / subAvg.get(r.sub_category) : 1,
+        fit: N(r.weight_kg) != null && N(r.weight_kg) <= S.qMaxKg ? 1 : 0,
+        q_gap: qp != null && price ? Math.abs(qp / price - 1) : null,
+      };
+    });
+    const bySku = groupBy(L, x => x.sku);
+    L.forEach(x => {
+      const g = bySku.get(x.sku);
+      x.sku_orders = sum(g.map(y => y.est)); x.sku_rc = sum(g.map(y => y.rc8));
+      x.sku_new4 = sum(g.map(y => y.new4)); const p4 = sum(g.map(y => y.prev4));
+      x.sku_grow = p4 ? x.sku_new4 / p4 - 1 : 0;
+      x.hero_v = x.prim && x.sku_rc >= S.heroX ? 1 : 0;
+      x.hero_g = x.prim && x.sku_grow >= S.heroY - 1e-9 && x.sku_new4 >= S.heroMin ? 1 : 0;
+      x.hero = x.hero_v || x.hero_g ? 1 : 0;
+    });
+    L.forEach(x => { x.hero_row = bySku.get(x.sku).some(y => y.hero) ? 1 : 0; });
+    const Lb = byBrand(L);
+    Lb.forEach(rows => {
+      const prims = rows.filter(x => x.prim);
+      prims.forEach(x => { x.rank = prims.filter(y => y.sku_orders > x.sku_orders).length + 1; });
+      rows.filter(x => !x.prim).forEach(x => { x.rank = 999; });
+    });
+
+    // ---- brand-level input values ----
+    const qB = byBrand(qc), qcB = byBrand(qcat), kB = byBrand(kp);
+    const qWeeks = qc.map(r => N(r.week)).filter(x => x != null), qLatest = qWeeks.length ? Math.max(...qWeeks) : 0, qFirst = qWeeks.length ? Math.min(...qWeeks) : 0;
+    const restocks = new Map();
+    { const key = r => r.platform + "|" + r.pincode + "|" + r.sku_id + "|" + N(r.week); const idx = new Map(qc.map(r => [key(r), r]));
+      qc.forEach(r => { const w = N(r.week); if (w > qFirst && N(r.in_stock) === 1) { const p = idx.get(r.platform + "|" + r.pincode + "|" + r.sku_id + "|" + (w - 1));
+        if (p && N(p.listed) === 1 && N(p.in_stock) === 0) restocks.set(r.brand, (restocks.get(r.brand) || 0) + 1); } }); }
+    const kMonths = kp.map(r => N(r.month_no)).filter(x => x != null), kMid = kMonths.length ? Math.max(...kMonths) / 2 : 6;
+    const plats = [...new Set(mp.map(r => r.platform))];
+
+    const V = {}; // V[brand][inputId] = value
+    const blend = {};
+    brands.forEach(b => {
+      const Lr = Lb.get(b) || [], P = Lr.filter(x => x.prim), H = Lr.filter(x => x.hero_row), HP = P.filter(x => x.hero);
+      const R = Lr.map(x => x.r), q = qB.get(b) || [], qcRows = qcB.get(b) || [], k = kB.get(b) || [];
+      const ql = q.filter(r => N(r.listed) === 1), qLat = q.filter(r => N(r.week) === qLatest);
+      const rcTot = sum(R.map(r => N(r.rating_count)));
+      const wtd = col => rcTot ? sum(R.map(r => N(r[col]) * N(r.rating_count))) / rcTot : null;
+      const totOrders = sum(P.map(x => x.sku_orders)), totEst = sum(Lr.map(x => x.est));
+      const kRecent = sum(k.filter(r => N(r.month_no) > kMid).map(r => N(r.new_ratings))), kEarly = sum(k.filter(r => N(r.month_no) <= kMid).map(r => N(r.new_ratings)));
+      const qcL = qcRows.filter(r => N(r.skus_listed) > 0);
+      const amz = Lr.filter(x => x.plat === "Amazon");
+      blend[b] = { r: sum(Lr.map(x => x.est_r)), h: sum(Lr.map(x => x.est_h)), b: sum(Lr.map(x => x.est_b)), est: totEst,
+        heroes: HP.length, skus: P.length, listings: Lr.length };
+      const ct = one(D.traffic || [], b, "category_trend") ?? 0;
+      V[b] = {
+        "2a": sum(P.map(x => x.hero_v)), "2b": sum(P.map(x => x.hero_g)),
+        "3a": sum(H.map(x => x.prev4)) ? sum(H.map(x => x.new4)) / sum(H.map(x => x.prev4)) - 1 : 0,
+        "3b": avg(H.map(x => x.bsr_chg)) ?? 0,
+        "3c": avg(H.map(x => N(x.r.search_rank))) ?? 30,
+        "3d": HP.length ? sum(HP.map(x => x.newsku)) / HP.length : 0,
+        "4a": avg(H.filter(x => x.plat === "Amazon").map(x => x.top_m)) ?? 0,
+        "4b": avg(HP.map(x => x.age)) ?? 0,
+        "4c": (kEarly ? kRecent / kEarly - 1 : 0) - ct,
+        "5a": avg(R.map(r => N(r.sponsored_share))),
+        "5b": ql.length ? sum(ql.map(r => N(r.sponsored))) / ql.length : 0,
+        "5c": avg(qcL.map(r => N(r.ad_sov))) ?? 0,
+        "5d": (one(D.ads_social || [], b, "meta_ads") ?? 0) + (one(D.ads_social || [], b, "google_ads") ?? 0),
+        "5e": one(D.traffic || [], b, "paid_share"),
+        "6a": one(D.traffic || [], b, "branded_trend"), "6b": one(D.traffic || [], b, "web_visits"), "6c": one(D.traffic || [], b, "visits_growth"),
+        "6d": one(D.ads_social || [], b, "ig_followers"), "6e": one(D.ads_social || [], b, "engagement"), "6f": one(D.ads_social || [], b, "influencer_collabs"),
+        "7a": qcL.length,
+        "7b": avg(qLat.map(r => N(r.listed))) ?? 0,
+        "7c": sum(qLat.map(r => N(r.listed))) ? sum(qLat.map(r => N(r.in_stock))) / sum(qLat.map(r => N(r.listed))) : 0,
+        "7d": avg(qcRows.map(r => N(r.skus_listed))) ?? 0,
+        "7e": avg(P.map(x => x.fit)) ?? 0,
+        "8a": (() => { const d = sum(q.filter(r => N(r.week) > qFirst).map(r => N(r.listed))); return d ? (restocks.get(b) || 0) / d : 0; })(),
+        "8b": avg(ql.map(r => N(r.search_rank))) ?? 20,
+        "8c": avg(qcL.map(r => N(r.category_share))) ?? 0,
+        "9a": wtd("low_star_share"), "9b": wtd("issue_share"), "9c": wtd("avg_rating"),
+        "9d": avg(R.map(r => N(r.seller_neg))), "9e": one(D.d2c || [], b, "cod_fee"),
+        "10a": avg(Lr.map(x => x.disc)), "10b": avg(R.map(r => N(r.coupon_days))),
+        "10c": one(D.d2c || [], b, "sitewide_sales"), "10d": one(D.d2c || [], b, "sale_discount"),
+        "10e": (() => { const m = sum(ql.map(r => N(r.mrp))); return m ? 1 - sum(ql.map(r => N(r.price))) / m : 0; })(),
+        "10f": avg(amz.map(x => x.lift)) ?? 1,
+        "11a": avg(Lr.map(x => x.pidx)), "11b": avg(R.map(r => N(r.buybox))), "11c": avg(R.map(r => N(r.sellers))),
+        "11d": avg(amz.map(x => x.q_gap)) ?? 0,
+        "12a": totOrders ? Math.max(...P.map(x => x.sku_orders)) / totOrders : 0,
+        "12b": totOrders ? sum(P.filter(x => x.rank <= 3).map(x => x.sku_orders)) / totOrders : 0,
+        "12c": totEst ? Math.max(...plats.map(p => sum(Lr.filter(x => x.plat === p).map(x => x.est)))) / totEst : 0,
+        "12d": one(D.d2c || [], b, "catalogue_size"), "12e": one(D.d2c || [], b, "new_launches"),
+        "13a": avg(H.map(x => N(x.r.copycats))) ?? 0,
+      };
+    });
+
+    if (over) for (const b in over) if (V[b]) for (const id in over[b]) V[b][id] = over[b][id];
+    // ---- scores ----
+    const score = (id, b) => {
+      const c = cfg.inputs[id], v = V[b][id], dir = DIR[id];
+      let fl = N(c.floor), ce = N(c.ceil);
+      if (c.scale === "Peer") { const vals = brands.map(x => V[x][id]).filter(x => x != null); fl = Math.min(...vals); ce = Math.max(...vals); }
+      if (v == null || fl == null || ce == null) return 0;
+      if (ce === fl) return 50;
+      const s = (dir === "Higher" ? v - fl : ce - v) / (ce - fl) * 100;
+      return Math.max(0, Math.min(100, s));
+    };
+    const IS = {}, MS = {}, OS = {}, RES = {};
+    brands.forEach(b => { IS[b] = {}; MS[b] = {}; OS[b] = {}; });
+    MIDS.forEach(m => {
+      const ws = m.inputs.map(i => N(cfg.inputs[i[0]].w) || 0), wt = sum(ws);
+      brands.forEach(b => {
+        m.inputs.forEach(i => IS[b][i[0]] = score(i[0], b));
+        MS[b][m.n] = wt ? sum(m.inputs.map((i, j) => ws[j] * IS[b][i[0]])) / wt : 0;
+      });
+    });
+    OUTPUTS.forEach(o => {
+      const oc = cfg.outputs[o.n], ws = o.mids.map(([n]) => N(oc.w[n]) || 0), wt = sum(ws);
+      brands.forEach(b => { OS[b][o.n] = wt ? sum(o.mids.map(([n], j) => ws[j] * MS[b][n])) / wt : 0; });
+    });
+    brands.forEach(b => {
+      const res = OUTPUTS.map(o => ({ n: o.n, score: OS[b][o.n], clear: OS[b][o.n] >= N(cfg.outputs[o.n].threshold), must: !!cfg.outputs[o.n].must }));
+      const clears = res.filter(r => r.clear).length, mustOk = res.every(r => !r.must || r.clear);
+      const tier = !mustOk ? "Pass" : clears >= S.tierStrong ? "Strong fit" : clears >= S.tierLook ? "Worth a look" : "Pass";
+      RES[b] = { res, clears, mustOk, tier };
+    });
+    return { brands, V, IS, MS, OS, RES, blend, L };
+  }
+
+  return { SOURCES, MIDS, OUTPUTS, SETTINGS, INFO, OUT_INFO, INPUT, DIR, defaults, compute, shares, explain };
+})();
+
+
+</script>
+<script>
+(() => {
+const E = Engine;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const clone = o => JSON.parse(JSON.stringify(o));
+const GROUP = { sell: "Will it sell?", money: "Will it make money?", last: "Will it last and scale?" };
+const PCT_FMTS = new Set(["pct", "pct1"]);
+const VIEWS = ["results", "explore", "inputs", "outputs", "data", "parameters"];
+
+const st = {
+  view: "results", data: {}, sample: {}, meta: {}, cfg: E.defaults(), saved: null, presets: [],
+  focus: "Wonderchef", open: new Set(), info: new Set(), R: null, Rx: null, over: {},
+  selMid: "m1", selOut: 1, xOut: 1,
+  db: null, assets: null, downloads: null, sampler: null, canWrite: false, msgs: {},
+  ask: { q: "", a: "", asked: "", busy: false, err: "" },
+};
+
+// ---------- formatting ----------
+function fmt(v, f) {
+  if (v == null || Number.isNaN(v)) return "–";
+  switch (f) {
+    case "pct": return (v * 100).toFixed(0) + "%";
+    case "pct1": return (v * 100).toFixed(1) + "%";
+    case "int": return Math.round(v).toLocaleString("en-IN");
+    case "dec1": return v.toFixed(1);
+    case "dec2": return v.toFixed(2);
+    case "mult": return v.toFixed(2) + "x";
+    case "big": return v >= 1e5 ? (v / 1e5).toFixed(1) + "L" : Math.round(v).toLocaleString("en-IN");
+    default: return String(Math.round(v * 100) / 100);
+  }
+}
+const orders = v => v >= 1e5 ? (v / 1e5).toFixed(2) + " lakh" : Math.round(v).toLocaleString("en-IN");
+function heat(s) {
+  const c = s < 50 ? `color-mix(in oklab, var(--warn) ${s * 2}%, var(--bad))` : `color-mix(in oklab, var(--good) ${(s - 50) * 2}%, var(--warn))`;
+  return `background: color-mix(in oklab, ${c} 22%, var(--surface))`;
+}
+const toEdit = (v, f) => v == null ? "" : PCT_FMTS.has(f) ? +(v * 100).toFixed(4) : +(+v).toFixed(6);
+const fromEdit = (s, f) => { const n = parseFloat(s); if (Number.isNaN(n)) return null; return PCT_FMTS.has(f) ? n / 100 : n; };
+const pctTxt = x => Math.round(x * 100) + "%";
+const unitHint = f => PCT_FMTS.has(f) ? "in %" : "";
+
+// ---------- state helpers ----------
+const merge = (base, saved) => {
+  const out = clone(base); if (!saved) return out;
+  for (const k of ["inputs", "outputs", "settings"]) for (const id in saved[k] || {}) {
+    if (!(id in out[k])) continue;
+    if (typeof out[k][id] !== "object") { out[k][id] = saved[k][id]; continue; }
+    const w = k === "outputs" ? Object.assign(out[k][id].w, (saved[k][id] || {}).w || {}) : null;
+    Object.assign(out[k][id], saved[k][id]); if (w) out[k][id].w = w;
+  }
+  return out;
+};
+const dirty = () => JSON.stringify(st.cfg) !== JSON.stringify(st.saved || E.defaults());
+function recompute() {
+  st.R = E.compute(st.data, st.cfg);
+  if (!st.R.brands.includes(st.focus)) st.focus = st.R.brands[0];
+  const o = st.over[st.focus];
+  st.Rx = o && Object.keys(o).length ? E.compute(st.data, st.cfg, { [st.focus]: o }) : st.R;
+}
+function toast(t) { const el = $("#toast"); el.textContent = t; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => el.hidden = true, 2600); }
+const effRange = (id) => {
+  const c = st.cfg.inputs[id];
+  if (c.scale === "Peer") { const vals = st.R.brands.map(b => st.R.V[b][id]).filter(x => x != null); return [Math.min(...vals), Math.max(...vals)]; }
+  return [+c.floor, +c.ceil];
+};
+
+// Plain-language reason for an output score
+function reasonHTML(R, b, n, cfg = st.cfg) {
+  const x = E.explain(R, cfg, b, n);
+  const nm = r => `<b>${esc(r.name)}</b> (${Math.round(r.score)})`;
+  const list = a => a.length === 1 ? nm(a[0]) : a.slice(0, -1).map(nm).join(", ") + " and " + nm(a[a.length - 1]);
+  const up = x.strong.length ? `Held up mainly by ${list(x.strong)}.` : "No input scores strongly here.";
+  const down = x.weak.length ? ` Held back by ${list(x.weak)}.` : " No input scores low.";
+  return up + down;
+}
+const reasonPlain = (R, b, n) => reasonHTML(R, b, n).replace(/<[^>]+>/g, "");
+
+function renderBar() {
+  const sel = $("#focusBrand");
+  sel.innerHTML = st.R.brands.map(b => `<option ${b === st.focus ? "selected" : ""}>${esc(b)}</option>`).join("");
+  const live = Object.values(st.meta).some(m => m.kind !== "sample");
+  $("#dataTag").textContent = live ? "Uploaded data" : "Illustrative sample data";
+  const d = dirty(), s = $("#status");
+  if (!st.db) s.innerHTML = `<span class="dot"></span><span>Changes stay in this view</span>`;
+  else if (d) s.innerHTML = `<span class="dot dirty"></span><span>Unsaved changes</span>`;
+  else s.innerHTML = `<span class="dot ok"></span><span>${st.saved ? "Saved" : "Default settings"}</span>`;
+  $("#saveBtn").hidden = !st.db || !st.canWrite;
+  $("#saveBtn").disabled = !d;
+  $("#discardBtn").hidden = !d;
+  document.querySelectorAll(".tabs a").forEach(a => { if (a.dataset.v === st.view) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+}
+function render() {
+  if (!st.R) return;
+  const active = document.activeElement && document.activeElement.id;
+  renderBar();
+  $("#view").innerHTML = ({ results: vResults, explore: vExplore, inputs: vInputs, outputs: vOutputs, data: vData, parameters: vParams }[st.view] || vResults)();
+  if (active) { const el = document.getElementById(active); if (el && el !== document.body) el.focus({ preventScroll: true }); }
+}
+
+// ---------- shared bits ----------
+const bHead = () => st.R.brands.map(b => `<th class="b ${b === st.focus ? "focus-col" : ""}">${esc(b)}</th>`).join("");
+const bCls = b => `b ${b === st.focus ? "focus-col" : ""}`;
+const tierCls = t => t === "Strong fit" ? "strong" : t === "Worth a look" ? "look" : "pass";
+const dirBadge = id => E.DIR[id] === "Higher" ? `<span class="dirb">↑ Higher is better</span>` : `<span class="dirb">↓ Lower is better</span>`;
+const brandChips = (vals, f) => `<div class="brandrow">${st.R.brands.map(b => `<span class="bchip ${b === st.focus ? "me" : ""}">${esc(b)} <span class="pill" style="${heat(vals(b))}">${f ? f(b) : Math.round(vals(b))}</span></span>`).join("")}</div>`;
+const sampleNote = () => Object.values(st.meta).some(m => m.kind === "sample") ? `<div class="note"><b>Sample data in use.</b> Figures from sample sources are illustrative assumptions for testing the model, not real brand data. Upload real exports in the Data view and everything updates.</div>` : "";
+
+// ---------- Results ----------
+function vResults() {
+  const R = st.R, b = st.focus, r = R.RES[b], bl = R.blend[b];
+  const bars = E.OUTPUTS.map(o => {
+    const x = r.res.find(y => y.n === o.n), thr = st.cfg.outputs[o.n].threshold;
+    return `<div class="ob-wrap"><div class="ob"><div class="ob-name"><span class="qdot q-${o.group}" title="${GROUP[o.group]}"></span><span>${o.name}</span>${x.must ? `<span class="must">Must</span>` : ""}</div>
+      <div class="track" role="img" aria-label="${o.name} score ${Math.round(x.score)} of 100, clear line ${thr}"><div class="fill" style="width:${x.score}%;background:${x.clear ? "var(--good)" : "var(--bad)"};opacity:.8"></div><div class="thr" style="left:calc(${thr}% - 1px)"></div></div>
+      <div class="ob-val"><span class="num">${Math.round(x.score)}</span><span class="chip ${x.clear ? "clear" : "miss"}">${x.clear ? "Clear" : "Miss"}</span></div></div>
+      <div class="explain">${reasonHTML(R, b, o.n)}</div></div>`;
+  }).join("");
+  const rows = E.OUTPUTS.map(o => {
+    const open = st.open.has(o.n);
+    const main = `<tr class="click ${open ? "open" : ""}" data-toggle="${o.n}"><td><span class="caret">▸</span> <span class="qdot q-${o.group}" style="display:inline-block"></span> <b style="font-weight:600">${o.name}</b> ${st.cfg.outputs[o.n].must ? `<span class="must">Must</span>` : ""}</td>
+      ${R.brands.map(x => { const y = R.RES[x].res.find(z => z.n === o.n); return `<td class="${bCls(x)}"><span class="sc" style="${heat(y.score)}"><b>${Math.round(y.score)}</b><i>${y.clear ? "Clear" : "Miss"}</i></span></td>`; }).join("")}</tr>`;
+    const subs = open ? o.mids.map(([n]) => { const m = E.MIDS.find(z => z.n === n); return `<tr class="sub"><td>M${n} ${m.name} <span class="muted">· ${pctTxt(E.shares(st.cfg)[o.n].mids.find(z => z.n === n).share)}</span></td>${R.brands.map(x => `<td class="${bCls(x)} num">${Math.round(R.MS[x][n])}</td>`).join("")}</tr>`; }).join("") : "";
+    return main + subs;
+  }).join("");
+  return `${sampleNote()}
+  <section class="panel focus-card" aria-label="Brand under assessment">
+    <div class="fc-side">
+      <div><div class="label">Brand under assessment</div><div class="fc-name">${esc(b)}</div></div>
+      <span class="tier ${tierCls(r.tier)}">${r.tier}</span>
+      <dl class="kv">
+        <dt>Checks cleared</dt><dd>${r.clears} of 6</dd>
+        <dt>Must-clears passed</dt><dd>${r.mustOk ? "Yes" : "No"}</dd>
+        <dt>Est. monthly orders</dt><dd>${orders(bl.est)}</dd>
+        <dt>Hero SKUs</dt><dd>${bl.heroes} of ${bl.skus}</dd>
+      </dl>
+      <a class="btn small" href="#explore" style="text-align:center;text-decoration:none">Explore what drives these scores</a>
+    </div>
+    <div class="fc-bars">
+      <div class="label">Output scores (0–100) · line = clear threshold · numbers in brackets are input scores</div>
+      ${bars}
+    </div>
+  </section>
+  <section class="panel">
+    <div class="panel-h"><h2>All brands</h2><p>Click an output to see the mid-layer metrics behind it.</p></div>
+    <div class="scroll"><table>
+      <thead><tr><th>Output metric</th>${bHead()}</tr></thead>
+      <tbody>${rows}
+        <tr class="total"><td>Checks cleared</td>${R.brands.map(x => `<td class="${bCls(x)} num">${R.RES[x].clears} / 6</td>`).join("")}</tr>
+        <tr><td>Must-clears passed</td>${R.brands.map(x => `<td class="${bCls(x)}">${R.RES[x].mustOk ? "Yes" : `<span class="err">No</span>`}</td>`).join("")}</tr>
+        <tr><td><b style="font-weight:600">Fit tier</b></td>${R.brands.map(x => `<td class="${bCls(x)}"><span class="tier ${tierCls(R.RES[x].tier)}" style="font-size:12px">${R.RES[x].tier}</span></td>`).join("")}</tr>
+        <tr class="sub"><td>Est. monthly orders</td>${R.brands.map(x => `<td class="${bCls(x)} num">${orders(R.blend[x].est)}</td>`).join("")}</tr>
+      </tbody></table></div>
+  </section>`;
+}
+
+// ---------- Raw -> Mid ----------
+function edCell(id, field, val, f, extra = "") {
+  return `<input class="ed" id="${id}" data-k="${field}" data-f="${f}" inputmode="decimal" value="${esc(toEdit(val, f))}" ${extra}>`;
+}
+function rangeViz(id) {
+  const [fl, ce] = effRange(id), f = E.INPUT[id].fmt, up = E.DIR[id] === "Higher", c = st.cfg.inputs[id], peer = c.scale === "Peer";
+  const dots = st.R.brands.map(b => {
+    const v = st.R.V[b][id]; if (v == null) return "";
+    let p = ce === fl ? 0.5 : (v - fl) / (ce - fl); const off = p < 0 || p > 1; p = Math.max(0, Math.min(1, p));
+    const me = b === st.focus;
+    return `<span class="bd ${me ? "me" : ""} ${off ? "off" : ""}" style="left:${p * 100}%" title="${esc(b)}: ${fmt(v, f)}"></span>${me ? `<span class="bdl" style="left:${Math.min(92, Math.max(8, p * 100))}%">${esc(b)} ${fmt(v, f)}</span>` : ""}`;
+  }).join("");
+  const dis = peer ? "disabled" : "";
+  return `<div class="range">
+    <div class="rend"><span>${up ? "Scores 0" : "Scores 100"}</span>${edCell(`in-${id}-floor`, `in:${id}:floor`, peer ? fl : c.floor, f, `${dis} aria-label="Floor ${unitHint(f)}"`)}</div>
+    <div class="rtrack"><div class="rbar ${up ? "up" : "down"}"></div>${dots}</div>
+    <div class="rend"><span>${up ? "Scores 100" : "Scores 0"}</span>${edCell(`in-${id}-ceil`, `in:${id}:ceil`, peer ? ce : c.ceil, f, `${dis} aria-label="Ceiling ${unitHint(f)}"`)}</div>
+  </div>`;
+}
+function inputCard(i, groupShare) {
+  const id = i[0], c = st.cfg.inputs[id], inf = E.INFO[id], open = st.info.has(id), f = i[9], [fl, ce] = effRange(id);
+  const up = E.DIR[id] === "Higher";
+  return `<div class="icard" data-g="mid${i.midN}">
+    <div class="ihead"><span class="in-name">${esc(i[1])}</span><button class="info-btn" data-info="${id}" aria-expanded="${open}" aria-label="What is ${esc(i[1])}?">i</button>${dirBadge(id)}<span class="src">${esc(i[2])}${PCT_FMTS.has(f) ? " · values in %" : ""}</span></div>
+    ${open ? `<div class="infobox"><div><b>What it is.</b> ${esc(inf[0])}</div><div><b>Why it matters.</b> ${esc(inf[1])}</div><div><b>How it's scored.</b> ${up ? `${fmt(fl, f)} or less scores 0; ${fmt(ce, f)} or more scores 100` : `${fmt(fl, f)} or less scores 100; ${fmt(ce, f)} or more scores 0`}, with a straight line in between.${c.scale === "Peer" ? " The range comes from the lowest and highest brand loaded." : ""}</div></div>` : ""}
+    <div class="icontrols">
+      ${rangeViz(id)}
+      <div class="imp"><div class="imp-top"><span>Importance</span><b data-share="${id}">${pctTxt(groupShare)} of metric</b></div><input type="range" min="0" max="100" step="5" value="${Math.round((+c.w || 0) * 100)}" data-w="in:${id}:w" data-sh="${id}" aria-label="Importance of ${esc(i[1])}"></div>
+    </div>
+    <div class="ihead"><span class="label">Range from</span><span class="seg"><button data-scale="${id}" data-val="Fixed" aria-pressed="${c.scale !== "Peer"}">Your benchmark</button><button data-scale="${id}" data-val="Peer" aria-pressed="${c.scale === "Peer"}">Peer low–high</button></span></div>
+    <div class="iscores">${st.R.brands.map(b => `<span class="sc" style="${heat(st.R.IS[b][id])}" title="${esc(b)}"><span class="bn">${esc(b)}</span><b>${Math.round(st.R.IS[b][id])}</b><i>${fmt(st.R.V[b][id], f)}</i></span>`).join("")}</div>
+  </div>`;
+}
+function vInputs() {
+  const R = st.R, S = st.cfg.settings, sel = st.selMid;
+  const side = `<div class="side">
+    <div><h4>Base</h4><div class="navlist"><button data-selmid="m1" aria-current="${sel === "m1"}"><span class="nm">M1 · Est. monthly orders</span></button></div></div>
+    ${["sell", "money", "last"].map(g => `<div><h4><span class="qdot q-${g}"></span>${GROUP[g]}</h4><div class="navlist">
+      ${E.MIDS.filter(m => E.OUTPUTS.find(o => o.n === m.out).group === g).map(m => `<button data-selmid="${m.n}" aria-current="${sel === m.n}"><span class="nm">M${m.n} · ${m.name}</span><span class="pill" style="${heat(R.MS[st.focus][m.n])}">${Math.round(R.MS[st.focus][m.n])}</span></button>`).join("")}
+    </div></div>`).join("")}
+  </div>`;
+  let main;
+  if (sel === "m1") {
+    const tot = S.wR + S.wH + S.wB || 1;
+    const blend = [["wR", "Rating-based estimate", "r", "New ratings in the latest 4 weeks × orders per rating, grossed up for stock-outs."], ["wH", "Helium 10 estimate", "h", "Helium 10 monthly units (Amazon). Uses the rating-based figure where missing."], ["wB", "'Bought in past month' badge", "b", "Amazon's own sales band. Uses the rating-based figure where missing."]];
+    main = `<section class="panel">
+      <div style="padding:16px 16px 4px"><div class="ptitle"><h2>M1 · Est. monthly orders</h2><span class="label">Not scored · feeds Hero SKU metrics and Demand concentration</span></div>
+      <p class="lead">Orders per SKU per month, blended from three estimates. Rating counts are converted to orders using the orders-per-rating ratio, which should be calibrated against Chapter's own brands.</p>
+      ${brandChips(() => 70, b => orders(R.blend[b].est))}</div>
+      <div class="icard"><div class="ihead"><span class="in-name">Orders per rating</span><span class="src">Calibration ratio</span></div>
+        <div class="icontrols"><div class="muted" style="font-size:13px">How many orders one new rating represents. Higher values raise every order estimate.</div><div>${edCell("set-cal", "set:cal", S.cal, "num", 'aria-label="Orders per rating"')}</div></div></div>
+      ${blend.map(([k, nm, key, d]) => `<div class="icard" data-g="blend"><div class="ihead"><span class="in-name">${nm}</span></div>
+        <div class="icontrols"><div class="muted" style="font-size:13px">${d}</div>
+        <div class="imp"><div class="imp-top"><span>Weight in blend</span><b data-share="${k}">${pctTxt(S[k] / tot)} of estimate</b></div><input type="range" min="0" max="100" step="5" value="${Math.round(S[k] * 100)}" data-w="set:${k}" data-sh="${k}" aria-label="${nm} weight"></div></div>
+        <div class="iscores">${R.brands.map(b => `<span class="sc"><span class="bn">${esc(b)}</span><b>${orders(R.blend[b][key])}</b></span>`).join("")}</div></div>`).join("")}
+    </section>`;
+  } else {
+    const m = E.MIDS.find(x => x.n === sel), tw = m.inputs.reduce((s, i) => s + (+st.cfg.inputs[i[0]].w || 0), 0) || 1;
+    const feeds = E.OUTPUTS.filter(o => o.mids.some(([n]) => n === m.n)).map(o => o.name).join(" and ");
+    main = `<section class="panel">
+      <div style="padding:16px 16px 4px"><div class="ptitle"><h2>M${m.n} · ${m.name}</h2><span class="label">Feeds ${feeds}</span></div>
+      <p class="lead">${m.note}. The metric score is the importance-weighted average of the input scores below.</p>
+      ${brandChips(b => R.MS[b][m.n])}</div>
+      ${m.inputs.map(i => { i.midN = m.n; return inputCard(i, (+st.cfg.inputs[i[0]].w || 0) / tw); }).join("")}
+    </section>`;
+  }
+  return `<div class="note"><b>How to read this.</b> Each bar runs from the value that scores 0 to the value that scores 100; dots are the brands, the labelled dot is ${esc(st.focus)}. Edit the two ends to set your benchmark, or switch to the peer range. Drag Importance to change how much an input counts; shares always add up to 100%. Tap <b>i</b> for what an input means.</div>
+  <div class="split">${side}<div>${main}</div></div>`;
+}
+
+// ---------- Mid -> Output ----------
+function axisViz(n, vals, thr) {
+  const dots = st.R.brands.map(b => { const v = vals(b), me = b === st.focus;
+    return `<span class="bd ${me ? "me" : ""}" style="left:${v}%" title="${esc(b)}: ${Math.round(v)}"></span>${me ? `<span class="bdl" style="left:${Math.min(92, Math.max(8, v))}%">${esc(b)} ${Math.round(v)}</span>` : ""}`; }).join("");
+  return `<div class="axis"><div class="rbar"></div><div class="zone" style="left:${thr}%"></div><span class="tick" style="left:${thr}%"></span>${dots}<span class="tl" style="left:0;transform:none">0</span><span class="tl" style="left:${thr}%" data-thrlabel>${thr}</span><span class="tl" style="left:auto;right:0;transform:none">100</span></div>`;
+}
+function vOutputs() {
+  const R = st.R, sel = st.selOut, o = E.OUTPUTS.find(x => x.n === sel), oc = st.cfg.outputs[sel], sh = E.shares(st.cfg)[sel];
+  const side = `<div class="side">${["sell", "money", "last"].map(g => `<div><h4><span class="qdot q-${g}"></span>${GROUP[g]}</h4><div class="navlist">
+    ${E.OUTPUTS.filter(x => x.group === g).map(x => { const s = R.OS[st.focus][x.n]; return `<button data-selout="${x.n}" aria-current="${sel === x.n}"><span class="nm">${x.name}</span><span class="pill" style="${heat(s)}">${Math.round(s)}</span></button>`; }).join("")}</div></div>`).join("")}</div>`;
+  const main = `<section class="panel">
+    <div style="padding:16px"><div class="ptitle"><span class="qdot q-${o.group}"></span><h2>${o.name}</h2><span class="label">${GROUP[o.group]}</span></div>
+      <p class="lead">${E.OUT_INFO[sel][0]} ${E.OUT_INFO[sel][1]}</p>
+      <div style="margin-top:14px" class="label">Where the brands land · green zone clears</div>
+      ${axisViz(sel, b => R.OS[b][sel], oc.threshold)}
+      <div class="icontrols" style="margin-top:6px">
+        <div class="imp"><div class="imp-top"><span>Clear threshold</span><b data-share="thr">${oc.threshold}</b></div><input type="range" min="0" max="100" step="1" value="${oc.threshold}" data-thr="${sel}" aria-label="Clear threshold"></div>
+        <div class="ihead"><span class="label">Must-clear</span><span class="seg"><button data-must="${sel}" data-val="1" aria-pressed="${!!oc.must}">Yes</button><button data-must="${sel}" data-val="0" aria-pressed="${!oc.must}">No</button></span></div>
+      </div>
+      <p class="explain" style="margin-top:12px"><b>${esc(st.focus)}:</b> ${Math.round(R.OS[st.focus][sel])}, ${R.OS[st.focus][sel] >= oc.threshold ? "clears" : "misses"}. ${reasonHTML(R, st.focus, sel)}</p>
+    </div>
+    ${o.mids.map(([n]) => { const m = E.MIDS.find(z => z.n === n), s = sh.mids.find(z => z.n === n).share;
+      return `<div class="icard" data-g="out${sel}">
+        <div class="ihead"><span class="in-name">M${n} · ${m.name}</span><a href="#inputs" class="src" data-gomid="${n}">Edit its inputs →</a></div>
+        <div class="icontrols"><div class="muted" style="font-size:13px">${m.note}.</div>
+          <div class="imp"><div class="imp-top"><span>Importance</span><b data-share="o${n}">${pctTxt(s)} of output</b></div><input type="range" min="0" max="100" step="5" value="${Math.round((+oc.w[n] || 0) * 100)}" data-w="out:${sel}:w:${n}" data-sh="o${n}" aria-label="Importance of ${m.name}"></div></div>
+        <div class="iscores">${R.brands.map(b => `<span class="sc" style="${heat(R.MS[b][n])}"><span class="bn">${esc(b)}</span><b>${Math.round(R.MS[b][n])}</b></span>`).join("")}</div>
+      </div>`; }).join("")}
+  </section>`;
+  return `<div class="note"><b>How to read this.</b> An output score is the importance-weighted average of its mid metrics. It clears when it reaches the threshold. A brand that misses a must-clear output is a Pass, whatever else it clears. Tier cut-offs are in Parameters.</div>
+  <div class="split">${side}<div>${main}</div></div>`;
+}
+
+// ---------- Explore ----------
+function vExplore() {
+  const R = st.R, X = st.Rx, b = st.focus, n = st.xOut, o = E.OUTPUTS.find(x => x.n === n), oc = st.cfg.outputs[n];
+  const sh = E.shares(st.cfg)[n].inputs.filter(x => x.share > 0).sort((a, c) => c.share - a.share);
+  const maxSh = Math.max(...sh.map(x => x.share));
+  const ov = st.over[b] || {};
+  const base = R.OS[b][n], now = X.OS[b][n], changed = Object.keys(ov).length > 0;
+  const drivers = sh.map(x => {
+    const inp = E.INPUT[x.id], f = inp.fmt, [fl, ce] = effRange(x.id);
+    const vals = R.brands.map(y => R.V[y][x.id]).filter(v => v != null);
+    let lo = Math.min(fl, ce, ...vals), hi = Math.max(fl, ce, ...vals); if (hi === lo) hi = lo + 1;
+    const cur = X.V[b][x.id], orig = R.V[b][x.id], isCh = x.id in ov;
+    return `<div class="drv ${isCh ? "changed" : ""}">
+      <div class="nm">${esc(inp.name)} ${dirBadge(x.id)}<small>M${x.mid} ${esc(E.MIDS.find(m => m.n === x.mid).name)} · ${esc(E.INFO[x.id][1])}</small></div>
+      <div class="sbar" title="Share of ${esc(o.name)}"><i style="width:${x.share / maxSh * 100}%"></i></div>
+      <span class="pill" style="${heat(X.IS[b][x.id])}">${Math.round(X.IS[b][x.id])}</span>
+      <div class="whatif"><input type="range" min="${lo}" max="${hi}" step="${(hi - lo) / 200}" value="${cur ?? lo}" data-over="${x.id}" aria-label="What if ${esc(inp.name)} changed"><span><span data-ovl="${x.id}">${fmt(cur, f)}</span>${isCh ? ` <span class="muted">(was ${fmt(orig, f)})</span>` : ""} · ${pctTxt(x.share)} of output</span></div>
+    </div>`;
+  }).join("");
+  const worst = R.brands.slice().sort((a, c) => R.OS[a][n] - R.OS[c][n])[0];
+  const sugg = [`What would it take for ${b} to clear ${o.name}?`, `Which single input matters most for ${o.name}, and why?`, `If ${b}'s average rating fell to 3.8, what changes?`, `Why does ${worst} score lowest on ${o.name}?`];
+  const A = st.ask;
+  return `
+  <div class="opills" role="group" aria-label="Output metric">${E.OUTPUTS.map(x => `<button data-xout="${x.n}" aria-pressed="${x.n === n}"><span class="qdot q-${x.group}"></span>${x.name} <span class="pill" style="${heat(X.OS[b][x.n])}">${Math.round(X.OS[b][x.n])}</span></button>`).join("")}</div>
+  <div class="xgrid">
+    <section class="panel">
+      <div class="panel-h"><h2>What drives ${o.name}</h2><p>${E.OUT_INFO[n][0]} ${E.OUT_INFO[n][1]} Inputs are ranked by how much they count. The bar is each input's share of the output; the pill is ${esc(b)}'s input score. Drag a slider to try a different value for ${esc(b)}.</p></div>
+      ${drivers}
+    </section>
+    <div style="display:grid;gap:20px">
+      <section class="panel" style="padding:16px;display:grid;gap:10px">
+        <div class="label">${esc(b)} · ${o.name}</div>
+        <div class="bigscore">${changed ? `<span class="muted num" style="font-size:24px">${Math.round(base)}</span><span class="arrow">→</span>` : ""}<b>${Math.round(now)}</b><span class="chip ${now >= oc.threshold ? "clear" : "miss"}">${now >= oc.threshold ? "Clear" : "Miss"}</span><span class="muted">clear line ${oc.threshold}</span></div>
+        <div class="explain" style="margin:0">${reasonHTML(X, b, n)}</div>
+        ${changed ? `<div class="note" style="padding:8px 12px">With your what-if changes: ${X.RES[b].clears} of 6 checks cleared, tier <b>${X.RES[b].tier}</b> (was ${R.RES[b].tier}). What-if values only apply on this tab.</div><button class="btn small" id="resetOver" style="justify-self:start">Reset what-if values</button>` : `<div class="muted" style="font-size:12.5px">Overall: ${R.RES[b].clears} of 6 checks cleared · ${R.RES[b].tier}</div>`}
+      </section>
+      <section class="panel">
+        <div class="panel-h"><h2>Ask about the model</h2><p>Ask a what-if or a why. Claude reads the current settings and data, and can run the model to test a change.</p></div>
+        <div class="ask">
+          ${st.sampler ? `<div class="sugg">${sugg.map(s => `<button data-sugg="${esc(s)}">${esc(s)}</button>`).join("")}</div>
+          <textarea id="askQ" placeholder="e.g. What happens to Pricing Power if ${esc(b)} cuts its average discount to 20%?">${esc(A.q)}</textarea>
+          <div class="drow"><button class="btn primary small" id="askBtn" ${A.busy ? "disabled" : ""}>${A.busy ? "Thinking…" : "Ask"}</button>${A.busy ? `<button class="btn small ghost" id="askStop">Stop</button>` : ""}</div>
+          ${A.err ? `<div class="err">${esc(A.err)}</div>` : ""}
+          ${A.a || A.busy ? `<div class="answer" id="answer"><div class="q">${esc(A.asked)}</div>${mdLite(A.a || "Thinking…")}</div>` : ""}`
+          : `<div class="muted" style="font-size:13px">Asking questions needs this page opened in Claude while signed in. The drivers and what-if sliders work without it.</div>`}
+        </div>
+      </section>
+    </div>
+  </div>`;
+}
+function mdLite(t) {
+  const lines = esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").split(/\n/);
+  let html = "", inList = false;
+  for (const l of lines) {
+    if (/^\s*[-*•]\s+/.test(l)) { if (!inList) { html += "<ul>"; inList = true; } html += `<li>${l.replace(/^\s*[-*•]\s+/, "")}</li>`; }
+    else { if (inList) { html += "</ul>"; inList = false; } if (l.trim()) html += `<p>${l.replace(/^#+\s*/, "")}</p>`; }
+  }
+  return html + (inList ? "</ul>" : "");
+}
+
+// ---------- Data ----------
+function vData() {
+  const cards = E.SOURCES.map(s => {
+    const rows = st.data[s.key] || [], meta = st.meta[s.key] || { kind: "sample" };
+    const brands = new Set(rows.map(r => r.brand).filter(Boolean)).size;
+    const dates = rows.map(r => r.pull_date || r.month).filter(Boolean).sort();
+    const badge = meta.kind === "sample" ? `<span class="badge sample">Sample</span>` : meta.kind === "live" ? `<span class="badge live">Uploaded</span>` : `<span class="badge local">This view only</span>`;
+    const msg = st.msgs[s.key];
+    return `<section class="panel dcard">
+      <h3><span>${s.name}</span>${badge}</h3>
+      <div class="muted" style="font-size:12.5px">${s.via} · ${s.grain}</div>
+      <div class="dstats"><div><b>${rows.length.toLocaleString("en-IN")}</b><span>rows</span></div><div><b>${brands}</b><span>brands</span></div><div><b>${esc(dates[dates.length - 1] || "–")}</b><span>latest pull</span></div></div>
+      ${meta.kind !== "sample" ? `<div class="muted" style="font-size:12px">${esc(meta.filename || "")}${meta.uploadedAt ? " · " + new Date(meta.uploadedAt).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" }) : ""}</div>` : ""}
+      <div class="drow">
+        <span class="btn small filebtn">Upload CSV<input type="file" accept=".csv,text/csv" data-upload="${s.key}" id="up-${s.key}" aria-label="Upload ${s.name} CSV"></span>
+        ${st.downloads ? `<button class="btn small" data-template="${s.key}">Download template</button>` : ""}
+        ${meta.kind !== "sample" ? `<button class="btn small ghost" data-revert="${s.key}">Revert to sample</button>` : ""}
+      </div>
+      ${msg ? `<div class="${msg.ok ? "okmsg" : "err"}">${esc(msg.text)}</div>` : ""}
+      <details><summary>Required columns (${s.cols.length})</summary><div class="cols">${s.cols.join(", ")}</div></details>
+    </section>`;
+  }).join("");
+  const shareNote = st.db && st.assets ? "Uploaded files are stored with this sandbox, so everyone who opens it sees the same data." : "Uploads are used in this view only. Open the sandbox as its owner or an editor to store them for everyone.";
+  return `<div class="note"><b>Loading real data.</b> Upload one CSV per source, with the column names listed on each card. Brands are read from the marketplace file, so adding a brand there adds it everywhere. ${shareNote}</div><div class="dgrid">${cards}</div>`;
+}
+
+// ---------- Parameters ----------
+function vParams() {
+  const S = st.cfg.settings;
+  const rows = E.SETTINGS.filter(s => !["wR", "wH", "wB"].includes(s[0])).map(s => `<div class="prow"><div><div class="in-name">${s[1]}</div>${s[4] ? `<p>${s[4]}</p>` : ""}</div>${edCell("set-" + s[0] + "-p", "set:" + s[0], S[s[0]], s[3], `aria-label="${esc(s[1])}"`)}</div>`).join("");
+  const presets = st.presets.map(p => `<div class="preset"><div><div class="in-name">${esc(p.name)}</div><div class="in-meta">Saved ${p.savedAt ? new Date(p.savedAt).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" }) : ""}</div></div><div class="drow"><button class="btn small" data-load="${esc(p.id)}">Load</button>${st.canWrite ? `<button class="btn small ghost" data-delpreset="${esc(p.id)}">Delete</button>` : ""}</div></div>`).join("");
+  return `
+  <section class="panel">
+    <div class="panel-h"><h2>Model parameters</h2><p>Calibration, Hero SKU thresholds and tier rules. Percentages are entered as whole numbers. Order-estimate blend weights are under M1 in Raw → Mid.</p></div>
+    <div class="params">${rows}</div>
+  </section>
+  <section class="panel">
+    <div class="panel-h"><h2>Saved versions</h2><p>Keep named sets of weights and benchmarks, for example a Qcomm-heavy view, and switch between them. Loading a version replaces the current settings until you save.</p></div>
+    ${st.db && st.canWrite ? `<div class="preset"><input class="txt" id="presetName" placeholder="Name this version, e.g. Chapter default" aria-label="Version name"><button class="btn small primary" id="savePreset">Save current settings as version</button></div>` : ""}
+    ${presets || `<div class="preset muted">${st.db ? "No saved versions yet." : "Saved versions need the sandbox opened while signed in."}</div>`}
+    <div class="preset"><span class="muted" style="font-size:12.5px">Put every importance, range and threshold back to the model defaults.</span><button class="btn small" id="resetDefaults">Reset to defaults</button></div>
+  </section>`;
+}
+
+// ---------- events ----------
+function setPath(k, v) {
+  const p = k.split(":");
+  if (p[0] === "set") st.cfg.settings[p[1]] = v;
+  else if (p[0] === "in") st.cfg.inputs[p[1]][p[2]] = v;
+  else if (p[0] === "out") { if (p[2] === "w") st.cfg.outputs[p[1]].w[p[3]] = v; else st.cfg.outputs[p[1]][p[2]] = v; }
+}
+function liveShares(group) {
+  const card = group.closest("[data-g]"); if (!card) return;
+  const g = card.dataset.g, sliders = [...document.querySelectorAll(`[data-g="${g}"] input[data-w]`)];
+  const tot = sliders.reduce((s, x) => s + +x.value, 0) || 1;
+  const suffix = g === "blend" ? " of estimate" : g.startsWith("out") ? " of output" : " of metric";
+  sliders.forEach(x => { const lab = document.querySelector(`[data-share="${x.dataset.sh}"]`); if (lab) lab.textContent = pctTxt(+x.value / tot) + suffix; });
+}
+document.addEventListener("input", e => {
+  const t = e.target;
+  if (t.dataset.w) { setPath(t.dataset.w, +t.value / 100); liveShares(t); }
+  else if (t.dataset.thr) { st.cfg.outputs[t.dataset.thr].threshold = +t.value; const l = document.querySelector('[data-share="thr"]'); if (l) l.textContent = t.value; }
+  else if (t.dataset.over) { const lab = document.querySelector(`[data-ovl="${t.dataset.over}"]`); if (lab) lab.textContent = fmt(+t.value, E.INPUT[t.dataset.over].fmt); }
+  else if (t.id === "askQ") st.ask.q = t.value;
+});
+document.addEventListener("change", e => {
+  const t = e.target;
+  if (t.id === "focusBrand") { st.focus = t.value; recompute(); render(); return; }
+  if (t.dataset.k) { const v = fromEdit(t.value, t.dataset.f); if (v != null) setPath(t.dataset.k, v); recompute(); render(); return; }
+  if (t.dataset.w || t.dataset.thr) { recompute(); render(); return; }
+  if (t.dataset.over) { (st.over[st.focus] ||= {})[t.dataset.over] = +t.value; recompute(); render(); return; }
+  if (t.dataset.upload) { const f = t.files[0]; if (f) upload(t.dataset.upload, f); t.value = ""; }
+});
+document.addEventListener("keydown", e => { if (e.key === "Enter" && e.target.classList.contains("ed")) e.target.blur(); });
+document.addEventListener("click", async e => {
+  const t = e.target.closest("[data-toggle],[data-must],[data-info],[data-scale],[data-selmid],[data-selout],[data-gomid],[data-xout],[data-sugg],[data-template],[data-revert],[data-load],[data-delpreset],#saveBtn,#discardBtn,#savePreset,#resetDefaults,#resetOver,#askBtn,#askStop");
+  if (!t) return;
+  const d = t.dataset;
+  if (d.toggle) { const n = +d.toggle; st.open.has(n) ? st.open.delete(n) : st.open.add(n); render(); }
+  else if (d.must) { st.cfg.outputs[d.must].must = d.val === "1"; recompute(); render(); }
+  else if (d.info) { st.info.has(d.info) ? st.info.delete(d.info) : st.info.add(d.info); render(); }
+  else if (d.scale) { st.cfg.inputs[d.scale].scale = d.val; recompute(); render(); }
+  else if (d.selmid) { st.selMid = d.selmid === "m1" ? "m1" : +d.selmid; render(); window.scrollTo({ top: 0 }); }
+  else if (d.selout) { st.selOut = +d.selout; render(); window.scrollTo({ top: 0 }); }
+  else if (d.gomid) { e.preventDefault(); st.selMid = +d.gomid; location.hash = "inputs"; }
+  else if (d.xout) { st.xOut = +d.xout; render(); }
+  else if (d.sugg) { st.ask.q = d.sugg; render(); askClaude(); }
+  else if (d.template) downloadTemplate(d.template);
+  else if (d.revert) revert(d.revert);
+  else if (d.load) { const p = st.presets.find(x => x.id === d.load); if (p) { st.cfg = merge(E.defaults(), p.config); recompute(); render(); toast(`Loaded “${p.name}”. Save to make it the shared settings.`); } }
+  else if (d.delpreset) { try { await st.db.collection("presets").doc(d.delpreset).delete(); toast("Version deleted"); } catch (err) { toast("Couldn't delete that version"); } }
+  else if (t.id === "saveBtn") saveConfig();
+  else if (t.id === "discardBtn") { st.cfg = merge(E.defaults(), st.saved); recompute(); render(); }
+  else if (t.id === "savePreset") savePreset();
+  else if (t.id === "resetDefaults") { st.cfg = E.defaults(); recompute(); render(); toast("Defaults restored. Save to share them."); }
+  else if (t.id === "resetOver") { delete st.over[st.focus]; recompute(); render(); }
+  else if (t.id === "askBtn") askClaude();
+  else if (t.id === "askStop") { st.ask.ctl && st.ask.ctl.abort(); }
+});
+function route() { const h = location.hash.slice(1); st.view = VIEWS.includes(h) ? h : "results"; render(); window.scrollTo(0, 0); }
+window.addEventListener("hashchange", route);
+
+// ---------- Ask Claude ----------
+function modelContext() {
+  const R = st.R, sh = E.shares(st.cfg), b = st.focus;
+  const outs = E.OUTPUTS.map(o => ({
+    output: o.name, question: E.OUT_INFO[o.n][0], clear_threshold: st.cfg.outputs[o.n].threshold, must_clear: !!st.cfg.outputs[o.n].must,
+    mid_metrics: sh[o.n].mids.map(m => ({ mid: E.MIDS.find(x => x.n === m.n).name, share_of_output: +m.share.toFixed(3) })),
+    inputs: sh[o.n].inputs.map(x => { const inp = E.INPUT[x.id], [fl, ce] = effRange(x.id);
+      return { id: x.id, name: inp.name, means: E.INFO[x.id][0], direction: inp.dir === "Higher" ? "higher is better" : "lower is better",
+        value_scoring_0: inp.dir === "Higher" ? +fl.toFixed(4) : +ce.toFixed(4), value_scoring_100: inp.dir === "Higher" ? +ce.toFixed(4) : +fl.toFixed(4),
+        range_from: st.cfg.inputs[x.id].scale === "Peer" ? "peer low-high" : "benchmark", share_of_output: +x.share.toFixed(3),
+        brands: Object.fromEntries(R.brands.map(y => [y, { value: R.V[y][x.id] == null ? null : +(+R.V[y][x.id]).toFixed(4), score: Math.round(R.IS[y][x.id]) }])) }; }),
+    brand_scores: Object.fromEntries(R.brands.map(y => [y, Math.round(R.OS[y][o.n])])),
+  }));
+  return { brand_under_assessment: b, data_note: Object.values(st.meta).some(m => m.kind === "sample") ? "Some or all data is illustrative sample data, not real." : "Uploaded data.",
+    scoring_rule: "Input score = position of the brand's value between the value scoring 0 and the value scoring 100, capped at 0-100. Mid score = importance-weighted average of input scores. Output score = weighted average of mid scores. Output clears at or above its threshold. Tier: a missed must-clear means Pass; otherwise Strong fit at " + st.cfg.settings.tierStrong + "+ clears, Worth a look at " + st.cfg.settings.tierLook + "+, else Pass.",
+    tiers: Object.fromEntries(R.brands.map(y => [y, { clears: R.RES[y].clears, tier: R.RES[y].tier }])), outputs: outs };
+}
+const simulateTool = {
+  name: "simulate",
+  description: "Run the brand fit model with changed raw input values for one brand and return its output scores, clears and tier before and after. Use input ids from the context. Values are in raw units (fractions for percentages, e.g. 0.2 for 20%).",
+  inputSchema: { type: "object", properties: { brand: { type: "string" }, changes: { type: "array", items: { type: "object", properties: { input_id: { type: "string" }, value: { type: "number" } }, required: ["input_id", "value"] } } }, required: ["brand", "changes"] },
+  execute(input) {
+    const brand = String(input.brand || st.focus); if (!st.R.brands.includes(brand)) throw new Error("Unknown brand. Use one of: " + st.R.brands.join(", "));
+    const ch = {}; (Array.isArray(input.changes) ? input.changes : []).forEach(c => { if (E.INPUT[c.input_id] && Number.isFinite(+c.value)) ch[c.input_id] = +c.value; });
+    const X = E.compute(st.data, st.cfg, { [brand]: ch });
+    const pack = R => Object.fromEntries(E.OUTPUTS.map(o => [o.name, { score: Math.round(R.OS[brand][o.n]), clear: R.OS[brand][o.n] >= st.cfg.outputs[o.n].threshold }]));
+    return { brand, applied: ch, before: { outputs: pack(st.R), clears: st.R.RES[brand].clears, tier: st.R.RES[brand].tier }, after: { outputs: pack(X), clears: X.RES[brand].clears, tier: X.RES[brand].tier } };
+  },
+};
+async function askClaude() {
+  const q = (st.ask.q || "").trim(); if (!q || !st.sampler || st.ask.busy) return;
+  const ctl = new AbortController();
+  Object.assign(st.ask, { busy: true, a: "", err: "", asked: q, ctl }); render();
+  const prompt = `You explain a brand fit screening model to an investor at Chapter Home. Answer the question using the model context below. Be concise and plain: 3-6 short sentences or a short list, no headings. Quote scores and thresholds. For any what-if, call the simulate tool rather than estimating, and report the before and after. Convert percentages to fractions for the tool. If the question can't be answered from the model, say what's missing.\n\nMODEL CONTEXT (JSON):\n${JSON.stringify(modelContext())}\n\nQUESTION: ${q}`;
+  try {
+    await st.sampler([{ role: "user", content: prompt }], { tools: [simulateTool], cache: false, signal: ctl.signal, onText: ({ text }) => { st.ask.a = text; const el = document.getElementById("answer"); if (el) el.innerHTML = `<div class="q">${esc(q)}</div>${mdLite(text)}`; } });
+  } catch (err) {
+    const c = err && err.code;
+    st.ask.err = c === "cancelled" ? "" : c === "not_granted" ? "Asking Claude isn't allowed for this page. You can allow it from the page's permissions." : c === "rate_limited" ? "Too many questions in a short time. Wait a moment and ask again." : "Claude couldn't answer that just now. Try again.";
+    if (c === "not_granted") st.sampler = null;
+    if (err && err.text) st.ask.a = err.text;
+  }
+  st.ask.busy = false; render();
+}
+
+// ---------- data ----------
+const parseCSV = text => Papa.parse(text, { header: true, skipEmptyLines: true, transformHeader: h => h.trim() });
+async function loadSample() {
+  await Promise.all(E.SOURCES.map(async s => {
+    const res = await fetch(`data/${s.key}.csv`); const p = parseCSV(await res.text());
+    st.sample[s.key] = p.data; st.data[s.key] = p.data; st.meta[s.key] = { kind: "sample" };
+  }));
+}
+function validate(s, parsed) {
+  const have = new Set(parsed.meta.fields || []), missing = s.cols.filter(c => !have.has(c));
+  if (missing.length) return `Missing columns: ${missing.join(", ")}. Download the template to see the expected layout.`;
+  if (!parsed.data.length) return "The file has no data rows.";
+  return null;
+}
+async function upload(key, file) {
+  const s = E.SOURCES.find(x => x.key === key), text = await file.text(), parsed = parseCSV(text), bad = validate(s, parsed);
+  if (bad) { st.msgs[key] = { ok: false, text: bad }; render(); return; }
+  const prev = st.meta[key] && st.meta[key].assetId;
+  st.data[key] = parsed.data; st.meta[key] = { kind: "local", filename: file.name, uploadedAt: new Date().toISOString() };
+  st.msgs[key] = { ok: true, text: `Loaded ${parsed.data.length.toLocaleString("en-IN")} rows.` };
+  recompute(); render();
+  if (st.db && st.assets) {
+    try {
+      const up = await st.assets.upload(new Blob([text], { type: "text/csv" }), { type: "text/csv" });
+      await st.db.collection("datasets").doc(key).set({ assetId: up.id, filename: file.name, rows: parsed.data.length, uploadedAt: new Date().toISOString() });
+      st.msgs[key] = { ok: true, text: `Loaded ${parsed.data.length.toLocaleString("en-IN")} rows and stored them for everyone.` };
+      if (prev) st.assets.delete(prev).catch(() => {});
+    } catch (err) { st.msgs[key] = { ok: false, text: `Loaded here, but it couldn't be stored for others (${err && err.code || "error"}).` }; }
+    render();
+  }
+}
+async function revert(key) {
+  const meta = st.meta[key];
+  st.data[key] = st.sample[key]; st.meta[key] = { kind: "sample" }; st.msgs[key] = { ok: true, text: "Back to sample data." };
+  recompute(); render();
+  if (st.db && meta && meta.kind === "live") {
+    try { await st.db.collection("datasets").doc(key).delete(); if (meta.assetId && st.assets) await st.assets.delete(meta.assetId); }
+    catch (err) { st.msgs[key] = { ok: false, text: "Reverted here, but the stored file couldn't be removed." }; render(); }
+  }
+}
+async function downloadTemplate(key) {
+  const s = E.SOURCES.find(x => x.key === key), ex = (st.sample[key] || []).slice(0, 3);
+  const csv = Papa.unparse({ fields: s.cols, data: ex.map(r => s.cols.map(c => r[c] ?? "")) });
+  try { await st.downloads.save({ filename: `${key}_template.csv`, data: csv }); }
+  catch (err) { if (err && err.code !== "declined") toast("Couldn't download the template here"); }
+}
+async function loadDataset(key, d) {
+  try {
+    const res = await fetch("/_blob/" + d.assetId); if (!res.ok) throw new Error(res.status);
+    const p = parseCSV(await res.text());
+    st.data[key] = p.data; st.meta[key] = { kind: "live", filename: d.filename, uploadedAt: d.uploadedAt, assetId: d.assetId };
+  } catch (err) { st.msgs[key] = { ok: false, text: "A stored upload couldn't be read; showing sample data." }; }
+}
+
+// ---------- shared settings ----------
+async function saveConfig() {
+  $("#saveBtn").disabled = true;
+  try {
+    const cfg = clone(st.cfg);
+    await st.db.doc("model/config").set({ config: cfg, savedAt: new Date().toISOString() });
+    st.saved = cfg; render(); toast("Saved. Everyone opening the sandbox now sees these settings.");
+  } catch (err) { toast(err && err.code === "permission_denied" ? "You can view but not save in this sandbox" : "Couldn't save. Try again."); renderBar(); }
+}
+async function savePreset() {
+  const name = ($("#presetName").value || "").trim();
+  if (!name) { toast("Name the version first"); return; }
+  const id = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60) || "version";
+  try { await st.db.collection("presets").doc(id).set({ name, config: clone(st.cfg), savedAt: new Date().toISOString() }); toast(`Saved “${name}”`); }
+  catch (err) { toast("Couldn't save that version"); }
+}
+async function connect() {
+  const claude = window.claude; if (!claude || !claude.use) return;
+  claude.use("sample").then(s => { st.sampler = s; if (st.view === "explore") render(); });
+  const [db, user] = await Promise.all([claude.use("db"), claude.use("user")]);
+  if (!db) { renderBar(); return; }
+  st.db = db;
+  st.canWrite = user ? ((await user.can("data.write")) ?? true) : true;
+  claude.use("assets").then(a => { st.assets = a; if (st.view === "data") render(); });
+  claude.use("downloads").then(d => { st.downloads = d; if (st.view === "data") render(); });
+  let first = true;
+  const timer = setTimeout(() => { if (first) renderBar(); }, 10000);
+  db.doc("model/config").onSnapshot(snap => {
+    clearTimeout(timer); const wasDirty = !first && dirty(); first = false;
+    const saved = snap.exists ? merge(E.defaults(), snap.data().config) : null;
+    st.saved = saved;
+    if (!wasDirty) { st.cfg = merge(E.defaults(), saved); recompute(); }
+    render();
+  }, () => { clearTimeout(timer); first = false; renderBar(); });
+  db.collection("presets").onSnapshot(q => {
+    st.presets = q.docs.map(d => ({ id: d.id, ...d.data() })).sort((a, b) => String(b.savedAt).localeCompare(String(a.savedAt)));
+    if (st.view === "parameters") render();
+  }, () => {});
+  db.collection("datasets").onSnapshot(async q => {
+    const live = new Set();
+    for (const d of q.docs) { const v = d.data(); live.add(d.id); if (!E.SOURCES.some(s => s.key === d.id)) continue;
+      if (!st.meta[d.id] || st.meta[d.id].assetId !== v.assetId) await loadDataset(d.id, v); }
+    E.SOURCES.forEach(s => { if (st.meta[s.key] && st.meta[s.key].kind === "live" && !live.has(s.key)) { st.data[s.key] = st.sample[s.key]; st.meta[s.key] = { kind: "sample" }; } });
+    recompute(); render();
+  }, () => {});
+}
+
+(async () => {
+  try { await loadSample(); } catch (err) { $("#view").innerHTML = `<div class="loading err">The sample data couldn't be loaded. Reload the page to try again.</div>`; return; }
+  recompute(); route();
+  connect().catch(() => renderBar());
+})();
+})();
+</script>
+
+</body></html>

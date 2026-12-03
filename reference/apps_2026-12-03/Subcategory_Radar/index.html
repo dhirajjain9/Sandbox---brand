@@ -1,0 +1,1149 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Subcategory Radar</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an instrument panel. Sticky app bar + tab strip, one working view at a time, wide tables scroll inside their own frames. */
+:root {
+  --bg: #F3F5F4; --surface: #FFFFFF; --surface-2: #ECF0EE; --ink: #13201B; --muted: #5B6B65; --line: #D8DFDC;
+  --accent: #1F4FD8; --accent-soft: #E3EAFC; --accent-ink: #FFFFFF;
+  --good: #1D8758; --warn: #B07A12; --bad: #C13A28;
+  --q-sell: #2C7A69; --q-money: #B0522C; --q-last: #4759A5;
+  --f-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --f-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --r: 8px;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0E1412; --surface: #151D1A; --surface-2: #1C2622; --ink: #E6ECE9; --muted: #92A29C; --line: #293531;
+  --accent: #86A2FF; --accent-soft: #1E2A4A; --accent-ink: #0E1412;
+  --good: #4CC28A; --warn: #E0AE48; --bad: #EF6F5C;
+  --q-sell: #5FC2AC; --q-money: #E99069; --q-last: #93A5EE; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0E1412; --surface: #151D1A; --surface-2: #1C2622; --ink: #E6ECE9; --muted: #92A29C; --line: #293531;
+  --accent: #86A2FF; --accent-soft: #1E2A4A; --accent-ink: #0E1412;
+  --good: #4CC28A; --warn: #E0AE48; --bad: #EF6F5C;
+  --q-sell: #5FC2AC; --q-money: #E99069; --q-last: #93A5EE; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 14px; line-height: 1.45; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface); }
+.wrap { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); max-width: 1440px; margin: 0 auto; }
+h1, h2, h3 { font-family: var(--f-display); font-weight: 600; margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+h2 { font-size: 20px; } h3 { font-size: 15px; }
+.num, td.v, .mono { font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
+.muted { color: var(--muted); }
+.label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 600; }
+button, select, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* App bar */
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 9; background: var(--surface); border-bottom: 1px solid var(--line); }
+.bar-top { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding-block: 12px 8px; }
+.brandmark { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
+.brandmark h1 { font-size: 18px; }
+.brandmark .tag { font-size: 11px; padding: 2px 8px; border-radius: 99px; background: var(--surface-2); color: var(--muted); white-space: nowrap; }
+.bar-actions { margin-left: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.focus { display: flex; align-items: center; gap: 6px; }
+.status { font-size: 12px; color: var(--muted); display: flex; align-items: center; gap: 6px; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--muted); flex: none; }
+.dot.ok { background: var(--good); } .dot.dirty { background: var(--warn); }
+.btn { border: 1px solid var(--line); background: var(--surface); padding: 6px 12px; border-radius: 6px; font-weight: 500; font-size: 13px; }
+.btn:hover { border-color: var(--muted); }
+.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.btn.primary:disabled { opacity: .45; cursor: default; }
+.btn.ghost { border-color: transparent; background: transparent; color: var(--muted); }
+.btn.small { padding: 3px 9px; font-size: 12px; }
+select.sel { border: 1px solid var(--line); background: var(--surface); border-radius: 6px; padding: 5px 8px; font-weight: 500; }
+.tabs { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+.tabs a { padding: 9px 14px; color: var(--muted); text-decoration: none; font-weight: 500; border-bottom: 2px solid transparent; white-space: nowrap; font-size: 13px; }
+.tabs a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--accent); }
+.tabs a:hover { color: var(--ink); }
+
+main { padding-block: 20px 48px; display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr); }
+main > * { min-width: 0; }
+.note { font-size: 12.5px; color: var(--muted); background: var(--surface-2); border-radius: var(--r); padding: 10px 14px; }
+.note b { color: var(--ink); font-weight: 600; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); }
+.panel-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding: 14px 16px 10px; }
+.panel-h p { margin: 0; font-size: 12.5px; color: var(--muted); flex-basis: 100%; }
+.scroll { overflow-x: auto; }
+
+/* Focus card */
+.focus-card { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 0; }
+.fc-side { padding: 18px 20px; border-right: 1px solid var(--line); display: grid; gap: 14px; align-content: start; }
+.fc-name { font-family: var(--f-display); font-size: 28px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.1; }
+.tier { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 99px; font-weight: 600; font-size: 13px; width: max-content; }
+.tier.strong { background: color-mix(in oklab, var(--good) 16%, var(--surface)); color: var(--good); }
+.tier.look { background: color-mix(in oklab, var(--warn) 18%, var(--surface)); color: var(--warn); }
+.tier.pass { background: color-mix(in oklab, var(--bad) 14%, var(--surface)); color: var(--bad); }
+.kv { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; font-size: 13px; }
+.kv dt { color: var(--muted); } .kv dd { margin: 0; text-align: right; font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
+.fc-bars { padding: 18px 20px; display: grid; gap: 12px; }
+.ob { display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr) 72px; gap: 12px; align-items: center; }
+.ob-name { font-weight: 500; font-size: 13px; display: flex; gap: 8px; align-items: center; min-width: 0; }
+.ob-name span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qdot { width: 8px; height: 8px; border-radius: 2px; flex: none; }
+.q-sell { background: var(--q-sell); } .q-money { background: var(--q-money); } .q-last { background: var(--q-last); }
+.track { position: relative; height: 10px; background: var(--surface-2); border-radius: 99px; }
+.fill { position: absolute; inset: 0 auto 0 0; border-radius: 99px; }
+.thr { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--ink); opacity: .55; }
+.ob-val { display: flex; justify-content: flex-end; gap: 6px; align-items: center; }
+.chip { font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 4px; letter-spacing: .02em; white-space: nowrap; }
+.chip.clear { color: var(--good); background: color-mix(in oklab, var(--good) 14%, var(--surface)); }
+.chip.miss { color: var(--bad); background: color-mix(in oklab, var(--bad) 12%, var(--surface)); }
+.must { font-size: 10px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); border: 1px solid currentColor; border-radius: 4px; padding: 0 5px; }
+
+/* Tables */
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { padding: 7px 10px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: middle; }
+thead th { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 600; background: var(--surface); position: sticky; top: 0; white-space: nowrap; }
+th.b, td.b { text-align: center; min-width: 92px; }
+th.b.focus-col, td.b.focus-col { background: color-mix(in oklab, var(--accent) 6%, transparent); }
+tr.grp td { background: var(--surface-2); font-weight: 600; }
+tr.click { cursor: pointer; } tr.click td:first-child { white-space: nowrap; } tr.click:hover td { background: color-mix(in oklab, var(--accent) 4%, transparent); }
+tr.sub td { font-size: 12.5px; color: var(--muted); }
+tr.sub td:first-child { padding-left: 28px; }
+tr.total td { font-weight: 600; border-bottom: 2px solid var(--line); }
+.sc { display: inline-flex; flex-direction: column; align-items: center; min-width: 64px; padding: 3px 8px; border-radius: 6px; }
+.sc b { font-family: var(--f-mono); font-weight: 500; font-size: 13px; font-variant-numeric: tabular-nums; }
+.sc i { font-style: normal; font-size: 11px; color: var(--muted); font-family: var(--f-mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.caret { display: inline-block; width: 14px; color: var(--muted); transition: transform .15s; }
+tr.open .caret { transform: rotate(90deg); }
+.in-name { font-weight: 500; }
+.in-meta { font-size: 11.5px; color: var(--muted); }
+.ed { width: 78px; padding: 4px 6px; border: 1px solid color-mix(in oklab, var(--accent) 35%, var(--line)); background: color-mix(in oklab, var(--accent) 5%, var(--surface)); border-radius: 5px; font-family: var(--f-mono); font-size: 12.5px; text-align: right; font-variant-numeric: tabular-nums; }
+.ed.w { width: 62px; }
+select.ed { width: auto; text-align: left; font-family: var(--f-body); }
+.ed:hover { border-color: var(--accent); }
+.wt-bad { color: var(--bad); font-weight: 600; }
+.wt-ok { color: var(--muted); }
+.jump { display: flex; flex-wrap: wrap; gap: 6px; }
+.jump a { font-size: 12px; text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid var(--line); padding: 4px 10px; border-radius: 99px; }
+.jump a:hover { border-color: var(--accent); }
+
+/* Output cards */
+.ocards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 620px), 1fr)); gap: 16px; }
+.ctrl { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; font-size: 12.5px; color: var(--muted); }
+.ctrl label { display: flex; align-items: center; gap: 6px; }
+.toggle { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.toggle button { border: 0; background: var(--surface); padding: 3px 10px; font-size: 12px; color: var(--muted); }
+.toggle button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+
+/* Data cards */
+.dgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 14px; }
+.dcard { padding: 16px; display: grid; gap: 10px; align-content: start; }
+.dcard h3 { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.badge { font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 99px; white-space: nowrap; }
+.badge.sample { background: var(--surface-2); color: var(--muted); }
+.badge.live { background: color-mix(in oklab, var(--good) 15%, var(--surface)); color: var(--good); }
+.badge.local { background: color-mix(in oklab, var(--warn) 16%, var(--surface)); color: var(--warn); }
+.dstats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.dstats div { background: var(--surface-2); border-radius: 6px; padding: 6px 8px; }
+.dstats b { display: block; font-family: var(--f-mono); font-weight: 500; font-variant-numeric: tabular-nums; }
+.dstats span { font-size: 11px; color: var(--muted); }
+.cols { font-family: var(--f-mono); font-size: 11.5px; color: var(--muted); line-height: 1.6; word-break: break-word; }
+details summary { cursor: pointer; font-size: 12.5px; color: var(--muted); }
+.drow { display: flex; flex-wrap: wrap; gap: 8px; }
+.err { color: var(--bad); font-size: 12.5px; }
+.okmsg { color: var(--good); font-size: 12.5px; }
+.filebtn { position: relative; overflow: hidden; }
+.filebtn input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+
+/* Parameters */
+.params { display: grid; gap: 0; }
+.prow { display: grid; grid-template-columns: minmax(0, 1fr) 120px; gap: 8px 16px; align-items: center; padding: 10px 16px; border-top: 1px solid var(--line); }
+.prow p { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+.prow .ed { width: 100%; }
+.preset { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; padding: 10px 16px; border-top: 1px solid var(--line); }
+.preset input.txt { border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; background: var(--surface); min-width: 0; flex: 1; }
+.toast { position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 8px 14px; border-radius: 6px; font-size: 13px; z-index: 20; }
+.loading { padding: 40px 0; text-align: center; color: var(--muted); }
+
+
+/* Two-pane editors */
+.split { display: grid; grid-template-columns: minmax(0, 270px) minmax(0, 1fr); gap: 20px; align-items: start; }
+.side { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 104px); display: grid; gap: 14px; max-height: calc(100vh - 124px); overflow-y: auto; padding-right: 2px; }
+.side h4 { margin: 0 0 4px; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; display: flex; gap: 6px; align-items: center; }
+.navlist { display: grid; gap: 2px; }
+.navlist button { display: flex; justify-content: space-between; align-items: center; gap: 8px; text-align: left; border: 1px solid transparent; background: transparent; padding: 7px 10px; border-radius: 6px; font-size: 13px; }
+.navlist button:hover { background: var(--surface); border-color: var(--line); }
+.navlist button[aria-current="true"] { background: var(--surface); border-color: var(--accent); }
+.navlist .nm { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pill { font-family: var(--f-mono); font-size: 12px; padding: 1px 7px; border-radius: 5px; font-variant-numeric: tabular-nums; flex: none; }
+.ptitle { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; }
+.ptitle h2 { font-size: 22px; }
+.lead { margin: 6px 0 0; color: var(--muted); max-width: 70ch; }
+.brandrow { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.bchip { display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 6px; padding: 4px 4px 4px 10px; font-size: 12.5px; background: var(--surface); }
+.bchip.me { border-color: var(--accent); }
+.icard { padding: 16px; display: grid; gap: 12px; border-top: 1px solid var(--line); }
+.icard:first-of-type { border-top: 0; }
+.ihead { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.ihead .in-name { font-size: 14.5px; font-weight: 600; }
+.info-btn { width: 20px; height: 20px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--muted); font: 600 11px/1 var(--f-mono); display: inline-grid; place-items: center; padding: 0; }
+.info-btn[aria-expanded="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.infobox { background: var(--surface-2); border-radius: 6px; padding: 10px 12px; font-size: 13px; display: grid; gap: 4px; max-width: 80ch; }
+.infobox b { font-weight: 600; }
+.dirb { font-size: 11.5px; font-weight: 600; color: var(--muted); background: var(--surface-2); border-radius: 99px; padding: 2px 9px; white-space: nowrap; }
+.src { font-size: 12px; color: var(--muted); }
+.icontrols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 220px); gap: 16px 24px; align-items: center; }
+.range { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: center; }
+.rtrack { position: relative; height: 34px; }
+.rbar { position: absolute; left: 0; right: 0; top: 14px; height: 6px; border-radius: 99px; }
+.rbar.up { background: linear-gradient(90deg, color-mix(in oklab, var(--bad) 55%, var(--surface)), color-mix(in oklab, var(--warn) 55%, var(--surface)), color-mix(in oklab, var(--good) 55%, var(--surface))); }
+.rbar.down { background: linear-gradient(90deg, color-mix(in oklab, var(--good) 55%, var(--surface)), color-mix(in oklab, var(--warn) 55%, var(--surface)), color-mix(in oklab, var(--bad) 55%, var(--surface))); }
+.bd { position: absolute; top: 11px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: var(--muted); border: 2px solid var(--surface); }
+.bd.me { background: var(--accent); width: 14px; height: 14px; margin-left: -7px; top: 10px; z-index: 2; }
+.bd.off::after { content: ""; position: absolute; inset: -4px; border: 1px dashed var(--muted); border-radius: 50%; }
+.bdl { position: absolute; top: -3px; transform: translateX(-50%); font-size: 10.5px; color: var(--accent); font-weight: 600; white-space: nowrap; }
+.rend { display: grid; gap: 2px; justify-items: center; }
+.rend span { font-size: 10px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.rend .ed { width: 76px; text-align: center; }
+.rend .ed:disabled { opacity: .6; }
+.imp { display: grid; gap: 4px; }
+.imp-top { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
+.imp-top b { color: var(--ink); font-family: var(--f-mono); font-weight: 500; }
+input[type="range"] { width: 100%; accent-color: var(--accent); }
+.iscores { display: flex; flex-wrap: wrap; gap: 6px; }
+.iscores .sc { flex-direction: row; gap: 6px; padding: 3px 8px; }
+.iscores .sc .bn { font-size: 11.5px; color: var(--muted); }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { border: 0; background: var(--surface); padding: 3px 10px; font-size: 12px; color: var(--muted); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.explain { font-size: 12.5px; color: var(--muted); grid-column: 1 / -1; margin-top: -4px; }
+.explain b { color: var(--ink); font-weight: 600; }
+.ob-wrap { display: grid; gap: 4px; }
+.axis { position: relative; height: 44px; margin: 6px 0 4px; }
+.axis .rbar { top: 20px; background: var(--surface-2); }
+.axis .zone { position: absolute; top: 20px; height: 6px; right: 0; border-radius: 0 99px 99px 0; background: color-mix(in oklab, var(--good) 35%, var(--surface)); }
+.axis .bd { top: 17px; }
+.axis .bd.me { top: 16px; }
+.axis .tick { position: absolute; top: 12px; height: 22px; width: 2px; background: var(--ink); margin-left: -1px; }
+.axis .tl { position: absolute; top: 34px; transform: translateX(-50%); font-size: 10.5px; color: var(--muted); font-family: var(--f-mono); }
+.axis .bdl { top: 0; }
+
+/* Explore */
+.opills { display: flex; flex-wrap: wrap; gap: 6px; }
+.opills button { border: 1px solid var(--line); background: var(--surface); padding: 6px 12px; border-radius: 99px; font-size: 13px; display: flex; gap: 8px; align-items: center; }
+.opills button[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.xgrid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.drv { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 150px) 48px; gap: 6px 12px; align-items: center; padding: 8px 16px; border-top: 1px solid var(--line); }
+.drv .sbar { height: 8px; background: var(--surface-2); border-radius: 99px; position: relative; }
+.drv .sbar i { position: absolute; inset: 0 auto 0 0; border-radius: 99px; background: var(--ink); opacity: .7; }
+.drv .nm { font-size: 13px; }
+.drv .nm small { display: block; color: var(--muted); font-size: 11.5px; }
+.drv .whatif { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: center; font-size: 12px; color: var(--muted); }
+.drv.changed { background: color-mix(in oklab, var(--accent) 6%, transparent); }
+.bigscore { display: flex; align-items: baseline; gap: 10px; }
+.bigscore b { font-family: var(--f-display); font-size: 44px; font-weight: 600; line-height: 1; }
+.bigscore .arrow { color: var(--muted); font-size: 20px; }
+.ask { display: grid; gap: 10px; padding: 0 16px 16px; }
+.ask textarea { width: 100%; min-height: 76px; resize: vertical; border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; background: var(--surface); font: inherit; }
+.sugg { display: flex; flex-wrap: wrap; gap: 6px; }
+.sugg button { border: 1px dashed var(--line); background: transparent; border-radius: 99px; padding: 3px 10px; font-size: 12px; color: var(--muted); text-align: left; }
+.sugg button:hover { border-color: var(--accent); color: var(--ink); }
+.answer { font-size: 13.5px; line-height: 1.55; background: var(--surface-2); border-radius: 6px; padding: 12px 14px; }
+.answer p { margin: 0 0 8px; } .answer p:last-child { margin: 0; }
+.answer ul { margin: 0 0 8px; padding-left: 18px; }
+.answer .q { font-weight: 600; margin-bottom: 6px; }
+
+@media (max-width: 900px) {
+  .split, .xgrid { grid-template-columns: minmax(0, 1fr); }
+  .side { position: static; max-height: none; }
+  .navlist { grid-auto-flow: column; grid-auto-columns: max-content; overflow-x: auto; }
+  .icontrols { grid-template-columns: minmax(0, 1fr); }
+}
+
+
+/* Radar additions */
+select.sel { max-width: min(320px, calc(100vw - 140px)); }
+.focus { min-width: 0; }
+.tgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 12px; }
+.tcard { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; padding: 14px; align-content: start; }
+.trank { font-family: var(--f-display); font-size: 26px; font-weight: 600; color: var(--muted); line-height: 1; width: 22px; }
+.tbody { display: grid; gap: 8px; min-width: 0; }
+.trow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.dots6 { display: inline-flex; gap: 3px; }
+.dots6 i { width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid var(--good); }
+.dots6 i.on { background: var(--good); }
+.dots6 i.na { border-color: var(--line); background: var(--surface-2); }
+.tier.na { background: var(--surface-2); color: var(--muted); }
+.cchip { display: inline-flex; align-items: center; gap: 4px; border: 1px solid var(--accent); background: var(--accent-soft); border-radius: 99px; padding: 3px 4px 3px 10px; font-size: 12.5px; }
+.cchip button { border: 0; background: transparent; color: var(--muted); font-size: 15px; line-height: 1; padding: 0 4px; }
+.cchip button:hover { color: var(--ink); }
+table.cmp th.b, table.cmp td.b { min-width: 128px; }
+td.ref, th.ref { background: var(--surface-2); color: var(--muted); }
+.dlt { font-size: 11px; font-family: var(--f-mono); }
+.dlt.up { color: var(--good); } .dlt.down { color: var(--bad); }
+.cv { display: inline-flex; flex-direction: column; align-items: center; gap: 1px; }
+.cv b { font-family: var(--f-mono); font-weight: 500; font-variant-numeric: tabular-nums; }
+.cv i { font-style: normal; font-size: 10.5px; color: var(--muted); }
+#addCmp { width: 210px; }
+.map { width: 100%; height: auto; display: block; max-width: 900px; margin: 0 auto; }
+.kv.wide { grid-template-columns: minmax(0, 220px) minmax(0, 1fr); }
+.kv.wide dd { text-align: left; }
+.map text { font-family: var(--f-body); fill: var(--muted); font-size: 11px; }
+.map .lbl { fill: var(--ink); font-size: 11px; font-weight: 500; }
+.map circle.pt { cursor: pointer; stroke: var(--surface); stroke-width: 1.5; }
+.map circle.pt:hover { stroke: var(--ink); }
+.map circle.pt.me { stroke: var(--accent); stroke-width: 3; }
+.map .axis-l { stroke: var(--line); }
+.map .q-l { stroke: var(--muted); stroke-dasharray: 4 4; opacity: .6; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12px; color: var(--muted); align-items: center; }
+.legend .sw { display: inline-block; width: 26px; height: 8px; border-radius: 99px; vertical-align: middle; margin-right: 6px; background: linear-gradient(90deg, color-mix(in oklab, var(--bad) 70%, var(--surface)), color-mix(in oklab, var(--warn) 70%, var(--surface)), color-mix(in oklab, var(--good) 70%, var(--surface))); }
+.filters { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.filters button { border: 1px solid var(--line); background: var(--surface); padding: 4px 10px; border-radius: 99px; font-size: 12px; }
+.filters button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.filters input { border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px; background: var(--surface); min-width: 0; width: 180px; }
+td.name { font-weight: 500; white-space: nowrap; }
+td.name small { display: block; font-weight: 400; color: var(--muted); font-size: 11.5px; }
+.present { font-size: 10px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; margin-left: 6px; }
+.ocardgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 12px; }
+.ocard { padding: 14px 16px; display: grid; gap: 8px; align-content: start; }
+.ocard .top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.ocard .top b { font-family: var(--f-display); font-size: 28px; font-weight: 600; line-height: 1; }
+.two { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.stat-list { display: grid; gap: 0; }
+.stat-list div { display: flex; justify-content: space-between; gap: 12px; padding: 7px 16px; border-top: 1px solid var(--line); font-size: 13px; }
+.stat-list div span:last-child { font-family: var(--f-mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.verdict { margin: 0 16px 14px; padding: 10px 12px; border-radius: 6px; font-size: 13px; }
+.verdict.good { background: color-mix(in oklab, var(--good) 12%, var(--surface)); }
+.verdict.bad { background: color-mix(in oklab, var(--bad) 10%, var(--surface)); }
+.verdict.mid { background: color-mix(in oklab, var(--warn) 12%, var(--surface)); }
+.dist { font-size: 12px; color: var(--muted); }
+@media (max-width: 900px) { .two { grid-template-columns: minmax(0, 1fr); } }
+
+@media (max-width: 760px) {
+  .focus-card { grid-template-columns: 1fr; }
+  .fc-side { border-right: 0; border-bottom: 1px solid var(--line); }
+  .ob { grid-template-columns: minmax(0, 1fr) 70px; }
+  .ob .track { grid-column: 1 / -1; grid-row: 2; }
+  .bar-actions { margin-left: 0; width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+<header class="bar">
+  <div class="wrap bar-top">
+    <div class="brandmark"><h1>Subcategory Radar</h1><span class="tag" id="dataTag">Snapshot data</span></div>
+    <div class="bar-actions">
+      <label class="focus"><span class="label">Subcategory</span><select class="sel" id="focusSel" aria-label="Subcategory in focus"></select></label>
+      <span class="status" id="status"><span class="dot"></span><span>Loading</span></span>
+      <button class="btn ghost" id="discardBtn" hidden>Discard</button>
+      <button class="btn primary" id="saveBtn" disabled>Save for everyone</button>
+    </div>
+  </div>
+  <nav class="wrap tabs" aria-label="Views">
+    <a href="#results" data-v="results">Results</a>
+    <a href="#explore" data-v="explore">Explore</a>
+    <a href="#inputs" data-v="inputs">Raw → Mid</a>
+    <a href="#outputs" data-v="outputs">Mid → Output</a>
+    <a href="#data" data-v="data">Data</a>
+    <a href="#parameters" data-v="parameters">Parameters</a>
+  </nav>
+</header>
+<main class="wrap" id="view"><div class="loading">Loading subcategory data…</div></main>
+<div class="toast" id="toast" hidden></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+<script>
+/* ===== Subcategory model: raw data -> mid metrics -> six outputs ===== */
+const Engine = (() => {
+  const SOURCES = [
+    { key: "subcategories", name: "Subcategory master list", via: "Chapter internal (deduplicated Amazon + Qcomm list)", grain: "One row per subcategory",
+      cols: "subcat_id subcategory group category marketplace_mapping chapter_present".split(" ") },
+    { key: "snapshot", name: "Subcategory snapshot", via: "Category x Subcategory coverage pull", grain: "One row per subcategory: revenue, units, brands, prices by channel",
+      cols: "subcat_id amazon_window qcomm_window amazon_revenue amazon_units listings brands median_price leading_brand leading_brand_share top5_share blinkit_revenue zepto_revenue instamart_revenue qcomm_units amazon_status".split(" ") },
+    { key: "skus", name: "Marketplace SKU scan", via: "Helium 10 / scraper vendor, weekly", grain: "Top SKUs per subcategory, one row per listing",
+      cols: "pull_date subcat_id platform sku_id brand branded price mrp avg_rating rating_count rating_count_4w rating_count_8w helium_units listing_date sellers issue_share weight_kg in_stock in_top100_12m_ago".split(" ") },
+    { key: "history", name: "Marketplace history", via: "Keepa / Helium 10 market tracker", grain: "One row per subcategory per month (24 months)",
+      cols: "month month_no subcat_id est_gmv est_orders avg_price sale_month".split(" ") },
+    { key: "keywords", name: "Keyword scan", via: "Helium 10 keyword tools, Google Trends", grain: "One row per subcategory",
+      cols: "pull_date subcat_id search_volume search_trend sponsored_share competing_listings branded_search_share".split(" ") },
+    { key: "qcomm", name: "Qcomm scan", via: "GobbleCube / scraper", grain: "One row per subcategory per platform",
+      cols: "pull_date subcat_id platform has_shelf skus_listed brands_listed instock_rate restocks_per_slot_week price_gap_vs_mp qcomm_gmv_share qcomm_growth".split(" ") },
+    { key: "brands", name: "Brand landscape", via: "Brand websites, Instagram", grain: "One row per branded brand per subcategory",
+      cols: "pull_date subcat_id brand has_d2c ig_followers first_listing_date".split(" ") },
+  ];
+
+  const OUTPUTS = [
+    { n: 1, name: "Demand Size", q: "Is it big enough to matter?", d: "Rewards subcategories with large sales and search demand." },
+    { n: 2, name: "Momentum", q: "Is it growing, and are new products breaking through?", d: "Rewards category growth plus a steady flow of new SKUs reaching the top." },
+    { n: 3, name: "Qcomm Traction", q: "Is it moving on quick commerce?", d: "Rewards presence and sales on Blinkit, Zepto and Instamart." },
+    { n: 4, name: "Price Resilience", q: "Do better products and brands win, not just cheaper ones?", d: "Rewards subcategories where higher-priced and branded products sell well and discounts aren't what drives volume." },
+    { n: 5, name: "Room to Win", q: "Is there breadth and depth for Chapter?", d: "Rewards many brands, low concentration, demand across price bands and new brands succeeding." },
+    { n: 6, name: "Economics", q: "Can it make money once shipped?", d: "Rewards higher order values, few damage complaints, light products and low ad intensity." },
+  ];
+
+  // [id, out, name, source, how, unit, dir, floor, ceil, weight, fmt, what, why]
+  const MIDS = [
+    ["1a",1,"Monthly revenue","Snapshot or SKU scan","Amazon revenue plus Qcomm revenue (snapshot), or sum of SKU est. orders × price","₹","Higher",2e7,5e8,0.5,"inr","Monthly sales value of the subcategory across Amazon and Qcomm.","The most direct measure of how big the prize is."],
+    ["1b",1,"Monthly units","Snapshot or SKU scan","Units sold on Amazon plus Qcomm (snapshot), or SKU est. orders","units","Higher",10000,400000,0.25,"int","Units sold in a month.","Volume matters on its own: more orders means more customers to win."],
+    ["1c",1,"Monthly search volume","Keyword scan","Searches for the subcategory's main keywords","searches","Higher",20000,400000,0.25,"big","How often shoppers search for this subcategory.","Search demand confirms the size isn't just a few listings selling well."],
+    ["2a",2,"Revenue growth, year on year","History","Last 3 months vs the same 3 months a year earlier","%","Higher",-0.05,0.4,0.3,"pct","Growth in subcategory sales value over a year, like for like.","The headline growth signal, free of seasonality."],
+    ["2b",2,"Revenue growth, last 3 months","History","Last 3 months vs the 3 before","%","Higher",-0.1,0.2,0.1,"pct","Short-term change in sales value.","Shows whether growth is speeding up or slowing now."],
+    ["2c",2,"Search trend (12 months)","Keyword scan","Change in search volume over 12 months","%","Higher",-0.1,0.4,0.15,"pct","Change in how often shoppers search for the subcategory.","Rising search means rising interest, ahead of sales."],
+    ["2d",2,"Revenue from SKUs under 12 months old","SKU scan","Revenue of SKUs listed in the last 12 months / total","%","Higher",0.05,0.5,0.2,"pct","Share of sales going to recently launched products.","New products winning means customers are open to new brands."],
+    ["2e",2,"Breakout SKUs","SKU scan","SKUs with 4-week order growth ≥ Y and orders ≥ minimum","count","Higher",0,12,0.15,"int","Number of SKUs whose orders jumped in the last 4 weeks.","Spikes show where demand is moving right now."],
+    ["2f",2,"Top-SKU turnover","SKU scan","Share of today's top SKUs that weren't top 100 a year ago","%","Higher",0.1,0.7,0.1,"pct","How much the list of best sellers has changed in a year.","A churning top list means incumbents can be displaced."],
+    ["3a",3,"Qcomm platforms selling it","Snapshot or Qcomm scan","Platforms (of 3) with sales or a shelf for the subcategory","count","Higher",0,3,0.25,"int","How many of Blinkit, Zepto and Instamart sell the subcategory.","No shelf means no Qcomm opportunity yet."],
+    ["3b",3,"Qcomm share of revenue","Snapshot or Qcomm scan","Qcomm revenue / (Amazon + Qcomm revenue)","%","Higher",0,0.5,0.25,"pct","How much of the subcategory's sales already go through quick commerce.","Shows Qcomm is a real channel here, not a test."],
+    ["3f",3,"Qcomm monthly revenue","Snapshot or Qcomm scan","Blinkit + Zepto + Instamart revenue","₹","Higher",0,1e8,0.25,"inr","Size of the subcategory on quick commerce.","A big Qcomm business is where Chapter can scale quickly."],
+    ["3c",3,"Qcomm growth","Qcomm scan","Year-on-year growth of Qcomm sales","%","Higher",0,1,0.1,"pct","Growth of the subcategory on quick commerce.","Fast Qcomm growth points to where the channel is heading."],
+    ["3d",3,"Restocks per slot per week","Qcomm scan","Out-of-stock to in-stock events between scans","rate","Higher",0,0.3,0.075,"dec2","How often dark-store slots run out and are refilled.","Frequent restocks suggest products are selling through."],
+    ["3e",3,"Format fit","SKU scan","Share of SKUs at or under the Qcomm max weight","%","Higher",0.2,0.9,0.075,"pct","Share of the range light and compact enough for dark stores.","Bulky subcategories struggle on Qcomm however strong demand is."],
+    ["4h",4,"Price paid vs median listing","Snapshot or SKU scan","Average selling price (revenue ÷ units) / median listing price","x","Higher",0.6,1.6,0.25,"mult","Whether buyers pay above or below the typical listed price.","Above 1 means money goes to above-median products: cheapest isn't winning."],
+    ["4a",4,"Price–sales link","SKU scan","Rank correlation between price and est. orders across top SKUs","r","Higher",-0.6,0.2,0.25,"dec2","Whether cheaper SKUs sell more (negative) or price doesn't decide sales (near zero or positive).","The core proof: strongly negative means the cheapest product wins."],
+    ["4b",4,"Premium share of revenue","SKU scan","Revenue of SKUs priced above the subcategory median / total","%","Higher",0.3,0.75,0.15,"pct","How much of the money goes to products priced above the middle.","High premium share means customers pay for better products."],
+    ["4c",4,"Average price trend","History","Average selling price, last 3 months vs a year earlier","%","Higher",-0.08,0.08,0.1,"pct","Whether average selling prices are rising or falling.","Falling prices mean the subcategory is commoditising."],
+    ["4d",4,"Average discount vs MRP","SKU scan","Order-weighted average of 1 − price / MRP","%","Lower",0.15,0.6,0.08,"pct","Typical discount off MRP.","Deep everyday discounts suggest products can't sell at full price."],
+    ["4e",4,"Sale-event lift","History","Revenue in sale months / normal months (last 12)","x","Lower",1.1,2.8,0.07,"mult","How much sales jump in big sale months.","A big jump means demand depends on discounts."],
+    ["4f",4,"Branded share of revenue","SKU scan","Revenue from branded listings / total","%","Higher",0.3,0.9,0.07,"pct","How much of the money goes to branded rather than generic products.","Brands winning is what makes a subcategory acquirable and buildable."],
+    ["4g",4,"Branded search share","Keyword scan","Searches that include a brand name","%","Higher",0.05,0.45,0.03,"pct","Share of searches that name a brand.","Shoppers looking for brands, not just the cheapest item."],
+    ["5f",5,"Brands selling","Snapshot or SKU scan","Distinct brands with sales in the subcategory","count","Higher",10,200,0.2,"int","How many brands sell in the subcategory.","More brands means more potential targets and an open field."],
+    ["5g",5,"Leading brand share","Snapshot or SKU scan","Revenue of the largest brand / total","%","Lower",0.1,0.6,0.15,"pct","How much the single biggest brand holds.","A dominant leader leaves little room for an acquired brand to grow."],
+    ["5b",5,"Top-5 brand share","Snapshot or SKU scan","Revenue of the five largest brands / total","%","Lower",0.3,0.9,0.15,"pct","How much of the subcategory the five biggest brands hold.","Heavy concentration leaves little room; very low can mean a commodity."],
+    ["5a",5,"Brands of meaningful size","SKU scan, Parameters","Brands with est. annual revenue ≥ minimum (or within the acquirable range, if on)","count","Higher",0,12,0.2,"int","Number of brands big enough to be worth acquiring.","Chapter needs a pipeline of targets, not one or two."],
+    ["5c",5,"Meaningful brands with a D2C site","Brand landscape","Of the brands above, how many run their own website","count","Higher",0,8,0.1,"int","Brands that have built a direct channel.","A sign that real brands, not just sellers, operate here."],
+    ["5d",5,"New-brand success","Brand landscape","Share of meaningful brands under 2 years old","%","Higher",0,0.5,0.1,"pct","How many of the sizeable brands are young.","Young brands reaching scale means the subcategory rewards newcomers."],
+    ["5e",5,"Price bands with demand","SKU scan","Price bands (below 0.6×, 0.6–1×, 1–1.6×, above 1.6× median) holding ≥ 10% of revenue","count","Higher",1,4,0.1,"int","How many price tiers carry real demand.","Breadth: room to play at more than one price point."],
+    ["6a",6,"Average selling price","Snapshot or SKU scan","Revenue / units","₹","Higher",400,4000,0.35,"inr","Average value of a unit sold.","Higher values absorb shipping and marketing costs."],
+    ["6b",6,"Damage and defect complaints","SKU scan","Order-weighted share of reviews mentioning damage, defects or wrong items","%","Lower",0.02,0.15,0.25,"pct","How often customers complain about product problems.","Complaints drive returns, which eat margin."],
+    ["6c",6,"Average package weight","SKU scan","Order-weighted average weight","kg","Lower",0.3,5,0.2,"dec1","Typical shipping weight.","Heavier products cost more to ship and return."],
+    ["6d",6,"Ad intensity","Keyword scan","Sponsored share of page-one search results","%","Lower",0.15,0.5,0.2,"pct","How much of the first search page is paid ads.","High ad intensity means expensive customer acquisition."],
+  ];
+  const MID = {}; MIDS.forEach(m => MID[m[0]] = { id: m[0], out: m[1], name: m[2], source: m[3], how: m[4], unit: m[5], dir: m[6], fmt: m[10], what: m[11], why: m[12] });
+
+  const SETTINGS = [
+    ["gateGmv", "Size gate: minimum monthly revenue (₹ lakh)", 50, "num", "Subcategories below this are listed but not ranked"],
+    ["qMonths", "Months covered by the Qcomm figures", 1, "num", "Qcomm data is labelled 'Jul to Aug 2026'. Set to 2 if those figures cover two months, to put them on a monthly basis"],
+    ["cal", "Orders per rating", 15, "num", "SKU scan only: converts new ratings into orders"],
+    ["wH", "Weight on Helium 10 estimate", 0.3, "pct", "SKU scan only: blend with the rating-based estimate where Helium 10 has a figure"],
+    ["breakY", "Breakout SKU: minimum 4-week order growth", 0.25, "pct", "SKU scan only"],
+    ["breakMin", "Breakout SKU: minimum monthly orders", 300, "num", "SKU scan only"],
+    ["brandMinCr", "Meaningful brand: minimum annual revenue (₹ cr)", 2, "num", "SKU scan only"],
+    ["acqOn", "Use acquirable range (1 = on, 0 = off)", 0, "num", "Optional. When on, only brands within the range below count"],
+    ["acqMin", "Acquirable range: minimum (₹ cr)", 5, "num", ""],
+    ["acqMax", "Acquirable range: maximum (₹ cr)", 50, "num", ""],
+    ["qMaxKg", "Qcomm format fit: max package weight (kg)", 3, "num", "SKU scan only"],
+    ["minScored", "Minimum outputs with data to get a tier", 4, "num", "Subcategories scored on fewer outputs show as 'Not enough data' (e.g. Qcomm-only aisles with no Amazon data)"],
+    ["tierTop", "Priority: checks cleared out of 6 (scaled to checks with data)", 5, "num", "With fewer than six outputs scored, the same share applies, e.g. 4 of 4"],
+    ["tierMid", "Worth a look: checks cleared out of 6 (scaled)", 4, "num", ""],
+  ];
+
+  function defaults() {
+    const mids = {}, outputs = {}, settings = {};
+    MIDS.forEach(m => mids[m[0]] = { scale: "Rank", floor: m[7], ceil: m[8], w: m[9] });
+    OUTPUTS.forEach(o => outputs[o.n] = { threshold: 60, must: false });
+    SETTINGS.forEach(s => settings[s[0]] = s[2]);
+    return { mids, outputs, settings };
+  }
+
+  const N = v => (v === "" || v == null || Number.isNaN(+v)) ? null : +v;
+  const sum = a => a.reduce((s, x) => s + (x || 0), 0);
+  const avg = a => { const b = a.filter(x => x != null && !Number.isNaN(x)); return b.length ? sum(b) / b.length : null; };
+  const groupBy = (rows, f) => { const m = new Map(); rows.forEach(r => { const k = f(r); if (!m.has(k)) m.set(k, []); m.get(k).push(r); }); return m; };
+  const monthsBetween = (a, b) => (new Date(a) - new Date(b)) / (864e5 * 30.4);
+  function rankArr(a) { const idx = a.map((v, i) => [v, i]).sort((x, y) => x[0] - y[0]); const r = new Array(a.length); let i = 0;
+    while (i < idx.length) { let j = i; while (j + 1 < idx.length && idx[j + 1][0] === idx[i][0]) j++; for (let k = i; k <= j; k++) r[idx[k][1]] = (i + j) / 2; i = j + 1; } return r; }
+  function spearman(x, y) { if (x.length < 5) return null; const rx = rankArr(x), ry = rankArr(y), n = x.length, mx = (n - 1) / 2;
+    let a = 0, b = 0, c = 0; for (let i = 0; i < n; i++) { a += (rx[i] - mx) * (ry[i] - mx); b += (rx[i] - mx) ** 2; c += (ry[i] - mx) ** 2; } return b && c ? a / Math.sqrt(b * c) : null; }
+
+  function compute(D, cfg, over) {
+    const S = cfg.settings, qm = Math.max(1, +S.qMonths || 1);
+    const list = (D.subcategories || []).filter(r => r.subcat_id);
+    const skB = groupBy(D.skus || [], r => r.subcat_id), hB = groupBy(D.history || [], r => r.subcat_id);
+    const kB = new Map((D.keywords || []).map(r => [r.subcat_id, r])), qB = groupBy(D.qcomm || [], r => r.subcat_id), bB = groupBy(D.brands || [], r => r.subcat_id);
+    const snB = new Map((D.snapshot || []).map(r => [r.subcat_id, r]));
+    const V = {}, info = {};
+    list.forEach(sc => {
+      const id = sc.subcat_id, sk = skB.get(id) || [], h = (hB.get(id) || []).slice().sort((a, b) => N(a.month_no) - N(b.month_no));
+      const kw = kB.get(id) || null, q = qB.get(id) || [], br = bB.get(id) || [], sn = snB.get(id) || null;
+      const v = {}; MIDS.forEach(m => v[m[0]] = null);
+      // ---- snapshot path ----
+      let snap = null;
+      if (sn) {
+        const ar = N(sn.amazon_revenue), au = N(sn.amazon_units);
+        const qr = { Blinkit: N(sn.blinkit_revenue), Zepto: N(sn.zepto_revenue), Instamart: N(sn.instamart_revenue) };
+        const qtot = Object.values(qr).some(x => x != null) ? sum(Object.values(qr)) / qm : null, qu = N(sn.qcomm_units) != null ? N(sn.qcomm_units) / qm : null;
+        const rev = (ar || 0) + (qtot || 0), units = (au || 0) + (qu || 0);
+        snap = { ar, au, qr, qtot, rev, units, med: N(sn.median_price), brands: N(sn.brands), lead: sn.leading_brand, leadSh: N(sn.leading_brand_share), top5: N(sn.top5_share), status: sn.amazon_status, listings: N(sn.listings) };
+        if (ar != null || qtot != null) { v["1a"] = rev > 0 ? rev : null; v["1b"] = units > 0 ? units : null; }
+        v["3a"] = Object.values(qr).filter(x => x != null && x > 0).length;
+        if (rev > 0) { v["3b"] = (qtot || 0) / rev; v["3f"] = qtot || 0; }
+        if (ar && au && snap.med) v["4h"] = (ar / au) / snap.med;
+        if (snap.brands != null && ar) v["5f"] = snap.brands;
+        if (snap.leadSh != null && ar) v["5g"] = snap.leadSh;
+        if (snap.top5 != null && ar) v["5b"] = snap.top5;
+        if (units > 0 && rev > 0) v["6a"] = rev / units;
+      }
+      // ---- SKU path (overrides snapshot where present) ----
+      let rows = [], byBrand = [], meaningful = [], med = snap ? snap.med : null, bandShares = [0, 0, 0, 0], gmv = snap ? snap.rev : 0, ord = snap ? snap.units : 0;
+      if (sk.length) {
+        rows = sk.map(r => {
+          const n4 = N(r.rating_count) - N(r.rating_count_4w), p4 = N(r.rating_count_4w) - N(r.rating_count_8w);
+          const est_r = Math.max(0, n4) * S.cal * 30 / 28, prev = Math.max(0, p4) * S.cal * 30 / 28, hel = N(r.helium_units);
+          const orders = hel != null ? (1 - S.wH) * est_r + S.wH * hel : est_r, price = N(r.price);
+          return { r, brand: r.brand, branded: N(r.branded) === 1, price, mrp: N(r.mrp), orders, prev, gmv: orders * price, age: monthsBetween(r.pull_date, r.listing_date),
+            growth: prev ? orders / prev - 1 : 0, w: N(r.weight_kg), issue: N(r.issue_share), top12: N(r.in_top100_12m_ago) };
+        });
+        gmv = sum(rows.map(x => x.gmv)); ord = sum(rows.map(x => x.orders));
+        const prices = rows.map(x => x.price).filter(x => x != null).sort((a, b) => a - b); med = prices.length ? prices[Math.floor(prices.length / 2)] : null;
+        byBrand = [...groupBy(rows, x => x.brand)].map(([b, rs]) => ({ brand: b, branded: rs[0].branded, gmv: sum(rs.map(x => x.gmv)), skus: rs.length, rev: sum(rs.map(x => x.gmv)) * 12 / 1e7 })).sort((a, b) => b.gmv - a.gmv);
+        const bInfo = new Map(br.map(x => [x.brand, x]));
+        byBrand.forEach(b => { const bi = bInfo.get(b.brand); b.d2c = bi ? N(bi.has_d2c) === 1 : false; b.ageM = bi && bi.first_listing_date ? monthsBetween(bi.pull_date, bi.first_listing_date) : null; b.share = gmv ? b.gmv / gmv : 0; });
+        meaningful = byBrand.filter(b => b.branded && b.rev >= (S.acqOn ? S.acqMin : S.brandMinCr) && (!S.acqOn || b.rev <= S.acqMax));
+        rows.forEach(x => { const r = med ? x.price / med : 1; bandShares[r < 0.6 ? 0 : r < 1 ? 1 : r < 1.6 ? 2 : 3] += x.gmv; });
+        const pos = rows.filter(x => x.orders > 0);
+        Object.assign(v, {
+          "1a": gmv, "1b": ord,
+          "2d": gmv ? sum(rows.filter(x => x.age < 12).map(x => x.gmv)) / gmv : null,
+          "2e": rows.filter(x => x.growth >= S.breakY - 1e-9 && x.orders >= S.breakMin).length,
+          "2f": rows.length ? rows.filter(x => x.top12 === 0).length / rows.length : null,
+          "3e": rows.length ? rows.filter(x => x.w != null && x.w <= S.qMaxKg).length / rows.length : null,
+          "4h": ord && med ? (gmv / ord) / med : v["4h"],
+          "4a": spearman(pos.map(x => x.price), pos.map(x => x.orders)),
+          "4b": gmv ? sum(rows.filter(x => x.price > med).map(x => x.gmv)) / gmv : null,
+          "4d": ord ? sum(rows.map(x => (x.mrp ? 1 - x.price / x.mrp : 0) * x.orders)) / ord : null,
+          "4f": gmv ? sum(rows.filter(x => x.branded).map(x => x.gmv)) / gmv : null,
+          "5a": meaningful.length,
+          "5b": gmv ? sum(byBrand.slice(0, 5).map(b => b.gmv)) / gmv : null,
+          "5c": meaningful.filter(b => b.d2c).length,
+          "5d": meaningful.length ? meaningful.filter(b => b.ageM != null && b.ageM < 24).length / meaningful.length : null,
+          "5e": gmv ? bandShares.filter(x => x / gmv >= 0.1).length : null,
+          "5f": byBrand.filter(b => b.branded).length, "5g": byBrand.length && gmv ? byBrand[0].gmv / gmv : null,
+          "6a": ord ? gmv / ord : null,
+          "6b": ord ? sum(rows.map(x => (x.issue || 0) * x.orders)) / ord : null,
+          "6c": ord ? sum(rows.map(x => (x.w || 0) * x.orders)) / ord : null,
+        });
+      }
+      // ---- history ----
+      if (h.length) {
+        const last = Math.max(...h.map(x => N(x.month_no)));
+        const hsum = (a, b, col) => sum(h.filter(x => N(x.month_no) >= a && N(x.month_no) <= b).map(x => N(x[col])));
+        const havg = (a, b, col) => avg(h.filter(x => N(x.month_no) >= a && N(x.month_no) <= b).map(x => N(x[col])));
+        const l12 = h.filter(x => N(x.month_no) > last - 12);
+        const saleAvg = avg(l12.filter(x => N(x.sale_month) === 1).map(x => N(x.est_gmv))), normAvg = avg(l12.filter(x => N(x.sale_month) === 0).map(x => N(x.est_gmv)));
+        v["2a"] = hsum(last - 14, last - 12, "est_gmv") ? hsum(last - 2, last, "est_gmv") / hsum(last - 14, last - 12, "est_gmv") - 1 : null;
+        v["2b"] = hsum(last - 5, last - 3, "est_gmv") ? hsum(last - 2, last, "est_gmv") / hsum(last - 5, last - 3, "est_gmv") - 1 : null;
+        v["4c"] = havg(last - 14, last - 12, "avg_price") ? havg(last - 2, last, "avg_price") / havg(last - 14, last - 12, "avg_price") - 1 : null;
+        v["4e"] = saleAvg && normAvg ? saleAvg / normAvg : null;
+      }
+      if (kw) { v["1c"] = N(kw.search_volume); v["2c"] = N(kw.search_trend); v["4g"] = N(kw.branded_search_share); v["6d"] = N(kw.sponsored_share); }
+      if (q.length) {
+        const shelf = q.filter(x => N(x.has_shelf) === 1);
+        v["3a"] = shelf.length;
+        if (shelf.length) { v["3b"] = avg(shelf.map(x => N(x.qcomm_gmv_share))); v["3c"] = avg(shelf.map(x => N(x.qcomm_growth))); v["3d"] = avg(shelf.map(x => N(x.restocks_per_slot_week))); if (v["3b"] != null && gmv) v["3f"] = v["3b"] * gmv; }
+      }
+      V[id] = v;
+      info[id] = { id, name: sc.subcategory, group: sc.group, present: N(sc.chapter_present) === 1, mapping: sc.marketplace_mapping, gmv: v["1a"], orders: v["1b"], median: med, snap,
+        sku: rows.map(x => ({ price: x.price, orders: x.orders, branded: x.branded, brand: x.brand })), brands: byBrand, meaningful: meaningful.length,
+        trend: h.map(x => ({ m: x.month, gmv: N(x.est_gmv), asp: N(x.avg_price), sale: N(x.sale_month) === 1 })), hasSku: sk.length > 0, hasHist: h.length > 0 };
+    });
+    if (over) for (const id in over) if (V[id]) Object.assign(V[id], over[id]);
+    const ids = list.map(s => s.subcat_id);
+    const nodata = ids.filter(id => V[id]["1a"] == null);
+    const ranked = ids.filter(id => V[id]["1a"] != null && V[id]["1a"] / 1e5 >= S.gateGmv);
+    const gated = ids.filter(id => V[id]["1a"] != null && !ranked.includes(id));
+    const MS = {}, OS = {}, RES = {}, COV = {};
+    ranked.forEach(id => { MS[id] = {}; OS[id] = {}; });
+    MIDS.forEach(m => {
+      const k = m[0], c = cfg.mids[k], dir = m[6];
+      const have = ranked.filter(id => V[id][k] != null); COV[k] = have.length;
+      const hv = c.scale === "Rank" ? have.map(id => V[id][k]).sort((a, b) => a - b) : null;
+      const lowerBound = x => { let lo = 0, hi = hv.length; while (lo < hi) { const m = (lo + hi) >> 1; if (hv[m] < x) lo = m + 1; else hi = m; } return lo; };
+      const upperBound = x => { let lo = 0, hi = hv.length; while (lo < hi) { const m = (lo + hi) >> 1; if (hv[m] <= x) lo = m + 1; else hi = m; } return lo; };
+      ranked.forEach(id => { MS[id][k] = null; });
+      have.forEach((id, i) => {
+        const v = V[id][k]; let s;
+        if (c.scale === "Rank") { const below = lowerBound(v), above = hv.length - upperBound(v); const p = below + above ? below / (below + above) * 100 : 50; s = dir === "Higher" ? p : 100 - p; }
+        else { const fl = +c.floor, ce = +c.ceil; s = ce === fl ? 50 : Math.max(0, Math.min(100, (dir === "Higher" ? v - fl : ce - v) / (ce - fl) * 100)); }
+        MS[id][k] = s;
+      });
+    });
+    OUTPUTS.forEach(o => {
+      const ms = MIDS.filter(m => m[1] === o.n);
+      ranked.forEach(id => {
+        let ws = 0, tot = 0; ms.forEach(m => { const s = MS[id][m[0]], w = +cfg.mids[m[0]].w || 0; if (s != null && w > 0) { ws += w; tot += w * s; } });
+        OS[id][o.n] = ws ? tot / ws : null;
+      });
+    });
+    ranked.forEach(id => {
+      const res = OUTPUTS.map(o => { const s = OS[id][o.n]; return { n: o.n, score: s, clear: s != null && s >= +cfg.outputs[o.n].threshold, must: !!cfg.outputs[o.n].must }; });
+      const scored = res.filter(r => r.score != null).length, clears = res.filter(r => r.clear).length;
+      const mustOk = res.every(r => !r.must || r.score == null || r.clear), frac = scored ? clears / scored : 0;
+      const tier = scored < S.minScored ? "Not enough data" : !mustOk ? "Low priority" : frac >= S.tierTop / 6 - 1e-9 ? "Priority" : frac >= S.tierMid / 6 - 1e-9 ? "Worth a look" : "Low priority";
+      const sc = res.filter(r => r.score != null);
+      RES[id] = { res, clears, scored, frac, mustOk, tier, avg: sc.length ? sum(sc.map(r => r.score)) / sc.length : 0 };
+    });
+    const enough = id => RES[id].tier !== "Not enough data";
+    ranked.sort((a, b) => (enough(b) - enough(a)) || RES[b].frac - RES[a].frac || RES[b].avg - RES[a].avg);
+    return { ids, ranked, gated, nodata, V, MS, OS, RES, COV, info };
+  }
+
+  function shares(cfg, n, R, id) {
+    const ms = MIDS.filter(m => m[1] === n).filter(m => !R || !id || !R.MS[id] || R.MS[id][m[0]] != null);
+    const t = ms.reduce((s, m) => s + (+cfg.mids[m[0]].w || 0), 0) || 1;
+    return ms.map(m => ({ id: m[0], share: (+cfg.mids[m[0]].w || 0) / t }));
+  }
+  function explain(R, cfg, id, n) {
+    const rows = shares(cfg, n, R, id).filter(x => x.share > 0).map(x => ({ ...x, score: R.MS[id][x.id], name: MID[x.id].name })).filter(x => x.score != null);
+    return { strong: rows.filter(x => x.score >= 65).sort((a, b) => b.share * b.score - a.share * a.score).slice(0, 3),
+             weak: rows.filter(x => x.score < 45).sort((a, b) => b.share * (100 - b.score) - a.share * (100 - a.score)).slice(0, 3), n: rows.length };
+  }
+  return { SOURCES, OUTPUTS, MIDS, MID, SETTINGS, defaults, compute, shares, explain };
+})();
+
+
+</script>
+<script>
+(() => {
+const E = Engine;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const clone = o => JSON.parse(JSON.stringify(o));
+const PCT = new Set(["pct"]);
+const VIEWS = ["results", "explore", "inputs", "outputs", "data", "parameters"];
+const st = {
+  view: "results", data: {}, sample: {}, meta: {}, cfg: E.defaults(), saved: null, presets: [], R: null, focus: null,
+  group: "All", search: "", selOut: 1, compare: [], cmpOpen: new Set(), showAll: false, info: new Set(), db: null, assets: null, downloads: null, sampler: null, canWrite: false, msgs: {},
+  ask: { q: "", a: "", asked: "", busy: false, err: "" },
+};
+
+// ---------- formatting ----------
+function fmt(v, f) {
+  if (v == null || Number.isNaN(v)) return "–";
+  switch (f) {
+    case "pct": return (v * 100).toFixed(0) + "%";
+    case "int": return Math.round(v).toLocaleString("en-IN");
+    case "dec1": return v.toFixed(1);
+    case "dec2": return v.toFixed(2);
+    case "mult": return v.toFixed(2) + "x";
+    case "big": return v >= 1e5 ? (v / 1e5).toFixed(1) + "L" : Math.round(v).toLocaleString("en-IN");
+    case "inr": return inr(v);
+    default: return String(Math.round(v * 100) / 100);
+  }
+}
+const inr = v => v >= 1e7 ? "₹" + (v / 1e7).toFixed(1) + " cr" : v >= 1e5 ? "₹" + (v / 1e5).toFixed(1) + " L" : "₹" + Math.round(v).toLocaleString("en-IN");
+const sc0 = v => v == null ? "–" : Math.round(v);
+function heat(s) {
+  if (s == null) return "background: var(--surface-2); color: var(--muted)";
+  const c = s < 50 ? `color-mix(in oklab, var(--warn) ${s * 2}%, var(--bad))` : `color-mix(in oklab, var(--good) ${(s - 50) * 2}%, var(--warn))`;
+  return `background: color-mix(in oklab, ${c} 22%, var(--surface))`;
+}
+const heatFill = s => s == null ? "var(--muted)" : s < 50 ? `color-mix(in oklab, var(--warn) ${s * 2}%, var(--bad))` : `color-mix(in oklab, var(--good) ${(s - 50) * 2}%, var(--warn))`;
+const toEdit = (v, f) => v == null ? "" : PCT.has(f) ? +(v * 100).toFixed(4) : +(+v).toFixed(6);
+const fromEdit = (s, f) => { const n = parseFloat(s); if (Number.isNaN(n)) return null; return PCT.has(f) ? n / 100 : n; };
+const pctTxt = x => Math.round(x * 100) + "%";
+const tierCls = t => t === "Priority" ? "strong" : t === "Worth a look" ? "look" : t === "Not enough data" ? "na" : "pass";
+const nameOf = id => st.R.info[id] ? st.R.info[id].name : id;
+const dirBadge = id => E.MID[id].dir === "Higher" ? `<span class="dirb">↑ Higher is better</span>` : `<span class="dirb">↓ Lower is better</span>`;
+
+// ---------- state ----------
+const merge = (base, saved) => {
+  const out = clone(base); if (!saved) return out;
+  for (const k of ["mids", "outputs", "settings"]) for (const id in saved[k] || {}) {
+    if (!(id in out[k])) continue;
+    if (typeof out[k][id] === "object") Object.assign(out[k][id], saved[k][id]); else out[k][id] = saved[k][id];
+  }
+  return out;
+};
+const dirty = () => JSON.stringify(st.cfg) !== JSON.stringify(st.saved || E.defaults());
+function recompute() {
+  st.R = E.compute(st.data, st.cfg);
+  if (!st.focus || !st.R.info[st.focus]) st.focus = st.R.ranked[0] || st.R.ids[0];
+  if (!st.cmpInit && st.R.ranked.length) { st.compare = st.R.ranked.slice(0, 5); st.cmpInit = true; }
+}
+function toast(t) { const el = $("#toast"); el.textContent = t; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => el.hidden = true, 2600); }
+const isRanked = id => !!st.R.RES[id];
+function reasonHTML(R, id, n) {
+  if (!R.RES[id]) return R.V[id]["1a"] == null ? "No data for this subcategory yet." : "Below the size gate, so not scored.";
+  if (R.OS[id][n] == null) return "No data yet for this output. It needs " + needs(n) + ".";
+  const x = E.explain(R, st.cfg, id, n), nm = r => `<b>${esc(r.name)}</b> (${Math.round(r.score)})`;
+  const list = a => a.length === 1 ? nm(a[0]) : a.slice(0, -1).map(nm).join(", ") + " and " + nm(a[a.length - 1]);
+  return (x.strong.length ? `Held up mainly by ${list(x.strong)}.` : "No input scores strongly here.") + (x.weak.length ? ` Held back by ${list(x.weak)}.` : " No input scores low.");
+}
+
+function renderBar() {
+  const groups = [...new Set(st.R.ids.map(id => st.R.info[id].group))];
+  $("#focusSel").innerHTML = groups.map(g => `<optgroup label="${esc(g)}">${st.R.ids.filter(id => st.R.info[id].group === g).sort((a, b) => nameOf(a).localeCompare(nameOf(b))).map(id => `<option value="${id}" ${id === st.focus ? "selected" : ""}>${esc(nameOf(id))}</option>`).join("")}</optgroup>`).join("");
+  const live = Object.values(st.meta).some(m => m.kind !== "sample");
+  $("#dataTag").textContent = live ? "Includes uploads" : "Snapshot data";
+  const d = dirty(), s = $("#status");
+  if (!st.db) s.innerHTML = `<span class="dot"></span><span>Changes stay in this view</span>`;
+  else if (d) s.innerHTML = `<span class="dot dirty"></span><span>Unsaved changes</span>`;
+  else s.innerHTML = `<span class="dot ok"></span><span>${st.saved ? "Saved" : "Default settings"}</span>`;
+  $("#saveBtn").hidden = !st.db || !st.canWrite; $("#saveBtn").disabled = !d; $("#discardBtn").hidden = !d;
+  document.querySelectorAll(".tabs a").forEach(a => { if (a.dataset.v === st.view) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+}
+function render() {
+  if (!st.R) return;
+  const active = document.activeElement && document.activeElement.id;
+  renderBar();
+  $("#view").innerHTML = ({ results: vResults, explore: vExplore, inputs: vInputs, outputs: vOutputs, data: vData, parameters: vParams }[st.view] || vResults)();
+  if (active) { const el = document.getElementById(active); if (el && el !== document.body) el.focus({ preventScroll: true }); }
+}
+const NEEDS = { 1: "the keyword scan", 2: "marketplace history, the SKU scan or the keyword scan", 3: "the Qcomm scan", 4: "the SKU scan or marketplace history", 5: "the SKU scan or brand landscape", 6: "the SKU scan or keyword scan" };
+const needs = n => NEEDS[n];
+const loaded = k => (st.data[k] || []).length > 0;
+const dummyNote = () => {
+  const missing = E.SOURCES.filter(s => !loaded(s.key)).map(s => s.name);
+  if (!missing.length) return "";
+  return `<div class="note"><b>Real subcategory list and snapshot</b> (Amazon last 30 days; Qcomm July–August 2026). Not loaded yet: ${missing.join(", ")}. Metrics that need them show "–" and are left out of the scores, so Momentum is blank for now and the other outputs rest on fewer metrics. Tiers are based on the checks that could be scored.</div>`;
+};
+
+// ---------- Results ----------
+const MAXCMP = 5;
+const median = a => quart(a.filter(x => x != null), 0.5);
+function whyLine(id) {
+  const R = st.R, sc = E.OUTPUTS.map(o => ({ name: o.name, s: R.OS[id][o.n] })).filter(x => x.s != null).sort((a, b) => b.s - a.s);
+  if (sc.length < 2) return "Too little data to compare outputs.";
+  const miss = E.OUTPUTS.filter(o => R.OS[id][o.n] == null).map(o => o.name);
+  return `Strongest on <b>${sc[0].name}</b> and <b>${sc[1].name}</b>; weakest on <b>${sc[sc.length - 1].name}</b>.${miss.length ? ` <span class="muted">No data: ${miss.join(", ")}.</span>` : ""}`;
+}
+const dots6 = id => `<span class="dots6" aria-label="${st.R.RES[id].clears} of ${st.R.RES[id].scored} scored checks cleared">${E.OUTPUTS.map(o => { const s = st.R.OS[id][o.n], c = s != null && s >= st.cfg.outputs[o.n].threshold; return `<i class="${s == null ? "na" : c ? "on" : ""}" title="${o.name}: ${s == null ? "no data" : c ? "clear" : "miss"}"></i>`; }).join("")}</span>`;
+function cmpCell(v, ref, dir, f, score) {
+  if (v == null) return f === "score" ? `<span class="sc" style="${heat(null)}"><b>–</b></span>` : `<span class="muted">–</span>`;
+  const d = ref == null ? null : v - ref, better = d == null || Math.abs(d) < 1e-9 ? null : (dir === "Higher" ? d > 0 : d < 0);
+  const delta = f === "score" ? (d == null ? "" : `<span class="dlt ${better === null ? "" : better ? "up" : "down"}">${d > 0 ? "▲" : d < 0 ? "▼" : "="}${Math.abs(Math.round(d))}</span>`)
+    : (better === null ? "" : `<span class="dlt ${better ? "up" : "down"}">${better ? "better" : "worse"}</span>`);
+  return f === "score" ? `<span class="sc" style="${heat(v)};flex-direction:row;gap:6px"><b>${Math.round(v)}</b>${delta}</span>`
+    : `<span class="cv"><b>${fmt(v, f)}</b>${delta}${score != null ? `<i>score ${Math.round(score)}</i>` : ""}</span>`;
+}
+function vResults() {
+  const R = st.R, groups = ["All", ...new Set(R.ids.map(id => R.info[id].group))];
+  const inGroup = id => st.group === "All" || R.info[id].group === st.group;
+  const top = R.ranked.filter(inGroup).slice(0, 5);
+  st.compare = st.compare.filter(id => R.RES[id]);
+  const C = st.compare;
+  const cards = top.map((id, k) => { const i = R.info[id], r = R.RES[id], on = C.includes(id);
+    return `<section class="panel tcard"><div class="trank">${k + 1}</div>
+      <div class="tbody"><div class="ptitle" style="gap:4px 10px"><h3 style="font-size:16px">${esc(i.name)}</h3><span class="label">${esc(i.group)}</span>${i.present ? `<span class="present">Chapter present</span>` : ""}</div>
+      <div class="trow"><span class="tier ${tierCls(r.tier)}" style="font-size:12px">${r.tier}</span>${dots6(id)}<span class="muted num" style="font-size:12.5px">${inr(i.gmv)} / month</span></div>
+      <div class="explain" style="margin:0">${whyLine(id)}</div>
+      <div class="drow"><button class="btn small" data-pick="${id}">Explore</button><button class="btn small ${on ? "primary" : ""}" data-cmp="${id}" aria-pressed="${on}">${on ? "✓ Comparing" : "+ Compare"}</button></div></div></section>`; }).join("");
+  // comparison table
+  const medOut = n => median(R.ranked.map(id => R.OS[id][n])), topOut = n => quart(R.ranked.map(id => R.OS[id][n]).filter(x => x != null), 0.75);
+  const midRef = (k, q) => { const vals = R.ranked.map(id => R.V[id][k]).filter(v => v != null); return quart(vals, E.MID[k].dir === "Higher" ? q : 1 - q); };
+  const rows = E.OUTPUTS.map(o => {
+    const open = st.cmpOpen.has(o.n), mo = medOut(o.n);
+    const main = `<tr class="click ${open ? "open" : ""}" data-cmpopen="${o.n}"><td><span class="caret">▸</span> <b style="font-weight:600">${o.name}</b><div class="in-meta" style="padding-left:18px">${o.q}</div></td>
+      ${C.map(id => `<td class="b">${cmpCell(R.OS[id][o.n], mo, "Higher", "score")}</td>`).join("")}
+      <td class="b ref">${sc0(mo)}</td><td class="b ref">${sc0(topOut(o.n))}</td></tr>`;
+    const subs = open ? E.MIDS.filter(m => m[1] === o.n && R.COV[m[0]] > 0).map(m => { const k = m[0], M = E.MID[k], md = midRef(k, 0.5);
+      return `<tr class="sub"><td>${esc(M.name)} <span class="muted">${M.dir === "Higher" ? "↑" : "↓"}</span></td>${C.map(id => `<td class="b">${cmpCell(R.V[id][k], md, M.dir, M.fmt, R.MS[id][k])}</td>`).join("")}<td class="b ref num">${fmt(md, M.fmt)}</td><td class="b ref num">${fmt(midRef(k, 0.75), M.fmt)}</td></tr>`; }).join("") : "";
+    return main + subs;
+  }).join("");
+  const names = R.ranked.filter(id => !C.includes(id)).map(id => `<option value="${esc(nameOf(id))}"></option>`).join("");
+  const q = st.search.trim().toLowerCase();
+  const all = R.ranked.filter(id => inGroup(id) && (!q || nameOf(id).toLowerCase().includes(q)));
+  const gated = R.gated.filter(inGroup), nod = R.nodata.filter(inGroup);
+  return `${dummyNote()}
+  <section style="display:grid;gap:12px">
+    <div class="ptitle"><h2>Top 5${st.group === "All" ? "" : " in " + esc(st.group)}</h2><span class="muted" style="font-size:12.5px">Ranked by share of scored checks cleared, then average score · filled dot = clear, hollow = miss, grey = no data</span></div>
+    <div class="filters">${groups.map(g => `<button data-group="${esc(g)}" aria-pressed="${st.group === g}">${esc(g)}</button>`).join("")}</div>
+    <div class="tgrid">${cards}</div>
+  </section>
+  <section class="panel">
+    <div class="panel-h"><h2>Compare</h2><p>Pick up to ${MAXCMP} subcategories and see them against the median subcategory and the top quarter. Scores show the gap to the median (▲ above, ▼ below). Expand an output to see its metrics in real numbers.</p></div>
+    <div class="filters" style="padding:0 16px 12px">
+      ${C.map(id => `<span class="cchip">${esc(nameOf(id))}<button data-uncmp="${id}" aria-label="Remove ${esc(nameOf(id))}">×</button></span>`).join("")}
+      ${C.length < MAXCMP ? `<input id="addCmp" list="cmpList" placeholder="Add a subcategory…" aria-label="Add a subcategory to compare"><datalist id="cmpList">${names}</datalist>` : `<span class="muted" style="font-size:12px">${MAXCMP} selected. Remove one to add another.</span>`}
+      <button class="btn small ghost" id="cmpTop">Reset to top 5</button>
+    </div>
+    ${C.length ? `<div class="scroll"><table class="cmp">
+      <thead><tr><th>Output / metric</th>${C.map(id => `<th class="b"><span style="text-transform:none;letter-spacing:0;font-size:12.5px;color:var(--ink)">${esc(nameOf(id))}</span><br><span class="tier ${tierCls(R.RES[id].tier)}" style="font-size:10.5px;padding:1px 7px;margin-top:4px">${R.RES[id].tier}</span></th>`).join("")}<th class="b ref">Median</th><th class="b ref">Top quarter</th></tr></thead>
+      <tbody>${rows}
+        <tr class="total"><td>Checks cleared</td>${C.map(id => `<td class="b">${dots6(id)}<div class="num" style="font-size:12px">${R.RES[id].clears} of ${R.RES[id].scored} scored</div></td>`).join("")}<td class="b ref"></td><td class="b ref"></td></tr>
+        <tr><td>Est. monthly GMV</td>${C.map(id => `<td class="b num">${inr(R.info[id].gmv)}</td>`).join("")}<td class="b ref num">${inr(median(R.ranked.map(id => R.info[id].gmv)))}</td><td class="b ref num">${inr(quart(R.ranked.map(id => R.info[id].gmv), 0.75))}</td></tr>
+      </tbody></table></div>` : `<div class="preset muted">Add a subcategory to start comparing.</div>`}
+  </section>
+  <section class="panel">
+    <div class="panel-h"><h2>Full ranking</h2><p>All ${R.ranked.length} scored subcategories${st.group === "All" ? "" : " in " + esc(st.group)}, plus ${R.gated.length} below the size gate and ${R.nodata.length} with no data. Click a row to explore it, or add it to the comparison.</p>
+      <button class="btn small" id="toggleAll">${st.showAll ? "Hide full ranking" : `Show full ranking (${all.length})`}</button></div>
+    ${st.showAll ? `<div class="filters" style="padding:0 16px 12px"><input id="search" placeholder="Search subcategories" value="${esc(st.search)}" aria-label="Search subcategories"></div>
+    <div class="scroll"><table>
+      <thead><tr><th>#</th><th>Subcategory</th>${E.OUTPUTS.map(o => `<th class="b">${o.name}</th>`).join("")}<th class="b">Clears</th><th>Tier</th><th class="b">GMV / month</th><th></th></tr></thead>
+      <tbody>${all.map(id => { const i = R.info[id], r = R.RES[id], on = C.includes(id); return `<tr class="click" data-pick="${id}">
+        <td class="num muted">${R.ranked.indexOf(id) + 1}</td><td class="name">${esc(i.name)}${i.present ? `<span class="present">Chapter present</span>` : ""}<small>${esc(i.group)}</small></td>
+        ${E.OUTPUTS.map(o => `<td class="b"><span class="pill" style="${heat(R.OS[id][o.n])}">${sc0(R.OS[id][o.n])}</span></td>`).join("")}
+        <td class="b num">${r.clears}/${r.scored}</td><td><span class="tier ${tierCls(r.tier)}" style="font-size:11.5px">${r.tier}</span></td><td class="b num">${inr(i.gmv)}</td>
+        <td><button class="btn small ${on ? "primary" : ""}" data-cmp="${id}" aria-pressed="${on}">${on ? "✓" : "+ Compare"}</button></td></tr>`; }).join("")}
+      ${gated.length ? `<tr class="grp"><td colspan="12">Below the size gate (${inr(st.cfg.settings.gateGmv * 1e5)} a month), not scored</td></tr>${gated.map(id => `<tr class="sub click" data-pick="${id}"><td></td><td class="name">${esc(nameOf(id))}<small>${esc(R.info[id].group)}</small></td><td colspan="9"></td><td class="b num">${inr(R.info[id].gmv)}</td><td></td></tr>`).join("")}` : ""}
+      ${nod.length ? `<tr class="grp"><td colspan="12">No data captured yet</td></tr>${nod.map(id => `<tr class="sub click" data-pick="${id}"><td></td><td class="name">${esc(nameOf(id))}<small>${esc(R.info[id].group)}</small></td><td colspan="10"></td></tr>`).join("")}` : ""}
+      </tbody></table></div>` : ""}
+  </section>`;
+}
+
+// ---------- Explore ----------
+function priceScatter(i) {
+  const pts = i.sku.filter(s => s.orders > 0 && s.price > 0); if (!pts.length) return "";
+  const W = 520, H = 300, P = { l: 56, r: 14, t: 14, b: 40 };
+  const lx = pts.map(p => Math.log10(p.price)), ly = pts.map(p => Math.log10(p.orders));
+  const x0 = Math.min(...lx) - 0.05, x1 = Math.max(...lx) + 0.05, y0 = Math.min(...ly) - 0.1, y1 = Math.max(...ly) + 0.1;
+  const X = v => P.l + (Math.log10(v) - x0) / (x1 - x0) * (W - P.l - P.r), Y = v => H - P.b - (Math.log10(v) - y0) / (y1 - y0) * (H - P.t - P.b);
+  const xt = [], yt = []; for (let e = Math.floor(x0); e <= Math.ceil(x1); e++) [1, 2, 5].forEach(m => { const v = m * 10 ** e; if (Math.log10(v) >= x0 && Math.log10(v) <= x1) xt.push(v); });
+  for (let e = Math.floor(y0); e <= Math.ceil(y1); e++) [1, 3].forEach(m => { const v = m * 10 ** e; if (Math.log10(v) >= y0 && Math.log10(v) <= y1) yt.push(v); });
+  return `<svg class="map" viewBox="0 0 ${W} ${H}" role="img" aria-label="Price against estimated orders for top SKUs">
+    ${xt.map(v => `<line class="axis-l" x1="${X(v)}" x2="${X(v)}" y1="${P.t}" y2="${H - P.b}"/><text x="${X(v)}" y="${H - P.b + 15}" text-anchor="middle">${inr(v)}</text>`).join("")}
+    ${yt.map(v => `<line class="axis-l" x1="${P.l}" x2="${W - P.r}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${P.l - 6}" y="${Y(v) + 4}" text-anchor="end">${v >= 1000 ? (v / 1000) + "k" : v}</text>`).join("")}
+    <line class="q-l" x1="${X(i.median)}" x2="${X(i.median)}" y1="${P.t}" y2="${H - P.b}"/><text x="${X(i.median) + 4}" y="${P.t + 10}">median price</text>
+    ${pts.map(p => `<circle cx="${X(p.price)}" cy="${Y(p.orders)}" r="4.5" fill="${p.branded ? "var(--accent)" : "var(--muted)"}" fill-opacity="${p.branded ? 0.8 : 0.55}"><title>${esc(p.brand)} · ${inr(p.price)} · ${Math.round(p.orders).toLocaleString("en-IN")} orders/month</title></circle>`).join("")}
+    <text x="${(P.l + W - P.r) / 2}" y="${H - 6}" text-anchor="middle">Price (log scale) →</text>
+    <text transform="translate(14 ${(P.t + H - P.b) / 2}) rotate(-90)" text-anchor="middle">Est. orders / month (log) →</text>
+  </svg>`;
+}
+function trendSVG(i) {
+  const t = i.trend; if (!t.length) return "";
+  const W = 520, H = 170, P = { l: 52, r: 44, t: 12, b: 26 };
+  const g = t.map(x => x.gmv), a = t.map(x => x.asp), gMax = Math.max(...g) * 1.05, aMin = Math.min(...a) * 0.95, aMax = Math.max(...a) * 1.05;
+  const X = k => P.l + k / (t.length - 1) * (W - P.l - P.r), Yg = v => H - P.b - v / gMax * (H - P.t - P.b), Ya = v => H - P.b - (v - aMin) / (aMax - aMin) * (H - P.t - P.b);
+  const bw = (W - P.l - P.r) / t.length * 0.7;
+  return `<svg class="map" viewBox="0 0 ${W} ${H}" role="img" aria-label="Monthly GMV and average price, 24 months">
+    <line class="axis-l" x1="${P.l}" x2="${W - P.r}" y1="${H - P.b}" y2="${H - P.b}"/>
+    ${t.map((x, k) => `<rect x="${X(k) - bw / 2}" y="${Yg(x.gmv)}" width="${bw}" height="${H - P.b - Yg(x.gmv)}" rx="2" fill="${x.sale ? "var(--warn)" : "var(--q-last)"}" fill-opacity="${x.sale ? 0.75 : 0.55}"><title>${esc(x.m)}: ${inr(x.gmv)}${x.sale ? " (sale month)" : ""}</title></rect>`).join("")}
+    <polyline fill="none" stroke="var(--ink)" stroke-width="1.75" points="${t.map((x, k) => `${X(k)},${Ya(x.asp)}`).join(" ")}"/>
+    <text x="${P.l - 6}" y="${Yg(gMax / 1.05) + 4}" text-anchor="end">${inr(gMax / 1.05)}</text><text x="${P.l - 6}" y="${H - P.b + 4}" text-anchor="end">0</text>
+    <text x="${W - P.r + 4}" y="${Ya(a[a.length - 1]) + 4}">${inr(a[a.length - 1])}</text>
+    <text x="${X(0)}" y="${H - 8}" text-anchor="start">${esc(t[0].m.slice(0, 7))}</text><text x="${X(t.length - 1)}" y="${H - 8}" text-anchor="end">${esc(t[t.length - 1].m.slice(0, 7))}</text>
+  </svg>`;
+}
+function vExplore() {
+  const R = st.R, id = st.focus, i = R.info[id], r = R.RES[id], V = R.V[id], sn = i.snap;
+  const ranked = isRanked(id);
+  let verdict = "";
+  if (i.hasSku && V["4a"] != null) verdict = V["4a"] < -0.4 ? ["bad", "Cheaper SKUs clearly sell more here. Price looks like the main way to win."] : (R.OS[id] && R.OS[id][4] >= 60) ? ["good", "Higher-priced and branded products sell well here. Winning isn't only about being cheapest."] : ["mid", "Mixed picture: price matters, but better products can still sell."];
+  else if (V["4h"] != null) verdict = V["4h"] >= 1.1 ? ["good", `Buyers pay on average ${V["4h"].toFixed(2)}× the median listed price, so money goes to above-median products. Cheapest isn't winning.`] : V["4h"] < 0.9 ? ["bad", `Buyers pay on average ${V["4h"].toFixed(2)}× the median listed price, so sales lean to cheaper listings.`] : ["mid", `Buyers pay about the median listed price (${V["4h"].toFixed(2)}×). Neither cheap nor premium clearly wins.`];
+  const A = st.ask;
+  const sugg = [`Why is ${i.name} ranked where it is?`, `What would need to change for ${i.name} to become Priority?`, `How does ${i.name} compare with the top three subcategories?`, `Is ${i.name} a lower-price-wins category?`];
+  const ch = sn ? [["Amazon", sn.ar], ["Blinkit", sn.qr.Blinkit], ["Zepto", sn.qr.Zepto], ["Instamart", sn.qr.Instamart]].filter(x => x[1] != null) : [];
+  const chTot = ch.reduce((a, x) => a + x[1], 0) || 1;
+  const status = !ranked ? (V["1a"] == null ? `<span class="tier na">No data</span>` : `<span class="tier pass">Below size gate</span>`)
+    : `<span class="tier ${tierCls(r.tier)}">${r.tier}</span><span class="muted">Rank ${R.ranked.indexOf(id) + 1} of ${R.ranked.length} · ${r.clears} of ${r.scored} scored checks cleared</span>`;
+  return `${dummyNote()}
+  <section class="panel" style="padding:16px;display:grid;gap:10px">
+    <div class="ptitle"><h2>${esc(i.name)}</h2><span class="label">${esc(i.group)}</span>${i.present ? `<span class="present">Chapter present</span>` : ""}${status}</div>
+    <dl class="kv wide" style="max-width:760px">
+      <dt>Monthly revenue</dt><dd>${V["1a"] != null ? inr(V["1a"]) : "–"}</dd>
+      <dt>Monthly units</dt><dd>${V["1b"] != null ? Math.round(V["1b"]).toLocaleString("en-IN") : "–"}</dd>
+      <dt>Where it comes from</dt><dd style="font-family:var(--f-body);font-size:12.5px">${esc(i.mapping || "–")}</dd>
+    </dl>
+  </section>
+  ${ranked ? `<div class="ocardgrid">${E.OUTPUTS.map(o => { const s = R.OS[id][o.n], c = s != null && s >= st.cfg.outputs[o.n].threshold;
+    return `<section class="panel ocard"><div class="top"><span class="in-name">${o.name}</span><b>${sc0(s)}</b></div>${s == null ? `<span class="chip" style="width:max-content;background:var(--surface-2);color:var(--muted)">No data</span>` : `<span class="chip ${c ? "clear" : "miss"}" style="width:max-content">${c ? "Clear" : "Miss"} · line ${st.cfg.outputs[o.n].threshold}</span>`}<div class="explain" style="margin:0">${reasonHTML(R, id, o.n)}</div></section>`; }).join("")}</div>` : ""}
+  <div class="two">
+    <section class="panel">
+      <div class="panel-h"><h2>Is it a lower-price-wins category?</h2><p>${i.hasSku ? "Each dot is a top SKU: price against estimated monthly orders. Blue dots are branded, grey are generic. If sales pile up on the left, the cheapest products win." : "From the snapshot: what buyers actually pay compared with the typical listed price. The SKU-level chart appears once the SKU scan is loaded."}</p></div>
+      ${verdict ? `<div class="verdict ${verdict[0]}">${verdict[1]}</div>` : `<div class="preset muted">No price data for this subcategory yet.</div>`}
+      ${i.hasSku ? `<div style="padding:0 8px 8px">${priceScatter(i)}</div>` : ""}
+      <div class="stat-list">
+        ${sn && sn.ar && sn.au ? `<div><span>Average selling price (Amazon revenue ÷ units)</span><span>${inr(sn.ar / sn.au)}</span></div>` : ""}
+        ${i.median ? `<div><span>Median listed price</span><span>${inr(i.median)}</span></div>` : ""}
+        <div><span>Price paid vs median listing</span><span>${fmt(V["4h"], "mult")}</span></div>
+        ${i.hasSku ? `<div><span>Price–sales link (−1 cheapest wins, 0 no link)</span><span>${fmt(V["4a"], "dec2")}</span></div>
+        <div><span>Premium share of revenue</span><span>${fmt(V["4b"], "pct")}</span></div>
+        <div><span>Average discount vs MRP</span><span>${fmt(V["4d"], "pct")}</span></div>
+        <div><span>Branded share of revenue</span><span>${fmt(V["4f"], "pct")}</span></div>` : ""}
+      </div>
+    </section>
+    <div style="display:grid;gap:20px">
+      <section class="panel">
+        <div class="panel-h"><h2>Where it sells</h2><p>Revenue by channel from the snapshot${sn && sn.qtot != null ? ". Qcomm figures as given (Parameters sets how many months they cover)" : ""}.</p></div>
+        ${ch.length ? `<div class="stat-list">${ch.map(x => `<div><span>${x[0]}</span><span>${inr(x[0] === "Amazon" ? x[1] : x[1] / Math.max(1, +st.cfg.settings.qMonths || 1))} · ${pctTxt(x[1] / chTot)}</span></div>`).join("")}</div>` : `<div class="preset muted">No channel data.</div>`}
+        ${i.hasHist ? `<div class="panel-h" style="padding-top:12px"><h3>24-month trend</h3><p>Bars are monthly revenue (amber = sale months); the line is average selling price.</p></div><div style="padding:0 8px 12px">${trendSVG(i)}</div>` : `<div class="preset muted" style="font-size:12.5px">Growth trend appears once marketplace history is loaded.</div>`}
+      </section>
+      <section class="panel">
+        <div class="panel-h"><h2>Ask about this subcategory</h2><p>Claude reads the ranking and this subcategory's numbers, and can rerun the model to test a change.</p></div>
+        <div class="ask">
+          ${st.sampler ? `<div class="sugg">${sugg.map(s => `<button data-sugg="${esc(s)}">${esc(s)}</button>`).join("")}</div>
+          <textarea id="askQ" placeholder="e.g. If Qcomm share doubled for ${esc(i.name)}, would it become Priority?">${esc(A.q)}</textarea>
+          <div class="drow"><button class="btn primary small" id="askBtn" ${A.busy ? "disabled" : ""}>${A.busy ? "Thinking…" : "Ask"}</button>${A.busy ? `<button class="btn small ghost" id="askStop">Stop</button>` : ""}</div>
+          ${A.err ? `<div class="err">${esc(A.err)}</div>` : ""}
+          ${A.a || A.busy ? `<div class="answer" id="answer"><div class="q">${esc(A.asked)}</div>${mdLite(A.a || "Thinking…")}</div>` : ""}`
+          : `<div class="muted" style="font-size:13px">Asking questions needs this page opened in Claude while signed in.</div>`}
+        </div>
+      </section>
+    </div>
+  </div>
+  <section class="panel">
+    <div class="panel-h"><h2>Room to Win: who sells here</h2><p>${i.hasSku ? `Largest sellers in the top-SKU scan. Revenue is estimated from that scan, so it understates true brand size. Meaningful brands are branded and above ${S_minLabel()}.` : "From the Amazon snapshot. The brand-by-brand table appears once the SKU scan is loaded."}</p></div>
+    ${i.hasSku ? `<div class="scroll"><table>
+      <thead><tr><th>Brand</th><th class="b">Est. annual revenue</th><th class="b">Share of revenue</th><th class="b">SKUs in scan</th><th class="b">D2C site</th><th class="b">Brand age</th><th class="b">Meaningful</th></tr></thead>
+      <tbody>${i.brands.slice(0, 12).map(b => { const m = b.branded && b.rev >= (st.cfg.settings.acqOn ? st.cfg.settings.acqMin : st.cfg.settings.brandMinCr) && (!st.cfg.settings.acqOn || b.rev <= st.cfg.settings.acqMax);
+        return `<tr><td class="name">${esc(b.brand)}${b.branded ? "" : ` <span class="muted" style="font-weight:400">· generic</span>`}</td><td class="b num">₹${b.rev.toFixed(1)} cr</td><td class="b num">${pctTxt(b.share)}</td><td class="b num">${b.skus}</td><td class="b">${b.branded ? (b.d2c ? "Yes" : "No") : "–"}</td><td class="b num">${b.ageM != null ? (b.ageM < 24 ? Math.round(b.ageM) + " mo" : (b.ageM / 12).toFixed(1) + " yr") : "–"}</td><td class="b">${m ? `<span class="chip clear">Yes</span>` : `<span class="muted">No</span>`}</td></tr>`; }).join("")}</tbody></table></div>`
+    : `<div class="stat-list">
+        <div><span>Brands selling</span><span>${fmt(V["5f"], "int")}</span></div>
+        <div><span>Leading brand</span><span>${esc(sn && sn.lead || "–")}${V["5g"] != null ? " · " + pctTxt(V["5g"]) : ""}</span></div>
+        <div><span>Top 5 brands' share</span><span>${fmt(V["5b"], "pct")}</span></div>
+        <div><span>Listings covered</span><span>${sn && sn.listings ? sn.listings.toLocaleString("en-IN") : "–"}</span></div>
+      </div>`}
+  </section>`;
+}
+const S_minLabel = () => st.cfg.settings.acqOn ? `₹${st.cfg.settings.acqMin}–${st.cfg.settings.acqMax} cr a year (acquirable range on)` : `₹${st.cfg.settings.brandMinCr} cr a year`;
+function mdLite(t) {
+  const lines = esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").split(/\n/); let html = "", inList = false;
+  for (const l of lines) {
+    if (/^\s*[-*•]\s+/.test(l)) { if (!inList) { html += "<ul>"; inList = true; } html += `<li>${l.replace(/^\s*[-*•]\s+/, "")}</li>`; }
+    else { if (inList) { html += "</ul>"; inList = false; } if (l.trim()) html += `<p>${l.replace(/^#+\s*/, "")}</p>`; }
+  }
+  return html + (inList ? "</ul>" : "");
+}
+
+// ---------- Raw -> Mid ----------
+function edCell(id, field, val, f, extra = "") { return `<input class="ed" id="${id}" data-k="${field}" data-f="${f}" inputmode="decimal" value="${esc(toEdit(val, f))}" ${extra}>`; }
+function quart(vals, q) { const a = vals.filter(v => v != null).sort((x, y) => x - y); if (!a.length) return null; return a[Math.min(a.length - 1, Math.floor(q * (a.length - 1)))]; }
+function midCard(k) {
+  const m = E.MID[k], c = st.cfg.mids[k], R = st.R, rank = c.scale === "Rank", up = m.dir === "Higher", open = st.info.has(k);
+  const vals = R.ranked.map(id => R.V[id][k]).filter(v => v != null);
+  if (!vals.length) return `<div class="icard"><div class="ihead"><span class="in-name">${k} · ${esc(m.name)}</span><button class="info-btn" data-info="${k}" aria-expanded="${open}" aria-label="What is ${esc(m.name)}?">i</button>${dirBadge(k)}<span class="src">${esc(m.source)}</span><span class="dirb" style="background:color-mix(in oklab, var(--warn) 15%, var(--surface));color:var(--warn)">No data yet</span></div>${open ? `<div class="infobox"><div><b>What it is.</b> ${esc(m.what)}</div><div><b>Why it matters.</b> ${esc(m.why)}</div><div><b>How it's built.</b> ${esc(m.how)}.</div></div>` : ""}<div class="muted" style="font-size:12.5px">Left out of the score until ${esc(m.source)} data is loaded.</div></div>`;
+  const lo = rank ? Math.min(...vals) : +c.floor, hi = rank ? Math.max(...vals) : +c.ceil;
+  const fv = R.V[st.focus] ? R.V[st.focus][k] : null, fs = isRanked(st.focus) ? R.MS[st.focus][k] : null;
+  const dots = R.ranked.map(id => { const v = R.V[id][k]; if (v == null) return ""; let p = hi === lo ? 0.5 : (v - lo) / (hi - lo); const off = p < 0 || p > 1; p = Math.max(0, Math.min(1, p)); const me = id === st.focus;
+    return `<span class="bd ${me ? "me" : ""} ${off ? "off" : ""}" style="left:${p * 100}%;${me ? "" : "width:9px;height:9px;margin-left:-4.5px;top:12.5px;opacity:.55"}" title="${esc(nameOf(id))}: ${fmt(v, m.fmt)}"></span>${me ? `<span class="bdl" style="left:${Math.min(90, Math.max(10, p * 100))}%">${esc(nameOf(id))} ${fmt(v, m.fmt)}</span>` : ""}`; }).join("");
+  return `<div class="icard">
+    <div class="ihead"><span class="in-name">${k} · ${esc(m.name)}</span><button class="info-btn" data-info="${k}" aria-expanded="${open}" aria-label="What is ${esc(m.name)}?">i</button>${dirBadge(k)}<span class="src">${esc(m.source)}${PCT.has(m.fmt) ? " · values in %" : ""}</span></div>
+    ${open ? `<div class="infobox"><div><b>What it is.</b> ${esc(m.what)}</div><div><b>Why it matters.</b> ${esc(m.why)}</div><div><b>How it's built.</b> ${esc(m.how)}.</div><div><b>How it's scored.</b> ${rank ? `By rank: the best subcategory scores 100, the worst 0, the rest in between by position.` : `${fmt(up ? lo : hi, m.fmt)} scores 0 and ${fmt(up ? hi : lo, m.fmt)} scores 100, with a straight line in between.`}</div></div>` : ""}
+    <div class="range">
+      <div class="rend"><span>${rank ? "Lowest" : up ? "Scores 0" : "Scores 100"}</span>${rank ? `<span class="num" style="font-size:12.5px;text-transform:none;letter-spacing:0;color:var(--ink)">${fmt(lo, m.fmt)}</span>` : edCell(`m-${k}-floor`, `mid:${k}:floor`, c.floor, m.fmt, `aria-label="Floor"`)}</div>
+      <div class="rtrack"><div class="rbar ${up ? "up" : "down"}"></div>${dots}</div>
+      <div class="rend"><span>${rank ? "Highest" : up ? "Scores 100" : "Scores 0"}</span>${rank ? `<span class="num" style="font-size:12.5px;text-transform:none;letter-spacing:0;color:var(--ink)">${fmt(hi, m.fmt)}</span>` : edCell(`m-${k}-ceil`, `mid:${k}:ceil`, c.ceil, m.fmt, `aria-label="Ceiling"`)}</div>
+    </div>
+    <div class="ihead"><span class="label">Score by</span><span class="seg"><button data-scale="${k}" data-val="Rank" aria-pressed="${rank}">Rank vs other subcategories</button><button data-scale="${k}" data-val="Fixed" aria-pressed="${!rank}">Your benchmark</button></span>
+      <span class="dist">${R.COV[k]} of ${R.ranked.length} have data · median ${fmt(quart(vals, 0.5), m.fmt)} · top quarter from ${fmt(up ? quart(vals, 0.75) : quart(vals, 0.25), m.fmt)}</span>
+      ${fs != null ? `<span class="sc" style="${heat(fs)};flex-direction:row;gap:6px"><span class="bn" style="font-size:11.5px;color:var(--muted)">${esc(nameOf(st.focus))}</span><b>${Math.round(fs)}</b><i>${fmt(fv, m.fmt)}</i></span>` : ""}</div>
+  </div>`;
+}
+function vInputs() {
+  const R = st.R, sel = st.selOut, o = E.OUTPUTS.find(x => x.n === sel);
+  const side = `<div class="side"><div><h4>Output metrics</h4><div class="navlist">${E.OUTPUTS.map(x => `<button data-selout="${x.n}" aria-current="${sel === x.n}"><span class="nm">${x.name}</span>${isRanked(st.focus) ? `<span class="pill" style="${heat(R.OS[st.focus][x.n])}">${sc0(R.OS[st.focus][x.n])}</span>` : ""}</button>`).join("")}</div></div></div>`;
+  return `<div class="note"><b>How to read this.</b> Each mid metric is worked out from the raw scans, then scored 0–100. By default it's scored by <b>rank</b> against the other subcategories, since the aim is to find the best of the set; switch to <b>your benchmark</b> to set fixed values instead. Dots are subcategories; the labelled one is ${esc(nameOf(st.focus))}. Tap <b>i</b> for what a metric means. Importance is set in Mid → Output.</div>
+  <div class="split">${side}<div><section class="panel"><div style="padding:16px 16px 4px"><div class="ptitle"><h2>${o.name}</h2><span class="label">${E.MIDS.filter(m => m[1] === sel).length} mid metrics</span></div><p class="lead">${o.q} ${o.d}</p></div>
+    ${E.MIDS.filter(m => m[1] === sel).map(m => midCard(m[0])).join("")}</section></div></div>`;
+}
+
+// ---------- Mid -> Output ----------
+function vOutputs() {
+  const R = st.R, sel = st.selOut, o = E.OUTPUTS.find(x => x.n === sel), oc = st.cfg.outputs[sel], sh = E.shares(st.cfg, sel);
+  const clearing = R.ranked.filter(id => R.OS[id][sel] != null && R.OS[id][sel] >= oc.threshold).length, scoredN = R.ranked.filter(id => R.OS[id][sel] != null).length;
+  const dots = R.ranked.filter(id => R.OS[id][sel] != null).map(id => { const v = R.OS[id][sel], me = id === st.focus;
+    return `<span class="bd ${me ? "me" : ""}" style="left:${v}%;${me ? "" : "width:9px;height:9px;margin-left:-4.5px;top:18.5px;opacity:.55"}" title="${esc(nameOf(id))}: ${Math.round(v)}"></span>${me ? `<span class="bdl" style="left:${Math.min(90, Math.max(10, v))}%">${esc(nameOf(id))} ${Math.round(v)}</span>` : ""}`; }).join("");
+  const side = `<div class="side"><div><h4>Output metrics</h4><div class="navlist">${E.OUTPUTS.map(x => `<button data-selout="${x.n}" aria-current="${sel === x.n}"><span class="nm">${x.name}</span>${isRanked(st.focus) ? `<span class="pill" style="${heat(R.OS[st.focus][x.n])}">${sc0(R.OS[st.focus][x.n])}</span>` : ""}</button>`).join("")}</div></div></div>`;
+  return `<div class="note"><b>How to read this.</b> An output score is the importance-weighted average of its mid metrics. It clears at the threshold. No output is must-clear by default; switch one on if a miss should rule a subcategory out. Tier cut-offs and the size gate are in Parameters.</div>
+  <div class="split">${side}<div><section class="panel">
+    <div style="padding:16px"><div class="ptitle"><h2>${o.name}</h2><span class="label">${scoredN ? `${clearing} of ${scoredN} scored clear` : "No data yet"}</span></div><p class="lead">${o.q} ${o.d}</p>
+      <div style="margin-top:14px" class="label">Where the subcategories land · green zone clears</div>
+      <div class="axis"><div class="rbar"></div><div class="zone" style="left:${oc.threshold}%"></div><span class="tick" style="left:${oc.threshold}%"></span>${dots}<span class="tl" style="left:0;transform:none">0</span><span class="tl" style="left:${oc.threshold}%">${oc.threshold}</span><span class="tl" style="left:auto;right:0;transform:none">100</span></div>
+      <div class="icontrols" style="margin-top:6px">
+        <div class="imp"><div class="imp-top"><span>Clear threshold</span><b data-share="thr">${oc.threshold}</b></div><input type="range" min="0" max="100" step="1" value="${oc.threshold}" data-thr="${sel}" aria-label="Clear threshold"></div>
+        <div class="ihead"><span class="label">Must-clear</span><span class="seg"><button data-must="${sel}" data-val="1" aria-pressed="${!!oc.must}">Yes</button><button data-must="${sel}" data-val="0" aria-pressed="${!oc.must}">No</button></span></div>
+      </div>
+      ${isRanked(st.focus) ? `<p class="explain" style="margin-top:12px"><b>${esc(nameOf(st.focus))}:</b> ${R.OS[st.focus][sel] == null ? "" : `${Math.round(R.OS[st.focus][sel])}, ${R.OS[st.focus][sel] >= oc.threshold ? "clears" : "misses"}. `}${reasonHTML(R, st.focus, sel)}</p>` : ""}
+    </div>
+    ${sh.map(x => { const m = E.MID[x.id], c = st.cfg.mids[x.id], fs = isRanked(st.focus) ? R.MS[st.focus][x.id] : null, nod = !R.COV[x.id];
+      return `<div class="icard" data-g="out${sel}"><div class="ihead"><span class="in-name">${x.id} · ${esc(m.name)}</span>${dirBadge(x.id)}${nod ? `<span class="dirb" style="background:color-mix(in oklab, var(--warn) 15%, var(--surface));color:var(--warn)">No data yet</span>` : ""}<a href="#inputs" class="src" data-goout="${sel}">How it's scored →</a></div>
+        <div class="icontrols"><div class="muted" style="font-size:13px">${esc(m.why)}</div>
+          <div class="imp"><div class="imp-top"><span>Importance</span><b data-share="${x.id}">${pctTxt(x.share)} of output</b></div><input type="range" min="0" max="100" step="5" value="${Math.round((+c.w || 0) * 100)}" data-w="mid:${x.id}:w" data-sh="${x.id}" aria-label="Importance of ${esc(m.name)}"></div></div>
+        ${fs != null ? `<div class="ihead"><span class="sc" style="${heat(fs)};flex-direction:row;gap:6px"><span style="font-size:11.5px;color:var(--muted)">${esc(nameOf(st.focus))}</span><b>${Math.round(fs)}</b><i>${fmt(R.V[st.focus][x.id], m.fmt)}</i></span></div>` : ""}
+      </div>`; }).join("")}
+  </section></div></div>`;
+}
+
+// ---------- Data ----------
+function vData() {
+  const cards = E.SOURCES.map(s => {
+    const rows = st.data[s.key] || [], meta = st.meta[s.key] || { kind: "sample" };
+    const subs = new Set(rows.map(r => r.subcat_id).filter(Boolean)).size;
+    const dates = rows.map(r => r.pull_date || r.month).filter(Boolean).sort();
+    const badge = meta.kind === "sample" ? (rows.length ? `<span class="badge live">Loaded</span>` : `<span class="badge sample">Not loaded</span>`) : meta.kind === "live" ? `<span class="badge live">Uploaded</span>` : `<span class="badge local">This view only</span>`;
+    const msg = st.msgs[s.key];
+    return `<section class="panel dcard"><h3><span>${s.name}</span>${badge}</h3>
+      <div class="muted" style="font-size:12.5px">${s.via} · ${s.grain}</div>
+      <div class="dstats"><div><b>${rows.length.toLocaleString("en-IN")}</b><span>rows</span></div><div><b>${subs}</b><span>subcategories</span></div><div><b>${esc(dates[dates.length - 1] || "–")}</b><span>latest pull</span></div></div>
+      ${meta.kind !== "sample" ? `<div class="muted" style="font-size:12px">${esc(meta.filename || "")}${meta.uploadedAt ? " · " + new Date(meta.uploadedAt).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" }) : ""}</div>` : ""}
+      <div class="drow"><span class="btn small filebtn">Upload CSV<input type="file" accept=".csv,text/csv" data-upload="${s.key}" id="up-${s.key}" aria-label="Upload ${s.name} CSV"></span>
+        ${st.downloads ? `<button class="btn small" data-template="${s.key}">Download template</button>` : ""}
+        ${meta.kind !== "sample" ? `<button class="btn small ghost" data-revert="${s.key}">${(st.sample[s.key] || []).length ? "Revert to original" : "Remove upload"}</button>` : ""}</div>
+      ${msg ? `<div class="${msg.ok ? "okmsg" : "err"}">${esc(msg.text)}</div>` : ""}
+      <details><summary>Required columns (${s.cols.length})</summary><div class="cols">${s.cols.join(", ")}</div></details></section>`;
+  }).join("");
+  const shareNote = st.db && st.assets ? "Uploaded files are stored with this page, so everyone who opens it sees the same data." : "Uploads are used in this view only. Open the page as its owner or an editor to store them for everyone.";
+  return `<div class="note"><b>Loading data.</b> The subcategory master list and snapshot come from the coverage file. Upload the other sources as CSVs, using the column names on each card and the <span class="mono">subcat_id</span> values from the master list; each one fills in metrics now marked "No data yet". ${shareNote}</div><div class="dgrid">${cards}</div>`;
+}
+
+// ---------- Parameters ----------
+function vParams() {
+  const S = st.cfg.settings;
+  const rows = E.SETTINGS.map(s => `<div class="prow"><div><div class="in-name">${s[1]}</div>${s[4] ? `<p>${s[4]}</p>` : ""}</div>${edCell("set-" + s[0], "set:" + s[0], S[s[0]], s[3], `aria-label="${esc(s[1])}"`)}</div>`).join("");
+  const presets = st.presets.map(p => `<div class="preset"><div><div class="in-name">${esc(p.name)}</div><div class="in-meta">Saved ${p.savedAt ? new Date(p.savedAt).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" }) : ""}</div></div><div class="drow"><button class="btn small" data-load="${esc(p.id)}">Load</button>${st.canWrite ? `<button class="btn small ghost" data-delpreset="${esc(p.id)}">Delete</button>` : ""}</div></div>`).join("");
+  return `<section class="panel"><div class="panel-h"><h2>Model parameters</h2><p>Size gate, breakout and brand thresholds, the optional acquirable range, and tier rules. Percentages are entered as whole numbers.</p></div><div class="params">${rows}</div></section>
+  <section class="panel"><div class="panel-h"><h2>Saved versions</h2><p>Keep named sets of importance, scoring and thresholds and switch between them. Loading a version replaces the current settings until you save.</p></div>
+    ${st.db && st.canWrite ? `<div class="preset"><input class="txt" id="presetName" placeholder="Name this version, e.g. Growth-led view" aria-label="Version name"><button class="btn small primary" id="savePreset">Save current settings as version</button></div>` : ""}
+    ${presets || `<div class="preset muted">${st.db ? "No saved versions yet." : "Saved versions need the page opened while signed in."}</div>`}
+    <div class="preset"><span class="muted" style="font-size:12.5px">Put every importance, scoring choice and threshold back to the defaults.</span><button class="btn small" id="resetDefaults">Reset to defaults</button></div></section>`;
+}
+
+// ---------- events ----------
+function setPath(k, v) { const p = k.split(":"); if (p[0] === "set") st.cfg.settings[p[1]] = v; else if (p[0] === "mid") st.cfg.mids[p[1]][p[2]] = v; else if (p[0] === "out") st.cfg.outputs[p[1]][p[2]] = v; }
+function liveShares(el) {
+  const card = el.closest("[data-g]"); if (!card) return;
+  const sliders = [...document.querySelectorAll(`[data-g="${card.dataset.g}"] input[data-w]`)], tot = sliders.reduce((s, x) => s + +x.value, 0) || 1;
+  sliders.forEach(x => { const lab = document.querySelector(`[data-share="${x.dataset.sh}"]`); if (lab) lab.textContent = pctTxt(+x.value / tot) + " of output"; });
+}
+document.addEventListener("input", e => {
+  const t = e.target;
+  if (t.dataset.w) { setPath(t.dataset.w, +t.value / 100); liveShares(t); }
+  else if (t.dataset.thr) { st.cfg.outputs[t.dataset.thr].threshold = +t.value; const l = document.querySelector('[data-share="thr"]'); if (l) l.textContent = t.value; }
+  else if (t.id === "askQ") st.ask.q = t.value;
+  else if (t.id === "search") { st.search = t.value; clearTimeout(st.st); st.st = setTimeout(render, 200); }
+});
+document.addEventListener("change", e => {
+  const t = e.target;
+  if (t.id === "focusSel") { st.focus = t.value; render(); return; }
+  if (t.id === "addCmp") { const id = st.R.ranked.find(x => nameOf(x).toLowerCase() === t.value.trim().toLowerCase()); if (id && !st.compare.includes(id) && st.compare.length < MAXCMP) { st.compare.push(id); render(); } else if (t.value) { toast("Pick a subcategory from the list"); t.value = ""; } return; }
+  if (t.dataset.k) { const v = fromEdit(t.value, t.dataset.f); if (v != null) setPath(t.dataset.k, v); recompute(); render(); return; }
+  if (t.dataset.w || t.dataset.thr) { recompute(); render(); return; }
+  if (t.dataset.upload) { const f = t.files[0]; if (f) upload(t.dataset.upload, f); t.value = ""; }
+});
+document.addEventListener("keydown", e => { if (e.key === "Enter" && e.target.classList.contains("ed")) e.target.blur(); });
+document.addEventListener("click", async e => {
+  const t = e.target.closest("[data-cmp],[data-uncmp],[data-cmpopen],#cmpTop,#toggleAll,[data-pick],[data-group],[data-selout],[data-goout],[data-info],[data-scale],[data-must],[data-sugg],[data-template],[data-revert],[data-load],[data-delpreset],#saveBtn,#discardBtn,#savePreset,#resetDefaults,#askBtn,#askStop");
+  if (!t) return; const d = t.dataset;
+  if (d.cmp) { const id = d.cmp; if (st.compare.includes(id)) st.compare = st.compare.filter(x => x !== id); else if (st.compare.length >= MAXCMP) { toast(`You can compare up to ${MAXCMP}. Remove one first.`); return; } else st.compare.push(id); render(); }
+  else if (d.uncmp) { st.compare = st.compare.filter(x => x !== d.uncmp); render(); }
+  else if (d.cmpopen) { const n = +d.cmpopen; st.cmpOpen.has(n) ? st.cmpOpen.delete(n) : st.cmpOpen.add(n); render(); }
+  else if (t.id === "cmpTop") { st.compare = st.R.ranked.slice(0, 5); render(); }
+  else if (t.id === "toggleAll") { st.showAll = !st.showAll; render(); }
+  else if (d.pick) { st.focus = d.pick; st.ask = { q: "", a: "", asked: "", busy: false, err: "" }; location.hash = "explore"; if (st.view === "explore") { render(); window.scrollTo(0, 0); } }
+  else if (d.group) { st.group = d.group; render(); }
+  else if (d.selout) { st.selOut = +d.selout; render(); window.scrollTo({ top: 0 }); }
+  else if (d.goout) { e.preventDefault(); st.selOut = +d.goout; location.hash = "inputs"; }
+  else if (d.info) { st.info.has(d.info) ? st.info.delete(d.info) : st.info.add(d.info); render(); }
+  else if (d.scale) { st.cfg.mids[d.scale].scale = d.val; recompute(); render(); }
+  else if (d.must) { st.cfg.outputs[d.must].must = d.val === "1"; recompute(); render(); }
+  else if (d.sugg) { st.ask.q = d.sugg; render(); askClaude(); }
+  else if (d.template) downloadTemplate(d.template);
+  else if (d.revert) revert(d.revert);
+  else if (d.load) { const p = st.presets.find(x => x.id === d.load); if (p) { st.cfg = merge(E.defaults(), p.config); recompute(); render(); toast(`Loaded “${p.name}”. Save to make it the shared settings.`); } }
+  else if (d.delpreset) { try { await st.db.collection("presets").doc(d.delpreset).delete(); toast("Version deleted"); } catch (err) { toast("Couldn't delete that version"); } }
+  else if (t.id === "saveBtn") saveConfig();
+  else if (t.id === "discardBtn") { st.cfg = merge(E.defaults(), st.saved); recompute(); render(); }
+  else if (t.id === "savePreset") savePreset();
+  else if (t.id === "resetDefaults") { st.cfg = E.defaults(); recompute(); render(); toast("Defaults restored. Save to share them."); }
+  else if (t.id === "askBtn") askClaude();
+  else if (t.id === "askStop") { st.ask.ctl && st.ask.ctl.abort(); }
+});
+function route() { const h = location.hash.slice(1); st.view = VIEWS.includes(h) ? h : "results"; render(); window.scrollTo(0, 0); }
+window.addEventListener("hashchange", route);
+
+// ---------- Ask ----------
+function context() {
+  const R = st.R, id = st.focus;
+  const sc = x => isRanked(x) ? Object.fromEntries(E.OUTPUTS.map(o => [o.name, R.OS[x][o.n] == null ? null : Math.round(R.OS[x][o.n])])) : "below size gate or no data";
+  return {
+    purpose: "Find Home subcategories where Chapter (which acquires brands) should look for acquisitions.",
+    data_note: "Real subcategory list and snapshot (Amazon last 30 days, Qcomm Jul-Aug 2026). Not loaded: " + E.SOURCES.filter(s => !loaded(s.key)).map(s => s.name).join(", ") + ". Metrics without data are null and excluded from scores; tiers use the share of scored outputs cleared.",
+    scoring_rule: "Each mid metric is scored 0-100 (by rank among ranked subcategories unless set to a benchmark). Output = importance-weighted average of its mid metrics; clears at its threshold. Tier: Priority at " + st.cfg.settings.tierTop + "+ clears, Worth a look at " + st.cfg.settings.tierMid + "+, else Low priority; a missed must-clear means Low priority.",
+    outputs: E.OUTPUTS.map(o => ({ name: o.name, question: o.q, threshold: st.cfg.outputs[o.n].threshold, must_clear: !!st.cfg.outputs[o.n].must,
+      mid_metrics: E.shares(st.cfg, o.n).map(x => ({ id: x.id, name: E.MID[x.id].name, means: E.MID[x.id].what, direction: E.MID[x.id].dir === "Higher" ? "higher is better" : "lower is better", share: +x.share.toFixed(3) })) })),
+    focus: { id, name: nameOf(id), group: R.info[id].group, rank: isRanked(id) ? R.ranked.indexOf(id) + 1 : null, of: R.ranked.length, tier: isRanked(id) ? R.RES[id].tier : "below size gate",
+      output_scores: sc(id), mid_values: Object.fromEntries(E.MIDS.map(m => [m[0], R.V[id][m[0]] == null ? null : +(+R.V[id][m[0]]).toFixed(4)])),
+      mid_scores: isRanked(id) ? Object.fromEntries(E.MIDS.map(m => [m[0], R.MS[id][m[0]] == null ? null : Math.round(R.MS[id][m[0]])])) : null,
+      snapshot: R.info[id].snap, top_brands: R.info[id].brands.slice(0, 8).map(b => ({ brand: b.brand, branded: b.branded, est_annual_rev_cr: +b.rev.toFixed(1), share: +b.share.toFixed(3) })) },
+    ranking: R.ranked.map((x, k) => ({ rank: k + 1, name: nameOf(x), group: R.info[x].group, tier: R.RES[x].tier, clears: R.RES[x].clears, scored: R.RES[x].scored, scores: sc(x) })),
+  };
+}
+const simulateTool = {
+  name: "simulate",
+  description: "Rerun the model with changed mid-metric values for one subcategory and return its output scores, clears, tier and rank before and after. Use mid metric ids (e.g. '3b') and raw values (fractions for percentages).",
+  inputSchema: { type: "object", properties: { subcategory: { type: "string", description: "Subcategory name" }, changes: { type: "array", items: { type: "object", properties: { mid_id: { type: "string" }, value: { type: "number" } }, required: ["mid_id", "value"] } } }, required: ["subcategory", "changes"] },
+  execute(input) {
+    const id = st.R.ids.find(x => nameOf(x).toLowerCase() === String(input.subcategory || "").toLowerCase()); if (!id) throw new Error("Unknown subcategory");
+    const ch = {}; (Array.isArray(input.changes) ? input.changes : []).forEach(c => { if (E.MID[c.mid_id] && Number.isFinite(+c.value)) ch[c.mid_id] = +c.value; });
+    const X = E.compute(st.data, st.cfg, { [id]: ch });
+    const pack = R => R.RES[id] ? { scores: Object.fromEntries(E.OUTPUTS.map(o => [o.name, R.OS[id][o.n] == null ? null : Math.round(R.OS[id][o.n])])), clears: R.RES[id].clears, scored: R.RES[id].scored, tier: R.RES[id].tier, rank: R.ranked.indexOf(id) + 1 } : "below size gate";
+    return { subcategory: nameOf(id), applied: ch, before: pack(st.R), after: pack(X) };
+  },
+};
+async function askClaude() {
+  const q = (st.ask.q || "").trim(); if (!q || !st.sampler || st.ask.busy) return;
+  const ctl = new AbortController(); Object.assign(st.ask, { busy: true, a: "", err: "", asked: q, ctl }); render();
+  const prompt = `You explain a subcategory screening model to an investor at Chapter Home, which acquires brands. Answer using the context below. Be concise and plain: 3-6 short sentences or a short list, no headings. Quote scores, ranks and thresholds. For any what-if, call the simulate tool rather than estimating, and report before and after. If something can't be answered from the model, say what's missing.\n\nCONTEXT (JSON):\n${JSON.stringify(context())}\n\nQUESTION: ${q}`;
+  try { await st.sampler([{ role: "user", content: prompt }], { tools: [simulateTool], cache: false, signal: ctl.signal, onText: ({ text }) => { st.ask.a = text; const el = document.getElementById("answer"); if (el) el.innerHTML = `<div class="q">${esc(q)}</div>${mdLite(text)}`; } }); }
+  catch (err) { const c = err && err.code;
+    st.ask.err = c === "cancelled" ? "" : c === "not_granted" ? "Asking Claude isn't allowed for this page. You can allow it from the page's permissions." : c === "rate_limited" ? "Too many questions in a short time. Wait a moment and ask again." : "Claude couldn't answer that just now. Try again.";
+    if (c === "not_granted") st.sampler = null; if (err && err.text) st.ask.a = err.text; }
+  st.ask.busy = false; render();
+}
+
+// ---------- data ----------
+const parseCSV = text => Papa.parse(text, { header: true, skipEmptyLines: true, transformHeader: h => h.trim() });
+async function loadSample() { await Promise.all(E.SOURCES.map(async s => { let rows = []; if (["subcategories", "snapshot"].includes(s.key)) { const res = await fetch(`data/${s.key}.csv`); if (!res.ok) throw new Error(s.key); rows = parseCSV(await res.text()).data; } st.sample[s.key] = rows; st.data[s.key] = rows; st.meta[s.key] = { kind: "sample" }; })); }
+function validate(s, parsed) { const have = new Set(parsed.meta.fields || []), missing = s.cols.filter(c => !have.has(c)); if (missing.length) return `Missing columns: ${missing.join(", ")}. Download the template to see the expected layout.`; if (!parsed.data.length) return "The file has no data rows."; return null; }
+async function upload(key, file) {
+  const s = E.SOURCES.find(x => x.key === key), text = await file.text(), parsed = parseCSV(text), bad = validate(s, parsed);
+  if (bad) { st.msgs[key] = { ok: false, text: bad }; render(); return; }
+  const prev = st.meta[key] && st.meta[key].assetId;
+  st.data[key] = parsed.data; st.meta[key] = { kind: "local", filename: file.name, uploadedAt: new Date().toISOString() };
+  st.msgs[key] = { ok: true, text: `Loaded ${parsed.data.length.toLocaleString("en-IN")} rows.` }; recompute(); render();
+  if (st.db && st.assets) {
+    try { const up = await st.assets.upload(new Blob([text], { type: "text/csv" }), { type: "text/csv" });
+      await st.db.collection("datasets").doc(key).set({ assetId: up.id, filename: file.name, rows: parsed.data.length, uploadedAt: new Date().toISOString() });
+      st.msgs[key] = { ok: true, text: `Loaded ${parsed.data.length.toLocaleString("en-IN")} rows and stored them for everyone.` }; if (prev) st.assets.delete(prev).catch(() => {}); }
+    catch (err) { st.msgs[key] = { ok: false, text: `Loaded here, but it couldn't be stored for others (${err && err.code || "error"}).` }; }
+    render();
+  }
+}
+async function revert(key) {
+  const meta = st.meta[key]; st.data[key] = st.sample[key]; st.meta[key] = { kind: "sample" }; st.msgs[key] = { ok: true, text: (st.sample[key] || []).length ? "Back to the original file." : "Upload removed." }; recompute(); render();
+  if (st.db && meta && meta.kind === "live") { try { await st.db.collection("datasets").doc(key).delete(); if (meta.assetId && st.assets) await st.assets.delete(meta.assetId); } catch (err) { st.msgs[key] = { ok: false, text: "Reverted here, but the stored file couldn't be removed." }; render(); } }
+}
+async function downloadTemplate(key) {
+  const s = E.SOURCES.find(x => x.key === key), ex = (st.sample[key] || []).slice(0, 3), csv = Papa.unparse({ fields: s.cols, data: ex.map(r => s.cols.map(c => r[c] ?? "")) });
+  try { await st.downloads.save({ filename: `${key}_template.csv`, data: csv }); } catch (err) { if (err && err.code !== "declined") toast("Couldn't download the template here"); }
+}
+async function loadDataset(key, d) {
+  try { const res = await fetch("/_blob/" + d.assetId); if (!res.ok) throw new Error(res.status); const p = parseCSV(await res.text()); st.data[key] = p.data; st.meta[key] = { kind: "live", filename: d.filename, uploadedAt: d.uploadedAt, assetId: d.assetId }; }
+  catch (err) { st.msgs[key] = { ok: false, text: "A stored upload couldn't be read; showing dummy data." }; }
+}
+
+// ---------- shared settings ----------
+async function saveConfig() {
+  $("#saveBtn").disabled = true;
+  try { const cfg = clone(st.cfg); await st.db.doc("model/config").set({ config: cfg, savedAt: new Date().toISOString() }); st.saved = cfg; render(); toast("Saved. Everyone opening the page now sees these settings."); }
+  catch (err) { toast(err && err.code === "permission_denied" ? "You can view but not save on this page" : "Couldn't save. Try again."); renderBar(); }
+}
+async function savePreset() {
+  const name = ($("#presetName").value || "").trim(); if (!name) { toast("Name the version first"); return; }
+  const id = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60) || "version";
+  try { await st.db.collection("presets").doc(id).set({ name, config: clone(st.cfg), savedAt: new Date().toISOString() }); toast(`Saved “${name}”`); } catch (err) { toast("Couldn't save that version"); }
+}
+async function connect() {
+  const claude = window.claude; if (!claude || !claude.use) return;
+  claude.use("sample").then(s => { st.sampler = s; if (st.view === "explore") render(); });
+  const [db, user] = await Promise.all([claude.use("db"), claude.use("user")]);
+  if (!db) { renderBar(); return; }
+  st.db = db; st.canWrite = user ? ((await user.can("data.write")) ?? true) : true;
+  claude.use("assets").then(a => { st.assets = a; if (st.view === "data") render(); });
+  claude.use("downloads").then(d => { st.downloads = d; if (st.view === "data") render(); });
+  let first = true; const timer = setTimeout(() => { if (first) renderBar(); }, 10000);
+  db.doc("model/config").onSnapshot(snap => { clearTimeout(timer); const wasDirty = !first && dirty(); first = false;
+    const saved = snap.exists ? merge(E.defaults(), snap.data().config) : null; st.saved = saved;
+    if (!wasDirty) { st.cfg = merge(E.defaults(), saved); recompute(); } render(); }, () => { clearTimeout(timer); first = false; renderBar(); });
+  db.collection("presets").onSnapshot(q => { st.presets = q.docs.map(d => ({ id: d.id, ...d.data() })).sort((a, b) => String(b.savedAt).localeCompare(String(a.savedAt))); if (st.view === "parameters") render(); }, () => {});
+  db.collection("datasets").onSnapshot(async q => {
+    const live = new Set();
+    for (const d of q.docs) { const v = d.data(); live.add(d.id); if (!E.SOURCES.some(s => s.key === d.id)) continue; if (!st.meta[d.id] || st.meta[d.id].assetId !== v.assetId) await loadDataset(d.id, v); }
+    E.SOURCES.forEach(s => { if (st.meta[s.key] && st.meta[s.key].kind === "live" && !live.has(s.key)) { st.data[s.key] = st.sample[s.key]; st.meta[s.key] = { kind: "sample" }; } });
+    recompute(); render();
+  }, () => {});
+}
+(async () => {
+  try { await loadSample(); } catch (err) { $("#view").innerHTML = `<div class="loading err">The subcategory data couldn't be loaded. Reload the page to try again.</div>`; return; }
+  recompute(); route(); connect().catch(() => renderBar());
+})();
+})();
+</script>
+
+</body></html>
