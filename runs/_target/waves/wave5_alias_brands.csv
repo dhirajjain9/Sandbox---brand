@@ -1,0 +1,495 @@
+brand,source,wave,group,qc_month_lakh,short_or_common,alias_batch
+YOUR FOOD LAB HOME,R1: Wave 1 spelling retry,1.0,,,False,A01
+Omichef,R1: Wave 1 spelling retry,1.0,,,False,A01
+Snapple,R1: Wave 1 spelling retry,1.0,,,False,A01
+NAVARASA,R1: Wave 1 spelling retry,1.0,,,False,A01
+ERRAI,R1: Wave 1 spelling retry,1.0,,,False,A01
+NELCON,R1: Wave 1 spelling retry,1.0,,,False,A01
+Asian Plastowares,R1: Wave 1 spelling retry,1.0,,,False,A01
+Esspy who understand excellence,R1: Wave 1 spelling retry,1.0,,,False,A01
+VAYA TYFFYN,R1: Wave 1 spelling retry,1.0,,,False,A01
+VAYA DRYNK,R1: Wave 1 spelling retry,1.0,,,False,A01
+ARISTO,R2: Wave 1 spelling retry (to verify: confirm products belong to our brand; note the seller and product types),1.0,,,False,A02
+HAZEL,R2: Wave 1 spelling retry (to verify: confirm products belong to our brand; note the seller and product types),1.0,,,False,A02
+JYOTI,R2: Wave 1 spelling retry (to verify: confirm products belong to our brand; note the seller and product types),1.0,,,False,A02
+Rudra,R2: Wave 1 spelling retry (to verify: confirm products belong to our brand; note the seller and product types),1.0,,,False,A02
+Digismart,Wave 1 no match on Amazon,1.0,Appliances,37.86,False,A02
+Pee Safe,Wave 1 no match on Amazon,1.0,Appliances,26.92,False,A02
+WorldBeautyCare,Wave 1 no match on Amazon,1.0,Appliances,14.4,False,A02
+Curaa,Wave 1 no match on Amazon,1.0,Appliances,3.25,False,A02
+Your Food Lab,Wave 1 no match on Amazon,1.0,Appliances,3.06,False,A02
+Dyanora,Wave 1 no match on Amazon,1.0,Appliances,2.54,False,A02
+X Electron,Wave 1 no match on Amazon,1.0,Appliances,2.52,False,A03
+Proscenic,Wave 1 no match on Amazon,1.0,Appliances,0.06,False,A03
+Lumivolt,Wave 1 no match on Amazon,1.0,Appliances,0.02,False,A03
+Powermax,Wave 1 no match on Amazon,1.0,Appliances,0.0,False,A03
+stylehouse,Wave 1 no match on Amazon,1.0,Appliances,0.0,False,A03
+Tirumala,Wave 1 no match on Amazon,1.0,Appliances,0.0,False,A03
+Jyoti Appliances,Wave 1 no match on Amazon,1.0,Appliances,,False,A03
+Rallison Appliances,Wave 1 no match on Amazon,1.0,Appliances,,False,A03
+Padmini Appliances,Wave 1 no match on Amazon,1.0,Appliances,,False,A03
+Pure Flame appliances,Wave 1 no match on Amazon,1.0,Appliances,,False,A03
+Envision Electronics,Wave 1 no match on Amazon,1.0,Appliances,,False,A04
+Fanzart,Wave 1 no match on Amazon,1.0,Appliances,,False,A04
+Kuchenbau India,Wave 1 no match on Amazon,1.0,Appliances,,False,A04
+Veizo,Wave 1 no match on Amazon,1.0,Appliances,,False,A04
+AMERICAN,Wave 1 no match on Amazon,1.0,Appliances,,False,A04
+Careforce,Wave 4 no match on Amazon,4.0,"Bags, Travel & Apparel",45.62,False,A04
+Branditude,Wave 4 no match on Amazon,4.0,"Bags, Travel & Apparel",7.47,False,A04
+FASON,Wave 4 no match on Amazon,4.0,"Bags, Travel & Apparel",1.41,False,A04
+Teakwood,Wave 4 no match on Amazon,4.0,"Bags, Travel & Apparel",0.6200000000000001,False,A04
+Travel Additions,Wave 4 no match on Amazon,4.0,"Bags, Travel & Apparel",0.36,False,A04
+Daily Objects,Wave 4 no match on Amazon,4.0,"Bags, Travel & Apparel",0.24,False,A05
+Quillora,Wave 4 no match on Amazon,4.0,"Bags, Travel & Apparel",0.16,False,A05
+FanCode,Wave 4 no match on Amazon,4.0,"Bags, Travel & Apparel",0.08,False,A05
+Omizoo,Wave 4 no match on Amazon,4.0,"Bags, Travel & Apparel",0.08,False,A05
+Faces Canada,Wave 4 no match on Amazon,4.0,"Bags, Travel & Apparel",0.03,False,A05
+Vincent Chase,Wave 4 no match on Amazon,4.0,"Bags, Travel & Apparel",0.02,False,A05
+Denzo,Wave 4 no match on Amazon,4.0,"Bags, Travel & Apparel",0.0,False,A05
+Sophiya,Wave 3 no match on Amazon,3.0,Bath & Laundry,8.29,False,A05
+Ratan Plastics,Wave 3 no match on Amazon,3.0,Bath & Laundry,1.98,False,A05
+crownsy,Wave 3 no match on Amazon,3.0,Bath & Laundry,0.6,False,A05
+HomeLane,Wave 3 no match on Amazon,3.0,Bath & Laundry,0.54,False,A06
+Grihokon,Wave 3 no match on Amazon,3.0,Bath & Laundry,0.04,False,A06
+herbiza,Wave 3 no match on Amazon,3.0,Bath & Laundry,0.0,False,A06
+Corepac,Wave 3 no match on Amazon,3.0,Cleaning & Household,367.26,False,A06
+Pack N Wrap,Wave 3 no match on Amazon,3.0,Cleaning & Household,36.78,False,A06
+Elefant,Wave 3 no match on Amazon,3.0,Cleaning & Household,25.03,False,A06
+Ranvika,Wave 3 no match on Amazon,3.0,Cleaning & Household,20.18,False,A06
+MOP N ME,Wave 3 no match on Amazon,3.0,Cleaning & Household,15.22,False,A06
+zepbake,Wave 3 no match on Amazon,3.0,Cleaning & Household,14.24,False,A06
+motorzee,Wave 3 no match on Amazon,3.0,Cleaning & Household,12.8,False,A06
+Imvelo,Wave 3 no match on Amazon,3.0,Cleaning & Household,11.24,False,A07
+Spasht,Wave 3 no match on Amazon,3.0,Cleaning & Household,7.58,False,A07
+happyshield,Wave 3 no match on Amazon,3.0,Cleaning & Household,6.59,False,A07
+Sparkmate,Wave 3 no match on Amazon,3.0,Cleaning & Household,5.52,False,A07
+deliwrap,Wave 3 no match on Amazon,3.0,Cleaning & Household,1.52,False,A07
+zepwrap,Wave 3 no match on Amazon,3.0,Cleaning & Household,1.35,False,A07
+Mr Mop,Wave 3 no match on Amazon,3.0,Cleaning & Household,1.27,False,A07
+Uttam,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.72,False,A07
+Envome,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.7,False,A07
+Century,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.36,False,A07
+Wrap N Wrap,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.31,False,A08
+Dispo Queen,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.1,False,A08
+Earthmate,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.06,False,A08
+Swachh Touch,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.02,False,A08
+Prakritii,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.01,False,A08
+SVISH,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.01,False,A08
+Broomify,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.0,False,A08
+Carbinic,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.0,False,A08
+Cleanmax,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.0,False,A08
+Fresh Ones,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.0,False,A08
+Jk Pac,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.0,False,A09
+Masking,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.0,False,A09
+Paperbees,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.0,False,A09
+qleanup,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.0,False,A09
+urbanrinse,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.0,False,A09
+Flower Aura,Wave 4 no match on Amazon,4.0,Gardening,136.31,False,A09
+Gardens Coir,Wave 4 no match on Amazon,4.0,Gardening,8.86,False,A09
+JetFire,Wave 4 no match on Amazon,4.0,Gardening,1.25,False,A09
+Freshbury,Wave 4 no match on Amazon,4.0,Gardening,0.58,False,A09
+Nature's Plus,Wave 4 no match on Amazon,4.0,Gardening,0.06,False,A09
+Bombay Greens,Wave 4 no match on Amazon,4.0,Gardening,0.03,False,A10
+Artisyn,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,68.43,False,A10
+Trendy Home,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,15.3,False,A10
+HomeStop,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,9.23,False,A10
+rumeha,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,8.64,False,A10
+Bella Vita,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,7.9,False,A10
+Ferns N Petals,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,3.58,False,A10
+Groovydudz,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,3.46,False,A10
+Floreal,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,2.9,False,A10
+Stash Pro,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,1.42,False,A10
+Daak Vaak,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,1.09,False,A11
+Bab Louie & Co,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.7,False,A11
+RAD Lvng,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.48,False,A11
+Celsera,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.3,False,A11
+Lords of Fashion,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.24,False,A11
+Festaholic,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.08,False,A11
+Hola Candles,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.08,False,A11
+Kuelox,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.08,False,A11
+Soi Flamecraft,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.06,False,A11
+JingleCrafts,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.04,False,A11
+Shree Rakhi,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.04,False,A12
+Sumukhi,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.04,False,A12
+The Smart Shoppee,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.04,False,A12
+Babla Kites,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.02,False,A12
+Sammsara,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.0,False,A12
+artypillar,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.0,False,A12
+Bittoo,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.0,False,A12
+Craftizen Designs,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.0,False,A12
+Floryn,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.0,False,A12
+Gudiya Toys,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.0,False,A12
+kreations,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.0,False,A13
+Oasis Baklawa,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.0,False,A13
+Sapna,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.0,False,A13
+Shri Ganesha,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.0,False,A13
+skiindle,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.0,False,A13
+Star Toys India,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.0,False,A13
+The Sibling Affair,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.0,False,A13
+tradeft,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.0,False,A13
+Triban,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.0,False,A13
+Truly Tribal,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.0,False,A13
+Vibebling,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.0,False,A14
+Story @ Home,Wave 2 no match on Amazon,2.0,Home Furnishing,175.69,False,A14
+Leosoft,Wave 2 no match on Amazon,2.0,Home Furnishing,72.58,False,A14
+Kuber,Wave 2 no match on Amazon,2.0,Home Furnishing,70.56,False,A14
+The Wood White,Wave 2 no match on Amazon,2.0,Home Furnishing,28.69,False,A14
+The Fresh Livery,Wave 2 no match on Amazon,2.0,Home Furnishing,24.75,False,A14
+SleepRabbit,Wave 2 no match on Amazon,2.0,Home Furnishing,17.58,False,A14
+Habere India,Wave 2 no match on Amazon,2.0,Home Furnishing,15.7,False,A14
+Let's Vybe,Wave 2 no match on Amazon,2.0,Home Furnishing,5.94,False,A14
+Vidhyadevam,Wave 2 no match on Amazon,2.0,Home Furnishing,5.91,False,A14
+Zappfresh,Wave 2 no match on Amazon,2.0,Home Furnishing,4.08,False,A15
+Zedak,Wave 2 no match on Amazon,2.0,Home Furnishing,2.38,False,A15
+Shimmers,Wave 2 no match on Amazon,2.0,Home Furnishing,2.2,False,A15
+Kimjaly,Wave 2 no match on Amazon,2.0,Home Furnishing,2.04,False,A15
+Viva Rainwear,Wave 2 no match on Amazon,2.0,Home Furnishing,1.78,False,A15
+Elowen,Wave 2 no match on Amazon,2.0,Home Furnishing,1.68,False,A15
+DoctorTowels,Wave 2 no match on Amazon,2.0,Home Furnishing,1.58,False,A15
+Himeya,Wave 2 no match on Amazon,2.0,Home Furnishing,1.48,False,A15
+Imeco,Wave 2 no match on Amazon,2.0,Home Furnishing,1.39,False,A15
+Harrelz,Wave 2 no match on Amazon,2.0,Home Furnishing,1.04,False,A15
+Suntails,Wave 2 no match on Amazon,2.0,Home Furnishing,0.84,False,A16
+KVT Homes,Wave 2 no match on Amazon,2.0,Home Furnishing,0.61,False,A16
+Oxi Fresh,Wave 2 no match on Amazon,2.0,Home Furnishing,0.41,False,A16
+CoseePerfy,Wave 2 no match on Amazon,2.0,Home Furnishing,0.33,False,A16
+ReCleno,Wave 2 no match on Amazon,2.0,Home Furnishing,0.32,False,A16
+homeharmony,Wave 2 no match on Amazon,2.0,Home Furnishing,0.18,False,A16
+Smarthome,Wave 2 no match on Amazon,2.0,Home Furnishing,0.08,False,A16
+Himalaya Textiles,Wave 2 no match on Amazon,2.0,Home Furnishing,0.05,False,A16
+Leaf Medicals,Wave 2 no match on Amazon,2.0,Home Furnishing,0.04,False,A16
+Bioweaves,Wave 2 no match on Amazon,2.0,Home Furnishing,0.02,False,A16
+Bright Storey,Wave 2 no match on Amazon,2.0,Home Furnishing,0.02,False,A17
+Gaachi Home,Wave 2 no match on Amazon,2.0,Home Furnishing,0.02,False,A17
+Tom Uncle,Wave 2 no match on Amazon,2.0,Home Furnishing,0.02,False,A17
+SUSHIEL,Wave 2 no match on Amazon,2.0,Home Furnishing,0.01,False,A17
+Swadeshi Style,Wave 2 no match on Amazon,2.0,Home Furnishing,0.01,False,A17
+Chhavi,Wave 2 no match on Amazon,2.0,Home Furnishing,0.0,False,A17
+LAUTUS,Wave 2 no match on Amazon,2.0,Home Furnishing,0.0,False,A17
+rivika,Wave 2 no match on Amazon,2.0,Home Furnishing,0.0,False,A17
+Tara Sparkling Homes,Wave 2 no match on Amazon,2.0,Home Furnishing,0.0,False,A17
+The Blind Relief Association Delhi,Wave 2 no match on Amazon,2.0,Home Furnishing,0.0,False,A17
+Tulip Elite,Wave 2 no match on Amazon,2.0,Home Furnishing,0.0,False,A18
+Loreto - A Quality Linen,Wave 2 no match on Amazon,2.0,Home Furnishing,,False,A18
+Export House,Wave 2 no match on Amazon,2.0,Home Furnishing,,False,A18
+Florida- Dress your Home,Wave 2 no match on Amazon,2.0,Home Furnishing,,False,A18
+The Baby Atelier,Wave 2 no match on Amazon,2.0,Home Furnishing,,False,A18
+Address Home,Wave 2 no match on Amazon,2.0,Home Furnishing,,False,A18
+The Yellow Dwelling,Wave 2 no match on Amazon,2.0,Home Furnishing,,False,A18
+Homefil (farocean),Wave 2 no match on Amazon,2.0,Home Furnishing,,False,A18
+Jaipur Fabrics,Wave 2 no match on Amazon,2.0,Home Furnishing,,False,A18
+Swayam India,Wave 2 no match on Amazon,2.0,Home Furnishing,,False,A18
+Linenwala,Wave 2 no match on Amazon,2.0,Home Furnishing,,False,A19
+Tranque Bar,Wave 2 no match on Amazon,2.0,Home Furnishing,,False,A19
+Ascent Décor,Wave 2 no match on Amazon,2.0,Home Furnishing,,False,A19
+"Bellagio Homes
+(Proprietorship)",Wave 2 no match on Amazon,2.0,Home Furnishing,,False,A19
+Foam Home,Wave 2 no match on Amazon,2.0,Home Furnishing,,False,A19
+Surya Living,Wave 2 no match on Amazon,2.0,Home Furnishing,,False,A19
+Aurave Décor,Wave 2 no match on Amazon,2.0,Home Furnishing,,False,A19
+Restofit,Wave 2 no match on Amazon,2.0,Home Furnishing,,False,A19
+Purav Lights,Wave 2 no match on Amazon,2.0,Home Furnishing,,False,A19
+Cheston,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,0.79,False,A19
+Krishna Furniture,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A20
+The Artment Your Artistic Apa,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A20
+Exotic India Art,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A20
+Jainsons Emporio,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A20
+Dekor Company,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A20
+Maxima Kitchenware,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A20
+Habere India - All the Cultures,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A20
+Excel Home Decor,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A20
+Neo Craft,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A20
+Dtale Décor,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A20
+Vola Global,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A21
+Pollination,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A21
+Vibe Crafts,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A21
+Wall Curry,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A21
+Fabuliv,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A21
+Kotart/ Ranbo Art,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A21
+The next décor,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A21
+Truly Earthy,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A21
+Nebora Store,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A21
+Aesthesy,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A21
+Canvasora,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A22
+Orange tree,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A22
+The Flamingo Life,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A22
+Lakkadhaara,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A22
+Induscraft,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A22
+The Nacia,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A22
+Fusion Furnishing,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A22
+Terra Viva,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A22
+Beruru,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A22
+Fleck,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A22
+Nishara,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A23
+Koa Living/ GM Creation,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A23
+Artisttico,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A23
+Home Artisan,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A23
+Comfyhome Kitchen,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A23
+Décor by the way,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A23
+Living Shapes,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A23
+Nandini Agarbatti,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A23
+Balaji Incense,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A23
+Liberty Agarbathi,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A23
+Incense Hub Co,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A24
+Melting Aromas,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A24
+Shah Fragrance,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A24
+Filiska,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A24
+Home Canvas,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,False,A24
+Birch & co,Wave 1 no match on Amazon,1.0,Kitchen & Dining,71.00999999999999,False,A24
+Zenker,Wave 1 no match on Amazon,1.0,Kitchen & Dining,12.88,False,A24
+Tinums,Wave 1 no match on Amazon,1.0,Kitchen & Dining,11.8,False,A24
+Pichai,Wave 1 no match on Amazon,1.0,Kitchen & Dining,11.5,False,A24
+DeliBohemi,Wave 1 no match on Amazon,1.0,Kitchen & Dining,11.48,False,A24
+Kavi The Poetry-Art Project,Wave 1 no match on Amazon,1.0,Kitchen & Dining,10.38,False,A25
+bartique,Wave 1 no match on Amazon,1.0,Kitchen & Dining,6.28,False,A25
+Swastika,Wave 1 no match on Amazon,1.0,Kitchen & Dining,5.52,False,A25
+Snapple Appliances,Wave 1 no match on Amazon,1.0,Kitchen & Dining,4.73,False,A25
+Yellocut,Wave 1 no match on Amazon,1.0,Kitchen & Dining,3.74,False,A25
+Palak Greens,Wave 1 no match on Amazon,1.0,Kitchen & Dining,3.24,False,A25
+ITEMY,Wave 1 no match on Amazon,1.0,Kitchen & Dining,2.8,False,A25
+Dolfin,Wave 1 no match on Amazon,1.0,Kitchen & Dining,2.16,False,A25
+Vinayak,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.8600000000000001,False,A25
+Star Ever White,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.76,False,A25
+Claysmith,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.7,False,A26
+Stona,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.62,False,A26
+VarietyHome,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.54,False,A26
+Stehlen,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.09,False,A26
+yuging,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.06,False,A26
+Raffles,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.03,False,A26
+Umami Studio,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.01,False,A26
+Stac Pro,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.0,False,A26
+Bloomingdale's,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.0,False,A26
+casasunco,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.0,False,A26
+Leoron,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.0,False,A27
+Multibrand Combo,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.0,False,A27
+Shoppr Smart,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.0,False,A27
+sippin,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.0,False,A27
+Soham Collections,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A27
+SURYA PRABHA ENTERPRISES,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A27
+Rosh Cookwares,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A27
+Visalam Cookware,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A27
+Aristoplast,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A27
+Chef Story,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A27
+Diamond India,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A28
+Bestech,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A28
+True Ware,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A28
+Leo Metal Works,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A28
+Ramson Industries,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A28
+Roca Cookware,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A28
+Rudra Kitchen World Pvt Ltd,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A28
+Vinayak International Housewares Private Limited,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A28
+Nelcon Industries,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A28
+Navarasa Cookware,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A28
+Esspy,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A29
+80s Cookware,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A29
+OmiChef Cookware LLP,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A29
+Ariane,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A29
+Kaunteya,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A29
+Ski Plastoware,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A29
+Modern Quests,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A29
+The Himalayan Good Company,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A29
+Home4u,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A29
+Mora Taara,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A29
+PE Birds,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A30
+Isaaka,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A30
+Matrix Housewares,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A30
+Errai Homes,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A30
+Hazel Kitchenware,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A30
+Whites & Pastels,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A30
+Palak Houseware,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A30
+Sonu Cookware,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A30
+Livilon,Wave 1 no match on Amazon,1.0,Kitchen & Dining,,False,A30
+Signoraware,Wave 1 no match on Amazon,1.0,Kitchen Storage & Bottles,72.25,False,A30
+Oliveware,Wave 1 no match on Amazon,1.0,Kitchen Storage & Bottles,13.0,False,A31
+JuteS Eco,Wave 1 no match on Amazon,1.0,Kitchen Storage & Bottles,3.95,False,A31
+Utensila,Wave 1 no match on Amazon,1.0,Kitchen Storage & Bottles,0.24,False,A31
+khatana,Wave 1 no match on Amazon,1.0,Kitchen Storage & Bottles,0.14,False,A31
+Big Plastics,Wave 1 no match on Amazon,1.0,Kitchen Storage & Bottles,0.1,False,A31
+Boltsip,Wave 1 no match on Amazon,1.0,Kitchen Storage & Bottles,0.08,False,A31
+Cosmo Plastoware,Wave 1 no match on Amazon,1.0,Kitchen Storage & Bottles,0.04,False,A31
+Asian Plastoware,Wave 1 no match on Amazon,1.0,Kitchen Storage & Bottles,0.02,False,A31
+Ce Essentials,Wave 1 no match on Amazon,1.0,Kitchen Storage & Bottles,0.02,False,A31
+Hm International,Wave 1 no match on Amazon,1.0,Kitchen Storage & Bottles,0.02,False,A31
+Meliimelii,Wave 1 no match on Amazon,1.0,Kitchen Storage & Bottles,0.02,False,A32
+Keep-It-Fresh,Wave 1 no match on Amazon,1.0,Kitchen Storage & Bottles,0.0,False,A32
+Whitegold,Wave 1 no match on Amazon,1.0,Kitchen Storage & Bottles,0.0,False,A32
+Parax,Wave 2 no match on Amazon,2.0,Lighting & Electricals,146.43,False,A32
+Evaa Enterprises,Wave 2 no match on Amazon,2.0,Lighting & Electricals,23.19,False,A32
+Special You,Wave 2 no match on Amazon,2.0,Lighting & Electricals,20.87,False,A32
+Slainte,Wave 2 no match on Amazon,2.0,Lighting & Electricals,7.92,False,A32
+Adify,Wave 2 no match on Amazon,2.0,Lighting & Electricals,6.34,False,A32
+vibrantvibe,Wave 2 no match on Amazon,2.0,Lighting & Electricals,3.1,False,A32
+Rosha,Wave 2 no match on Amazon,2.0,Lighting & Electricals,1.86,False,A32
+Raybrite,Wave 2 no match on Amazon,2.0,Lighting & Electricals,1.3,False,A33
+Lefigaro,Wave 2 no match on Amazon,2.0,Lighting & Electricals,0.76,False,A33
+Suvilit,Wave 2 no match on Amazon,2.0,Lighting & Electricals,0.12,False,A33
+CHIBAU,Wave 2 no match on Amazon,2.0,Lighting & Electricals,0.08,False,A33
+My Pooja Box,Wave 2 no match on Amazon,2.0,Lighting & Electricals,0.04,False,A33
+Nostrae,Wave 2 no match on Amazon,2.0,Lighting & Electricals,0.02,False,A33
+Smiva,Wave 2 no match on Amazon,2.0,Lighting & Electricals,0.0,False,A33
+Happy Mail,Wave 3 no match on Amazon,3.0,Pooja,45.41,False,A33
+Gold Winner,Wave 3 no match on Amazon,3.0,Pooja,36.02,False,A33
+Swarajya,Wave 3 no match on Amazon,3.0,Pooja,21.540000000000003,False,A33
+Karpure,Wave 3 no match on Amazon,3.0,Pooja,19.29,False,A34
+Mangal Bhawan,Wave 3 no match on Amazon,3.0,Pooja,16.84,False,A34
+Jeevan Jyoti,Wave 3 no match on Amazon,3.0,Pooja,16.16,False,A34
+Phulwaa,Wave 3 no match on Amazon,3.0,Pooja,15.49,False,A34
+Divine Vibes,Wave 3 no match on Amazon,3.0,Pooja,13.89,False,A34
+Shubh Sanskaar,Wave 3 no match on Amazon,3.0,Pooja,10.16,False,A34
+Dehati Pushtak,Wave 3 no match on Amazon,3.0,Pooja,10.02,False,A34
+Dazzle,Wave 3 no match on Amazon,3.0,Pooja,6.5600000000000005,False,A34
+Gullak,Wave 3 no match on Amazon,3.0,Pooja,5.09,False,A34
+Devnidhi,Wave 3 no match on Amazon,3.0,Pooja,4.46,False,A34
+Nirmal,Wave 3 no match on Amazon,3.0,Pooja,4.12,False,A35
+Swell,Wave 3 no match on Amazon,3.0,Pooja,4.07,False,A35
+Shubhika,Wave 3 no match on Amazon,3.0,Pooja,3.02,False,A35
+Farmerr,Wave 3 no match on Amazon,3.0,Pooja,2.9,False,A35
+Sacredheart Crafts,Wave 3 no match on Amazon,3.0,Pooja,1.48,False,A35
+GG Copper,Wave 3 no match on Amazon,3.0,Pooja,1.36,False,A35
+Shri Samridhdhi,Wave 3 no match on Amazon,3.0,Pooja,1.32,False,A35
+Ssse Panchami,Wave 3 no match on Amazon,3.0,Pooja,1.24,False,A35
+Seetara,Wave 3 no match on Amazon,3.0,Pooja,1.1,False,A35
+Mayyur,Wave 3 no match on Amazon,3.0,Pooja,0.36,False,A35
+Bodh Gem and Crystals,Wave 3 no match on Amazon,3.0,Pooja,0.33,False,A36
+Ttyohar,Wave 3 no match on Amazon,3.0,Pooja,0.24,False,A36
+Ananth Mangalmai,Wave 3 no match on Amazon,3.0,Pooja,0.22,False,A36
+MyRoyals,Wave 3 no match on Amazon,3.0,Pooja,0.18,False,A36
+Smizzy,Wave 3 no match on Amazon,3.0,Pooja,0.18,False,A36
+Vijayalakshmi,Wave 3 no match on Amazon,3.0,Pooja,0.13,False,A36
+Silver Fiire,Wave 3 no match on Amazon,3.0,Pooja,0.12,False,A36
+Tiyu Traditions,Wave 3 no match on Amazon,3.0,Pooja,0.11,False,A36
+Panchami,Wave 3 no match on Amazon,3.0,Pooja,0.08,False,A36
+dealberg,Wave 3 no match on Amazon,3.0,Pooja,0.07,False,A36
+Swami Ji,Wave 3 no match on Amazon,3.0,Pooja,0.05,False,A37
+Dashakarma,Wave 3 no match on Amazon,3.0,Pooja,0.02,False,A37
+Cock Wow,Wave 3 no match on Amazon,3.0,Pooja,0.0,False,A37
+Eco Friend,Wave 3 no match on Amazon,3.0,Pooja,0.0,False,A37
+Janamaz,Wave 3 no match on Amazon,3.0,Pooja,0.0,False,A37
+Simdur,Wave 3 no match on Amazon,3.0,Pooja,0.0,False,A37
+Waaho,Wave 3 no match on Amazon,3.0,Pooja,0.0,False,A37
+Corength,Wave 4 no match on Amazon,4.0,Sports & Fitness,17.740000000000002,False,A37
+Pongori,Wave 4 no match on Amazon,4.0,Sports & Fitness,11.98,False,A37
+Confirtino,Wave 4 no match on Amazon,4.0,Sports & Fitness,6.21,False,A37
+Watko,Wave 4 no match on Amazon,4.0,Sports & Fitness,2.2,False,A38
+Outshock,Wave 4 no match on Amazon,4.0,Sports & Fitness,1.4,False,A38
+Canaveral,Wave 4 no match on Amazon,4.0,Sports & Fitness,1.36,False,A38
+Rockrider,Wave 4 no match on Amazon,4.0,Sports & Fitness,0.29,False,A38
+Anomeo,Wave 4 no match on Amazon,4.0,Sports & Fitness,0.16,False,A38
+Hipkoo,Wave 4 no match on Amazon,4.0,Sports & Fitness,0.12,False,A38
+Aptonia,Wave 4 no match on Amazon,4.0,Sports & Fitness,0.0,False,A38
+ARROW max,Wave 4 no match on Amazon,4.0,Sports & Fitness,0.0,False,A38
+Kalenji,Wave 4 no match on Amazon,4.0,Sports & Fitness,0.0,False,A38
+Octus,Wave 4 no match on Amazon,4.0,Sports & Fitness,0.0,False,A38
+sarefit,Wave 4 no match on Amazon,4.0,Sports & Fitness,0.0,False,A39
+silverage,Wave 4 no match on Amazon,4.0,Sports & Fitness,0.0,False,A39
+Ratnas,Wave 4 no match on Amazon,4.0,Stationery,9.82,False,A39
+Creativity for Kids,Wave 4 no match on Amazon,4.0,Stationery,5.3,False,A39
+Pureklen,Wave 4 no match on Amazon,4.0,Stationery,2.96,False,A39
+7stars,Wave 4 no match on Amazon,4.0,Stationery,1.9,False,A39
+varkaus,Wave 4 no match on Amazon,4.0,Stationery,1.26,False,A39
+Shinetoy,Wave 4 no match on Amazon,4.0,Stationery,0.72,False,A39
+Legend of Toys,Wave 4 no match on Amazon,4.0,Stationery,0.31,False,A39
+JoGenii,Wave 4 no match on Amazon,4.0,Stationery,0.28,False,A39
+Sposito,Wave 4 no match on Amazon,4.0,Stationery,0.21,False,A40
+Tinker Squad,Wave 4 no match on Amazon,4.0,Stationery,0.12,False,A40
+Rangeela,Wave 4 no match on Amazon,4.0,Stationery,0.08,False,A40
+Sterling,Wave 4 no match on Amazon,4.0,Stationery,0.01,False,A40
+Kk Umbrellas,Wave 3 no match on Amazon,3.0,Storage & Organisation,21.66,False,A40
+utilikart,Wave 3 no match on Amazon,3.0,Storage & Organisation,15.35,False,A40
+Simond,Wave 3 no match on Amazon,3.0,Storage & Organisation,5.9,False,A40
+Timberluxe,Wave 3 no match on Amazon,3.0,Storage & Organisation,4.42,False,A40
+Steelgrip,Wave 3 no match on Amazon,3.0,Storage & Organisation,2.82,False,A40
+ddesh,Wave 3 no match on Amazon,3.0,Storage & Organisation,1.3,False,A40
+MrRight,Wave 3 no match on Amazon,3.0,Storage & Organisation,0.5800000000000001,False,A41
+Beaute Secrets,Wave 3 no match on Amazon,3.0,Storage & Organisation,0.43,False,A41
+Jlt Basics,Wave 3 no match on Amazon,3.0,Storage & Organisation,0.28,False,A41
+Beautiliss,Wave 3 no match on Amazon,3.0,Storage & Organisation,0.15,False,A41
+Insight Cosmetics,Wave 3 no match on Amazon,3.0,Storage & Organisation,0.08,False,A41
+Lovechild,Wave 3 no match on Amazon,3.0,Storage & Organisation,0.08,False,A41
+Roots,Wave 3 no match on Amazon,3.0,Storage & Organisation,0.04,False,A41
+cozykare,Wave 3 no match on Amazon,3.0,Storage & Organisation,0.02,False,A41
+Polish Me Pretty,Wave 3 no match on Amazon,3.0,Storage & Organisation,0.01,False,A41
+Fablas,Wave 3 no match on Amazon,3.0,Storage & Organisation,0.0,False,A41
+Ifazah,Wave 3 no match on Amazon,3.0,Storage & Organisation,0.0,False,A42
+Mr Toolman,Wave 3 no match on Amazon,3.0,Storage & Organisation,0.0,False,A42
+Plush,Wave 3 no match on Amazon,3.0,Storage & Organisation,0.0,False,A42
+Anant Mangalmai,Wave 4 no match on Amazon,4.0,Unassigned,,False,A42
+Aspekt,Wave 4 no match on Amazon,4.0,Unassigned,,False,A42
+Black Box Papers,Wave 4 no match on Amazon,4.0,Unassigned,,False,A42
+Chalk & Chuckles,Wave 4 no match on Amazon,4.0,Unassigned,,False,A42
+Charming Touch,Wave 4 no match on Amazon,4.0,Unassigned,,False,A42
+Craft Bazar,Wave 4 no match on Amazon,4.0,Unassigned,,False,A42
+Dew Fresh,Wave 4 no match on Amazon,4.0,Unassigned,,False,A42
+Glimma,Wave 4 no match on Amazon,4.0,Unassigned,,False,A43
+Happinzo,Wave 4 no match on Amazon,4.0,Unassigned,,False,A43
+I-Care,Wave 4 no match on Amazon,4.0,Unassigned,,False,A43
+Indi Gear,Wave 4 no match on Amazon,4.0,Unassigned,,False,A43
+Keyroad,Wave 4 no match on Amazon,4.0,Unassigned,,False,A43
+Kramig,Wave 4 no match on Amazon,4.0,Unassigned,,False,A43
+Link Locks,Wave 4 no match on Amazon,4.0,Unassigned,,False,A43
+Misrek,Wave 4 no match on Amazon,4.0,Unassigned,,False,A43
+Mrs the Club,Wave 4 no match on Amazon,4.0,Unassigned,,False,A43
+POKAL,Wave 4 no match on Amazon,4.0,Unassigned,,False,A43
+ProCook,Wave 4 no match on Amazon,4.0,Unassigned,,False,A44
+Superspun,Wave 4 no match on Amazon,4.0,Unassigned,,False,A44
+The Green Chapter,Wave 4 no match on Amazon,4.0,Unassigned,,False,A44
+The Stone Aisle,Wave 4 no match on Amazon,4.0,Unassigned,,False,A44
+Trap Star,Wave 4 no match on Amazon,4.0,Unassigned,,False,A44
+Triphop,Wave 4 no match on Amazon,4.0,Unassigned,,False,A44
+UPHAR,Wave 4 no match on Amazon,4.0,Unassigned,,False,A44
+SPPL,Wave 1 no match on Amazon,1.0,Appliances,,True,AMZ (amazon.in lookup)
+Genius,Wave 4 no match on Amazon,4.0,"Bags, Travel & Apparel",0.08,True,AMZ (amazon.in lookup)
+Saaj,Wave 3 no match on Amazon,3.0,Bath & Laundry,17.3,True,AMZ (amazon.in lookup)
+Gimi,Wave 3 no match on Amazon,3.0,Bath & Laundry,0.0,True,AMZ (amazon.in lookup)
+Urgo,Wave 3 no match on Amazon,3.0,Cleaning & Household,342.84,True,AMZ (amazon.in lookup)
+10on,Wave 3 no match on Amazon,3.0,Cleaning & Household,116.11,True,AMZ (amazon.in lookup)
+UPC,Wave 3 no match on Amazon,3.0,Cleaning & Household,46.83,True,AMZ (amazon.in lookup)
+Rush,Wave 3 no match on Amazon,3.0,Cleaning & Household,41.97,True,AMZ (amazon.in lookup)
+Swype,Wave 3 no match on Amazon,3.0,Cleaning & Household,3.69,True,AMZ (amazon.in lookup)
+Ador,Wave 3 no match on Amazon,3.0,Cleaning & Household,1.12,True,AMZ (amazon.in lookup)
+itb,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.02,True,AMZ (amazon.in lookup)
+KLAP,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.01,True,AMZ (amazon.in lookup)
+Anil,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.0,True,AMZ (amazon.in lookup)
+SaveMore,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.0,True,AMZ (amazon.in lookup)
+Star,Wave 3 no match on Amazon,3.0,Cleaning & Household,0.0,True,AMZ (amazon.in lookup)
+Go Green,Wave 4 no match on Amazon,4.0,Gardening,0.04,True,AMZ (amazon.in lookup)
+Vipin,Wave 4 no match on Amazon,4.0,Gardening,0.04,True,AMZ (amazon.in lookup)
+mtl,Wave 4 no match on Amazon,4.0,Gardening,0.0,True,AMZ (amazon.in lookup)
+Rooted,Wave 4 no match on Amazon,4.0,Gardening,0.0,True,AMZ (amazon.in lookup)
+Doft,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,3.01,True,AMZ (amazon.in lookup)
+Koti,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.0,True,AMZ (amazon.in lookup)
+SR's,Wave 2 no match on Amazon,2.0,Home Decor & Gifting,0.0,True,AMZ (amazon.in lookup)
+KUQ,Wave 2 no match on Amazon,2.0,Home Furnishing,4.78,True,AMZ (amazon.in lookup)
+Minu,Wave 2 no match on Amazon,2.0,Home Furnishing,2.5,True,AMZ (amazon.in lookup)
+Park+,Wave 2 no match on Amazon,2.0,Home Furnishing,0.8099999999999999,True,AMZ (amazon.in lookup)
+Gab,Wave 2 no match on Amazon,2.0,Home Furnishing,0.18,True,AMZ (amazon.in lookup)
+B-NET,Wave 2 no match on Amazon,2.0,Home Furnishing,0.03,True,AMZ (amazon.in lookup)
+3R,Wave 2 no match on Amazon,2.0,Home Furnishing,0.0,True,AMZ (amazon.in lookup)
+Mohh,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,True,AMZ (amazon.in lookup)
+DSH,Wave 3 no match on Amazon,3.0,Home Improvement & Tools,,True,AMZ (amazon.in lookup)
+Gkd,Wave 1 no match on Amazon,1.0,Kitchen & Dining,8.4,True,AMZ (amazon.in lookup)
+nude,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.1,True,AMZ (amazon.in lookup)
+GHH,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.03,True,AMZ (amazon.in lookup)
+Nori,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.02,True,AMZ (amazon.in lookup)
+Heat,Wave 1 no match on Amazon,1.0,Kitchen & Dining,0.0,True,AMZ (amazon.in lookup)
+VVV,Wave 3 no match on Amazon,3.0,Pooja,130.8,True,AMZ (amazon.in lookup)
+Home Light,Wave 3 no match on Amazon,3.0,Pooja,5.6,True,AMZ (amazon.in lookup)
+Aime,Wave 3 no match on Amazon,3.0,Pooja,4.34,True,AMZ (amazon.in lookup)
+Pankh,Wave 3 no match on Amazon,3.0,Pooja,0.58,True,AMZ (amazon.in lookup)
+Giri,Wave 3 no match on Amazon,3.0,Pooja,0.0,True,AMZ (amazon.in lookup)
+FLX,Wave 4 no match on Amazon,4.0,Sports & Fitness,8.49,True,AMZ (amazon.in lookup)
+Zike,Wave 4 no match on Amazon,4.0,Sports & Fitness,1.0,True,AMZ (amazon.in lookup)
+Greenland,Wave 4 no match on Amazon,4.0,Sports & Fitness,0.0,True,AMZ (amazon.in lookup)
+Sss,Wave 4 no match on Amazon,4.0,Sports & Fitness,0.0,True,AMZ (amazon.in lookup)
+Millennium,Wave 4 no match on Amazon,4.0,Stationery,0.02,True,AMZ (amazon.in lookup)
+Enn,Wave 3 no match on Amazon,3.0,Storage & Organisation,0.28,True,AMZ (amazon.in lookup)
+Home Kit,Wave 3 no match on Amazon,3.0,Storage & Organisation,0.0,True,AMZ (amazon.in lookup)
+Sy,Wave 3 no match on Amazon,3.0,Storage & Organisation,0.0,True,AMZ (amazon.in lookup)
+Avro,Wave 4 no match on Amazon,4.0,Unassigned,,True,AMZ (amazon.in lookup)
+Bio,Wave 4 no match on Amazon,4.0,Unassigned,,True,AMZ (amazon.in lookup)
+Cock,Wave 4 no match on Amazon,4.0,Unassigned,,True,AMZ (amazon.in lookup)
+Edd,Wave 4 no match on Amazon,4.0,Unassigned,,True,AMZ (amazon.in lookup)
+Kalas,Wave 4 no match on Amazon,4.0,Unassigned,,True,AMZ (amazon.in lookup)
+Mata,Wave 4 no match on Amazon,4.0,Unassigned,,True,AMZ (amazon.in lookup)
+Trans,Wave 4 no match on Amazon,4.0,Unassigned,,True,AMZ (amazon.in lookup)
+Zep+,Wave 4 no match on Amazon,4.0,Unassigned,,True,AMZ (amazon.in lookup)
