@@ -44,7 +44,7 @@ Chef Story,Promoter rejected,Kitchenware & Cookware,Cookware,,chefstory,Master F
 KCL,To contact,Kitchenware & Cookware,Kitchen & Bakeware,,kcl,Master File,Kitchen Tools,found,9.9,1.13,100.0,54.0,Home & Kitchen,,0.0,,0.0,,,True
 Femora,CH rejected,Kitchenware & Cookware,Kitchen & Bakeware,DK,femora,Master File,Kitchen & Dining Needs,found,76.45,,100.0,74.0,Home & Kitchen,135.64,15.71,10.72,162.07,,,True
 Mikara,To contact,Appliances,Kitchen Appliances,,mikara,Master File,,found,18.08,,99.0,100.0,Home & Kitchen,,,,,,,True
-Nayasa,Promoter rejected,Home Improvement,Kitchen Storage & Organization,ST,nayasa,Master File,Cleaning Tools,found,271.69,,100.0,75.0,Home & Kitchen,424.12,19.74,10.92,454.78000000000003,,,True
+Nayasa,Promoter rejected,Home Improvement,Kitchen Storage & Organization,ST,nayasa,Master File,Cleaning Tools,found,269.19,,100.0,91.0,Home & Kitchen,424.12,19.74,10.92,454.78000000000003,,,True
 Pexpo,Promoter rejected,Kitchenware & Cookware,Drinkware,ST,pexpo,Master File,Bottles Flasks Tiffins,found,4.11,1.16,100.0,100.0,Home & Kitchen,,,,,,,True
 Rallison Appliances,Promoter rejected,Appliances,Kitchen Appliances,AN,rallisonappliances,Master File,,no selling listing,,,,,,,,,,,,True
 Oliveware,Promoter rejected,Home Improvement,Kitchen Storage & Organization,AN,oliveware,Master File,Kitchen & Dining Needs,no selling listing,,,,,,3.87,2.74,6.39,13.0,,,True
@@ -87,7 +87,7 @@ Bhalaria Metal Craft,CH rejected,Kitchenware & Cookware,Cookware,AN,bhalariameta
 Feroall,To contact,Kitchenware & Cookware,Cookware,,feroall,Master File,,found,0.23,,100.0,100.0,Home & Kitchen,,,,,,,True
 Trilonium,CH rejected,Kitchenware & Cookware,Cookware,DK,trilonium,Master File,,found,0.85,,85.0,100.0,Home & Kitchen,,,,,,,True
 True Ware,CH rejected,Kitchenware & Cookware,Cookware,DK,trueware,Master File,,no selling listing,,,,,,,,,,,,True
-Vaya Kitchenware,CH rejected,Kitchenware & Cookware,Drinkware,,vayakitchenware,Master File,Bottles Flasks Tiffins,found,57.3,,100.0,91.0,Home & Kitchen,,22.22,,22.22,,,True
+Vaya Kitchenware,CH rejected,Kitchenware & Cookware,Drinkware,,vayakitchenware,Master File,Bottles Flasks Tiffins,found,62.22,,99.0,97.0,Home & Kitchen,,22.22,,22.22,,,True
 Leo Metal Works,Promoter rejected,Kitchenware & Cookware,Cookware,DK,leometalworks,Master File,,no selling listing,,,,,,,,,,,,True
 Macclite,CH rejected,Kitchenware & Cookware,Cookware,ST,macclite,Master File,Cookware,found,0.76,,100.0,10.0,Home & Kitchen,,,23.78,23.78,,,True
 Clazkit,CH rejected,Home Improvement,Home Organization & Storage,AN,clazkit,Master File,Kitchen Tools,found,303.39,,100.0,94.0,Home & Kitchen,,226.96,1.67,228.63,,,True
@@ -103,23 +103,23 @@ Skyline,Promoter rejected,Appliances,Home Appliances,ST,skyline,Master File,,fou
 Stahl,Promoter rejected,Kitchenware & Cookware,Cookware,ST,stahl,Master File,,found,371.1,41.14,100.0,77.0,Home & Kitchen,,,,,,,True
 EHA,CH rejected,Home Improvement,Furniture,,eha,Master File,Glasses Cups Mugs,found,194.01,,98.0,70.0,Home & Kitchen,,0.19,17.63,17.82,,,True
 Ellementry,CH rejected,Kitchenware & Cookware,Kitchen & Bakeware,,ellementry,Master File,Kitchen & Dining Needs,found,21.99,,100.0,100.0,Home & Kitchen,0.06,0.9,0.12,1.08,,,True
-ExclusiveLane,CH rejected,Home Improvement,Wall Decor,AN,exclusivelane,Master File,Home Decor,found,133.0,,100.0,53.0,Home & Kitchen,18.54,5.96,,24.5,,,True
+ExclusiveLane,CH rejected,Home Improvement,Wall Decor,AN,exclusivelane,Master File,Home Decor,found,130.06,,99.0,74.0,Home & Kitchen,18.54,5.96,,24.5,,,True
 UPC,Promoter rejected,Kitchenware & Cookware,Cookware,ST,upc,Master File,Cleaning Tools,no selling listing,,,,,,46.83,,,46.83,,,True
 Maxima Kitchenware,Promoter rejected,Home Improvement,Kitchen Storage & Organization,ST,maximakitchenware,Master File,,no selling listing,,,,,,,,,,,,True
 Vinayak International Housewares Private Limited,Promoter rejected,Kitchenware & Cookware,Cookware,DK,vinayakinternationalhousewaresprivatelimited,Master File,,no selling listing,,,,,,,,,,,,True
-Nelcon Industries,Promoter rejected,Kitchenware & Cookware,Drinkware,DK,nelconindustries,Master File,,no selling listing,,,,,,,,,,,,True
+Nelcon Industries,Promoter rejected,Kitchenware & Cookware,Drinkware,DK,nelconindustries,Master File,,found,0.13,,100.0,100.0,Home & Kitchen,,,,,,,True
 SPPL,CH rejected,Appliances,Home Appliances,ST,sppl,Master File,,no selling listing,,,,,,,,,,,,True
 LONGWAY,Promoter rejected,Appliances,Home Appliances,ST,longway,Master File,Gas Stove & Accessories,found,1369.48,,100.0,94.0,Home & Kitchen,,,249.88,249.88,,,True
-Navarasa Cookware,CH rejected,Kitchenware & Cookware,Cookware,DK,navarasacookware,Master File,,no selling listing,,,,,,,,,,,,True
+Navarasa Cookware,CH rejected,Kitchenware & Cookware,Cookware,DK,navarasacookware,Master File,,found,2.04,,100.0,100.0,Home & Kitchen,,,,,,,True
 TEX-RO,Currently interacting,Home Improvement,Home Organization & Storage,DK,texro,Master File,Appliances,found,701.11,50.26,100.0,40.0,Home & Kitchen,0.0,0.02,0.7,0.72,,,True
 Lukzer,Promoter rejected,Home Improvement,Furniture,ST,lukzer,Master File,,found,989.43,62.0,100.0,35.0,Home & Kitchen,,,,,,,True
 Solara,Promoter rejected,Appliances,Kitchen Appliances,ST,solara,Master File,Cookware,found,2969.91,,100.0,95.0,Home & Kitchen,50.48,51.74,5.75,107.97,,,True
 Tekavo,Currently interacting,Home Improvement,Furniture,DK,tekavo,Master File,,found,138.0,,100.0,100.0,Home & Kitchen,,,,,tekavo,,True
-Homemonde,Promoter rejected,Home Furnishings,Bedding & Mattresses,ST,homemonde,Master File,Home Furnishing,found,284.5,,100.0,68.0,Home & Kitchen,20.84,,,20.84,,,True
+Homemonde,Promoter rejected,Home Furnishings,Bedding & Mattresses,ST,homemonde,Master File,Home Furnishing,found,286.31,,100.0,75.0,Home & Kitchen,20.84,,,20.84,,,True
 DesiDiya,Promoter rejected,Home Improvement,Home Decor,ST,desidiya,Master File,Home Decor,found,1380.54,,100.0,60.0,Home & Kitchen,588.08,307.71,199.9,1095.69,desidiya,,True
 Linenwala,Promoter rejected,Home Furnishings,Bedding & Mattresses,ST,linenwala,Master File,,no selling listing,,,,,,,,,,,,True
 Callas,Currently interacting,Home Improvement,Furniture,AN,callas,Master File,,found,437.78,38.58,100.0,2.0,Home & Kitchen,,,,,,,True
-Esspy,CH rejected,Kitchenware & Cookware,Cookware,AN,esspy,Master File,,no selling listing,,,,,,,,,,,,True
+Esspy,CH rejected,Kitchenware & Cookware,Cookware,AN,esspy,Master File,,found,3.37,,100.0,100.0,Home & Kitchen,,,,,,,True
 Bathla,CH rejected,Home Improvement,Home Organization & Storage,AN,bathla,Master File,Gardening,found,317.16,,100.0,68.0,Home Improvement,106.12,34.46,25.34,165.92000000000002,,,True
 Kreme Cookware,CH rejected,Kitchenware & Cookware,Cookware,ST,kremecookware,Master File,,found,22.32,2.54,100.0,93.0,Home & Kitchen,,,,,,,True
 Hokipo,Onboarded,Home Furnishings,Curtains & Upholstery,,hokipo,Master File,,found,445.24,23.26,100.0,74.0,Home & Kitchen,,,,,hokipo,,True
@@ -170,7 +170,7 @@ Spread - Spain,Promoter rejected,Home Furnishings,Bedding & Mattresses,,spreadsp
 Nanobot,Reached out & no response,Kitchenware & Cookware,Drinkware,DK,nanobot,Master File,,found,1.11,,100.0,100.0,Home & Kitchen,,,,,,,True
 "Bellagio Homes
 (Proprietorship)",Promoter rejected,Home Furnishings,Bedding & Mattresses,ST,bellagiohomesproprietorship,Master File,,no selling listing,,,,,,,,,,,,True
-OmiChef Cookware LLP,CH rejected,Kitchenware & Cookware,Cookware,DK,omichefcookwarellp,Master File,,no selling listing,,,,,,,,,,,,True
+OmiChef Cookware LLP,CH rejected,Kitchenware & Cookware,Cookware,DK,omichefcookwarellp,Master File,,found,7.19,,100.0,100.0,Home & Kitchen,,,,,,,True
 Atlasware,Promoter rejected,Kitchenware & Cookware,Cookware,DK,atlasware,Master File,,found,4.09,,99.0,100.0,Home & Kitchen,,,,,,,True
 Saral Home,Promoter rejected,Home Furnishings,Rugs & Carpets,DK,saralhome,Master File,Home Furnishing,found,0.25,,,0.0,,24.86,,1.04,25.9,,,True
 Darkpyro,Promoter rejected,Home Improvement,Lighting,DK,darkpyro,Master File,,found,12.08,,100.0,100.0,Home & Kitchen,,,,,,,True
@@ -235,7 +235,7 @@ Blluex,Reached out & no response,Kitchenware & Cookware,Serveware & Tableware,DK
 Mohh,Reached out & no response,Home Improvement,Furniture,DK,mohh,Master File,,no selling listing,,,,,,,,,,,,True
 Matrix Housewares,Reached out & no response,Kitchenware & Cookware,Cookware,DK,matrixhousewares,Master File,,no selling listing,,,,,,,,,,,,True
 Crockwitty,Contact NA,Kitchenware & Cookware,Serveware & Tableware,,crockwitty,Master File,,found,3.31,,100.0,100.0,Home & Kitchen,,,,,,,True
-Errai Homes,To contact,Kitchenware & Cookware,Serveware & Tableware,,erraihomes,Master File,,no selling listing,,,,,,,,,,,,True
+Errai Homes,To contact,Kitchenware & Cookware,Serveware & Tableware,,erraihomes,Master File,,found,0.56,,100.0,100.0,Home & Kitchen,,,,,,,True
 Hazel Kitchenware,Currently interacting,Kitchenware & Cookware,Kitchen Storage & Organization,DJ,hazelkitchenware,Master File,,no selling listing,,,,,,,,,,,,True
 Whites & Pastels,Reached out & no response,Kitchenware & Cookware,Serveware & Tableware,DK,whitespastels,Master File,,no selling listing,,,,,,,,,,,,True
 Palak Houseware,To contact,Kitchenware & Cookware,Kitchen Storage & Organization,,palakhouseware,Master File,,no selling listing,,,,,,,,,,,,True

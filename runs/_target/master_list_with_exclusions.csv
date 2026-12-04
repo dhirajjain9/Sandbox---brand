@@ -46,7 +46,7 @@ Chef Story,Promoter rejected,Kitchenware & Cookware,Cookware,,chefstory,Master F
 KCL,To contact,Kitchenware & Cookware,Kitchen & Bakeware,,kcl,Master File,Kitchen Tools,found,9.9,1.13,100.0,54.0,Home & Kitchen,,0.0,,0.0,,,True
 Femora,CH rejected,Kitchenware & Cookware,Kitchen & Bakeware,DK,femora,Master File,Kitchen & Dining Needs,found,76.45,,100.0,74.0,Home & Kitchen,135.64,15.71,10.72,162.07,,,True
 Mikara,To contact,Appliances,Kitchen Appliances,,mikara,Master File,,found,18.08,,99.0,100.0,Home & Kitchen,,,,,,,True
-Nayasa,Promoter rejected,Home Improvement,Kitchen Storage & Organization,ST,nayasa,Master File,Cleaning Tools,found,271.69,,100.0,75.0,Home & Kitchen,424.12,19.74,10.92,454.78000000000003,,,True
+Nayasa,Promoter rejected,Home Improvement,Kitchen Storage & Organization,ST,nayasa,Master File,Cleaning Tools,found,269.19,,100.0,91.0,Home & Kitchen,424.12,19.74,10.92,454.78000000000003,,,True
 Pexpo,Promoter rejected,Kitchenware & Cookware,Drinkware,ST,pexpo,Master File,Bottles Flasks Tiffins,found,4.11,1.16,100.0,100.0,Home & Kitchen,,,,,,,True
 Rallison Appliances,Promoter rejected,Appliances,Kitchen Appliances,AN,rallisonappliances,Master File,,no selling listing,,,,,,,,,,,,True
 Oliveware,Promoter rejected,Home Improvement,Kitchen Storage & Organization,AN,oliveware,Master File,Kitchen & Dining Needs,no selling listing,,,,,,3.87,2.74,6.39,13.0,,,True
@@ -90,7 +90,7 @@ Bhalaria Metal Craft,CH rejected,Kitchenware & Cookware,Cookware,AN,bhalariameta
 Feroall,To contact,Kitchenware & Cookware,Cookware,,feroall,Master File,,found,0.23,,100.0,100.0,Home & Kitchen,,,,,,,True
 Trilonium,CH rejected,Kitchenware & Cookware,Cookware,DK,trilonium,Master File,,found,0.85,,85.0,100.0,Home & Kitchen,,,,,,,True
 True Ware,CH rejected,Kitchenware & Cookware,Cookware,DK,trueware,Master File,,no selling listing,,,,,,,,,,,,True
-Vaya Kitchenware,CH rejected,Kitchenware & Cookware,Drinkware,,vayakitchenware,Master File,Bottles Flasks Tiffins,found,57.3,,100.0,91.0,Home & Kitchen,,22.22,,22.22,,,True
+Vaya Kitchenware,CH rejected,Kitchenware & Cookware,Drinkware,,vayakitchenware,Master File,Bottles Flasks Tiffins,found,62.22,,99.0,97.0,Home & Kitchen,,22.22,,22.22,,,True
 Leo Metal Works,Promoter rejected,Kitchenware & Cookware,Cookware,DK,leometalworks,Master File,,no selling listing,,,,,,,,,,,,True
 Macclite,CH rejected,Kitchenware & Cookware,Cookware,ST,macclite,Master File,Cookware,found,0.76,,100.0,10.0,Home & Kitchen,,,23.78,23.78,,,True
 Clazkit,CH rejected,Home Improvement,Home Organization & Storage,AN,clazkit,Master File,Kitchen Tools,found,303.39,,100.0,94.0,Home & Kitchen,,226.96,1.67,228.63,,,True
@@ -106,23 +106,23 @@ Skyline,Promoter rejected,Appliances,Home Appliances,ST,skyline,Master File,,fou
 Stahl,Promoter rejected,Kitchenware & Cookware,Cookware,ST,stahl,Master File,,found,371.1,41.14,100.0,77.0,Home & Kitchen,,,,,,,True
 EHA,CH rejected,Home Improvement,Furniture,,eha,Master File,Glasses Cups Mugs,found,194.01,,98.0,70.0,Home & Kitchen,,0.19,17.63,17.82,,,True
 Ellementry,CH rejected,Kitchenware & Cookware,Kitchen & Bakeware,,ellementry,Master File,Kitchen & Dining Needs,found,21.99,,100.0,100.0,Home & Kitchen,0.06,0.9,0.12,1.08,,,True
-ExclusiveLane,CH rejected,Home Improvement,Wall Decor,AN,exclusivelane,Master File,Home Decor,found,133.0,,100.0,53.0,Home & Kitchen,18.54,5.96,,24.5,,,True
+ExclusiveLane,CH rejected,Home Improvement,Wall Decor,AN,exclusivelane,Master File,Home Decor,found,130.06,,99.0,74.0,Home & Kitchen,18.54,5.96,,24.5,,,True
 UPC,Promoter rejected,Kitchenware & Cookware,Cookware,ST,upc,Master File,Cleaning Tools,no selling listing,,,,,,46.83,,,46.83,,,True
 Maxima Kitchenware,Promoter rejected,Home Improvement,Kitchen Storage & Organization,ST,maximakitchenware,Master File,,no selling listing,,,,,,,,,,,,True
 Vinayak International Housewares Private Limited,Promoter rejected,Kitchenware & Cookware,Cookware,DK,vinayakinternationalhousewaresprivatelimited,Master File,,no selling listing,,,,,,,,,,,,True
-Nelcon Industries,Promoter rejected,Kitchenware & Cookware,Drinkware,DK,nelconindustries,Master File,,no selling listing,,,,,,,,,,,,True
+Nelcon Industries,Promoter rejected,Kitchenware & Cookware,Drinkware,DK,nelconindustries,Master File,,found,0.13,,100.0,100.0,Home & Kitchen,,,,,,,True
 SPPL,CH rejected,Appliances,Home Appliances,ST,sppl,Master File,,no selling listing,,,,,,,,,,,,True
 LONGWAY,Promoter rejected,Appliances,Home Appliances,ST,longway,Master File,Gas Stove & Accessories,found,1369.48,,100.0,94.0,Home & Kitchen,,,249.88,249.88,,,True
-Navarasa Cookware,CH rejected,Kitchenware & Cookware,Cookware,DK,navarasacookware,Master File,,no selling listing,,,,,,,,,,,,True
+Navarasa Cookware,CH rejected,Kitchenware & Cookware,Cookware,DK,navarasacookware,Master File,,found,2.04,,100.0,100.0,Home & Kitchen,,,,,,,True
 TEX-RO,Currently interacting,Home Improvement,Home Organization & Storage,DK,texro,Master File,Appliances,found,701.11,50.26,100.0,40.0,Home & Kitchen,0.0,0.02,0.7,0.72,,,True
 Lukzer,Promoter rejected,Home Improvement,Furniture,ST,lukzer,Master File,,found,989.43,62.0,100.0,35.0,Home & Kitchen,,,,,,,True
 Solara,Promoter rejected,Appliances,Kitchen Appliances,ST,solara,Master File,Cookware,found,2969.91,,100.0,95.0,Home & Kitchen,50.48,51.74,5.75,107.97,,,True
 Tekavo,Currently interacting,Home Improvement,Furniture,DK,tekavo,Master File,,found,138.0,,100.0,100.0,Home & Kitchen,,,,,tekavo,,True
-Homemonde,Promoter rejected,Home Furnishings,Bedding & Mattresses,ST,homemonde,Master File,Home Furnishing,found,284.5,,100.0,68.0,Home & Kitchen,20.84,,,20.84,,,True
+Homemonde,Promoter rejected,Home Furnishings,Bedding & Mattresses,ST,homemonde,Master File,Home Furnishing,found,286.31,,100.0,75.0,Home & Kitchen,20.84,,,20.84,,,True
 DesiDiya,Promoter rejected,Home Improvement,Home Decor,ST,desidiya,Master File,Home Decor,found,1380.54,,100.0,60.0,Home & Kitchen,588.08,307.71,199.9,1095.69,desidiya,,True
 Linenwala,Promoter rejected,Home Furnishings,Bedding & Mattresses,ST,linenwala,Master File,,no selling listing,,,,,,,,,,,,True
 Callas,Currently interacting,Home Improvement,Furniture,AN,callas,Master File,,found,437.78,38.58,100.0,2.0,Home & Kitchen,,,,,,,True
-Esspy,CH rejected,Kitchenware & Cookware,Cookware,AN,esspy,Master File,,no selling listing,,,,,,,,,,,,True
+Esspy,CH rejected,Kitchenware & Cookware,Cookware,AN,esspy,Master File,,found,3.37,,100.0,100.0,Home & Kitchen,,,,,,,True
 Bathla,CH rejected,Home Improvement,Home Organization & Storage,AN,bathla,Master File,Gardening,found,317.16,,100.0,68.0,Home Improvement,106.12,34.46,25.34,165.92000000000002,,,True
 Kreme Cookware,CH rejected,Kitchenware & Cookware,Cookware,ST,kremecookware,Master File,,found,22.32,2.54,100.0,93.0,Home & Kitchen,,,,,,,True
 Hokipo,Onboarded,Home Furnishings,Curtains & Upholstery,,hokipo,Master File,,found,445.24,23.26,100.0,74.0,Home & Kitchen,,,,,hokipo,,True
@@ -174,7 +174,7 @@ Spread - Spain,Promoter rejected,Home Furnishings,Bedding & Mattresses,,spreadsp
 Nanobot,Reached out & no response,Kitchenware & Cookware,Drinkware,DK,nanobot,Master File,,found,1.11,,100.0,100.0,Home & Kitchen,,,,,,,True
 "Bellagio Homes
 (Proprietorship)",Promoter rejected,Home Furnishings,Bedding & Mattresses,ST,bellagiohomesproprietorship,Master File,,no selling listing,,,,,,,,,,,,True
-OmiChef Cookware LLP,CH rejected,Kitchenware & Cookware,Cookware,DK,omichefcookwarellp,Master File,,no selling listing,,,,,,,,,,,,True
+OmiChef Cookware LLP,CH rejected,Kitchenware & Cookware,Cookware,DK,omichefcookwarellp,Master File,,found,7.19,,100.0,100.0,Home & Kitchen,,,,,,,True
 Atlasware,Promoter rejected,Kitchenware & Cookware,Cookware,DK,atlasware,Master File,,found,4.09,,99.0,100.0,Home & Kitchen,,,,,,,True
 Saral Home,Promoter rejected,Home Furnishings,Rugs & Carpets,DK,saralhome,Master File,Home Furnishing,found,0.25,,,0.0,,24.86,,1.04,25.9,,,True
 Darkpyro,Promoter rejected,Home Improvement,Lighting,DK,darkpyro,Master File,,found,12.08,,100.0,100.0,Home & Kitchen,,,,,,,True
@@ -241,7 +241,7 @@ Blluex,Reached out & no response,Kitchenware & Cookware,Serveware & Tableware,DK
 Mohh,Reached out & no response,Home Improvement,Furniture,DK,mohh,Master File,,no selling listing,,,,,,,,,,,,True
 Matrix Housewares,Reached out & no response,Kitchenware & Cookware,Cookware,DK,matrixhousewares,Master File,,no selling listing,,,,,,,,,,,,True
 Crockwitty,Contact NA,Kitchenware & Cookware,Serveware & Tableware,,crockwitty,Master File,,found,3.31,,100.0,100.0,Home & Kitchen,,,,,,,True
-Errai Homes,To contact,Kitchenware & Cookware,Serveware & Tableware,,erraihomes,Master File,,no selling listing,,,,,,,,,,,,True
+Errai Homes,To contact,Kitchenware & Cookware,Serveware & Tableware,,erraihomes,Master File,,found,0.56,,100.0,100.0,Home & Kitchen,,,,,,,True
 Hazel Kitchenware,Currently interacting,Kitchenware & Cookware,Kitchen Storage & Organization,DJ,hazelkitchenware,Master File,,no selling listing,,,,,,,,,,,,True
 Whites & Pastels,Reached out & no response,Kitchenware & Cookware,Serveware & Tableware,DK,whitespastels,Master File,,no selling listing,,,,,,,,,,,,True
 Palak Houseware,To contact,Kitchenware & Cookware,Kitchen Storage & Organization,,palakhouseware,Master File,,no selling listing,,,,,,,,,,,,True
@@ -340,7 +340,7 @@ PURE,To contact,Appliances,Home Appliances,,pure,Master File,,found,1.48,0.18,0.
 1st Step,,,,,1ststep,Quick commerce only,Home Furnishing,found,28.95,,0.0,100.0,Baby,,0.0,,0.0,,Mostly non-home on Amazon: Baby (review after wave 4),False
 2mech,,,,,2mech,Quick commerce only,Kitchen Storage,found,0.05,0.0,,0.0,,,,15.72,15.72,,,True
 2OOLS,,,,,2ools,Quick commerce only,Utility & Tools,found,5.84,,0.0,100.0,Health & Personal Care,,0.0,,0.0,,Mostly non-home on Amazon: Health & Personal Care (review after wave 4),False
-3M,,,,,3m,Quick commerce only,Home Furnishing,not queried,,,,,,,,1.02,1.02,,Listed: 3M,False
+3M,,,,,3m,Quick commerce only,Home Furnishing,found,300.1,,9.0,100.0,Car & Motorbike,,,1.02,1.02,,Listed: 3M,False
 3R,,,,,3r,Quick commerce only,Home Furnishing,no selling listing,,,,,,,,0.0,0.0,,,True
 4700BC,,,,,4700bc,Quick commerce only,Festive Gifting,found,70.21,,0.0,100.0,Grocery & Gourmet Foods,0.0,,,0.0,,Mostly non-home on Amazon: Grocery & Gourmet Foods (review after wave 4),False
 7stars,,,,,7stars,Quick commerce only,Stationery Needs,no selling listing,,,,,,1.9,,,1.9,,,True
@@ -382,7 +382,7 @@ Amul,,,,,amul,Quick commerce only,Pooja Needs,not queried,,,,,,11.31,,2.92,14.23
 Anandam,,,,,anandam,Quick commerce only,Pooja & Worship Needs,found,0.62,,0.0,100.0,Jewellery,,,0.55,0.55,,Mostly non-home on Amazon: Jewellery (review after wave 4),False
 Ananth Mangalmai,,,,,ananthmangalmai,Quick commerce only,Pooja & Worship Needs,no selling listing,,,,,,,,0.22,0.22,,,True
 Anant Mangalmai,,,,,anantmangalmai,Quick commerce only,Pooja & Worship Needs,no selling listing,,,,,,,,,,,,True
-Anchor,,,,,anchor,Quick commerce only,Home Appliances,not queried,,,,,,,,1.72,1.72,,Established (workbook),False
+Anchor,,,,,anchor,Quick commerce only,Home Appliances,found,75.64,,76.0,100.0,Home Improvement,,,1.72,1.72,,Established (workbook),False
 Anil,,,,,anil,Quick commerce only,Cleaning Tools,no selling listing,,,,,,0.0,,,0.0,,,True
 Anomeo,,,,,anomeo,Quick commerce only,Sports & Fitness,no selling listing,,,,,,0.16,,,0.16,,,True
 Ant Esports,,,,,antesports,Quick commerce only,Appliances,found,505.69,,100.0,0.0,Home & Kitchen,217.12,,,217.12,,No product fit (electronics/gaming),False
@@ -405,7 +405,7 @@ Artisyn,,,,,artisyn,Quick commerce only,Home Decor,no selling listing,,,,,,21.48
 Art of Puja,,,,,artofpuja,Quick commerce only,Pooja Needs,found,0.47,,100.0,100.0,Home & Kitchen,,0.07,,0.07,,,True
 artypillar,,,,,artypillar,Quick commerce only,Home Decor,no selling listing,,,,,,,0.0,,0.0,,,True
 Asahi Kasei,,,,,asahikasei,Quick commerce only,Tissues & Disposables,found,0.28,,0.0,100.0,Health & Personal Care,,,0.4,0.4,,Listed: Asahi Kasei,False
-Asian Paints,,,,,asianpaints,Quick commerce only,Bathware & Laundry,not queried,,,,,,,5.68,,5.68,,Listed: Asian Paints,False
+Asian Paints,,,,,asianpaints,Quick commerce only,Bathware & Laundry,found,37.28,,62.0,100.0,Home Improvement,,5.68,,5.68,,Listed: Asian Paints,False
 Asian Plastoware,,,,,asianplastoware,Quick commerce only,Plates Bowls Crockery,no selling listing,,,,,,,0.0,0.02,0.02,,,True
 Aspekt,,,,,aspekt,Quick commerce only,Utility & Tools,no selling listing,,,,,,,,,,,,True
 Assassin's Creed,,,,,assassinscreed,Quick commerce only,Appliances,no selling listing,,,,,,0.08,,,0.08,,Listed: Ubisoft,False
@@ -480,7 +480,7 @@ boAt,,,,,boat,Quick commerce only,Powerbanks Chargers Cables,found,5539.16,,,0.0
 Bodh Gem and Crystals,,,,,bodhgemandcrystals,Quick commerce only,Pooja & Worship Needs,no selling listing,,,,,,,,0.33,0.33,,,True
 Bodyband,,,,,bodyband,Quick commerce only,Sports & Gym,found,22.86,,0.0,100.0,Clothing & Accessories,1.23,0.15,,1.38,,Mostly non-home on Amazon: Clothing & Accessories (review after wave 4),False
 Bohofy,,,,,bohofy,Quick commerce only,Home Decor,found,0.54,,100.0,100.0,Home & Kitchen,,6.99,,6.99,,,True
-Boldfit,,,,,boldfit,Quick commerce only,Appliances,found,2673.28,,100.0,1.0,Home & Kitchen,957.49,23.95,,981.44,,Established (workbook),False
+Boldfit,,,,,boldfit,Quick commerce only,Appliances,found,3525.97,,2.0,77.0,Clothing & Accessories,957.49,23.95,,981.44,,Established (workbook),False
 Boltsip,,,,,boltsip,Quick commerce only,Bottles Flasks Tiffins,no selling listing,,,,,,,0.08,,0.08,,,True
 Bombae,,,,,bombae,Quick commerce only,Appliances,found,279.97,,,0.0,,140.24,3.9,,144.14000000000001,,,True
 Bombay Greens,,,,,bombaygreens,Quick commerce only,"Flowers, Plants & Gardening",no selling listing,,,,,,0.03,,,0.03,,,True
@@ -555,7 +555,7 @@ Coco Crush,,,,,cococrush,Quick commerce only,Utility & Tools,found,12.63,,0.0,10
 Colorbar,,,,,colorbar,Quick commerce only,Utility & Tools,found,41.8,,0.0,100.0,Beauty,,0.0,,0.0,,Mostly non-home on Amazon: Beauty (review after wave 4),False
 Colors Queen,,,,,colorsqueen,Quick commerce only,Utility & Tools,found,60.94,,0.0,100.0,Beauty,,1.18,,1.18,,Mostly non-home on Amazon: Beauty (review after wave 4),False
 Confirtino,,,,,confirtino,Quick commerce only,Sports & Fitness,no selling listing,,,,,,6.21,,,6.21,,,True
-Contigo,,,,,contigo,Quick commerce only,Bottles Flasks Tiffins,not queried,,,,,,,7.27,,7.27,,Listed: Newell Brands,False
+Contigo,,,,,contigo,Quick commerce only,Bottles Flasks Tiffins,found,15.08,,91.0,100.0,Home & Kitchen,,7.27,,7.27,,Listed: Newell Brands,False
 Cookwell,,,,,cookwell,Quick commerce only,Appliances,found,616.12,,100.0,99.0,Home & Kitchen,32.88,,13.3,46.18000000000001,,Established (workbook),False
 Corelle,,,,,corelle,Quick commerce only,Plates Bowls Crockery,found,60.22,,100.0,100.0,Home & Kitchen,,0.39,,0.39,,,True
 Corength,,,,,corength,Quick commerce only,Kitchen & Dining Needs,no selling listing,,,,,,16.12,1.62,,17.740000000000002,,,True
@@ -577,7 +577,7 @@ Creeva,,,,,creeva,Quick commerce only,Home Furnishing,found,12.44,,96.0,100.0,Ho
 Cristal D'Arques,,,,,cristaldarques,Quick commerce only,Barware,found,1.12,,100.0,100.0,Home & Kitchen,,0.02,,0.02,,,True
 Crompton,,,,,crompton,Quick commerce only,Home Appliances,found,4237.09,,100.0,90.0,Home & Kitchen,98.45,58.92,27.0,184.37,,Established (workbook),False
 crownsy,,,,,crownsy,Quick commerce only,Bathware & Laundry,no selling listing,,,,,,,0.6,,0.6,,,True
-Cult,,,,,cult,Quick commerce only,Home Furnishing,found,996.43,,100.0,1.0,Home & Kitchen,1.82,25.8,,27.62,,Established (workbook),False
+Cult,,,,,cult,Quick commerce only,Home Furnishing,found,890.68,,2.0,70.0,"Sports, Fitness & Outdoors",1.82,25.8,,27.62,,Established (workbook),False
 Curaa,,,,,curaa,Quick commerce only,Home Furnishing,no selling listing,,,,,,,0.03,3.22,3.25,,,True
 Cureskin,,,,,cureskin,Quick commerce only,Utility & Tools,found,68.23,,0.0,100.0,Beauty,,0.74,,0.74,,Mostly non-home on Amazon: Beauty (review after wave 4),False
 CutTales,,,,,cuttales,Quick commerce only,Kitchen & Dining Needs,found,0.04,,,0.0,,33.02,,,33.02,,,True
@@ -621,13 +621,13 @@ Dr. Bio,,,,,drbio,Quick commerce only,Jars Containers Holders,found,0.36,,10.0,1
 Dreamland,,,,,dreamland,Quick commerce only,Stationery & Crafts,found,4.79,,0.0,100.0,Books,,,0.06,0.06,,Mostly non-home on Amazon: Books (review after wave 4),False
 Dreamscape,,,,,dreamscape,Quick commerce only,Home Furnishing,found,32.66,,100.0,100.0,Home & Kitchen,,0.18,,0.18,,,True
 Dream Weaverz,,,,,dreamweaverz,Quick commerce only,Home Furnishing,found,27.41,,100.0,77.0,Home & Kitchen,,37.89,0.08,37.97,,,True
-Dr. Fixit,,,,,drfixit,Quick commerce only,Utility & Tools,not queried,,,,,,,4.03,,4.03,,Listed: Pidilite,False
+Dr. Fixit,,,,,drfixit,Quick commerce only,Utility & Tools,found,73.16,,31.0,100.0,Industrial & Scientific,,4.03,,4.03,,Listed: Pidilite,False
 DroliaFresh,,,,,droliafresh,Quick commerce only,Cleaning Tools,found,5.16,,33.0,100.0,Car & Motorbike,13.85,0.43,,14.28,,Mostly non-home on Amazon: Car & Motorbike (review after wave 4),False
 Dr Physio,,,,,drphysio,Quick commerce only,Appliances,found,301.44,,,0.0,,198.96,,,198.96,,,True
 Dr Trust,,,,,drtrust,Quick commerce only,Appliances,found,619.17,,100.0,6.0,Home & Kitchen,134.61,,,134.61,,Established (well-known),False
 Dubstep,,,,,dubstep,Quick commerce only,Appliances,found,107.05,,,0.0,,12.7,34.84,,47.540000000000006,,No product fit (electronics/gaming),False
 Dunlop,,,,,dunlop,Quick commerce only,Sports & Gym,found,0.54,,0.0,100.0,"Sports, Fitness & Outdoors",,0.0,,0.0,,"Mostly non-home on Amazon: Sports, Fitness & Outdoors (review after wave 4)",False
-Duracell,,,,,duracell,Quick commerce only,Lights & Bulbs,not queried,,,,,,,7.63,,7.63,,Established (workbook),False
+Duracell,,,,,duracell,Quick commerce only,Lights & Bulbs,found,97.93,,19.0,100.0,Electronics,,7.63,,7.63,,Established (workbook),False
 Duzzit,,,,,duzzit,Quick commerce only,Cleaning Tools,found,0.25,,24.0,100.0,Health & Personal Care,0.0,,,0.0,,Mostly non-home on Amazon: Health & Personal Care (review after wave 4),False
 Dyanora,,,,,dyanora,Quick commerce only,Appliances,no selling listing,,,,,,2.54,,,2.54,,,True
 Dylect,,,,,dylect,Quick commerce only,Home Appliances,found,579.83,,95.0,100.0,Outdoor Living,,0.0,,0.0,,,True
@@ -668,7 +668,7 @@ EXALT,,,,,exalt,Quick commerce only,"Flowers, Plants & Gardening",found,18.42,,1
 EXCLUSIVISH,,,,,exclusivish,Quick commerce only,Kitchen & Dining Needs,found,2.58,,100.0,100.0,Home & Kitchen,0.84,,,0.84,,,True
 Exo,,,,,exo,Quick commerce only,Kitchen Cleaning,found,64.26,,0.0,100.0,Health & Personal Care,,0.0,,0.0,,Mostly non-home on Amazon: Health & Personal Care (review after wave 4),False
 FA6,,,,,fa6,Quick commerce only,Decorative Lights,found,7.19,,78.0,100.0,Home & Kitchen,0.0,,,0.0,,,True
-Faber-Castell,,,,,fabercastell,Quick commerce only,Stationery Needs,found,64.37,,100.0,0.0,Home Improvement,68.06,,5.98,74.04,,Established (workbook),False
+Faber-Castell,,,,,fabercastell,Quick commerce only,Stationery Needs,found,63.04,,63.0,63.0,Home & Kitchen,68.06,,5.98,74.04,,Established (workbook),False
 Fabinaliv,,,,,fabinaliv,Quick commerce only,Home Furnishing,found,0.01,,0.0,100.0,Clothing & Accessories,1.03,,,1.03,,Mostly non-home on Amazon: Clothing & Accessories (review after wave 4),False
 Fablas,,,,,fablas,Quick commerce only,Utility & Tools,no selling listing,,,,,,,0.0,,0.0,,,True
 Fabuday,,,,,fabuday,Quick commerce only,Home Furnishing,found,0.03,,0.0,100.0,Beauty,0.0,,,0.0,,Mostly non-home on Amazon: Beauty (review after wave 4),False
@@ -714,7 +714,7 @@ Flower Aura,,,,,floweraura,Quick commerce only,Home Decor,no selling listing,,,,
 FLX,,,,,flx,Quick commerce only,Sports & Fitness,no selling listing,,,,,,7.98,0.51,,8.49,,,True
 Flyloons,,,,,flyloons,Quick commerce only,Home Furnishing,found,1.38,,100.0,33.0,Home & Kitchen,14.12,,,14.12,,,True
 FNP,,,,,fnp,Quick commerce only,Festive & Occasion Needs,found,10.04,,100.0,46.0,Home & Kitchen,80.54,,0.2,80.74000000000001,,Established (well-known),False
-Folkulture,,,,,folkulture,Quick commerce only,Home Furnishing,not queried,,,,,,,0.0,0.34,0.34,,Roll-up: Mensa Brands,False
+Folkulture,,,,,folkulture,Quick commerce only,Home Furnishing,found,4.61,,100.0,100.0,Home & Kitchen,,0.0,0.34,0.34,,Roll-up: Mensa Brands,False
 Foodie Puppies,,,,,foodiepuppies,Quick commerce only,Home Decor,found,86.06,,0.0,100.0,Pet Supplies,,0.0,,0.0,,Mostly non-home on Amazon: Pet Supplies (review after wave 4),False
 Forclaz,,,,,forclaz,Quick commerce only,Bags,not queried,,,,,,3.26,0.03,0.39,3.6799999999999997,,Established (well-known),False
 Forus,,,,,forus,Quick commerce only,Decorative Lights,found,49.21,0.6,100.0,35.0,Home & Kitchen,0.73,,,0.73,,,True
@@ -755,7 +755,7 @@ Glen,,,,,glen,Quick commerce only,Kitchen Appliances,found,1267.65,,100.0,87.0,H
 Gleva,,,,,gleva,Quick commerce only,Utility & Tools,found,12.01,,0.0,100.0,Beauty,,0.16,,0.16,,Mostly non-home on Amazon: Beauty (review after wave 4),False
 Glimma,,,,,glimma,Quick commerce only,Home Decor,no selling listing,,,,,,,,,,,,True
 Go24,,,,,go24,Quick commerce only,Bottles Flasks Tiffins,found,33.64,,100.0,99.0,Home & Kitchen,,121.09,3.0,124.09,,,True
-Godrej,,,,,godrej,Quick commerce only,Home Appliances,not queried,,,,,,,,,,,Established (workbook),False
+Godrej,,,,,godrej,Quick commerce only,Home Appliances,found,679.83,,99.0,100.0,Home & Kitchen,,,,,,Established (workbook),False
 Godrej Cartini,,,,,godrejcartini,Quick commerce only,Kitchen & Dining Needs,no selling listing,,,,,,32.78,0.02,3.72,36.52,,Established (workbook),False
 Godrej Locks,,,,,godrejlocks,Quick commerce only,Home Appliances,not queried,,,,,,,15.5,5.54,21.04,,Established (workbook),False
 Godrej Security Solutions,,,,,godrejsecuritysolutions,Quick commerce only,Storage & Organizers,found,160.14,,69.0,100.0,Home Improvement,,0.08,0.56,0.64,,Established (workbook),False
@@ -769,7 +769,7 @@ GoMechanic,,,,,gomechanic,Quick commerce only,Appliances,found,14.0,,,0.0,,26.14
 GoPro,,,,,gopro,Quick commerce only,Appliances,found,206.08,,0.0,100.0,Electronics,0.17,,,0.17,,Listed: GoPro,False
 Grand Pitstop,,,,,grandpitstop,Quick commerce only,Appliances,found,127.61,,2.0,100.0,Car & Motorbike,3.78,,,3.78,,No product fit (electronics/gaming),False
 Greenland,,,,,greenland,Quick commerce only,Sports & Gym,no selling listing,,,,,,,0.0,,0.0,,,True
-Green Soul,,,,,greensoul,Quick commerce only,Home Furnishing,not queried,,,,,,0.73,,,0.73,,Established (workbook),False
+Green Soul,,,,,greensoul,Quick commerce only,Home Furnishing,found,1066.79,,100.0,100.0,Home & Kitchen,0.73,,,0.73,,Established (workbook),False
 Green Toys,,,,,greentoys,Quick commerce only,Kitchen & Dining Needs,found,0.25,,0.0,100.0,Toys & Games,0.23,,,0.23,,Mostly non-home on Amazon: Toys & Games (review after wave 4),False
 Grihokon,,,,,grihokon,Quick commerce only,Bathware & Laundry,no selling listing,,,,,,,0.04,,0.04,,,True
 Grishva,,,,,grishva,Quick commerce only,Home Furnishing,found,0.19,,,0.0,,10.36,,,10.36,,,True
@@ -800,7 +800,7 @@ Headway,,,,,headway,Quick commerce only,Bottles Flasks Tiffins,found,1.54,,99.0,
 Healthgenie,,,,,healthgenie,Quick commerce only,Appliances,found,43.72,,5.0,100.0,Health & Personal Care,0.15,,,0.15,,Mostly non-home on Amazon: Health & Personal Care (review after wave 4),False
 Heart Home,,,,,hearthome,Quick commerce only,Bakeware & Bbq,found,32.92,,97.0,100.0,Home & Kitchen,,0.84,,0.84,,,True
 Heat,,,,,heat,Quick commerce only,Plates Bowls Crockery,no selling listing,,,,,,,0.0,,0.0,,,True
-Heelium,,,,,heelium,Quick commerce only,Home Furnishing,found,157.8,,26.0,100.0,Clothing & Accessories,0.01,,1.66,1.67,,Mostly non-home on Amazon: Clothing & Accessories (review after wave 4),False
+Heelium,,,,,heelium,Quick commerce only,Home Furnishing,found,247.95,,28.0,100.0,Clothing & Accessories,0.01,,1.66,1.67,,Mostly non-home on Amazon: Clothing & Accessories (review after wave 4),False
 Help Us Green,,,,,helpusgreen,Quick commerce only,Pooja & Worship Needs,found,0.3,,98.0,100.0,Home & Kitchen,,,0.0,0.0,,,True
 Hemito,,,,,hemito,Quick commerce only,Home Furnishing,found,0.87,,100.0,44.0,Home & Kitchen,55.98,0.86,3.41,60.25,,,True
 herbiza,,,,,herbiza,Quick commerce only,Bathware & Laundry,no selling listing,,,,,,,0.0,,0.0,,,True
@@ -836,7 +836,7 @@ Humming Bird,,,,,hummingbird,Quick commerce only,Home Furnishing,found,12.64,,0.
 I-Care,,,,,icare,Quick commerce only,Cleaning Tools,no selling listing,,,,,,,,,,,,True
 Ifazah,,,,,ifazah,Quick commerce only,Storage & Organizers,no selling listing,,,,,,,0.0,,0.0,,,True
 IGP,,,,,igp,Quick commerce only,Festive Gifting,found,10.17,,33.0,59.0,Industrial & Scientific,151.49,,2.41,153.9,,Established (well-known),False
-IKEA,,,,,ikea,Quick commerce only,Bakeware & Bbq,found,151.97,,100.0,37.0,Home & Kitchen,,22.27,,22.27,,Established (workbook),False
+IKEA,,,,,ikea,Quick commerce only,Bakeware & Bbq,found,149.66,,97.0,57.0,Home & Kitchen,,22.27,,22.27,,Established (workbook),False
 Ilearnngrow,,,,,ilearnngrow,Quick commerce only,Festive & Occasion Needs,found,0.91,,35.0,100.0,Toys & Games,0.02,,0.02,0.04,,Mostly non-home on Amazon: Toys & Games (review after wave 4),False
 Imagimake,,,,,imagimake,Quick commerce only,Stationery & Crafts,found,212.7,,,0.0,,,,22.04,22.04,,,True
 Imeco,,,,,imeco,Quick commerce only,Home Furnishing,no selling listing,,,,,,1.39,,,1.39,,,True
@@ -901,7 +901,7 @@ Kidology,,,,,kidology,Quick commerce only,Decorative Lights,found,323.84,,0.0,10
 Kimjaly,,,,,kimjaly,Quick commerce only,Home Furnishing,no selling listing,,,,,,2.04,,,2.04,,,True
 Kiprun,,,,,kiprun,Quick commerce only,Sports & Gym,not queried,,,,,,,2.84,,2.84,,Established (well-known),False
 Kipsta,,,,,kipsta,Quick commerce only,Bags,found,3.71,,,0.0,,19.04,7.62,,26.66,,Established (well-known),False
-KitchenAid,,,,,kitchenaid,Quick commerce only,Utility & Tools,not queried,,,,,,,0.05,,0.05,,Established (workbook),False
+KitchenAid,,,,,kitchenaid,Quick commerce only,Utility & Tools,found,19.58,,100.0,100.0,Home & Kitchen,,0.05,,0.05,,Established (workbook),False
 Kitchenette,,,,,kitchenette,Quick commerce only,Tissues & Disposables,found,4.42,,91.0,100.0,Home & Kitchen,0.0,,,0.0,,,True
 Kitchen Galaxy,,,,,kitchengalaxy,Quick commerce only,Appliances,found,0.04,,100.0,100.0,Home & Kitchen,0.31,,,0.31,,,True
 Kitsters,,,,,kitsters,Quick commerce only,Stationery & Crafts,found,0.74,,2.0,100.0,Toys & Games,,,0.04,0.04,,Mostly non-home on Amazon: Toys & Games (review after wave 4),False
@@ -955,7 +955,7 @@ LetsShave,,,,,letsshave,Quick commerce only,Personal Care Appliances,found,16.73
 Let's Vybe,,,,,letsvybe,Quick commerce only,Home Furnishing,no selling listing,,,,,,,,5.94,5.94,,,True
 Lever Ayush,,,,,leverayush,Quick commerce only,Cleaning Tools,not queried,,,,,,,1.01,,1.01,,Listed: Hindustan Unilever,False
 LG,,,,,lg,Quick commerce only,Kitchen Appliances,not queried,,,,,,,0.0,,0.0,,Established (workbook),False
-Liberty,,,,,liberty,Quick commerce only,"Clothing, Footwear & Accessories",found,732.81,,,0.0,,62.33,,,62.33,,Established (well-known),False
+Liberty,,,,,liberty,Quick commerce only,"Clothing, Footwear & Accessories",found,713.71,,0.0,53.0,Shoes & Handbags,62.33,,,62.33,,Established (well-known),False
 Lifekrafts,,,,,lifekrafts,Quick commerce only,Stationery Needs,found,258.14,,87.0,100.0,Outdoor Living,0.24,,,0.24,,,True
 Lifelong,,,,,lifelong,Quick commerce only,Home Furnishing,found,7896.01,,42.0,51.0,Home & Kitchen,1383.02,388.5,119.94,1891.46,,Established (workbook),False
 Linc,,,,,linc,Quick commerce only,Stationery Needs,found,7.34,,,0.0,,101.5,,,101.5,,Established (well-known),False
@@ -965,7 +965,7 @@ Litt,,,,,litt,Quick commerce only,Decorative Lights,found,0.41,,98.0,100.0,Home 
 Little Berry,,,,,littleberry,Quick commerce only,Stationery & Crafts,found,6.71,,0.0,100.0,Toys & Games,,,,,,Mostly non-home on Amazon: Toys & Games (review after wave 4),False
 Liza,,,,,liza,Quick commerce only,Bath & Laundry,found,3.14,,99.0,100.0,Home & Kitchen,,,0.06,0.06,,,True
 Lizol,,,,,lizol,Quick commerce only,Kitchen Cleaning,not queried,,,,,,,,12.15,12.15,,Established (workbook),False
-Lock & Lock,,,,,locklock,Quick commerce only,Jars Containers Holders,not queried,,,,,,,2.23,,2.23,,Listed: Lock & Lock (KRX),False
+Lock & Lock,,,,,locklock,Quick commerce only,Jars Containers Holders,found,19.24,,98.0,100.0,Home & Kitchen,,2.23,,2.23,,Listed: Lock & Lock (KRX),False
 Logitech,,,,,logitech,Quick commerce only,Appliances,not queried,,,,,,11.88,,,11.88,,Established (workbook),False
 Lorazzo,,,,,lorazzo,Quick commerce only,Bathroom Essentials,found,56.94,,100.0,37.0,Home Improvement,0.0,,13.32,13.32,,,True
 Lords of Fashion,,,,,lordsoffashion,Quick commerce only,Home Decor,no selling listing,,,,,,,0.24,,0.24,,,True
@@ -1011,7 +1011,7 @@ Mohan Publications,,,,,mohanpublications,Quick commerce only,Pooja Needs,found,1
 Mokobara,,,,,mokobara,Quick commerce only,Bags,found,1304.85,,100.0,0.0,Home & Kitchen,54.04,16.84,0.3,71.17999999999999,,Established (well-known),False
 Moksh,,,,,moksh,Quick commerce only,Pooja Needs,found,0.54,,90.0,100.0,Home & Kitchen,0.02,,,0.02,,,True
 Monkey 555,,,,,monkey555,Quick commerce only,Cleaning Aids,found,1.75,,100.0,46.0,Home Improvement,,,75.37,75.37,,,True
-Monte Carlo,,,,,montecarlo,Quick commerce only,Home Furnishing,not queried,,,,,,,0.9,,0.9,,Listed: Monte Carlo Fashions,False
+Monte Carlo,,,,,montecarlo,Quick commerce only,Home Furnishing,found,17.87,,63.0,100.0,Home & Kitchen,,0.9,,0.9,,Listed: Monte Carlo Fashions,False
 MOP N ME,,,,,mopnme,Quick commerce only,Cleaning Tools,no selling listing,,,,,,,15.22,,15.22,,,True
 MorivaHomes,,,,,morivahomes,Quick commerce only,Home Furnishing,found,17.98,0.94,100.0,68.0,Home Improvement,2.82,,,2.82,,,True
 Morovik,,,,,morovik,Quick commerce only,Kitchen & Dining Needs,found,9.76,,80.0,100.0,Home & Kitchen,0.71,,,0.71,,,True
@@ -1038,7 +1038,7 @@ Nabaiji,,,,,nabaiji,Quick commerce only,Home Furnishing,no selling listing,,,,,,
 NAFA,,,,,nafa,Quick commerce only,Appliances,found,1.37,,,0.0,,52.98,,,52.98,,,True
 Namah,,,,,namah,Quick commerce only,Decorative Lights,found,0.9,,100.0,100.0,Home & Kitchen,0.24,,,0.24,,,True
 Nasher Miles,,,,,nashermiles,Quick commerce only,Appliances,found,63.59,,100.0,0.0,Home & Kitchen,22.76,22.92,,45.68000000000001,,,True
-Nataraj,,,,,nataraj,Quick commerce only,Stationery Needs,not queried,,,,,,20.34,,,20.34,,Established (well-known),False
+Nataraj,,,,,nataraj,Quick commerce only,Stationery Needs,found,5.14,,16.0,100.0,Office Products,20.34,,,20.34,,Established (well-known),False
 Native,,,,,native,Quick commerce only,Appliances,not queried,,,,,,0.35,,0.32,0.6699999999999999,,Established (workbook),False
 Nature's Plus,,,,,naturesplus,Quick commerce only,Gardening,no selling listing,,,,,,,0.0,0.06,0.06,,,True
 Nayra,,,,,nayra,Quick commerce only,Gardening,found,12.36,,100.0,100.0,Outdoor Living,,,0.63,0.63,,,True
@@ -1049,8 +1049,8 @@ Nescafe,,,,,nescafe,Quick commerce only,Appliances,not queried,,,,,,1.74,,,1.74,
 Nev,,,,,nev,Quick commerce only,Appliances,found,2.89,,14.0,100.0,Health & Personal Care,0.59,,0.49,1.08,,Mostly non-home on Amazon: Health & Personal Care (review after wave 4),False
 Newdru,,,,,newdru,Quick commerce only,Appliances,found,19.25,,2.0,100.0,Car & Motorbike,0.0,,,0.0,,Mostly non-home on Amazon: Car & Motorbike (review after wave 4),False
 Newtone,,,,,newtone,Quick commerce only,Garbage Bags,found,35.97,,100.0,60.0,Home & Kitchen,40.06,,0.52,40.580000000000005,,,True
-Nike,,,,,nike,Quick commerce only,Bathroom Essentials,not queried,,,,,,6.4,1.56,,7.960000000000001,,Listed: Nike,False
-Nippon Paint,,,,,nipponpaint,Quick commerce only,Hardware & Fittings,not queried,,,,,,,,5.69,5.69,,Established (workbook),False
+Nike,,,,,nike,Quick commerce only,Bathroom Essentials,found,414.7,,0.0,100.0,Shoes & Handbags,6.4,1.56,,7.960000000000001,,Listed: Nike,False
+Nippon Paint,,,,,nipponpaint,Quick commerce only,Hardware & Fittings,found,79.13,,75.0,100.0,Home Improvement,,,5.69,5.69,,Established (workbook),False
 Nirmal,,,,,nirmal,Quick commerce only,Pooja & Worship Needs,no selling listing,,,,,,,,4.12,4.12,,,True
 Nirosta,,,,,nirosta,Quick commerce only,Kitchen & Dining Needs,not queried,,,,,,5.69,,1.42,7.11,,Established (workbook),False
 nivah,,,,,nivah,Quick commerce only,Home Furnishing,found,0.16,,100.0,100.0,Home & Kitchen,0.3,,,0.3,,,True
@@ -1088,7 +1088,7 @@ Oxelo,,,,,oxelo,Quick commerce only,Sports & Gym,not queried,,,,,,,1.48,,1.48,,E
 Oxi Fresh,,,,,oxifresh,Quick commerce only,Home Furnishing,no selling listing,,,,,,0.41,,,0.41,,,True
 Oye Happy,,,,,oyehappy,Quick commerce only,Home Decor,found,13.9,,60.0,32.0,Home & Kitchen,0.04,5.59,14.54,20.169999999999998,,,True
 Oytra,,,,,oytra,Quick commerce only,Stationery Needs,found,19.33,,57.0,100.0,Home & Kitchen,5.56,,,5.56,,,True
-Ozone,,,,,ozone,Quick commerce only,Appliances,not queried,,,,,,0.38,,0.08,0.46,,Established (workbook),False
+Ozone,,,,,ozone,Quick commerce only,Appliances,found,46.32,,100.0,100.0,Home Improvement,0.38,,0.08,0.46,,Established (workbook),False
 Packmate,,,,,packmate,Quick commerce only,Kitchen & Dining Needs,found,0.3,,4.0,100.0,Office Products,0.44,,,0.44,,Mostly non-home on Amazon: Office Products (review after wave 4),False
 Pack N Wrap,,,,,packnwrap,Quick commerce only,Tissues & Disposables,no selling listing,,,,,,36.78,,,36.78,,,True
 Palak Greens,,,,,palakgreens,Quick commerce only,Kitchen & Dining Needs,no selling listing,,,,,,3.24,,,3.24,,,True
@@ -1103,13 +1103,13 @@ Parax,,,,,parax,Quick commerce only,Decorative Lights,no selling listing,,,,,,14
 Park+,,,,,park,Quick commerce only,Home Furnishing,no selling listing,,,,,,,0.11,0.7,0.8099999999999999,,,True
 Parker,,,,,parker,Quick commerce only,Stationery Needs,found,212.67,,,0.0,,148.78,,,148.78,,Established (well-known),False
 Party Propz,,,,,partypropz,Quick commerce only,Home Furnishing,found,119.9,,100.0,38.0,Home & Kitchen,663.99,32.48,64.13,760.6,,Established (workbook),False
-Patanjali,,,,,patanjali,Quick commerce only,Pooja Needs,found,556.95,,42.0,1.0,Health & Personal Care,34.76,,0.06,34.82,,Established (workbook),False
+Patanjali,,,,,patanjali,Quick commerce only,Pooja Needs,found,723.23,,0.0,71.0,Grocery & Gourmet Foods,34.76,,0.06,34.82,,Established (workbook),False
 Pebble,,,,,pebble,Quick commerce only,Powerbanks Chargers Cables,not queried,,,,,,,0.0,,0.0,,No product fit (electronics/gaming),False
 Pee Safe,,,,,peesafe,Quick commerce only,Appliances,no selling listing,,,,,,18.5,8.42,,26.92,,,True
 Pencil,,,,,pencil,Quick commerce only,Kitchen & Dining Needs,found,3.35,,95.0,100.0,Home & Kitchen,0.02,,,0.02,,,True
 Pentel,,,,,pentel,Quick commerce only,Stationery Needs,found,22.93,,42.0,100.0,Office Products,10.31,,,10.31,,Mostly non-home on Amazon: Office Products (review after wave 4),False
 Pep Nails,,,,,pepnails,Quick commerce only,Utility & Tools,found,0.03,,0.0,100.0,Beauty,,0.08,,0.08,,Mostly non-home on Amazon: Beauty (review after wave 4),False
-Perch,,,,,perch,Quick commerce only,Barware,not queried,,,,,,,1.58,,1.58,,Established (workbook),False
+Perch,,,,,perch,Quick commerce only,Barware,found,86.54,,94.0,100.0,Home & Kitchen,,1.58,,1.58,,Established (workbook),False
 Perfly,,,,,perfly,Quick commerce only,Sports & Fitness,not queried,,,,,,0.38,7.18,,7.56,,Established (well-known),False
 Perfy,,,,,perfy,Quick commerce only,Home Furnishing,found,1.75,,98.0,100.0,Home & Kitchen,0.98,,,0.98,,,True
 Petcrux,,,,,petcrux,Quick commerce only,Garbage Bags,found,37.87,,0.0,100.0,Pet Supplies,3.15,0.02,,3.17,,Mostly non-home on Amazon: Pet Supplies (review after wave 4),False
@@ -1119,11 +1119,11 @@ Phulwaa,,,,,phulwaa,Quick commerce only,Pooja Needs,no selling listing,,,,,,,15.
 Physics Wallah,,,,,physicswallah,Quick commerce only,Stationery & Crafts,not queried,,,,,,,,5.92,5.92,,Listed: PhysicsWallah,False
 Pi,,,,,pi,Quick commerce only,Kitchen & Dining Needs,found,0.27,,100.0,100.0,Outdoor Living,0.12,,,0.12,,,True
 Pichai,,,,,pichai,Quick commerce only,Home Decor,no selling listing,,,,,,,0.32,11.18,11.5,,,True
-Pidilite,,,,,pidilite,Quick commerce only,Utility & Tools,not queried,,,,,,,0.0,,0.0,,Established (workbook),False
+Pidilite,,,,,pidilite,Quick commerce only,Utility & Tools,found,49.75,,55.0,100.0,Industrial & Scientific,,0.0,,0.0,,Established (workbook),False
 Pie Matrix,,,,,piematrix,Quick commerce only,Sports & Fitness,found,9.4,,0.0,100.0,Electronics,1.72,,,1.72,,Mostly non-home on Amazon: Electronics (review after wave 4),False
 Pierre Cardin,,,,,pierrecardin,Quick commerce only,Stationery Needs,found,1.8,,,0.0,,46.44,,,46.44,,Established (well-known),False
 Pilot,,,,,pilot,Quick commerce only,Stationery Needs,found,81.66,,,0.0,,121.68,,,121.68,,Established (well-known),False
-Pitambari,,,,,pitambari,Quick commerce only,Pooja Needs,not queried,,,,,,,17.87,,17.87,,Established (well-known),False
+Pitambari,,,,,pitambari,Quick commerce only,Pooja Needs,found,21.36,,1.0,100.0,Health & Personal Care,,17.87,,17.87,,Established (well-known),False
 Planet of Toys,,,,,planetoftoys,Quick commerce only,Home Furnishing,found,1.82,,0.0,100.0,Toys & Games,0.06,,,0.06,,Mostly non-home on Amazon: Toys & Games (review after wave 4),False
 Play-Doh,,,,,playdoh,Quick commerce only,Stationery & Crafts,found,2.56,,6.0,100.0,Toys & Games,,,0.34,0.34,,Mostly non-home on Amazon: Toys & Games (review after wave 4),False
 playR,,,,,playr,Quick commerce only,Kitchen & Dining Needs,found,4.51,,3.0,100.0,"Sports, Fitness & Outdoors",0.1,0.0,,0.1,,"Mostly non-home on Amazon: Sports, Fitness & Outdoors (review after wave 4)",False
@@ -1136,7 +1136,7 @@ Polish Me Pretty,,,,,polishmepretty,Quick commerce only,Utility & Tools,no selli
 Polycab,,,,,polycab,Quick commerce only,Home Appliances,found,156.82,,100.0,100.0,Home & Kitchen,,,1.76,1.76,,Established (workbook),False
 Pongori,,,,,pongori,Quick commerce only,Sports & Fitness,no selling listing,,,,,,9.62,2.36,,11.979999999999999,,,True
 Poppotato,,,,,poppotato,Quick commerce only,Home Decor,found,6.99,,63.0,100.0,Home & Kitchen,,0.26,,0.26,,,True
-Portico New York,,,,,porticonewyork,Quick commerce only,Home Furnishing,not queried,,,,,,,,6.9,6.9,,Established (workbook),False
+Portico New York,,,,,porticonewyork,Quick commerce only,Home Furnishing,found,5.11,,100.0,100.0,Home & Kitchen,,,6.9,6.9,,Established (workbook),False
 Portronics,,,,,portronics,Quick commerce only,Home Decor,found,4740.52,,14.0,57.0,Electronics,179.04,156.89,64.78,400.7099999999999,,Established (workbook),False
 Posca,,,,,posca,Quick commerce only,Stationery Needs,found,11.81,,10.0,100.0,Office Products,,,,,,Mostly non-home on Amazon: Office Products (review after wave 4),False
 Poshio,,,,,poshio,Quick commerce only,Kitchen & Dining Needs,found,7.7,,95.0,100.0,Outdoor Living,0.72,,,0.72,,,True
@@ -1154,7 +1154,7 @@ Propsicle,,,,,propsicle,Quick commerce only,Festive & Occasion Needs,found,12.53
 Proscenic,,,,,proscenic,Quick commerce only,Appliances,no selling listing,,,,,,0.06,,,0.06,,,True
 Protouch,,,,,protouch,Quick commerce only,Appliances,found,166.07,,0.0,100.0,Beauty,3.6,,,3.6,,Mostly non-home on Amazon: Beauty (review after wave 4),False
 Provogue,,,,,provogue,Quick commerce only,Travel And Luggage,not queried,,,,,,,3.06,,3.06,,Listed: Provogue (India),False
-pTron,,,,,ptron,Quick commerce only,Powerbanks Chargers Cables,not queried,,,,,,,0.42,,0.42,,Listed: Palred Technologies,False
+pTron,,,,,ptron,Quick commerce only,Powerbanks Chargers Cables,found,156.59,,4.0,100.0,Electronics,,0.42,,0.42,,Listed: Palred Technologies,False
 Puma,,,,,puma,Quick commerce only,Bags,found,1110.61,,0.0,100.0,Shoes & Handbags,0.26,,,0.26,,Mostly non-home on Amazon: Shoes & Handbags (review after wave 4),False
 Pure Home + Living,,,,,purehomeliving,Quick commerce only,Bakeware & Bbq,found,10.59,,97.0,100.0,Home & Kitchen,,2.18,,2.18,,,True
 Pureklen,,,,,pureklen,Quick commerce only,Stationery Needs,no selling listing,,,,,,2.96,,,2.96,,,True
@@ -1180,7 +1180,7 @@ RASDEK,,,,,rasdek,Quick commerce only,Decorative Lights,found,0.03,,0.0,100.0,Of
 Ratan Plastics,,,,,ratanplastics,Quick commerce only,Bath & Laundry,no selling listing,,,,,,,,1.98,1.98,,,True
 Ratnas,,,,,ratnas,Quick commerce only,Stationery & Crafts,no selling listing,,,,,,,,9.82,9.82,,,True
 Raybrite,,,,,raybrite,Quick commerce only,Decorative Lights,no selling listing,,,,,,1.3,,,1.3,,,True
-Raymond,,,,,raymond,Quick commerce only,Home Furnishing,found,99.67,,100.0,0.0,Home & Kitchen,,37.2,10.74,47.940000000000005,,Established (workbook),False
+Raymond,,,,,raymond,Quick commerce only,Home Furnishing,found,98.8,,4.0,12.0,Clothing & Accessories,,37.2,10.74,47.940000000000005,,Established (workbook),False
 Razer,,,,,razer,Quick commerce only,Appliances,not queried,,,,,,3.35,,,3.35,,Established (well-known),False
 Reach,,,,,reach,Quick commerce only,Sports & Fitness,found,0.74,,0.0,100.0,"Sports, Fitness & Outdoors",0.0,,,0.0,,"Mostly non-home on Amazon: Sports, Fitness & Outdoors (review after wave 4)",False
 ReCleno,,,,,recleno,Quick commerce only,Home Furnishing,no selling listing,,,,,,0.32,,,0.32,,,True
@@ -1237,7 +1237,7 @@ Savlon,,,,,savlon,Quick commerce only,Cleaning Aids,found,164.31,,0.0,100.0,Heal
 Savya Home,,,,,savyahome,Quick commerce only,Bathware & Laundry,found,0.0,,100.0,100.0,Home & Kitchen,,0.0,,0.0,,,True
 Scarters,,,,,scarters,Quick commerce only,Bags,found,14.53,,2.0,100.0,Computers & Accessories,0.0,,,0.0,,Mostly non-home on Amazon: Computers & Accessories (review after wave 4),False
 Schneider,,,,,schneider,Quick commerce only,Stationery Needs,not queried,,,,,,5.84,,,5.84,,Listed: Schneider Electric,False
-Scotch,,,,,scotch,Quick commerce only,Utility & Tools,not queried,,,,,,,8.28,,8.28,,Listed: 3M,False
+Scotch,,,,,scotch,Quick commerce only,Utility & Tools,found,88.76,,7.0,100.0,Office Products,,8.28,,8.28,,Listed: 3M,False
 Seagate,,,,,seagate,Quick commerce only,Storage & Organizers,found,2784.08,,0.0,100.0,Computers & Accessories,,0.27,,0.27,,Mostly non-home on Amazon: Computers & Accessories (review after wave 4),False
 Seetara,,,,,seetara,Quick commerce only,Pooja & Worship Needs,no selling listing,,,,,,,,1.1,1.1,,,True
 Selleys,,,,,selleys,Quick commerce only,Cleaning Aids,found,0.02,,0.0,100.0,Car & Motorbike,,,0.02,0.02,,Mostly non-home on Amazon: Car & Motorbike (review after wave 4),False
@@ -1279,7 +1279,7 @@ Skuviz,,,,,skuviz,Quick commerce only,Decorative Lights,found,0.01,,0.0,100.0,To
 Skybags,,,,,skybags,Quick commerce only,Bags,found,606.37,,,0.0,,19.86,0.0,,19.86,,Established (well-known),False
 Slainte,,,,,slainte,Quick commerce only,Decorative Lights,no selling listing,,,,,,7.92,,,7.92,,,True
 SleepRabbit,,,,,sleeprabbit,Quick commerce only,Home Furnishing,no selling listing,,,,,,17.58,,,17.58,,,True
-Sleepyhead,,,,,sleepyhead,Quick commerce only,Home Furnishing,not queried,,,,,,,,0.01,0.01,,Established (workbook),False
+Sleepyhead,,,,,sleepyhead,Quick commerce only,Home Furnishing,found,793.65,,100.0,100.0,Home & Kitchen,,,0.01,0.01,,Established (workbook),False
 Sleepy Owl,,,,,sleepyowl,Quick commerce only,Kitchen & Dining Needs,found,225.09,,8.0,100.0,Grocery & Gourmet Foods,0.0,,,0.0,,Mostly non-home on Amazon: Grocery & Gourmet Foods (review after wave 4),False
 Slovic,,,,,slovic,Quick commerce only,Home Furnishing,found,659.15,,100.0,3.0,Home & Kitchen,275.93,153.54,,429.47,,,True
 Smarthome,,,,,smarthome,Quick commerce only,Home Furnishing,no selling listing,,,,,,0.08,,,0.08,,,True
@@ -1319,7 +1319,7 @@ Stabilo,,,,,stabilo,Quick commerce only,Stationery Needs,found,0.81,,20.0,100.0,
 Stag,,,,,stag,Quick commerce only,Sports & Fitness,found,0.95,,0.0,100.0,"Sports, Fitness & Outdoors",7.33,2.76,,10.09,,"Mostly non-home on Amazon: Sports, Fitness & Outdoors (review after wave 4)",False
 Stainoff,,,,,stainoff,Quick commerce only,Storage & Organizers,found,0.01,,0.0,100.0,Health & Personal Care,,0.14,,0.14,,Mostly non-home on Amazon: Health & Personal Care (review after wave 4),False
 Standard,,,,,standard,Quick commerce only,Festive & Occasion Needs,found,17.02,,100.0,100.0,Home & Kitchen,0.15,,,0.15,,,True
-Stanley,,,,,stanley,Quick commerce only,Appliances,found,400.67,,100.0,49.0,Home Improvement,0.64,19.95,,20.59,,Established (workbook),False
+Stanley,,,,,stanley,Quick commerce only,Appliances,found,388.35,,91.0,74.0,Home Improvement,0.64,19.95,,20.59,,Established (workbook),False
 Star,,,,,star,Quick commerce only,Tissues & Disposables,no selling listing,,,,,,0.0,,,0.0,,,True
 StarAndDaisy,,,,,staranddaisy,Quick commerce only,Home Decor,found,443.37,,1.0,100.0,Baby,,,,,,Mostly non-home on Amazon: Baby (review after wave 4),False
 Star Ever White,,,,,stareverwhite,Quick commerce only,Bakeware & Bbq,no selling listing,,,,,,,0.76,,0.76,,,True
@@ -1365,7 +1365,7 @@ Swell,,,,,swell,Quick commerce only,Pooja & Worship Needs,no selling listing,,,,
 Swiss Beauty,,,,,swissbeauty,Quick commerce only,Utility & Tools,found,414.46,,0.0,100.0,Beauty,,1.28,,1.28,,Mostly non-home on Amazon: Beauty (review after wave 4),False
 Swype,,,,,swype,Quick commerce only,Kitchen Cleaning,no selling listing,,,,,,,3.69,,3.69,,,True
 Sy,,,,,sy,Quick commerce only,Storage & Organizers,no selling listing,,,,,,,0.0,,0.0,,,True
-Taparia,,,,,taparia,Quick commerce only,Utility & Tools,not queried,,,,,,,0.3,,0.3,,Established (workbook),False
+Taparia,,,,,taparia,Quick commerce only,Utility & Tools,found,118.53,,92.0,100.0,Home Improvement,,0.3,,0.3,,Established (workbook),False
 Tapo,,,,,tapo,Quick commerce only,Lights & Bulbs,found,102.05,,100.0,60.0,Home Improvement,,0.25,20.79,21.04,,Established (workbook),False
 Tara Sparkling Homes,,,,,tarasparklinghomes,Quick commerce only,Home Furnishing,no selling listing,,,,,,0.0,,,0.0,,,True
 Tarmak,,,,,tarmak,Quick commerce only,Sports & Fitness,not queried,,,,,,2.12,0.03,,2.15,,Established (well-known),False
@@ -1377,7 +1377,7 @@ Teckle,,,,,teckle,Quick commerce only,Decorative Lights,found,0.01,,,0.0,,8.24,,
 Tencha,,,,,tencha,Quick commerce only,Utility & Tools,found,8.68,,9.0,100.0,Grocery & Gourmet Foods,,0.03,,0.03,,Mostly non-home on Amazon: Grocery & Gourmet Foods (review after wave 4),False
 The Advitya,,,,,theadvitya,Quick commerce only,Home Decor,found,5.38,,100.0,100.0,Home & Kitchen,,0.55,,0.55,,,True
 Theater,,,,,theater,Quick commerce only,"Clothing, Footwear & Accessories",found,92.42,,0.0,100.0,Shoes & Handbags,2.24,,,2.24,,Mostly non-home on Amazon: Shoes & Handbags (review after wave 4),False
-The Better Home,,,,,thebetterhome,Quick commerce only,Home Decor,found,285.16,,100.0,81.0,Home & Kitchen,68.5,0.14,4.02,72.66,,Roll-up: GlobalBees,False
+The Better Home,,,,,thebetterhome,Quick commerce only,Home Decor,found,285.42,,100.0,88.0,Home & Kitchen,68.5,0.14,4.02,72.66,,Roll-up: GlobalBees,False
 The Blind Relief Association Delhi,,,,,theblindreliefassociationdelhi,Quick commerce only,Home Furnishing,no selling listing,,,,,,0.0,,,0.0,,,True
 The Clownfish,,,,,theclownfish,Quick commerce only,Bags,found,8.79,,0.0,100.0,"Bags, Wallets and Luggage",0.47,0.02,,0.49,,"Mostly non-home on Amazon: Bags, Wallets and Luggage (review after wave 4)",False
 The Fresh Livery,,,,,thefreshlivery,Quick commerce only,Home Furnishing,no selling listing,,,,,,24.75,0.0,,24.75,,,True
@@ -1419,7 +1419,7 @@ Travel Additions,,,,,traveladditions,Quick commerce only,Travel And Luggage,no s
 Travel Blue,,,,,travelblue,Quick commerce only,Appliances,found,4.16,,,0.0,,57.68,5.41,,63.09,,Established (workbook),False
 Travel Likes Me,,,,,travellikesme,Quick commerce only,Home Furnishing,found,4.7,,64.0,100.0,Home & Kitchen,0.1,,,0.1,,,True
 Trendy Home,,,,,trendyhome,Quick commerce only,Home Decor,no selling listing,,,,,,15.3,,,15.3,,,True
-Treo,,,,,treo,Quick commerce only,Kitchen & Dining Needs,not queried,,,,,,,,,,,Established (workbook),False
+Treo,,,,,treo,Quick commerce only,Kitchen & Dining Needs,found,154.06,,100.0,100.0,Home & Kitchen,,,,,,Established (workbook),False
 Triace,,,,,triace,Quick commerce only,Party Essentials,found,0.18,,25.0,100.0,Industrial & Scientific,0.0,,,0.0,,Mostly non-home on Amazon: Industrial & Scientific (review after wave 4),False
 Tri-Activ,,,,,triactiv,Quick commerce only,Home Furnishing,found,27.04,,52.0,100.0,Health & Personal Care,,0.7,,0.7,,,True
 Triban,,,,,triban,Quick commerce only,Festive & Occasion Needs,no selling listing,,,,,,0.0,,,0.0,,,True
@@ -1435,7 +1435,7 @@ Tulip Elite,,,,,tulipelite,Quick commerce only,Home Furnishing,no selling listin
 Tulips,,,,,tulips,Quick commerce only,Tissues & Disposables,found,19.49,,9.0,100.0,Beauty,17.58,0.12,,17.7,,Mostly non-home on Amazon: Beauty (review after wave 4),False
 Twohands,,,,,twohands,Quick commerce only,Pooja Needs,found,3.53,,81.0,100.0,Home & Kitchen,0.46,,,0.46,,,True
 Tygot,,,,,tygot,Quick commerce only,Appliances,found,146.21,,0.0,100.0,Electronics,0.0,,,0.0,,No product fit (electronics/gaming),False
-Tynor,,,,,tynor,Quick commerce only,Sports & Gym,found,420.29,,100.0,2.0,Home & Kitchen,,83.9,,83.9,,Established (well-known),False
+Tynor,,,,,tynor,Quick commerce only,Sports & Gym,found,421.83,,9.0,62.0,Health & Personal Care,,83.9,,83.9,,Established (well-known),False
 Tyohaar,,,,,tyohaar,Quick commerce only,Decorative Lights,found,0.06,,100.0,100.0,Home & Kitchen,10.83,,,10.83,,,True
 Ullas,,,,,ullas,Quick commerce only,Pooja Needs,found,0.03,,21.0,100.0,Health & Personal Care,,15.58,,15.58,,Mostly non-home on Amazon: Health & Personal Care (review after wave 4),False
 Ultracare PRO,,,,,ultracarepro,Quick commerce only,Appliances,found,50.76,,,0.0,,21.1,,,21.1,,,True
@@ -1469,7 +1469,7 @@ VarietyHome,,,,,varietyhome,Quick commerce only,Kitchen & Dining Needs,no sellin
 varkaus,,,,,varkaus,Quick commerce only,Decorative Lights,no selling listing,,,,,,1.1,0.16,,1.26,,,True
 Vector X,,,,,vectorx,Quick commerce only,Sports & Gym,found,55.14,,0.0,100.0,Shoes & Handbags,,0.0,,0.0,,Mostly non-home on Amazon: Shoes & Handbags (review after wave 4),False
 Veet,,,,,veet,Quick commerce only,Appliances,found,158.82,,,0.0,,40.24,,,40.24,,Established (workbook),False
-Vega,,,,,vega,Quick commerce only,Appliances,found,1511.68,,100.0,0.0,Home & Kitchen,143.34,36.8,,180.14,,Established (well-known),False
+Vega,,,,,vega,Quick commerce only,Appliances,found,1470.45,,0.0,57.0,Beauty,143.34,36.8,,180.14,,Established (well-known),False
 Veronic,,,,,veronic,Quick commerce only,Decorative Lights,found,0.15,,4.0,100.0,Pet Supplies,0.37,,,0.37,,Mostly non-home on Amazon: Pet Supplies (review after wave 4),False
 VEROX,,,,,verox,Quick commerce only,Decorative Lights,found,4.05,,0.0,100.0,Electronics,0.56,,,0.56,,Mostly non-home on Amazon: Electronics (review after wave 4),False
 VGR,,,,,vgr,Quick commerce only,Appliances,found,345.77,,,0.0,,39.02,,,39.02,,,True
@@ -1550,7 +1550,7 @@ Zaicus,,,,,zaicus,Quick commerce only,Decorative Lights,found,3.08,,95.0,100.0,H
 Zappfresh,,,,,zappfresh,Quick commerce only,Home Furnishing,no selling listing,,,,,,4.08,,,4.08,,,True
 ZdalaMit,,,,,zdalamit,Quick commerce only,Appliances,found,56.13,,,0.0,,14.66,,,14.66,,,True
 Zebra,,,,,zebra,Quick commerce only,Stationery Needs,found,0.07,,0.0,100.0,Shoes & Handbags,3.32,,,3.32,,Mostly non-home on Amazon: Shoes & Handbags (review after wave 4),False
-Zebronics,,,,,zebronics,Quick commerce only,Appliances,not queried,,,,,,1.72,2.86,0.12,4.7,,Established (workbook),False
+Zebronics,,,,,zebronics,Quick commerce only,Appliances,found,1806.44,,2.0,100.0,Computers & Accessories,1.72,2.86,0.12,4.7,,Established (workbook),False
 Zedak,,,,,zedak,Quick commerce only,Home Furnishing,no selling listing,,,,,,2.38,,,2.38,,,True
 Zeiss,,,,,zeiss,Quick commerce only,Cleaning Tools,found,28.55,,39.0,100.0,Health & Personal Care,5.02,,,5.02,,Established (workbook),False
 Zenker,,,,,zenker,Quick commerce only,Kitchen & Dining Needs,no selling listing,,,,,,5.96,4.94,1.98,12.88,,,True
@@ -1562,4 +1562,4 @@ Zipify,,,,,zipify,Quick commerce only,Tissues & Disposables,found,7.35,,100.0,10
 Zlade,,,,,zlade,Quick commerce only,Appliances,found,36.96,,0.0,100.0,Health & Personal Care,9.52,0.84,,10.36,,Mostly non-home on Amazon: Health & Personal Care (review after wave 4),False
 Zoci Voci,,,,,zocivoci,Quick commerce only,Decorative Lights,found,63.04,,95.0,41.0,Home & Kitchen,22.92,,,22.92,,,True
 Zoom Shoes,,,,,zoomshoes,Quick commerce only,"Clothing, Footwear & Accessories",found,17.78,,0.0,100.0,Shoes & Handbags,3.06,,,3.06,,Mostly non-home on Amazon: Shoes & Handbags (review after wave 4),False
-Zouk,,,,,zouk,Quick commerce only,Bags,found,775.9,,100.0,0.0,Home & Kitchen,103.18,1.94,,105.12,,Established (well-known),False
+Zouk,,,,,zouk,Quick commerce only,Bags,found,719.62,,0.0,49.0,Shoes & Handbags,103.18,1.94,,105.12,,Established (well-known),False
