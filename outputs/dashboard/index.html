@@ -750,8 +750,8 @@ async function categoriesIndex() {
     <p class="sub">${T ? `${T.supers.length} super-categories, ${T.cats.length} categories, ${T.cats.reduce((a, c) => a + c.n, 0)} sub-categories. Amazon, Blinkit, Zepto and Instamart side by side, a month.` : "The category tree is not built yet."}</p></section>
   ${T ? T.supers.map(S => { const cs = S.cats.map(k => byC[k]); const mx = Math.max(...cs.map(c => (c.amz || 0) + (c.qc || 0)), 1); return `
   <section class="section wrap" style="padding-top:8px">
-    <p class="eyebrow">${S.n} sub-categories · Amazon ${crc(S.amz)} · quick commerce ${crc(S.qc)} a month</p>
     <h2 class="h2">${esc(S.name)}</h2>
+    <p class="muted" style="margin:6px 0 0">${S.n} sub-categories · Amazon ${crc(S.amz)} · quick commerce ${crc(S.qc)} a month</p>
     <div class="tbl-wrap" style="margin-top:14px"><table class="cards ttable"><thead><tr><th>Category</th><th>Size a month ${sizeKey}</th><th class="num">Amazon</th><th class="num">Blinkit</th><th class="num">Zepto</th><th class="num">Instamart</th><th class="num">Sub-categories</th></tr></thead>
     <tbody>${cs.map(c => `<tr><td class="tn"><a href="#/cat/${c.slug}">${esc(c.name)}</a></td><td class="ts">${splitBar(c.amz, c.qc, mx, 150)}</td>
       <td class="num small" data-l="Amazon">${crc(c.amz)}</td><td class="num small" data-l="Blinkit">${crc(c.bl)}</td><td class="num small" data-l="Zepto">${crc(c.ze)}</td><td class="num small" data-l="Instamart">${crc(c.im)}</td>
