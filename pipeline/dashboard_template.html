@@ -94,6 +94,9 @@ select.sort { appearance: none; -webkit-appearance: none; border: 1px solid var(
 
 /* Groups and tiles */
 .group { padding: 44px 0 8px; }
+.subhead { display: flex; align-items: baseline; gap: 10px; margin: 22px 0 12px; font-size: 17px; font-weight: 600; }
+.subhead a { color: var(--ink); }
+.subhead .count { font-size: 13px; font-weight: 400; color: var(--ink-3); }
 .group-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
 .group-head .count { color: var(--ink-2); font-size: 14px; }
 .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
@@ -462,9 +465,15 @@ document.getElementById("trayClear").onclick = () => { picks = []; syncTray(); }
 document.getElementById("trayGo").onclick = () => { location.hash = "#/compare/" + picks.join(","); };
 
 /* Home */
+const SUPER_ORDER = ["Kitchen & Dining", "Home Appliances", "Furnishings", "Home Improvement & Decor"];
+const supOrd = x => { const i = SUPER_ORDER.indexOf(x); return i < 0 ? 99 : i; };
+const treePath = b => `${esc(b.super || "")}${b.treeCat ? ` › ${esc(b.treeCat)}` : ""}`;
+const mixLine = b => b.mix && b.mix.length > 1 ? `<div class="fine" style="margin-top:6px">Amazon sales: ${b.mix.slice(0, 3).map(m => `${esc(m.cat)} ${m.share}%`).join(" · ")}</div>` : "";
 function home() {
-  const groups = [...new Set(DATA.map(b => b.group))].sort();
-  const counts = Object.fromEntries(groups.map(g => [g, DATA.filter(b => b.group === g).length]));
+  const supers = [...new Set(DATA.map(b => b.super))].sort((x, y) => supOrd(x) - supOrd(y));
+  if (ui.group !== "All" && !supers.includes(ui.group)) ui.group = "All";
+  const counts = Object.fromEntries(supers.map(g => [g, DATA.filter(b => b.super === g).length]));
+  const nCats = new Set(DATA.map(b => b.treeCat).filter(Boolean)).size;
   const tiers = ["FIT", "NO FIT", ...(DATA.some(b => b.tier === "IN SCREENING") ? ["IN SCREENING"] : [])];
   const tierN = t => DATA.filter(b => b.tier === t).length;
   app.innerHTML = `
@@ -474,7 +483,7 @@ function home() {
     <p class="sub">49 marketplace signals, distilled into six checks and one verdict: FIT or NO FIT.</p>
     <div class="stats">
       <div class="stat"><b>${SCORED.length}</b><span>brands screened</span></div>
-      <a class="stat" href="#/categories" style="color:inherit"><b>${groups.length}</b><span>categories ›</span></a>
+      <a class="stat" href="#/categories" style="color:inherit"><b>${nCats}</b><span>categories ›</span></a>
       <div class="stat"><b>${tierN("FIT")}</b><span>FIT</span></div>
       <div class="stat"><b>${tierN("NO FIT")}</b><span>NO FIT</span></div>
       ${tierN("IN SCREENING") ? `<div class="stat"><b>${tierN("IN SCREENING")}</b><span>in screening</span></div>` : ""}
@@ -489,8 +498,8 @@ function home() {
         ${[["group","By category"],["clears","Most checks met"],["coverage","Most data measured"],["recent","Most recent"],["name","Name A–Z"]].map(([v,l]) => `<option value="${v}"${ui.sort === v ? " selected" : ""}>${l}</option>`).join("")}
       </select>
     </div>
-    <div class="chips" role="group" aria-label="Category">
-      ${["All", ...groups].map(g => `<button class="chip-btn" data-group="${esc(g)}" aria-pressed="${ui.group === g}">${esc(g)}<span class="n">${g === "All" ? DATA.length : counts[g]}</span></button>`).join("")}
+    <div class="chips" role="group" aria-label="Super-category">
+      ${["All", ...supers].map(g => `<button class="chip-btn" data-group="${esc(g)}" aria-pressed="${ui.group === g}">${esc(g)}<span class="n">${g === "All" ? DATA.length : counts[g]}</span></button>`).join("")}
     </div>
   </div></div>
   <div class="wrap wide" id="results"></div>`;
@@ -504,8 +513,8 @@ function home() {
 }
 function results() {
   const q = ui.q.trim().toLowerCase();
-  let list = DATA.filter(b => (ui.group === "All" || b.group === ui.group) && (ui.tier === "All" || b.tier === ui.tier)
-    && (!q || [b.name, b.group, b.category, b.channels, b.why].join(" ").toLowerCase().includes(q)));
+  let list = DATA.filter(b => (ui.group === "All" || b.super === ui.group) && (ui.tier === "All" || b.tier === ui.tier)
+    && (!q || [b.name, b.super, b.treeCat, (b.mix || []).map(m => m.cat).join(" "), b.group, b.category, b.channels, b.why].join(" ").toLowerCase().includes(q)));
   const sorters = { clears: (a, b) => b.clears - a.clears || b.coverage - a.coverage, coverage: (a, b) => b.coverage - a.coverage,
     recent: (a, b) => b.asof.localeCompare(a.asof), name: (a, b) => a.name.localeCompare(b.name), group: (a, b) => a.name.localeCompare(b.name) };
   list.sort(sorters[ui.sort] || sorters.name);
@@ -513,25 +522,30 @@ function results() {
   if (!list.length) { el.innerHTML = `<div class="empty"><p class="h3">No brands match.</p><p class="small">Try a different search or category.</p></div>`; return; }
   const tile = b => `
     <article class="tile" tabindex="0" data-go="${b.key}" aria-label="${esc(b.name)}">
-      <div class="cat">${esc(b.group)}</div>
+      <div class="cat">${esc(b.treeCat || b.group)}</div>
       <h3 class="name">${esc(b.name)}</h3>${subLine(b)}
       <div style="margin-top:8px">${tierPill(b)}</div>
       <p class="why" style="margin-top:14px">${esc(b.why)}</p>
       ${dots(b)}
       <div class="dots-legend">${b.checks.length ? `${b.clears} of 6 checks met · ${b.coverage}% of data measured` : `${b.stageList.filter(s => s.done).length} of 6 screening steps done`}</div>
+      ${mixLine(b)}
       <div class="foot">
         <span class="more">Learn more ›</span>
         ${b.checks.length ? `<button class="cmp-toggle" data-pick="${b.key}" aria-pressed="${picks.includes(b.key)}"><span class="box"></span>Compare</button>` : ""}
       </div>
     </article>`;
-  const grouped = ui.sort === "group" && ui.group === "All";
-  const sections = grouped ? [...new Set(list.map(b => b.group))].sort().map(g => [g, list.filter(b => b.group === g)]) : [[null, list]];
-  el.innerHTML = sections.map(([g, items]) => `
-    <section class="group">
-      ${g ? `<div class="group-head"><h2 class="h2">${esc(g)}</h2><span class="count">${items.length} brand${items.length > 1 ? "s" : ""}</span></div>`
-          : `<div class="group-head"><span class="count">${items.length} brand${items.length > 1 ? "s" : ""}</span></div>`}
-      <div class="tiles">${items.map(tile).join("")}</div>
-    </section>`).join("");
+  const grouped = ui.sort === "group";
+  const head = (sup, cats) => `<div class="group-head"><h2 class="h2">${esc(sup)}</h2><span class="count">${cats.reduce((n, c) => n + c[1].length, 0)} brand${cats.reduce((n, c) => n + c[1].length, 0) > 1 ? "s" : ""}</span></div>`;
+  if (grouped) {
+    const sups = [...new Set(list.map(b => b.super))].sort((x, y) => supOrd(x) - supOrd(y));
+    el.innerHTML = sups.map(S => { const inS = list.filter(b => b.super === S);
+      const cats = [...new Set(inS.map(b => b.treeCat))].sort().map(c => [c, inS.filter(b => b.treeCat === c)]);
+      return `<section class="group">${head(S, cats)}${cats.map(([c, items]) => `
+        <div class="subhead"><a href="#/cat/${esc(items[0].treeSlug || "")}">${esc(c || "Unplaced")} ›</a><span class="count">${items.length}</span></div>
+        <div class="tiles">${items.map(tile).join("")}</div>`).join("")}</section>`; }).join("");
+  } else {
+    el.innerHTML = `<section class="group"><div class="group-head"><span class="count">${list.length} brand${list.length > 1 ? "s" : ""}</span></div><div class="tiles">${list.map(tile).join("")}</div></section>`;
+  }
   el.querySelectorAll("[data-go]").forEach(t => {
     t.onclick = e => { if (e.target.closest("[data-pick]")) return; location.hash = "#/brand/" + t.dataset.go; };
     t.onkeydown = e => { if (e.key === "Enter" && !e.target.closest("[data-pick]")) location.hash = "#/brand/" + t.dataset.go; };
@@ -555,7 +569,7 @@ function screeningPage(b) {
   const done = b.stageList.filter(s => s.done).length;
   app.innerHTML = `
   <section class="bhero wrap">
-    <p class="eyebrow">${esc(b.group)} · ${esc(b.category)}</p>
+    <p class="eyebrow">${b.treeSlug ? `<a class="eyelink" href="#/cat/${b.treeSlug}">${treePath(b)}</a>` : treePath(b)}</p>
     <h1 class="headline">${esc(b.name)}</h1>${subLine(b)}
     <div style="margin-top:14px">${tierPill(b)}</div>
     <p class="sub">${done} of 6 screening steps done. The verdict appears here once the brand is scored.</p>
@@ -618,10 +632,10 @@ function brand(key) {
   const b = byKey[key];
   if (!b) { app.innerHTML = `<div class="empty wrap"><p class="h3">Brand not found.</p><p><a href="#/">See all brands ›</a></p></div>`; return; }
   if (!b.checks.length) { screeningPage(b); return; }
-  const peers = DATA.filter(x => x.group === b.group && x.key !== b.key && x.checks.length);
+  const peers = DATA.filter(x => x.super === b.super && x.key !== b.key && x.checks.length);
   app.innerHTML = `
   <section class="bhero wrap">
-    <p class="eyebrow">${catBySlug[b.groupSlug] ? `<a class="eyelink" href="#/category/${b.groupSlug}">${esc(b.group)}</a>` : esc(b.group)} · ${esc(b.category)}</p>
+    <p class="eyebrow">${b.treeSlug ? `<a class="eyelink" href="#/cat/${b.treeSlug}">${treePath(b)}</a>` : treePath(b)}</p>
     <h1 class="headline">${esc(b.name)}</h1>
     <div>${tierPill(b)}</div>
     <p class="sub">${esc(b.why)}</p>
@@ -677,7 +691,7 @@ function brand(key) {
   ${subTable(b)}
   ${competes(b)}
   ${peers.length ? `<section class="section wrap">
-    <p class="eyebrow">More in ${esc(b.group)}</p>
+    <p class="eyebrow">More in ${esc(b.super)}</p>
     <div class="tiles" style="margin-top:18px">${peers.map(p => `
       <a class="tile" href="#/brand/${p.key}" style="min-height:0;color:inherit;text-decoration:none">
         <div class="cat">${esc(p.category)}</div><h3 class="name" style="font-size:22px">${esc(p.name)}</h3>
@@ -710,7 +724,7 @@ function compare(keys) {
     app.innerHTML = `<section class="hero wrap"><p class="eyebrow">Compare</p><h1 class="headline">Side by side.</h1>
       <p class="sub">Choose two to four brands, from any category.</p></section>
       <div class="wrap"><div class="tiles">${SCORED.map(b => `
-        <div class="tile" style="min-height:0"><div class="cat">${esc(b.group)}</div><h3 class="name" style="font-size:22px">${esc(b.name)}</h3>
+        <div class="tile" style="min-height:0"><div class="cat">${esc(b.treeCat || b.group)}</div><h3 class="name" style="font-size:22px">${esc(b.name)}</h3>
         <div>${tierPill(b)}</div><div class="foot"><span></span>
         <button class="cmp-toggle" data-pick="${b.key}" aria-pressed="${picks.includes(b.key)}"><span class="box"></span>Compare</button></div></div>`).join("")}
       </div><p style="text-align:center;margin-top:28px"><button class="btn" id="go" ${picks.length < 2 ? "disabled" : ""}>Compare selected</button></p></div>`;
@@ -726,7 +740,7 @@ function compare(keys) {
   <section class="hero wrap" style="padding-bottom:8px"><p class="eyebrow">Compare</p><h1 class="headline" style="font-size:clamp(36px,6vw,56px)">Side by side.</h1></section>
   <div class="wrap wide" style="overflow-x:auto">
     <div class="cmp-grid" style="min-width:${200 + bs.length * 170}px">
-      <div class="cmp-row cmp-head" style="${cols}"><div></div>${bs.map(b => `<div><div class="fine">${esc(b.group)}</div><div class="bn">${esc(b.name)}</div>
+      <div class="cmp-row cmp-head" style="${cols}"><div></div>${bs.map(b => `<div><div class="fine">${esc(b.treeCat || b.group)}</div><div class="bn">${esc(b.name)}</div>
         <div style="margin-top:8px">${tierPill(b)}</div><div class="fine" style="margin-top:8px"><a href="#/brand/${b.key}">Details ›</a> · <a href="#" data-drop="${b.key}">Remove</a></div></div>`).join("")}</div>
       <div class="cmp-row" style="${cols}"><div class="lab">Checks met</div>${bs.map(b => `<div class="cmp-cell"><b>${b.clears}</b> <span class="muted">of 6</span><div style="margin-top:8px">${dots(b)}</div></div>`).join("")}</div>
       ${CHECKS.map((n, i) => `<div class="cmp-row" style="${cols}"><div class="lab">${esc(SHORT[n] || n)}${b0must(i) ? '<div class="fine">Gate</div>' : ""}</div>

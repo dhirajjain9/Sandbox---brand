@@ -310,6 +310,40 @@ def tree_json(cats):
                     "sub-categories). Team sub-categories: CH dashboard, 'Sub Categories Updated' (281)."}
 
 
+# A screened brand whose own business is not in our category pulls (wave 6 furniture, or an Amazon brand name the
+# pulls do not carry) is placed on the tree by its screening group instead.
+GROUP_TO_TREE = {"Home fragrance": "Home Decor", "Kitchen appliances": "Cooking & Beverage Appliances",
+                 "Home furnishing": "Curtains, Rugs & Covers", "Home & office furniture": "Furniture",
+                 "Home decor & lighting": "Lighting"}
+MIN_PULL_CR = 0.25   # brand sales in our pulls (Rs Cr a month) needed to place it by its own sales
+
+
+def tree_place(data):
+    """Put each screened brand on the category tree (pipeline/category_tree.TREE): the category holding most of its
+    Amazon sales in our sub-category pulls, with its mix across categories; else GROUP_TO_TREE."""
+    from pipeline.category_tree import TREE
+    s2c = {sc: (c, sp) for sp, cs in TREE.items() for c, ss in cs.items() for sc in ss}
+    c2s = {c: sp for sp, cs in TREE.items() for c in cs}
+    try:
+        from pipeline.subcat_radar import load_amazon
+        a = load_amazon()
+    except Exception as e:  # raw pulls not on this machine: keep the screening group mapping
+        print("tree_place: pulls unavailable, using screening groups:", e)
+        a = None
+    for d in data:
+        m = d.get("match") or d["key"]
+        m = m if isinstance(m, list) else [m]
+        mix = []
+        if a is not None:
+            r = a[a.brand_key.isin(m)].assign(cat=lambda x: x.sub_category.map(lambda v: s2c.get(v, (None,))[0]))
+            r = r.groupby("cat")["ASIN Revenue"].sum().sort_values(ascending=False)
+            if r.sum() / 1e7 >= MIN_PULL_CR:
+                mix = [{"cat": c, "slug": slug(c), "share": round(v / r.sum() * 100)} for c, v in r.items() if v / r.sum() >= 0.05]
+        cat = mix[0]["cat"] if mix else GROUP_TO_TREE.get(d["group"])
+        d.update({"treeCat": cat, "treeSlug": slug(cat) if cat else None, "super": c2s.get(cat, "Other"), "mix": mix,
+                  "placedBy": "sales" if mix else "screening group"})
+
+
 def main():
     data = [{**load(b), **customer_quality(b)} for b in BRANDS]
     changes = []
@@ -320,6 +354,7 @@ def main():
                             "gate": "Met" if c["result"] == "Clear" else "Not met", "verdict": d["tier"]})
     for d in data:
         d["groupSlug"] = slug(d["group"])
+    tree_place(data)
     cats = categories(BRANDS)
     html = (Path(__file__).with_name("dashboard_template.html").read_text()
             .replace("/*__DATA__*/null", json.dumps(data, ensure_ascii=False))

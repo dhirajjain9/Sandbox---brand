@@ -83,6 +83,9 @@ products, rolled up to the 27 tree categories (group = super-category) -> runs/_
 no data until wave 6); rank scales are relative to the categories, so a category tier is not an average of its
 sub-categories' tiers. Shown on the Categories page (Radar column, check table on #/cat/<slug>).
 Rebuild after a new pull: qcom_to_amazon, subcat_radar, subcat_radar --category, category_tree, build_dashboard.
+Dashboard on the tree (4 Dec): Radar page has Categories / Sub-categories views with a tree-at-a-glance; Brands page groups
+screened brands by super-category > category, placed by where their Amazon sales sit in our pulls (build_dashboard.tree_place;
+under Rs 0.25 Cr in the pulls -> GROUP_TO_TREE by screening group: Milton, TEKAVO -> Furniture).
 
 ## Sourcing universe (the team's brand list)
 
