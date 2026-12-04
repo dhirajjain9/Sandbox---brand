@@ -191,37 +191,60 @@ def sourcing_json():
                     "Both periods include the festive season."}
 
 
-def radar_json():
-    """Subcategory Radar scores (runs/_radar), written as radar.json for the Radar page."""
-    f, g = ROOT / "runs" / "_radar" / "radar_scores.csv", ROOT / "runs" / "_radar" / "radar_inputs.csv"
+def _radar_rows(d, place):
+    """Rows of one Radar run (runs/_radar or runs/_radar_category) for radar.json; place(name) -> (category, super)."""
+    f, g = d / "radar_scores.csv", d / "radar_inputs.csv"
     if not (f.exists() and g.exists()):
-        return None
+        return []
     sc, ip = pd.read_csv(f), pd.read_csv(g).set_index("subcategory")
-    n = lambda v, d=3: None if pd.isna(v) else round(float(v), d)
-    outs = ["Demand Size", "Momentum", "Qcomm Traction", "Price Resilience", "Room to Win", "Economics"]
+    n = lambda v, k=3: None if pd.isna(v) else round(float(v), k)
     keep = ["1a", "1b", "2a", "2b", "2d", "3b", "3f", "3e", "4h", "4a", "4b", "4c", "4f", "5f", "5g", "5b", "5a", "5e", "6a", "6c"]
     extra = [k for k in ["6a_asp", "6c_kg"] if k in ip.columns]  # Economics redesign: raw price and weight behind the 6a/6c scores
+    q = lambda i, c: i[c] if c in i and pd.notna(i[c]) else 0
+    rows = []
+    for _, r in sc.iterrows():
+        i = ip.loc[r.subcategory]
+        cat, sup = place(r.subcategory)
+        rows.append({"name": r.subcategory, "slug": slug(r.subcategory), "cat": cat, "catSlug": slug(cat) if cat else None, "super": sup, "tier": r.tier, "rank": n(r["rank"], 0),
+                     "cleared": n(r.checks_cleared, 0), "scored": n(r.outputs_scored, 0), "avg": n(r.average_score, 1),
+                     "scores": [n(r[o], 1) for o in RADAR_OUTS], "clear": [n(r["clear_" + o], 0) for o in RADAR_OUTS],
+                     "amz": n(i.amazon_revenue / 1e7, 2), "qc": n((q(i, "blinkit_revenue") + q(i, "zepto_revenue") + q(i, "instamart_revenue")) / 1e7, 2),
+                     "leader": None if pd.isna(i.leading_brand) else str(i.leading_brand),
+                     "m": {k: n(i[k], 4) for k in keep + extra if k in i}, "s": {k: n(r["s_" + k], 0) for k in keep if "s_" + k in r}})
+    return rows
+
+
+RADAR_OUTS = ["Demand Size", "Momentum", "Qcomm Traction", "Price Resilience", "Room to Win", "Economics"]
+
+
+def radar_json():
+    """Subcategory Radar scores at both levels, written as radar.json for the Radar page: sub-categories (runs/_radar)
+    and the 27 tree categories (runs/_radar_category, the same model with categories as units)."""
+    tf = ROOT / "runs" / "_category_tree" / "tree.csv"
+    t = pd.read_csv(tf) if tf.exists() else pd.DataFrame(columns=["super_category", "category", "sub_category"])
+    s2c = {r.sub_category: (r.category, r.super_category) for r in t.itertuples()}
+    c2s = {r.category: (r.category, r.super_category) for r in t.itertuples()}
+    subs = _radar_rows(ROOT / "runs" / "_radar", lambda x: s2c.get(x, (None, None)))
+    if not subs:
+        return None
+    cats = _radar_rows(ROOT / "runs" / "_radar_category", lambda x: c2s.get(x, (x, None)))
+    for c in cats:  # which sub-categories sit under each category, with their own tiers (best first)
+        c["subs"] = sorted([{"name": x["name"], "slug": x["slug"], "tier": x["tier"], "rank": x["rank"]} for x in subs if x["cat"] == c["name"]],
+                           key=lambda x: x["rank"] or 1e9)
     try:  # which metrics feed each check, with the weights in use (workbook + WEIGHT_OVERRIDES), for the hover explanations
         from pipeline import subcat_radar
         mets = [{"id": x["id"], "out": x["output"], "w": x["weight"]} for x in subcat_radar.ours(subcat_radar.read_model())["metrics"] if x["weight"] > 0]
     except Exception:
         mets = None
-    rows = []
-    for _, r in sc.iterrows():
-        i = ip.loc[r.subcategory]
-        rows.append({"name": r.subcategory, "slug": slug(r.subcategory), "group": r.group, "tier": r.tier, "rank": n(r["rank"], 0),
-                     "cleared": n(r.checks_cleared, 0), "scored": n(r.outputs_scored, 0), "avg": n(r.average_score, 1),
-                     "scores": [n(r[o], 1) for o in outs], "clear": [n(r["clear_" + o], 0) for o in outs],
-                     "amz": n(i.amazon_revenue / 1e7, 2), "qc": n(((i.blinkit_revenue if pd.notna(i.blinkit_revenue) else 0) + (i.zepto_revenue if pd.notna(i.zepto_revenue) else 0)
-                                                                  + (i.instamart_revenue if pd.notna(i.instamart_revenue) else 0)) / 1e7, 2),
-                     "wave": n(i.wave, 0), "leader": None if pd.isna(i.leading_brand) else str(i.leading_brand),
-                     "m": {k: n(i[k], 4) for k in keep + extra}, "s": {k: n(r["s_" + k], 0) for k in keep}})
     if mets is None and (OUT / "radar.json").exists():  # workbook not on this machine: keep the last metric map
         mets = json.loads((OUT / "radar.json").read_text()).get("mets")
-    return {"outs": outs, "rows": rows, "mets": mets,
+    supers = list(dict.fromkeys(t.super_category))
+    return {"outs": RADAR_OUTS, "rows": subs, "cats": cats, "mets": mets, "supers": supers,
+            "catOrder": list(dict.fromkeys(t.category)),
             "note": "Subcategory Radar (the team's model, data/raw/models/Subcategory_Radar_Sandbox.xlsx; weights, thresholds and tiers read from it). "
                     "Amazon: Helium 10 Black Box, every listing selling 20+ a month (wave 1: 5, 20 or 50), 30 days to 26 Nov-2 Dec 2026. "
-                    "Quick commerce: GobbleCube, Sep-Oct 2026 average, matched to Amazon categories by product name. Scores rank each sub-category against the others (100 = best). "
+                    "Quick commerce: GobbleCube, Sep-Oct 2026 average, matched to Amazon categories by product name. Scores rank each unit against the others at the same level (100 = best); "
+                    "the category view scores the 27 categories of the category tree as units (Furniture has no data until wave 6). "
                     "19 of 35 metrics have data; search, complaints, ads, D2C and quick-commerce growth are still blank. Festive window."}
 
 
@@ -310,7 +333,7 @@ def main():
     rj = radar_json()
     if rj:
         (OUT / "radar.json").write_text(json.dumps(rj, ensure_ascii=False, separators=(",", ":")))
-        print(f"wrote radar.json ({len(rj['rows'])} sub-categories)")
+        print(f"wrote radar.json ({len(rj['rows'])} sub-categories, {len(rj['cats'])} categories)")
     tj = tree_json(cats)
     if tj:
         (OUT / "tree.json").write_text(json.dumps(tj, ensure_ascii=False, separators=(",", ":")))

@@ -190,6 +190,23 @@ tr.rdet td { background: var(--bg-alt); font-size: 13px; }
 .strip i { cursor: help; }
 .rtip { position: absolute; z-index: 50; background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; box-shadow: 0 6px 24px rgba(0,0,0,.14); font-size: 13px; line-height: 1.4; pointer-events: none; }
 .rtip p { margin: 0 0 4px; } .rtip p:last-child { margin: 0; }
+.rlevel { display: inline-flex; background: var(--tile); border-radius: 999px; padding: 4px; gap: 4px; margin-top: 6px; }
+.rlevel button { border: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: 15px; font-weight: 600; padding: 9px 18px; border-radius: 999px; cursor: pointer; }
+.rlevel button span { font-weight: 500; color: var(--ink-3); margin-left: 4px; }
+.rlevel button[aria-selected="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+.rlevel button:disabled { opacity: .4; cursor: default; }
+.rglance { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 20px; }
+.rglance .gh { font-size: 12px; font-weight: 600; color: var(--ink-2); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 8px; }
+.gchip { display: flex; width: 100%; justify-content: space-between; align-items: center; gap: 8px; text-align: left; border: 2px solid transparent; border-radius: 10px;
+  padding: 7px 10px; margin-bottom: 6px; font: inherit; font-size: 13px; cursor: pointer; background: var(--tile); color: var(--ink); }
+.gchip span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gchip em { font-style: normal; font-size: 11px; color: var(--ink-3); flex: none; }
+.gchip.p { background: color-mix(in srgb, var(--good) 18%, var(--tile)); font-weight: 600; }
+.gchip.p em { color: var(--good); }
+.gchip.w { background: color-mix(in srgb, var(--accent) 12%, var(--tile)); }
+.gchip.w em { color: var(--accent); }
+.gchip[aria-pressed="true"] { border-color: var(--ink); }
+@media (max-width: 900px) { .rglance { grid-template-columns: repeat(2, minmax(0, 1fr)); } .gchip span { white-space: normal; } }
 .stiles { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 18px; }
 .stiles .f { background: var(--tile); border-radius: 16px; padding: 14px 16px; cursor: pointer; border: 2px solid transparent; }
 .stiles .f[aria-pressed="true"] { border-color: var(--ink); }
@@ -1052,7 +1069,8 @@ async function sourcing() {
 /* Radar: the Subcategory Radar scores (radar.json) */
 let RJ = null;
 const short = ["Demand", "Momentum", "Quick comm.", "Price resilience", "Room to win", "Economics"];
-const rfil = { tier: "", group: "", q: "", sort: "rank" };
+const rfil = { level: "cat", tier: "", sup: "", cat: "", q: "", sort: "rank" };
+const runit = () => rfil.level === "cat" ? "categories" : "sub-categories";
 const RLAB = { "2a": ["Sales growth, year on year", "pct"], "2d": ["Revenue from products under 12 months old", "pct"], "3b": ["Quick-commerce share of revenue", "pct"],
   "3e": ["Share of products 3 kg or less", "pct"], "4h": ["Price paid vs median listing", "x"], "4a": ["Price–sales link (rank correlation)", "r"],
   "4b": ["Revenue above the median price", "pct"], "4f": ["Branded share of revenue", "pct"], "5f": ["Brands selling", "int"], "5g": ["Leading brand share", "pct"],
@@ -1096,8 +1114,8 @@ function rwhy(r, j) {
   if (v == null) return `${short[j]}: no data yet. ${q[0]}`;
   const ms = (RJ.mets || []).filter(x => x.out === o && r.s && r.s[x.id] != null && r.m[x.id] != null && RWHY[x.id]);
   const fixed = new Set(["6a"]);  /* band scores, not ranks: no "better than X%" */
-  const ph = x => `${RWHY[x.id](r.m[x.id], r)}${fixed.has(x.id) ? "" : ` (better than ${Math.round(r.s[x.id])}% of sub-categories)`}`;
-  const pw = x => `${RWHY[x.id](r.m[x.id], r)}${fixed.has(x.id) ? "" : ` (worse than ${100 - Math.round(r.s[x.id])}% of sub-categories)`}`;
+  const ph = x => `${RWHY[x.id](r.m[x.id], r)}${fixed.has(x.id) ? "" : ` (better than ${Math.round(r.s[x.id])}% of ${runit()})`}`;
+  const pw = x => `${RWHY[x.id](r.m[x.id], r)}${fixed.has(x.id) ? "" : ` (worse than ${100 - Math.round(r.s[x.id])}% of ${runit()})`}`;
   const up = ms.filter(x => r.s[x.id] >= 60).sort((a, b) => r.s[b.id] * b.w - r.s[a.id] * a.w).slice(0, 2);
   const dn = ms.filter(x => r.s[x.id] < 40).sort((a, b) => r.s[a.id] / a.w - r.s[b.id] / b.w).slice(0, 2);
   const head = `${short[j]} ${Math.round(v)}: ${r.clear[j] ? "cleared" : "not cleared"} (bar 60). ${q[0]} ${v >= 60 ? "Yes: " + q[1] : v >= 40 ? "Middling" : "No: " + q[2]}.`;
@@ -1124,18 +1142,24 @@ document.addEventListener("click", e => { if (TOUCH() && rtip && !rtip.hidden &&
 addEventListener("hashchange", rtipHide);
 async function radar() {
   app.innerHTML = `<section class="hero wrap"><p class="eyebrow">Radar</p><h1 class="headline">Where to hunt.</h1></section><div class="wrap"><p class="muted">Loading…</p></div>`;
-  if (!RJ) { try { RJ = await (await fetch("radar.json", { cache: "no-cache" })).json(); } catch (e) { RJ = { outs: [], rows: [] }; } }
-  const all = RJ.rows, tiers = ["Priority", "Worth a look", "Low priority", "Below size gate"];
-  const cnt = t => all.filter(r => r.tier === t).length;
-  const groups = [...new Set(all.map(r => r.group))].sort();
+  if (!RJ) { try { RJ = await (await fetch("radar.json", { cache: "no-cache" })).json(); } catch (e) { RJ = { outs: [], rows: [], cats: [] }; } }
+  RJ.cats = RJ.cats || [];
+  if (!RJ.cats.length) rfil.level = "sub";
+  const tiers = ["Priority", "Worth a look", "Low priority", "Below size gate"];
   const cr = v => v == null ? "—" : "₹" + (v >= 100 ? v.toFixed(0) : v.toFixed(1)) + " Cr";
+  const pill = t => `<span class="pill ${t === "Priority" ? "good" : "neutral"}" style="${t === "Worth a look" ? "color:var(--accent)" : ""}">${esc(t)}</span>`;
+  const tcls = t => t === "Priority" ? "p" : t === "Worth a look" ? "w" : t === "Below size gate" ? "g" : "l";
   app.innerHTML = `<section class="hero wrap" style="padding-bottom:8px"><p class="eyebrow">Radar</p><h1 class="headline">Where to hunt.</h1>
-    <p class="sub">Every sub-category we have sized, scored on six checks: is it big, growing, moving on quick commerce, rewarding better products, open to new brands, and able to make money once shipped.</p></section>
+    <p class="sub">The team's Radar, run twice on the same data: once on the ${RJ.cats.length} categories of our category tree, once on the ${RJ.rows.length} sub-categories inside them. Six checks each: big, growing, moving on quick commerce, rewarding better products, open to new brands, able to make money once shipped.</p></section>
     <section class="section wrap wide" style="padding-top:12px">
-      <div class="stiles four">${tiers.map(t => `<div class="f" data-rt="${esc(t)}" aria-pressed="${rfil.tier === t}"><b>${cnt(t)}</b><span>${esc(t)}</span></div>`).join("")}</div>
+      <div class="rlevel" role="tablist">${[["cat", `Categories <span>${RJ.cats.length}</span>`], ["sub", `Sub-categories <span>${RJ.rows.length}</span>`]].map(([v, l]) =>
+        `<button role="tab" data-lv="${v}" aria-selected="${rfil.level === v}" ${v === "cat" && !RJ.cats.length ? "disabled" : ""}>${l}</button>`).join("")}</div>
+      <div id="rglance"></div>
+      <div class="stiles four" id="rtiles"></div>
       <div class="sfilters">
-        <input id="rq" placeholder="Find a sub-category" value="${esc(rfil.q)}" aria-label="Find a sub-category">
-        <select id="rgrp" aria-label="Group"><option value="">All groups</option>${groups.map(g => `<option ${g === rfil.group ? "selected" : ""}>${esc(g)}</option>`).join("")}</select>
+        <input id="rq" placeholder="Find" value="${esc(rfil.q)}" aria-label="Find by name">
+        <select id="rsup" aria-label="Super-category"><option value="">All super-categories</option>${(RJ.supers || []).map(g => `<option ${g === rfil.sup ? "selected" : ""}>${esc(g)}</option>`).join("")}</select>
+        <select id="rcat" aria-label="Category"></select>
         <select id="rsort" aria-label="Sort">${[["rank", "Sort: Radar rank"], ["size", "Sort: size"], ["brands", "Sort: number of brands"], ["growth", "Sort: growth"]].map(([v, l]) => `<option value="${v}" ${v === (rfil.sort || "rank") ? "selected" : ""}>${l}</option>`).join("")}</select>
       </div>
       <div class="slegend"><span><b style="color:var(--ink)">Six checks</b>, left to right: ${short.join(" · ")}</span>
@@ -1143,33 +1167,66 @@ async function radar() {
         <span><i class="sw" style="border:1px dashed var(--line)"></i>no data</span><span>dashed line = 60</span>
         <span><i class="sw" style="background:var(--bar)"></i>Amazon</span><span><i class="sw" style="background:var(--chg)"></i>quick commerce</span></div>
       <div id="rtbl"></div>
-      <p class="fine" style="margin-top:14px">${esc(RJ.note || "")} A check is cleared (green) at 60 or more. Priority = 5 of 6 checks cleared, Worth a look = 4 of 6 (scaled to checks with data). Brands = brands with sales on Amazon; growth = Amazon sales vs a year earlier. Hover (or tap, on a phone) a check's bar for why it scored that way; click a row for the scores and metrics.</p>
+      <p class="fine" style="margin-top:14px">${esc(RJ.note || "")} A check is cleared (green) at 60 or more. Priority = 5 of 6 checks cleared, Worth a look = 4 of 6 (scaled to checks with data). Each level is ranked within itself, so a category's tier is not the average of its sub-categories' tiers. Brands = brands with sales on Amazon; growth = Amazon sales vs a year earlier. Hover (or tap, on a phone) a check's bar for why it scored that way; click a row for the scores and metrics.</p>
     </section>`;
+  const glance = () => {
+    const order = RJ.catOrder || [];
+    const byC = Object.fromEntries(RJ.cats.map(c => [c.name, c]));
+    const subsOf = c => RJ.rows.filter(r => r.cat === c);
+    document.getElementById("rglance").innerHTML = `<div class="rglance">${(RJ.supers || []).map(S => `<div class="gcol"><div class="gh">${esc(S)}</div>
+      ${order.filter(c => { const x = byC[c] || RJ.rows.find(r => r.cat === c); return x && x.super === S; }).map(c => {
+        const k = byC[c], ss = subsOf(c), np = ss.filter(r => r.tier === "Priority").length, nw = ss.filter(r => r.tier === "Worth a look").length;
+        const on = rfil.cat === c;
+        return rfil.level === "cat"
+          ? `<button class="gchip ${tcls(k && k.tier)}" data-gc="${esc(c)}" aria-pressed="${on}" title="${esc(c)}: ${esc(k ? k.tier + ", #" + k.rank : "no data")}"><span>${esc(c)}</span>${k ? `<em>#${k.rank}</em>` : `<em>—</em>`}</button>`
+          : `<button class="gchip ${np ? "p" : nw ? "w" : "l"}" data-gc="${esc(c)}" aria-pressed="${on}" title="${esc(c)}: ${ss.length} sub-categories, ${np} Priority, ${nw} Worth a look"><span>${esc(c)}</span><em>${np || nw ? `${np ? np + "P" : ""}${np && nw ? " " : ""}${nw ? nw + "W" : ""}` : ss.length}</em></button>`;
+      }).join("")}</div>`).join("")}</div>
+      <p class="fine" style="margin:8px 0 0">${rfil.level === "cat" ? "Each category coloured by its own tier, with its rank of " + RJ.cats.length + "." : "Each category coloured by its best sub-category; P / W = sub-categories that are Priority / Worth a look, otherwise the number of sub-categories."} Click one to filter.</p>`;
+    document.querySelectorAll("[data-gc]").forEach(x => x.onclick = () => {
+      if (rfil.level === "cat") { rfil.q = ""; rfil.cat = rfil.cat === x.dataset.gc ? "" : x.dataset.gc; }
+      else { rfil.cat = rfil.cat === x.dataset.gc ? "" : x.dataset.gc; rfil.sup = ""; }
+      refresh(); });
+  };
+  const tilesAndSelects = () => {
+    const all = rfil.level === "cat" ? RJ.cats : RJ.rows;
+    document.getElementById("rtiles").innerHTML = tiers.map(t => `<div class="f" data-rt="${esc(t)}" aria-pressed="${rfil.tier === t}"><b>${all.filter(r => r.tier === t).length}</b><span>${esc(t)}</span></div>`).join("");
+    document.querySelectorAll("[data-rt]").forEach(x => x.onclick = () => { rfil.tier = rfil.tier === x.dataset.rt ? "" : x.dataset.rt; refresh(); });
+    const cs = (RJ.catOrder || []).filter(c => !rfil.sup || [...RJ.cats, ...RJ.rows].some(r => (r.cat === c) && r.super === rfil.sup));
+    const sel = document.getElementById("rcat");
+    sel.innerHTML = `<option value="">All categories</option>` + cs.map(c => `<option ${c === rfil.cat ? "selected" : ""}>${esc(c)}</option>`).join("");
+    document.getElementById("rsup").value = rfil.sup;
+  };
   const draw = () => {
+    const lv = rfil.level, all = lv === "cat" ? RJ.cats : RJ.rows;
     const tot = r => (r.amz || 0) + (r.qc || 0);
     const key = { rank: r => r.rank ?? 1e9, size: r => -tot(r), brands: r => -(r.m["5f"] ?? -1), growth: r => -(r.m["2a"] ?? -9) }[rfil.sort || "rank"];
-    const L = all.filter(r => (!rfil.tier || r.tier === rfil.tier) && (!rfil.group || r.group === rfil.group) && (!rfil.q || r.name.toLowerCase().includes(rfil.q.toLowerCase())))
-      .sort((a, b) => key(a) - key(b));
+    const L = all.filter(r => (!rfil.tier || r.tier === rfil.tier) && (!rfil.sup || r.super === rfil.sup) && (!rfil.cat || r.cat === rfil.cat)
+      && (!rfil.q || (r.name + " " + (r.cat || "")).toLowerCase().includes(rfil.q.toLowerCase()))).sort((a, b) => key(a) - key(b));
     const mx = Math.max(...all.map(tot), 1);
-    const pill = t => `<span class="pill ${t === "Priority" ? "good" : "neutral"}" style="${t === "Worth a look" ? "color:var(--accent)" : ""}">${esc(t)}</span>`;
     const strip = r => `<span class="strip" role="img" aria-label="${r.scores.map((v, j) => `${short[j]} ${v == null ? "no data" : Math.round(v)}`).join(", ")}">${r.scores.map((v, j) =>
       `<i class="${v == null ? "na" : r.clear[j] ? "ok" : ""}" data-why="${esc(r.slug)}|${j}" tabindex="0">${v == null ? "" : `<b style="height:${Math.max(4, v)}%"></b>`}</i>`).join("")}</span>`;
     const size = r => `<div class="sizebar"><div style="display:flex;width:${Math.max(3, 110 * tot(r) / mx)}px">${r.amz ? `<span style="flex:${r.amz}"></span>` : ""}${r.qc ? `<span class="qc" style="flex:${r.qc}"></span>` : ""}</div><em>${cr(tot(r))}</em></div>`;
     const pct = v => v == null ? "—" : Math.round(v * 100) + "%";
     const yoy = v => v == null ? "—" : (v >= 0 ? "+" : "") + Math.round(v * 100) + "%";
-    document.getElementById("rtbl").innerHTML = `<p class="small muted" style="margin:16px 0 0">${L.length} sub-categories</p>
-      <div class="tbl-wrap"><table class="cards rtable"><thead><tr><th class="num">#</th><th>Sub-category</th><th>Tier</th><th title="Six checks, left to right: ${short.join(", ")}">Six checks</th>
+    const unitName = lv === "cat" ? ["category", "categories"] : ["sub-category", "sub-categories"];
+    const where = r => lv === "cat" ? esc(r.super || "") : `<a href="#/cat/${esc(r.catSlug || "")}" onclick="event.stopPropagation()" style="color:inherit">${esc(r.cat || "")}</a>`;
+    const inside = r => lv === "cat" && r.subs ? `<div class="small" style="margin:4px 0 10px"><b>Sub-categories inside</b> (their own tiers, ranked among ${RJ.rows.length}):
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px">${r.subs.map(x => `<span class="pill ${x.tier === "Priority" ? "good" : "neutral"}" style="${x.tier === "Worth a look" ? "color:var(--accent)" : ""}">${esc(x.name)} · #${x.rank ?? "—"}</span>`).join("") || '<span class="muted">none scored</span>'}</div></div>` : "";
+    const links = r => lv === "cat" ? `<div><a href="#/cat/${esc(r.slug)}">${esc(r.name)}: size, channels and aisles ›</a></div>`
+      : `<div><a href="#/cat/${esc(r.catSlug || "")}">${esc(r.cat || "")} ›</a></div>${(c => c ? `<div><a href="#/category/${esc(c.slug)}">Brands in ${esc(r.name)} ›</a></div>` : "")(CATS.find(c => c.subs.some(s => s.slug === r.slug)))}`;
+    document.getElementById("rtbl").innerHTML = `<p class="small muted" style="margin:16px 0 0">${L.length} ${L.length === 1 ? unitName[0] : unitName[1]}${rfil.cat ? ` in ${esc(rfil.cat)}` : rfil.sup ? ` in ${esc(rfil.sup)}` : ""}</p>
+      <div class="tbl-wrap"><table class="cards rtable"><thead><tr><th class="num">#</th><th>${lv === "cat" ? "Category" : "Sub-category"}</th><th>Tier</th><th title="Six checks, left to right: ${short.join(", ")}">Six checks</th>
       <th>Size a month</th><th class="num">Brands</th><th class="num">Top brand's share</th><th class="num">Avg price</th><th class="num">Growth YoY</th></tr></thead>
       <tbody>${L.map(r => `<tr class="rrow" data-i="${esc(r.slug)}" style="cursor:pointer"><td class="num small rk">${r.rank ?? "—"}</td>
-        <td class="nm" data-rank="${r.rank ?? "—"}" style="min-width:150px">${esc(r.name)}<span class="fine note">${esc(r.group)}</span></td><td class="tr">${pill(r.tier)}<span class="fine note">${r.cleared ?? 0} of ${r.scored ?? 0} cleared</span></td>
+        <td class="nm" data-rank="${r.rank ?? "—"}" style="min-width:150px">${esc(r.name)}<span class="fine note">${where(r)}</span></td><td class="tr">${pill(r.tier)}<span class="fine note">${r.cleared ?? 0} of ${r.scored ?? 0} cleared</span></td>
         <td class="st">${strip(r)}</td><td class="sz">${size(r)}</td>
         <td class="num small c5" data-l="Brands">${r.m["5f"] == null ? "—" : Math.round(r.m["5f"])}</td><td class="num small c6" data-l="Top brand">${pct(r.m["5g"])}<span class="fine note">${esc(r.leader || "")}</span></td>
         <td class="num small c7" data-l="Avg price" style="white-space:nowrap">${rfmt(r.m["6a_asp"], "rs")}</td><td class="num small c8" data-l="Growth YoY">${yoy(r.m["2a"])}</td></tr>
         <tr class="rdet" id="rd-${esc(r.slug)}" hidden><td></td><td colspan="8">
           <div class="obars">${r.scores.map((v, j) => `<span data-why="${esc(r.slug)}|${j}" tabindex="0" style="cursor:help;text-decoration:underline dotted var(--ink-3)">${esc(short[j])}</span><div class="t">${v == null ? "" : `<b class="${r.clear[j] ? "ok" : ""}" style="width:${v}%"></b>`}</div><span class="v">${v == null ? "—" : Math.round(v)}</span>`).join("")}</div>
           <div class="fine" style="margin-bottom:8px">Amazon ${cr(r.amz)} + quick commerce ${r.qc ? cr(r.qc) : "₹0"} a month. The line marks 60, the bar to clear a check.</div>
-          <div class="rgrid">${Object.entries(RLAB).map(([k, [lab, f]]) => `<div>${esc(lab)}: <b>${rfmt(r.m[k], f)}</b></div>`).join("")}
-          ${(c => c ? `<div><a href="#/category/${esc(c.slug)}">Brands in ${esc(c.name)} ›</a></div>` : "")(CATS.find(c => c.subs.some(s => s.slug === r.slug)))}</div></td></tr>`).join("")}</tbody></table></div>`;
+          ${inside(r)}
+          <div class="rgrid">${Object.entries(RLAB).map(([k, [lab, f]]) => `<div>${esc(lab)}: <b>${rfmt(r.m[k], f)}</b></div>`).join("")}${links(r)}</div></td></tr>`).join("")}</tbody></table></div>`;
     document.querySelectorAll("tr.rrow").forEach(tr => tr.onclick = () => { const d = document.getElementById("rd-" + tr.dataset.i); d.hidden = !d.hidden; });
     document.querySelectorAll("[data-why]").forEach(el => {
       const [sl, j] = el.dataset.why.split("|"), r = all.find(x => x.slug === sl);
@@ -1178,11 +1235,13 @@ async function radar() {
       el.onclick = e => { if (!TOUCH()) return; e.stopPropagation(); if (rtip && !rtip.hidden && rtip.dataset.for === el.dataset.why) rtipHide(); else { show(); rtip.dataset.for = el.dataset.why; } };
     });
   };
-  draw();
-  document.querySelectorAll("[data-rt]").forEach(x => x.onclick = () => { rfil.tier = rfil.tier === x.dataset.rt ? "" : x.dataset.rt;
-    document.querySelectorAll("[data-rt]").forEach(y => y.setAttribute("aria-pressed", y.dataset.rt === rfil.tier)); draw(); });
+  const refresh = () => { glance(); tilesAndSelects(); draw(); };
+  refresh();
+  document.querySelectorAll("[data-lv]").forEach(x => x.onclick = () => { if (x.disabled) return; rfil.level = x.dataset.lv; rfil.tier = ""; rfil.cat = "";
+    document.querySelectorAll("[data-lv]").forEach(y => y.setAttribute("aria-selected", y.dataset.lv === rfil.level)); refresh(); });
   document.getElementById("rq").oninput = e => { rfil.q = e.target.value; draw(); };
-  document.getElementById("rgrp").onchange = e => { rfil.group = e.target.value; draw(); };
+  document.getElementById("rsup").onchange = e => { rfil.sup = e.target.value; rfil.cat = ""; refresh(); };
+  document.getElementById("rcat").onchange = e => { rfil.cat = e.target.value; refresh(); };
   document.getElementById("rsort").onchange = e => { rfil.sort = e.target.value; draw(); };
 }
 
