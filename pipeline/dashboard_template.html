@@ -793,7 +793,7 @@ async function categoriesIndex() {
   app.innerHTML = `
   <section class="hero wrap"><p class="eyebrow">Categories</p><h1 class="headline">One tree.<br>Every channel.</h1>
     <p class="sub">${T ? `${T.supers.length} super-categories, ${T.cats.length} categories, ${T.cats.reduce((a, c) => a + c.n, 0)} sub-categories. Amazon, Blinkit, Zepto and Instamart side by side, a month.` : "The category tree is not built yet."}</p></section>
-  ${T ? T.supers.map(S => { const cs = S.cats.map(k => byC[k]); const mx = Math.max(...cs.map(c => (c.amz || 0) + (c.qc || 0)), 1); return `
+  ${T ? T.supers.map(S => { const cs = S.cats.map(k => byC[k]).sort((a, b) => ((b.amz || 0) + (b.qc || 0)) - ((a.amz || 0) + (a.qc || 0))); const mx = Math.max(...cs.map(c => (c.amz || 0) + (c.qc || 0)), 1); return `
   <section class="section wrap" style="padding-top:8px;padding-bottom:clamp(48px,8vw,88px)">
     <h2 class="h2">${esc(S.name)}</h2>
     <p class="muted" style="margin:6px 0 0">${S.n} sub-categories · Amazon ${crc(S.amz)} · quick commerce ${crc(S.qc)} a month</p>
