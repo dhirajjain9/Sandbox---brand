@@ -1,0 +1,6 @@
+seq	batch	spellings	asin_min	rows	note
+P1	X01	Omichef, Navarasa, ERRAI	1	69	X01 capped at 10 and 5
+P2	X01	(labelled NELCON, ASIAN)	1	69	DUPLICATE of P1 - results had not refreshed; drop at merge
+P3	X01	NELCON	1	10	
+P4	X01	Esspy, Esspy who understand excellence, VAYA TYFFYN, VAYA, ARISTO	1	203	
+-	X01	ASIAN	20	500	not exported: capped even at ASIN min 20 - "ASIAN" is mainly a shoe brand; the plastics are pulled as "Asian Plastowares" (X09)

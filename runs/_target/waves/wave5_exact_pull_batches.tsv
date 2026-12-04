@@ -1,5 +1,151 @@
-batch	spellings	our_brands
-X01	Doctor | Mr.Mop 360 | TEAKWOOD LEATHERS | Beauté Secrets | ANÓMEO | INSIGHT | SMART SHOPPEE | VINCENT CHASE EYEWEAR | ASIAN | Asian Plastowares	Anomeo | Asian Plastoware | Beaute Secrets | DoctorTowels | Insight Cosmetics | Mr Mop | Teakwood | The Smart Shoppee | Vincent Chase
-X02	Omichef | Navarasa | ERRAI | NELCON | Esspy who understand excellence | VAYA TYFFYN | Jyoti | PADMINI | JK PackFresh | Bellagio	Bellagio Homes (Proprietorship) | ERRAI | Esspy who understand excellence | Jk Pac | Jyoti Appliances | NAVARASA | NELCON | Omichef | Padmini Appliances | VAYA TYFFYN
-X03	Purav | Exotic India | Habere India-All the Cultures Fabricating India | NACIA | Nandini | BALAJI | INCENSE HUB | Shah Fragrances | Visalam | Rudra	Balaji Incense | Exotic India Art | Habere India - All the Cultures | Incense Hub Co | Nandini Agarbatti | Purav Lights | Rudra Kitchen World Pvt Ltd | Shah Fragrance | The Nacia | Visalam Cookware
-X04	Chalk and Chuckles	Chalk & Chuckles
+batch	amazon_spelling	target_brand
+X01	Omichef	Omichef
+X01	Navarasa	NAVARASA
+X01	ERRAI	ERRAI
+X01	NELCON	NELCON
+X01	ASIAN	Asian Plastowares
+X01	Esspy	Esspy who understand excellence
+X01	Esspy who understand excellence	Esspy who understand excellence
+X01	VAYA TYFFYN	VAYA TYFFYN
+X01	VAYA	VAYA TYFFYN
+X01	ARISTO	ARISTO
+X02	HAZEL	HAZEL
+X02	Jyoti	Jyoti Appliances
+X02	PADMINI	Padmini Appliances
+X02	Fason	FASON
+X02	TEAKWOOD LEATHERS	Teakwood
+X02	Travel Additions	Travel Additions
+X02	DailyObjects	Daily Objects
+X02	Fancode	FanCode
+X02	Omizoo	Omizoo
+X02	FACES CANADA	Faces Canada
+X03	FACESCANADA	Faces Canada
+X03	VINCENT CHASE EYEWEAR	Vincent Chase
+X03	DENZO	Denzo
+X03	RATAN PLASTICWARE	Ratan Plastics
+X03	Mr.Mop 360	Mr Mop
+X03	Envome	Envome
+X03	Swachh touch	Swachh Touch
+X03	Clean Max	Cleanmax
+X03	CleanMax	Cleanmax
+X03	JK PackFresh	Jk Pac
+X04	JK Pac	Jk Pac
+X04	Bombay Greens ; Sow	Bombay Greens
+X04	Stash-Pro	Stash Pro
+X04	Daak Vaak	Daak Vaak
+X04	Bab Louie & Co.	Bab Louie & Co
+X04	RAD LVNG	RAD Lvng
+X04	Kuelox	Kuelox
+X04	Soi Flamecraft	Soi Flamecraft
+X04	SMART SHOPPEE	The Smart Shoppee
+X04	Bittoo	Bittoo
+X05	Floryn	Floryn
+X05	Shri Ganesha	Shri Ganesha
+X05	Doctor	DoctorTowels
+X05	Himeya	Himeya
+X05	Harrelz	Harrelz
+X05	HomeHarmony®	homeharmony
+X05	BIOWEAVES	Bioweaves
+X05	GAACHi HOME	Gaachi Home
+X05	sushiel	SUSHIEL
+X05	Chhavi	Chhavi
+X06	LAUTUS	LAUTUS
+X06	TARA- Sparkling Homes	Tara Sparkling Homes
+X06	LORETO - A QUALITY LINEN	Loreto - A Quality Linen
+X06	Florida	Florida- Dress your Home
+X06	LINENWALAS	Linenwala
+X06	Bellagio	Bellagio Homes (Proprietorship)
+X06	AURAVE	Aurave Décor
+X06	RESTOFIT	Restofit
+X06	Purav	Purav Lights
+X06	Exotic India	Exotic India Art
+X07	NEO CRAFT	Neo Craft
+X07	Vola Global	Vola Global
+X07	VIBECRAFTS	Vibe Crafts
+X07	Fabuliv	Fabuliv
+X07	AESTHESY	Aesthesy
+X07	NACIA	The Nacia
+X07	COMFYHOME	Comfyhome Kitchen
+X07	LIVING SHAPES	Living Shapes
+X07	Nandini	Nandini Agarbatti
+X07	BALAJI	Balaji Incense
+X08	INCENSE HUB	Incense Hub Co
+X08	Shah Fragrances	Shah Fragrance
+X08	Home Canvas	Home Canvas
+X08	Stona	Stona
+X08	Stehlen	Stehlen
+X08	Umami Studio	Umami Studio
+X08	Visalam	Visalam Cookware
+X08	Trueware	True Ware
+X08	Rudra	Rudra Kitchen World Pvt Ltd
+X08	80s COOKWARE	80s Cookware
+X09	Home4U	Home4u
+X09	PE Birds	PE Birds
+X09	Pebirds	PE Birds
+X09	ERRAI Homes	Errai Homes
+X09	Asian Plastowares	Asian Plastoware
+X09	Hm International	Hm International
+X09	H M International	Hm International
+X09	ro:sha	Rosha
+X09	Rosha	Rosha
+X09	Nostrae	Nostrae
+X10	Seetara	Seetara
+X10	Smizzy	Smizzy
+X10	Vijayalakshmi	Vijayalakshmi
+X10	Panchami	Panchami
+X10	DASHAKARMA	Dashakarma
+X10	Anomeo	Anomeo
+X10	ANÓMEO	Anomeo
+X10	Hipkoo	Hipkoo
+X10	Aptonia	Aptonia
+X10	ArrowMax	ARROW max
+X11	Silverage	silverage
+X11	7Stars	7stars
+X11	Varkaus	varkaus
+X11	SHINETOY	Shinetoy
+X11	JoGenii	JoGenii
+X11	Sposito	Sposito
+X11	Tinker Squad	Tinker Squad
+X11	Rangeela	Rangeela
+X11	Beauté Secrets	Beaute Secrets
+X11	INSIGHT	Insight Cosmetics
+X12	Lovechild	Lovechild
+X12	Fablas	Fablas
+X12	Ifazah	Ifazah
+X12	Plush	Plush
+X12	Chalk & Chuckles	Chalk & Chuckles
+X12	Chalk and Chuckles	Chalk & Chuckles
+X12	Charming Touch	Charming Touch
+X12	CRAFTBAZAR	Craft Bazar
+X12	HAPPINZO	Happinzo
+X12	KEYROAD	Keyroad
+X13	Link Locks	Link Locks
+X13	MISREK	Misrek
+X13	Uphar	UPHAR
+X13	KLAP	KLAP
+X13	DSH	DSH
+X13	Giri	Giri
+X13	SSS	Sss
+X13	ENN	Enn
+X13	AVRO	Avro
+X13	AVRO FURNITURE	Avro
+X14	EDD	Edd
+X14	DIGISMART	Digismart
+X14	PEESAFE	Pee Safe
+X14	WBC WORLDBEAUTYCARE	WorldBeautyCare
+X14	Careforce - The Force Behind Your Health	Careforce
+X14	IMVELO GREEN YOUR HYGIENE	Imvelo
+X14	Sparkmate by Crystal	Sparkmate
+X14	Bella Vita Luxury	Bella Vita
+X14	BELLAVITA	Bella Vita
+X14	GROOVY DUDZ	Groovydudz
+X15	Story@Home	Story @ Home
+X15	Birch & Co.	Birch & co
+X15	KAVI	Kavi The Poetry-Art Project
+X15	SIGNORA WARE	Signoraware
+X15	SOPL-OLIVEWARE	Oliveware
+X15	SpecialYou.in	Special You
+X15	10 on TISSUES	10on
+X15	U.P.C.	UPC
+X15	DOFT CANDLES	Doft
+X15	Gift Kya De	Gkd
