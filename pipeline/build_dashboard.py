@@ -335,12 +335,7 @@ def tree_place(data):
         m = m if isinstance(m, list) else [m]
         mix = []
         if a is not None:
-            if d.get("asinFile"):  # an Amazon brand name shared by two companies (MILTON = Hydro Valves + original
-                # Milton): only the listings the brand's run split out for it, by seller
-                sp = pd.read_csv(ROOT / d["asinFile"])
-                own = a[a.ASIN.isin(sp.loc[sp.Brand == d["asinBrand"], "ASIN"])]
-            else:
-                own = a[a.brand_key.isin(m)]
+            own = a[a.brand_key.map(lambda k: re.sub(r"[^a-z0-9()]", "", k)).isin(m)]  # brands.json match keys drop spaces
             r = own.assign(cat=lambda x: x.sub_category.map(lambda v: s2c.get(v, (None,))[0]))
             r = r.groupby("cat")["ASIN Revenue"].sum().sort_values(ascending=False)
             if r.sum() / 1e7 >= MIN_PULL_CR:

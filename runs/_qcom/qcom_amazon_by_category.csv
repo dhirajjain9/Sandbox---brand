@@ -619,7 +619,7 @@ Blinkit,Home Decor,Linensutra,linensutra,3.96,4.35,1.29,1.42,0.2446,0.2254,6.0,6
 Blinkit,Home Decor,Luxe Home International,luxehomeinternational,0.01,0.01,0.0,0.0,0.0003,0.0003,1.0,1.0,17755.0,94.89,500.0,True,found
 Blinkit,Home Decor,Mad Over Print,madoverprint,0.43,0.22,0.3,0.15,0.0264,0.0116,4.0,4.0,,,,,no selling listing
 Blinkit,Home Decor,Mangalam,mangalam,33.14,2.13,26.1,1.63,2.0456,0.1102,1.0,1.0,26789.0,87.38,20.0,False,found
-Blinkit,Home Decor,Milton,milton,2.98,4.09,2.97,3.98,0.1837,0.2118,1.0,1.0,624539.0,4592.53,894.0,True,found
+Blinkit,Home Decor,Milton,milton,2.98,4.09,2.97,3.98,0.1837,0.2118,1.0,1.0,508308.0,3213.15,847.0,True,found
 Blinkit,Home Decor,Nautica,nautica,11.93,9.59,6.35,5.63,0.7365,0.4971,11.0,11.0,2567.0,35.37,232.0,False,found
 Blinkit,Home Decor,Nayasa,nayasa,1.56,1.62,1.17,1.18,0.0964,0.0838,2.0,2.0,46620.0,271.69,500.0,True,found
 Blinkit,Home Decor,New Dawn,newdawn,,0.03,,0.02,,0.0017,,1.0,3.0,0.01,1.0,False,found
@@ -1000,7 +1000,7 @@ Blinkit,Kitchen & Dining Needs,McCoy,mccoy,0.0,0.01,0.0,0.01,0.0,0.0001,1.0,1.0,
 Blinkit,Kitchen & Dining Needs,Melii,melii,0.43,0.34,0.34,0.25,0.0054,0.0038,5.0,5.0,88.0,0.43,22.0,False,found
 Blinkit,Kitchen & Dining Needs,Metallure Home,metallurehome,2.46,2.95,1.23,1.47,0.0309,0.0332,1.0,1.0,2273.0,18.18,101.0,False,found
 Blinkit,Kitchen & Dining Needs,Metalux,metalux,0.0,0.01,0.0,0.01,0.0,0.0001,1.0,1.0,,,,,not queried
-Blinkit,Kitchen & Dining Needs,Milton,milton,267.56,455.78,190.38,298.11,3.3655,5.1326,30.0,29.0,624539.0,4592.53,894.0,True,found
+Blinkit,Kitchen & Dining Needs,Milton,milton,267.56,455.78,190.38,298.11,3.3655,5.1326,30.0,29.0,508308.0,3213.15,847.0,True,found
 Blinkit,Kitchen & Dining Needs,Mokobara,mokobara,8.33,6.21,4.81,3.3,0.1048,0.0699,3.0,2.0,22895.0,1304.85,287.0,False,found
 Blinkit,Kitchen & Dining Needs,Morovik,morovik,2.59,2.17,0.77,0.65,0.0326,0.0244,1.0,1.0,2068.0,9.76,152.0,False,found
 Blinkit,Kitchen & Dining Needs,Mumma's Life,mummaslife,0.13,0.02,0.11,0.02,0.0016,0.0002,1.0,1.0,15392.0,109.94,56.0,False,found
@@ -1126,7 +1126,7 @@ Blinkit,Party Essentials,Haus of Bars,hausofbars,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
 Blinkit,Party Essentials,Hemito,hemito,68.57,71.69,30.65,32.45,6.4689,6.638,17.0,17.0,209.0,0.87,16.0,False,found
 Blinkit,Party Essentials,Homez it,homezit,7.08,5.27,4.32,3.33,0.668,0.4878,5.0,5.0,,,,,no selling listing
 Blinkit,Party Essentials,Lit,lit,0.3,0.41,0.3,0.41,0.0287,0.0379,1.0,1.0,687.0,2.01,72.0,False,found
-Blinkit,Party Essentials,Milton,milton,2.7,7.86,2.29,6.68,0.2545,0.728,1.0,1.0,624539.0,4592.53,894.0,True,found
+Blinkit,Party Essentials,Milton,milton,2.7,7.86,2.29,6.68,0.2545,0.728,1.0,1.0,508308.0,3213.15,847.0,True,found
 Blinkit,Party Essentials,Party Propz,partypropz,835.82,844.45,284.26,287.11,78.8507,78.19,39.0,37.0,44902.0,119.9,450.0,False,found
 Blinkit,Party Essentials,Picfest,picfest,63.99,73.34,42.9,47.49,6.0367,6.7904,16.0,16.0,928.0,5.62,43.0,False,found
 Blinkit,Party Essentials,Pro365,pro365,0.3,4.93,0.06,1.13,0.0284,0.4567,1.0,1.0,,,,,not queried
@@ -1461,7 +1461,7 @@ Instamart,Barware,Kavi The Poetry-Art Project,kavithepoetryartproject,2.06,3.03,
 Instamart,Barware,Kitchen Essentials,kitchenessentials,3.55,4.54,2.17,2.88,3.2254,3.2438,3.0,3.0,8.0,0.17,4.0,False,found
 Instamart,Barware,Lifelong,lifelong,3.28,8.24,1.78,3.96,2.9804,5.8834,6.0,6.0,521475.0,7896.01,757.0,True,found
 Instamart,Barware,Lucky Glass,luckyglass,0.04,0.08,0.02,0.03,0.0356,0.0587,10.0,9.0,,,,,not queried
-Instamart,Barware,Milton,milton,0.01,0.0,0.01,0.0,0.0091,0.0016,1.0,1.0,624539.0,4592.53,894.0,True,found
+Instamart,Barware,Milton,milton,0.01,0.0,0.01,0.0,0.0091,0.0016,1.0,1.0,508308.0,3213.15,847.0,True,found
 Instamart,Barware,Multibrand Combo,multibrandcombo,0.0,0.0,0.0,0.0,0.0,0.0,13.0,13.0,,,,,no selling listing
 Instamart,Barware,Nayasa,nayasa,0.23,0.14,0.17,0.1,0.2056,0.099,2.0,2.0,46620.0,271.69,500.0,True,found
 Instamart,Barware,Neelam,neelam,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
@@ -1621,7 +1621,7 @@ Instamart,Bottles Flasks Tiffins,Mad Over Print,madoverprint,0.12,0.15,0.05,0.04
 Instamart,Bottles Flasks Tiffins,Magnus,magnus,55.39,65.34,37.79,43.1,4.0141,3.6099,20.0,20.0,1570.0,19.73,124.0,False,found
 Instamart,Bottles Flasks Tiffins,Melii,melii,0.29,0.38,0.21,0.16,0.0207,0.0211,7.0,7.0,88.0,0.43,22.0,False,found
 Instamart,Bottles Flasks Tiffins,Meliimelii,meliimelii,0.05,0.02,0.03,0.01,0.0036,0.0011,1.0,1.0,,,,,no selling listing
-Instamart,Bottles Flasks Tiffins,Milton,milton,64.7,89.52,53.94,69.34,4.6883,4.9456,94.0,93.0,624539.0,4592.53,894.0,True,found
+Instamart,Bottles Flasks Tiffins,Milton,milton,64.7,89.52,53.94,69.34,4.6883,4.9456,94.0,93.0,508308.0,3213.15,847.0,True,found
 Instamart,Bottles Flasks Tiffins,Nayasa,nayasa,3.11,2.83,2.29,1.91,0.2255,0.1564,33.0,31.0,46620.0,271.69,500.0,True,found
 Instamart,Bottles Flasks Tiffins,Neelam,neelam,0.33,0.21,0.18,0.11,0.0241,0.0117,7.0,7.0,,,,,not queried
 Instamart,Bottles Flasks Tiffins,Nestasia,nestasia,29.73,37.14,19.19,20.92,2.1542,2.0517,34.0,34.0,136709.0,968.36,529.0,True,found
@@ -1739,7 +1739,7 @@ Instamart,Cookware,Kuber,kuber,0.11,0.14,0.05,0.04,0.0119,0.0071,1.0,1.0,,,,,no 
 Instamart,Cookware,Magnus,magnus,0.26,0.36,0.17,0.22,0.0276,0.0186,2.0,2.0,1570.0,19.73,124.0,False,found
 Instamart,Cookware,Master,master,0.19,0.05,0.07,0.02,0.0198,0.0026,9.0,9.0,,,,,not queried
 Instamart,Cookware,Meyer,meyer,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,,,,not queried
-Instamart,Cookware,Milton,milton,2.71,2.27,0.79,0.54,0.2822,0.1177,3.0,3.0,624539.0,4592.53,894.0,True,found
+Instamart,Cookware,Milton,milton,2.71,2.27,0.79,0.54,0.2822,0.1177,3.0,3.0,508308.0,3213.15,847.0,True,found
 Instamart,Cookware,Neelam,neelam,0.07,0.17,0.05,0.07,0.0072,0.0086,10.0,10.0,,,,,not queried
 Instamart,Cookware,P-Tal,ptal,0.04,0.18,0.04,0.17,0.0043,0.0093,3.0,3.0,2849.0,95.94,49.0,False,found
 Instamart,Cookware,Pigeon,pigeon,135.22,433.1,72.97,194.64,14.0854,22.4407,8.0,8.0,299772.0,3328.57,520.0,True,found
@@ -1852,7 +1852,7 @@ Instamart,Glasses Cups Mugs,Lifelong,lifelong,14.78,18.1,6.98,7.96,2.7363,2.9665
 Instamart,Glasses Cups Mugs,Lucky Glass,luckyglass,0.0,0.02,0.0,0.01,0.0005,0.003,1.0,1.0,,,,,not queried
 Instamart,Glasses Cups Mugs,Mad Over Print,madoverprint,0.43,0.83,0.16,0.2,0.0799,0.1365,39.0,34.0,,,,,no selling listing
 Instamart,Glasses Cups Mugs,Magnus,magnus,5.51,5.66,3.68,3.9,1.0209,0.9284,3.0,3.0,1570.0,19.73,124.0,False,found
-Instamart,Glasses Cups Mugs,Milton,milton,0.05,0.05,0.04,0.03,0.0089,0.0082,4.0,4.0,624539.0,4592.53,894.0,True,found
+Instamart,Glasses Cups Mugs,Milton,milton,0.05,0.05,0.04,0.03,0.0089,0.0082,4.0,4.0,508308.0,3213.15,847.0,True,found
 Instamart,Glasses Cups Mugs,Neelam,neelam,0.05,0.04,0.03,0.02,0.0091,0.0062,6.0,6.0,,,,,not queried
 Instamart,Glasses Cups Mugs,Nestasia,nestasia,37.93,59.04,25.56,35.25,7.0241,9.6779,56.0,56.0,136709.0,968.36,529.0,True,found
 Instamart,Glasses Cups Mugs,Noritake,noritake,0.0,0.09,0.0,0.05,0.0,0.0143,2.0,2.0,35.0,1.13,29.0,False,found
@@ -2209,7 +2209,7 @@ Instamart,Jars Containers Holders,La Opala,laopala,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1
 Instamart,Jars Containers Holders,Larah,larah,1.75,3.68,1.34,2.88,0.2009,0.3148,13.0,13.0,,,,,no selling listing
 Instamart,Jars Containers Holders,Lock & Lock,locklock,2.1,3.51,1.77,2.69,0.2413,0.2998,56.0,56.0,,,,,not queried
 Instamart,Jars Containers Holders,Magnus,magnus,0.08,0.04,0.06,0.02,0.0092,0.003,4.0,4.0,1570.0,19.73,124.0,False,found
-Instamart,Jars Containers Holders,Milton,milton,7.07,10.75,4.75,6.71,0.8124,0.9191,19.0,16.0,624539.0,4592.53,894.0,True,found
+Instamart,Jars Containers Holders,Milton,milton,7.07,10.75,4.75,6.71,0.8124,0.9191,19.0,16.0,508308.0,3213.15,847.0,True,found
 Instamart,Jars Containers Holders,Nayasa,nayasa,12.52,9.3,7.33,5.38,1.4391,0.7952,54.0,54.0,46620.0,271.69,500.0,True,found
 Instamart,Jars Containers Holders,Neelam,neelam,0.13,0.24,0.07,0.11,0.0147,0.0205,15.0,15.0,,,,,not queried
 Instamart,Jars Containers Holders,Nestasia,nestasia,24.09,39.39,16.47,25.62,2.7688,3.367,43.0,43.0,136709.0,968.36,529.0,True,found
@@ -2476,7 +2476,7 @@ Instamart,Plates Bowls Crockery,Lifelong,lifelong,0.0,0.29,0.0,0.04,0.0,0.0288,1
 Instamart,Plates Bowls Crockery,Lucky Glass,luckyglass,0.0,0.0,0.0,0.0,0.0006,0.0,3.0,3.0,,,,,not queried
 Instamart,Plates Bowls Crockery,Mad Over Print,madoverprint,0.02,0.01,0.01,0.0,0.0048,0.0013,3.0,3.0,,,,,no selling listing
 Instamart,Plates Bowls Crockery,Melii,melii,0.05,0.13,0.04,0.05,0.0087,0.0127,2.0,2.0,88.0,0.43,22.0,False,found
-Instamart,Plates Bowls Crockery,Milton,milton,4.32,11.35,1.81,4.29,0.8303,1.1233,9.0,9.0,624539.0,4592.53,894.0,True,found
+Instamart,Plates Bowls Crockery,Milton,milton,4.32,11.35,1.81,4.29,0.8303,1.1233,9.0,9.0,508308.0,3213.15,847.0,True,found
 Instamart,Plates Bowls Crockery,Nayasa,nayasa,0.51,0.78,0.34,0.36,0.0974,0.077,15.0,15.0,46620.0,271.69,500.0,True,found
 Instamart,Plates Bowls Crockery,Neelam,neelam,0.42,0.6,0.28,0.27,0.0812,0.0598,10.0,10.0,,,,,not queried
 Instamart,Plates Bowls Crockery,Nestasia,nestasia,79.71,121.35,49.49,66.36,15.3296,12.0147,64.0,65.0,136709.0,968.36,529.0,True,found
@@ -2618,7 +2618,7 @@ Instamart,Serveware,Kitchen Essentials,kitchenessentials,8.26,11.22,3.97,5.55,7.
 Instamart,Serveware,Kuber,kuber,0.12,0.3,0.03,0.06,0.1055,0.1605,2.0,2.0,,,,,no selling listing
 Instamart,Serveware,Larah,larah,6.19,6.9,4.92,5.83,5.6257,3.6311,4.0,4.0,,,,,no selling listing
 Instamart,Serveware,Mad Over Print,madoverprint,0.44,0.72,0.19,0.12,0.3998,0.3765,6.0,6.0,,,,,no selling listing
-Instamart,Serveware,Milton,milton,0.73,3.68,0.39,1.33,0.6655,1.9371,4.0,4.0,624539.0,4592.53,894.0,True,found
+Instamart,Serveware,Milton,milton,0.73,3.68,0.39,1.33,0.6655,1.9371,4.0,4.0,508308.0,3213.15,847.0,True,found
 Instamart,Serveware,Nayasa,nayasa,0.17,0.15,0.14,0.09,0.1508,0.0808,2.0,2.0,46620.0,271.69,500.0,True,found
 Instamart,Serveware,Nestasia,nestasia,3.64,4.95,2.68,3.62,3.3081,2.6073,9.0,8.0,136709.0,968.36,529.0,True,found
 Instamart,Serveware,Nh10 Designs,nh10designs,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,28644.0,63.92,35.0,False,found
@@ -3235,7 +3235,7 @@ Zepto,Drinkware & Bar,Lifelong,lifelong,20.61,19.99,6.13,6.05,5.5703,6.0568,2.0,
 Zepto,Drinkware & Bar,Lucky Glass,luckyglass,0.01,0.0,0.01,0.0,0.0023,0.0,1.0,1.0,,,,,not queried
 Zepto,Drinkware & Bar,Luminarc,luminarc,7.89,2.48,5.04,1.86,2.1317,0.7524,22.0,20.0,,,,,not queried
 Zepto,Drinkware & Bar,Mad Over Print,madoverprint,0.01,,0.01,,0.004,,1.0,,,,,,no selling listing
-Zepto,Drinkware & Bar,Milton,milton,1.22,0.06,1.11,0.05,0.3291,0.017,5.0,5.0,624539.0,4592.53,894.0,True,found
+Zepto,Drinkware & Bar,Milton,milton,1.22,0.06,1.11,0.05,0.3291,0.017,5.0,5.0,508308.0,3213.15,847.0,True,found
 Zepto,Drinkware & Bar,Nayasa,nayasa,0.05,0.11,0.03,0.06,0.0148,0.0322,2.0,2.0,46620.0,271.69,500.0,True,found
 Zepto,Drinkware & Bar,Nestasia,nestasia,0.79,0.89,0.5,0.52,0.2135,0.2709,1.0,1.0,136709.0,968.36,529.0,True,found
 Zepto,Drinkware & Bar,New Dawn,newdawn,0.0,,0.0,,0.0,,1.0,,3.0,0.01,1.0,False,found
@@ -3321,7 +3321,7 @@ Zepto,Gas Stove & Accessories,Kuber,kuber,0.37,0.01,0.14,0.0,0.1325,0.0046,2.0,2
 Zepto,Gas Stove & Accessories,Kvg,kvg,0.68,0.61,0.53,0.45,0.2439,0.2766,2.0,2.0,,,,,no selling listing
 Zepto,Gas Stove & Accessories,Longway,longway,67.37,32.66,18.67,9.33,24.06,14.8454,1.0,1.0,88859.0,1369.48,299.0,False,found
 Zepto,Gas Stove & Accessories,Master,master,0.31,0.15,0.16,0.08,0.1118,0.0667,1.0,1.0,,,,,not queried
-Zepto,Gas Stove & Accessories,Milton,milton,41.83,25.9,19.99,13.6,14.9408,11.7728,5.0,5.0,624539.0,4592.53,894.0,True,found
+Zepto,Gas Stove & Accessories,Milton,milton,41.83,25.9,19.99,13.6,14.9408,11.7728,5.0,5.0,508308.0,3213.15,847.0,True,found
 Zepto,Gas Stove & Accessories,Peng Essentials,pengessentials,0.19,,0.07,,0.0672,,1.0,,,,,,not queried
 Zepto,Gas Stove & Accessories,Petals,petals,,0.0,,0.0,,0.001,,1.0,94.0,1.61,4.0,False,found
 Zepto,Gas Stove & Accessories,Pigeon,pigeon,30.86,18.27,14.42,9.42,11.0226,8.3039,3.0,3.0,299772.0,3328.57,520.0,True,found
@@ -3795,7 +3795,7 @@ Zepto,Kitchen Storage,Magnus,magnus,22.08,18.81,13.3,11.85,3.0245,2.9383,27.0,26
 Zepto,Kitchen Storage,Mahaware,mahaware,0.05,0.11,0.02,0.06,0.0071,0.0179,3.0,2.0,,,,,not queried
 Zepto,Kitchen Storage,Master,master,0.01,,0.01,,0.0016,,1.0,,,,,,not queried
 Zepto,Kitchen Storage,Master Cook,mastercook,0.23,0.28,0.15,0.19,0.0321,0.0441,5.0,5.0,,,,,not queried
-Zepto,Kitchen Storage,Milton,milton,38.01,48.11,16.17,24.15,5.2069,7.5171,25.0,25.0,624539.0,4592.53,894.0,True,found
+Zepto,Kitchen Storage,Milton,milton,38.01,48.11,16.17,24.15,5.2069,7.5171,25.0,25.0,508308.0,3213.15,847.0,True,found
 Zepto,Kitchen Storage,Mumma's Life,mummaslife,0.12,0.07,0.07,0.05,0.0163,0.0107,1.0,1.0,15392.0,109.94,56.0,False,found
 Zepto,Kitchen Storage,Nayasa,nayasa,6.1,2.04,4.31,1.72,0.8351,0.3191,19.0,18.0,46620.0,271.69,500.0,True,found
 Zepto,Kitchen Storage,Nestasia,nestasia,0.04,0.26,0.02,0.18,0.0054,0.0399,3.0,3.0,136709.0,968.36,529.0,True,found
@@ -3919,7 +3919,7 @@ Zepto,Lunch Boxes,Larah,larah,0.27,,0.18,,0.0718,,7.0,,,,,,no selling listing
 Zepto,Lunch Boxes,Liza,liza,0.0,,0.0,,0.0,,1.0,,176.0,3.14,45.0,False,found
 Zepto,Lunch Boxes,Magnus,magnus,62.61,53.62,41.72,37.27,16.4763,16.2472,18.0,17.0,1570.0,19.73,124.0,False,found
 Zepto,Lunch Boxes,Marvel,marvel,0.02,,0.02,,0.0066,,1.0,,5438.0,43.37,199.0,False,found
-Zepto,Lunch Boxes,Milton,milton,75.98,66.44,39.63,34.63,19.996,20.1337,22.0,21.0,624539.0,4592.53,894.0,True,found
+Zepto,Lunch Boxes,Milton,milton,75.98,66.44,39.63,34.63,19.996,20.1337,22.0,21.0,508308.0,3213.15,847.0,True,found
 Zepto,Lunch Boxes,Nayasa,nayasa,5.16,1.76,3.98,1.52,1.3572,0.5336,4.0,4.0,46620.0,271.69,500.0,True,found
 Zepto,Lunch Boxes,Nestasia,nestasia,0.76,0.38,0.37,0.17,0.1987,0.1161,1.0,1.0,136709.0,968.36,529.0,True,found
 Zepto,Lunch Boxes,Oliveware,oliveware,14.26,11.69,6.68,6.1,3.7529,3.5434,13.0,15.0,,,,,no selling listing
@@ -4151,7 +4151,7 @@ Zepto,Tableware,Lushomes,lushomes,0.08,0.01,0.04,0.0,0.0509,0.0043,2.0,2.0,12.0,
 Zepto,Tableware,Mad Over Print,madoverprint,0.94,0.01,0.46,0.0,0.6289,0.0051,3.0,4.0,,,,,no selling listing
 Zepto,Tableware,Mahaware,mahaware,0.12,0.0,0.06,0.0,0.0828,0.0,1.0,1.0,,,,,not queried
 Zepto,Tableware,Master Cook,mastercook,0.0,0.0,0.0,0.0,0.0022,0.0,1.0,1.0,,,,,not queried
-Zepto,Tableware,Milton,milton,0.04,0.01,0.04,0.01,0.0253,0.0037,2.0,1.0,624539.0,4592.53,894.0,True,found
+Zepto,Tableware,Milton,milton,0.04,0.01,0.04,0.01,0.0253,0.0037,2.0,1.0,508308.0,3213.15,847.0,True,found
 Zepto,Tableware,Nestasia,nestasia,2.69,2.64,1.6,1.47,1.7907,1.7593,9.0,10.0,136709.0,968.36,529.0,True,found
 Zepto,Tableware,OGGN,oggn,0.98,4.04,0.41,1.1,0.6531,2.6964,7.0,6.0,54.0,0.28,36.0,False,found
 Zepto,Tableware,Ocean,ocean,0.97,0.87,0.78,0.69,0.6452,0.5793,1.0,1.0,3717.0,24.86,181.0,False,found

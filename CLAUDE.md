@@ -85,9 +85,11 @@ sub-categories' tiers. Shown on the Categories page (Radar column, check table o
 Rebuild after a new pull: qcom_to_amazon, subcat_radar, subcat_radar --category, category_tree, build_dashboard.
 Dashboard on the tree (4 Dec): Radar page has Categories / Sub-categories views with a tree-at-a-glance; Brands page groups
 screened brands by super-category > category, placed by where their Amazon sales sit in our pulls (build_dashboard.tree_place;
-under Rs 0.25 Cr in the pulls -> GROUP_TO_TREE by screening group: TEKAVO -> Furniture). Amazon brand 'MILTON' in our pulls
-mixes Milton (Hydro Valves) appliances and the original Milton (user, 4 Dec); Milton (Hydro Valves) is placed by its own 34
-listings (brands.json asinFile = the run's seller split), not by brand name.
+under Rs 0.25 Cr in the pulls -> GROUP_TO_TREE by screening group: TEKAVO -> Furniture). Amazon brand 'MILTON' = two companies, told apart only by seller (user, 4 Dec): `pipeline/brand_splits.json` +
+`pipeline/brand_split.py` rename MILTON listings sold by HYDRO VALVES to 'Milton (Hydro Valves)' (Rs ~13.8 Cr a month, ~50 listings;
+rest = original Milton, Rs ~32 Cr) in subcat_radar.load_amazon and amazon_brand_sales build; brand-pull rows get the seller by
+ASIN from every raw Black Box export (cache data/raw/helium10/asin_seller.csv.gz, `python -m pipeline.brand_split --rebuild`).
+GobbleCube 'Milton' cannot be split (no seller). Add a rule there for any other shared brand name.
 
 ## Sourcing universe (the team's brand list)
 

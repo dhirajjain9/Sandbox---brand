@@ -169,6 +169,8 @@ def build():
     al = aliases()
     asked = {al.get(slug(b), slug(b)) for q in queries for b in q["brands"]}
     capped = {slug(q["brands"][0]) for q in queries if q["capped"] and len(q["brands"]) == 1}
+    from pipeline.brand_split import relabel  # one Amazon brand name, two companies (MILTON): split by seller
+    d["brand"] = relabel(d.brand, d.asin)
     d["brand_key"] = d.brand.map(slug).map(lambda k: al.get(k, k))
     if "units_12m" not in d:
         d["units_12m"] = None
@@ -198,7 +200,13 @@ def build():
     if os.path.exists("runs/_sourcing/universe.csv"):  # Amazon-only brands from the team's universe
         s = pd.read_csv("runs/_sourcing/universe.csv")[["key", "brand"]].rename(columns={"key": "brand_key"})
         names = pd.concat([names, s[~s.brand_key.isin(names.brand_key)]], ignore_index=True)
+    from pipeline.brand_split import rules as split_rules  # the seller-split brands (Milton (Hydro Valves)) get a row
+    s = pd.DataFrame([{"brand_key": slug(r["as"]), "brand": r["as"]} for r in split_rules()], columns=["brand_key", "brand"])
+    names = pd.concat([names, s[~s.brand_key.isin(names.brand_key)]], ignore_index=True)
     a = names.merge(a, on="brand_key", how="left")
+    for r in split_rules():  # queried under the shared name
+        if slug(r["brand"]) in asked:
+            asked.add(slug(r["as"]))
     a["amazon_status"] = a.apply(lambda r: "found" if r.amazon_listings == r.amazon_listings and r.amazon_listings > 0
                                  else ("no selling listing" if r.brand_key in asked else "not queried"), axis=1)
     a = a.drop(columns="amazon_revenue_30d_rs")

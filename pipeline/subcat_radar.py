@@ -435,7 +435,7 @@ def load_amazon():
             parts.append(d)
     cols = ["sub_category", "wave", "ASIN", "Title", "Brand", "Category", "Subcategory", "Price", "ASIN Sales", "ASIN Revenue",
             "Sales Year Over Year (%)", "Last Year Sales", "Sales Trend (90 days) (%)", "Price Trend (90 days) (%)",
-            "Listing Age (Months)", "Weight", "Review Count", "Reviews Rating", "snapshot"]
+            "Listing Age (Months)", "Weight", "Review Count", "Reviews Rating", "snapshot", "Seller"]
     a = pd.concat([p.reindex(columns=cols) for p in parts], ignore_index=True)
     a = a[a.snapshot.astype(str) != "nov27_only"]
     a = a.drop_duplicates(["sub_category", "ASIN"])
@@ -444,6 +444,8 @@ def load_amazon():
               "Price Trend (90 days) (%)", "Listing Age (Months)", "Weight", "Review Count", "Reviews Rating"]:
         a[c] = num(a[c]).values
     a["group"] = a.sub_category.map(gm)
+    from pipeline.brand_split import relabel  # one Amazon brand name, two companies (MILTON): split by seller
+    a["Brand"] = relabel(a.Brand, a.ASIN, a.Seller)
     a["brand"] = a.Brand.fillna("").astype(str).str.strip()
     a["brand_key"] = a.brand.str.lower()
     a["generic"] = a.brand_key.isin(GENERIC)

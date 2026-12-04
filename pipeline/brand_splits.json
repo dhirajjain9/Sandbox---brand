@@ -1,0 +1,6 @@
+{
+  "_note": "Amazon brand names shared by two companies, told apart by the listing's seller (Helium 10 Black Box 'Seller'). Applied by subcat_radar.load_amazon and amazon_brand_sales build via pipeline/brand_split.py. User, 4 Dec 2026: the seller name is the only way to tell Milton (Hydro Valves) from the original Milton.",
+  "splits": [
+    {"brand": "MILTON", "seller_contains": "hydro valves", "as": "Milton (Hydro Valves)"}
+  ]
+}
