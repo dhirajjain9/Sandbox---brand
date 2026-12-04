@@ -97,6 +97,19 @@ rest = original Milton, Rs ~32 Cr) in subcat_radar.load_amazon and amazon_brand_
 ASIN from every raw Black Box export (cache data/raw/helium10/asin_seller.csv.gz, `python -m pipeline.brand_split --rebuild`).
 GobbleCube 'Milton' cannot be split (no seller). Add a rule there for any other shared brand name.
 
+## Quick commerce page (redesigned 4 Dec, modelled on the user's qcom-gsheetdashboard compare page)
+
+`pipeline/qcom_view.py` -> `outputs/dashboard/qview.json` (written by build_dashboard). Blinkit / Zepto / Instamart compared
+on our category tree (their aisles do not line up). It uses the same products and placement as the Categories page: net Rs 665 Cr, of which Rs 441 Cr is on the tree;
+gross = MRP, net = selling price, average selling price = net / units. GobbleCube SP above Rs 2 lakh is treated as bad data.
+Sections:
+- hero and platform banners;
+- super-category table;
+- category report card: spread, leaders, top 5, platform scorecard, shared price tiers, fair share, aisles;
+- brand report card: brands at Rs 1 lakh+ a month, with a scorecard, top categories and a "why it isn't scaling" check against the brand's strongest platform;
+- old per-aisle pages under "By platform aisle".
+BIS compliance from the user's page is not replicated (no data).
+
 ## Sourcing universe (the team's brand list)
 
 `runs/_sourcing/universe.csv`, from the team's CH dashboard workbook (`data/raw/sourcing/`, gitignored):

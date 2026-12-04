@@ -224,6 +224,46 @@ tr.rdet td { background: var(--bg-alt); font-size: 13px; }
 .ovp { display: flex; flex-wrap: wrap; gap: 6px; }
 @media (max-width: 900px) { .ovsteps { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ovhunt { grid-template-columns: 1fr; } }
 @media (max-width: 520px) { .ovsteps { grid-template-columns: 1fr; } }
+.pc-B { background: #e0a100; } .pc-Z { background: #7c3aed; } .pc-I { background: #ea580c; }
+.qdot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: 0; }
+.qsplit { display: inline-flex; height: 10px; border-radius: 5px; overflow: hidden; gap: 2px; vertical-align: middle; }
+.qsplit i { display: block; height: 100%; }
+.qhero { background: var(--tile); border-radius: 22px; padding: 24px 26px; }
+.qhero .ql, .qplat .qpn, .qpc .qpn { font-size: 12px; font-weight: 600; color: var(--ink-2); text-transform: uppercase; letter-spacing: .05em; }
+.qhero .qbig { font-size: clamp(34px, 6vw, 52px); font-weight: 700; letter-spacing: -.03em; line-height: 1.1; margin-top: 6px; }
+.qhero.sm .qbig { font-size: clamp(26px, 4vw, 38px); }
+.qcap { font-size: 13px; color: var(--ink-2); margin-top: 4px; }
+.qmets { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin-top: 16px; }
+.qmets > div { display: flex; flex-direction: column; } .qmets b { font-size: 18px; } .qmets span { font-size: 12px; color: var(--ink-3); }
+.qmets.sm { grid-template-columns: repeat(3, minmax(0, 1fr)); } .qmets.sm b { font-size: 15px; }
+.qsup td.num, .qct td.num, .qbt td.num, .qsup th.num, .qct th.num, .qbt th.num { white-space: nowrap; }
+.qplats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
+.qplat, .qpc { background: var(--tile); border-radius: 18px; padding: 18px 20px; border-top: 4px solid transparent; }
+.qsec.alt .qpc, .section.alt .qpc { background: var(--card); }
+.pb-B { border-top-color: #e0a100; } .pb-Z { border-top-color: #7c3aed; } .pb-I { border-top-color: #ea580c; }
+.qbig2 { font-size: 26px; font-weight: 700; letter-spacing: -.02em; margin-top: 4px; }
+.qpc.absent { opacity: .55; }
+.qdet { margin-top: 22px; display: flex; flex-direction: column; gap: 14px; }
+.qcard { background: var(--card); border-radius: 18px; padding: 20px; border: 1px solid var(--hair); }
+.section:not(.alt) .qcard { background: var(--tile); border: 0; }
+.section:not(.alt) .qcard .qpc { background: var(--card); }
+.qstep { font-size: 13px; font-weight: 600; color: var(--ink-2); margin-bottom: 12px; }
+.qgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.qpcs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.qkv { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; padding: 5px 0; border-bottom: 1px solid var(--hair); }
+.qkv span { color: var(--ink-2); } .qkv b { font-weight: 600; text-align: right; }
+.qspread { display: flex; height: 34px; border-radius: 10px; overflow: hidden; gap: 2px; }
+.qspread i { display: flex; align-items: center; padding: 0 8px; color: #fff; font-style: normal; font-size: 12px; font-weight: 600; white-space: nowrap; overflow: hidden; }
+.qlead div { font-size: 14px; padding: 4px 0; }
+.qbar { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; font-size: 14px; margin-bottom: 10px; }
+.qbar em { font-style: normal; color: var(--ink-2); font-size: 13px; }
+.qbar i { grid-column: 1 / -1; height: 6px; border-radius: 3px; background: var(--bar); }
+.qtier { display: grid; grid-template-columns: 92px 1fr 38px; gap: 8px; align-items: center; font-size: 12px; margin-top: 8px; }
+.qtier span { color: var(--ink-2); } .qtier i { height: 8px; border-radius: 4px; background: var(--bar); } .qtier em { font-style: normal; text-align: right; }
+.qdiag { padding: 8px 0; border-bottom: 1px solid var(--hair); font-size: 14px; } .qdiag ul { margin: 6px 0 0; padding-left: 20px; color: var(--ink-2); font-size: 13px; }
+tr.qrow, tr.brow { cursor: pointer; } tr.qrow[aria-pressed="true"] td { background: var(--tile-hover); }
+details.qais { margin-top: 14px; } details.qais summary { cursor: pointer; font-size: 17px; }
+@media (max-width: 900px) { .qmets { grid-template-columns: repeat(3, minmax(0, 1fr)); } .qplats, .qpcs, .qgrid { grid-template-columns: 1fr; } }
 .stiles { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 18px; }
 .stiles .f { background: var(--tile); border-radius: 16px; padding: 14px 16px; cursor: pointer; border: 2px solid transparent; }
 .stiles .f[aria-pressed="true"] { border-color: var(--ink); }
@@ -392,6 +432,10 @@ footer { border-top: 1px solid var(--hair); margin-top: 72px; padding: 22px 0 90
   .ttable th .fine, .tsub th .fine { display: none; }
   .rtable tr.rdet { display: block; padding: 4px 16px 16px; background: var(--bg-alt); }
   .rtable tr.rdet td:first-child { display: none; }
+  .qsup tr, .qct tr, .qbt tr { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .qsup td.tn, .qct td.tn, .qbt td.tn, .qsup td.ts, .qct td.ts, .qbt td.ts { grid-column: 1 / -1; }
+  .qsup td.tn, .qct td.tn, .qbt td.tn { font-weight: 600; }
+  .qbt td.fine { display: none; }
   /* Sourcing */
   .stable tr { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-areas: "brand brand scr" "cat cat stat" "wb amz qc"; }
   .stable td.c0 { grid-area: brand; font-weight: 600; } .stable td.c0 .note { font-weight: 400; }
@@ -981,30 +1025,154 @@ async function qcData() {
 }
 const lk = v => v == null ? '<span class="fine">—</span>' : (v >= 100 ? "₹" + (v / 100).toFixed(2) + " Cr" : "₹" + v.toFixed(v < 10 ? 2 : 1) + " L");
 const amzCell = r => r[9] === "no selling listing" ? '<span class="fine">None selling</span>' : r[9] === "not queried" || r[9] === "" && r[7] == null ? '<span class="fine">—</span>' : lk(r[7]) + (r[9] === "capped" ? '<span class="fine note">top 500 listings</span>' : "");
+/* Quick commerce: cross-platform view on our category tree (qview.json), then the per-aisle brand lists (qcom.json) */
+let QV = null;
+const QP = [["B", "Blinkit"], ["Z", "Zepto"], ["I", "Instamart"]];
+const qfil = { sup: "", q: "", cat: "", bq: "", bsup: "", brand: "", bn: 40 };
+const rs = v => v == null ? "—" : v >= 1e7 ? "₹" + (v / 1e7 >= 100 ? Math.round(v / 1e7).toLocaleString("en-IN") : (v / 1e7).toFixed(1)) + " Cr" : v >= 1e5 ? "₹" + (v / 1e5).toFixed(1) + " L" : "₹" + Math.round(v / 1e3) + "K";
+const qdisc = x => x && x.g > 0 && x.n != null ? Math.round((1 - x.n / x.g) * 100) + "%" : "—";
+const qsplit = (r, w) => { const t = QP.reduce((a, [k]) => a + (r[k] ? r[k].n : 0), 0) || 1;
+  return `<span class="qsplit" style="width:${w || 120}px">${QP.map(([k]) => r[k] && r[k].n > 0 ? `<i class="pc-${k}" style="flex:${r[k].n / t}" title="${QP.find(p => p[0] === k)[1]} ${Math.round(r[k].n / t * 100)}%"></i>` : "").join("")}</span>`; };
+const qkey = `<span class="fine" style="display:inline-flex;gap:12px;flex-wrap:wrap">${QP.map(([k, n]) => `<span><i class="qdot pc-${k}"></i> ${n}</span>`).join("")}</span>`;
+function qmets(x) { return [["Gross (MRP)", rs(x.g)], ["Discount", qdisc(x)], ["Brands", (x.b || 0).toLocaleString("en-IN")], ["Products", (x.k || 0).toLocaleString("en-IN")], ["Wt. availability", x.o == null ? "—" : x.o + "%"], ["Avg selling price", x.sp == null ? "—" : "₹" + x.sp.toLocaleString("en-IN")]]; }
 async function qcomIndex() {
-  app.innerHTML = `<section class="hero wrap"><p class="eyebrow">Quick commerce</p><h1 class="headline">Every brand. Every dark-store shelf.</h1>
-    <p class="sub">Brand sales on Blinkit, Zepto and Instamart by category, with each brand's Amazon sales alongside.</p></section><div class="wrap"><p class="muted">Loading…</p></div>`;
+  app.innerHTML = `<section class="hero wrap"><p class="eyebrow">Quick commerce</p><h1 class="headline">Three platforms.<br>One view.</h1></section><div class="wrap"><p class="muted">Loading…</p></div>`;
+  if (!QV) { try { QV = await (await fetch("qview.json", { cache: "no-cache" })).json(); } catch (e) { QV = null; } }
   const d = await qcData();
-  const plats = ["Blinkit", "Zepto", "Instamart"];
-  const all = {};
-  d.cats.forEach(c => c.rows.forEach(r => { const a = all[r[1]] = all[r[1]] || { name: r[0], key: r[1], amz: r[7], flag: r[9], p: {} }; a.p[c.p] = (a.p[c.p] || 0) + (r[4] || 0); }));
-  const brands = Object.values(all);
-  app.innerHTML = `<section class="hero wrap" style="padding-bottom:8px"><p class="eyebrow">Quick commerce</p><h1 class="headline">Every brand. Every dark-store shelf.</h1>
-    <p class="sub">${brands.length.toLocaleString("en-IN")} brands on Blinkit, Zepto and Instamart by category, with each brand's Amazon sales alongside.</p>
-    <input class="qsearch" id="qs" placeholder="Find a brand, e.g. Nestroots" aria-label="Find a brand"><div id="qres"></div></section>
-    ${plats.map(pf => { const cs = d.cats.filter(c => c.p === pf).sort((a, b) => (b.s10 || 0) - (a.s10 || 0)); return `<section class="section wrap" style="padding-top:28px">
-      <p class="eyebrow">${pf}</p><h2 class="h2">${cs.length} categories.</h2>
+  if (location.hash.replace(/^#\/?/, "").split("/")[0] !== "qcom") return;
+  if (!QV) { app.innerHTML = `<div class="empty wrap"><p class="h3">Quick-commerce view not built yet.</p></div>`; return; }
+  const T = QV.tot.tot, ot = QV.onTree;
+  const supOrder = ["Kitchen & Dining", "Home Appliances", "Furnishings", "Home Improvement & Decor"];
+  const sups = QV.supers.slice().sort((a, b) => { const i = x => { const j = supOrder.indexOf(x.s); return j < 0 ? 9 : j; }; return i(a) - i(b) || b.tot.n - a.tot.n; });
+  const treeSups = sups.filter(x => supOrder.includes(x.s));
+  app.innerHTML = `
+  <section class="hero wrap" style="padding-bottom:8px"><p class="eyebrow">Quick commerce</p><h1 class="headline">Three platforms.<br>One view.</h1>
+    <p class="sub">Blinkit, Zepto and Instamart compared on our category tree, the one axis that lines up across platforms (their aisles do not), with Amazon alongside. Then drill into any category or brand.</p></section>
+  <section class="section wrap wide" style="padding-top:8px">
+    <div class="qhero"><div class="ql">Quick commerce · all three platforms · a month</div><div class="qbig">${rs(T.n)}</div><div class="qcap">net, at selling price · ${rs(ot.n)} of it in our categories</div>
+      <div class="qmets">${qmets(T).map(([l, v]) => `<div><b>${v}</b><span>${l}</span></div>`).join("")}</div></div>
+    <div class="qplats">${QP.map(([k, n]) => { const x = QV.tot[k]; return `<div class="qplat pb-${k}"><div class="qpn">${n}</div><div class="qbig2">${rs(x.n)}</div>
+      <div class="qcap">net · ${Math.round(QV.fair[k] * 100)}% of quick commerce</div>
+      <div class="qmets sm">${qmets(x).map(([l, v]) => `<div><b>${v}</b><span>${l}</span></div>`).join("")}</div></div>`; }).join("")}</div>
+  </section>
+  <section class="section wrap wide" style="padding-top:12px">
+    <p class="eyebrow">Super-categories</p><h2 class="h2">Where quick commerce sells home.</h2>
+    <div class="tbl-wrap" style="margin-top:14px"><table class="cards qsup"><thead><tr><th>Super-category</th><th class="num">Net a month</th><th class="num">Gross (MRP)</th><th class="num">Discount</th><th>Platform split ${qkey}</th>${QP.map(([k, n]) => `<th class="num">${n}</th>`).join("")}<th class="num">Amazon</th></tr></thead>
+    <tbody>${sups.map(x => { const amz = (QV.cats.filter(c => c.s === x.s).reduce((a, c) => a + (c.amz || 0), 0)) || null; const tree = supOrder.includes(x.s); return `<tr${tree ? "" : ' class="muted"'}>
+      <td class="tn">${esc(x.s)}${tree ? "" : `<span class="fine note">${x.s === "Not matched" ? "home products we could not place on a category" : "stationery, sports, personal care, bags, clothing, chargers"}</span>`}</td>
+      <td class="num" data-l="Net">${rs(x.tot.n)}</td><td class="num small" data-l="Gross">${rs(x.tot.g)}</td><td class="num small" data-l="Discount">${qdisc(x.tot)}</td>
+      <td class="ts">${qsplit(x, 140)}</td>${QP.map(([k, n]) => `<td class="num small" data-l="${n}">${rs(x[k] && x[k].n)}</td>`).join("")}<td class="num small" data-l="Amazon">${tree ? rs(amz) : "—"}</td></tr>`; }).join("")}</tbody></table></div>
+    <p class="fine" style="margin-top:10px">Net = selling price, gross = MRP; discount = 1 − net ÷ gross. Amazon: our category pulls, 30 days.</p>
+  </section>
+  <section class="section alt"><div class="wrap wide">
+    <p class="eyebrow">Category report card</p><h2 class="h2">Every category, platform by platform.</h2>
+    <div class="sfilters"><select id="qsup" aria-label="Super-category"><option value="">All super-categories</option>${treeSups.map(x => `<option ${x.s === qfil.sup ? "selected" : ""}>${esc(x.s)}</option>`).join("")}</select>
+      <input id="qq" placeholder="Find a category" value="${esc(qfil.q)}" aria-label="Find a category"></div>
+    <div id="qctbl"></div><div id="qcdet"></div>
+  </div></section>
+  <section class="section wrap wide">
+    <p class="eyebrow">Brand report card</p><h2 class="h2">Every brand, platform by platform.</h2>
+    <div class="sfilters"><select id="qbsup" aria-label="Super-category"><option value="">All super-categories</option>${treeSups.map(x => `<option ${x.s === qfil.bsup ? "selected" : ""}>${esc(x.s)}</option>`).join("")}</select>
+      <input id="qbq" placeholder="Find a brand, e.g. Desidiya" value="${esc(qfil.bq)}" aria-label="Find a brand"></div>
+    <div id="qbtbl"></div><div id="qbdet"></div>
+  </section>
+  <section class="section alt"><div class="wrap wide">
+    <p class="eyebrow">By platform aisle</p><h2 class="h2">Every brand on each shelf.</h2>
+    <p class="muted">The platforms' own aisles, each with every brand's sales and its Amazon sales alongside.</p>
+    ${QP.map(([k, pf]) => { const cs = d.cats.filter(c => c.p === pf).sort((a, b) => (b.s10 || 0) - (a.s10 || 0)); return `<details class="qais"><summary><b>${pf}</b> <span class="fine">${cs.length} aisles</span></summary>
       <div class="qtiles">${cs.map(c => `<a class="qtile" href="#/qcom/${c.slug}"><div class="n">${esc(c.c)}</div><div class="v">${c.s10 == null ? "—" : "₹" + c.s10.toFixed(1) + " Cr"}</div>
-        <div class="fine">Oct 2026 at selling price · ${c.n} brands · led by ${esc(c.rows[0] ? c.rows[0][0] : "—")}</div></a>`).join("")}</div></section>`; }).join("")}
-    <section class="section wrap"><p class="fine">${esc(d.asof)} Quick-commerce sales are estimated as the brand's category share × category size; Amazon is the brand's total across all its Amazon categories.</p></section>`;
-  const qs = document.getElementById("qs"), out = document.getElementById("qres");
-  qs.oninput = () => { const v = qs.value.trim().toLowerCase().replace(/[^a-z0-9]/g, "");
-    if (v.length < 2) { out.innerHTML = ""; return; }
-    const hit = brands.filter(b => b.key.includes(v)).sort((a, b) => Object.values(b.p).reduce((x, y) => x + y, 0) - Object.values(a.p).reduce((x, y) => x + y, 0)).slice(0, 12);
-    out.innerHTML = hit.length ? `<div class="tbl-wrap"><table><thead><tr><th>Brand</th>${plats.map(p => `<th class="num">${p}, Oct</th>`).join("")}<th class="num">Amazon, 30 days</th></tr></thead>
-      <tbody>${hit.map(b => `<tr><td>${esc(b.name)}</td>${plats.map(p => `<td class="num">${b.p[p] == null ? '<span class="fine">Not listed</span>' : lk(b.p[p])}</td>`).join("")}<td class="num">${amzCell([0,0,0,0,0,0,0,b.amz,0,b.flag])}</td></tr>`).join("")}</tbody></table></div>
-      <p class="fine" style="margin-top:8px">Quick commerce at selling price, summed across categories.</p>` : '<p class="muted" style="margin-top:12px">No brand by that name in the exported categories.</p>'; };
+      <div class="fine">Oct 2026, selling price · ${c.n} brands · led by ${esc(c.rows[0] ? c.rows[0][0] : "—")}</div></a>`).join("")}</div></details>`; }).join("")}
+    <p class="fine" style="margin-top:16px">${esc(QV.asof)} Sales = the product's estimated category share × category size. Availability = net-weighted on-shelf availability; share of voice = summed search visibility.</p>
+  </div></section>`;
+  const catTbl = () => {
+    const L = QV.cats.filter(c => supOrder.includes(c.s) && (!qfil.sup || c.s === qfil.sup) && (!qfil.q || c.c.toLowerCase().includes(qfil.q.toLowerCase()))).sort((a, b) => b.tot.n - a.tot.n);
+    document.getElementById("qctbl").innerHTML = `<div class="tbl-wrap" style="margin-top:14px"><table class="cards qct"><thead><tr><th>Category</th><th class="num">Net a month</th><th class="num">Discount</th><th>Platform split ${qkey}</th><th class="num">Brands</th><th class="num">Products</th><th class="num">Avail.</th><th class="num">Avg SP</th><th class="num">Top 5</th><th class="num">Amazon</th><th class="num">QC ÷ Amazon</th></tr></thead>
+      <tbody>${L.map(c => `<tr class="qrow" data-c="${esc(c.slug)}" aria-pressed="${qfil.cat === c.slug}"><td class="tn">${esc(c.c)}<span class="fine note">${esc(c.s)}</span></td><td class="num" data-l="Net">${rs(c.tot.n)}</td>
+        <td class="num small" data-l="Discount">${qdisc(c.tot)}</td><td class="ts">${qsplit(c)}</td><td class="num small" data-l="Brands">${c.tot.b}</td><td class="num small" data-l="Products">${c.tot.k.toLocaleString("en-IN")}</td>
+        <td class="num small" data-l="Avail.">${c.tot.o ?? "—"}%</td><td class="num small" data-l="Avg SP">₹${(c.tot.sp || 0).toLocaleString("en-IN")}</td><td class="num small" data-l="Top 5">${c.c5 ?? "—"}%</td>
+        <td class="num small" data-l="Amazon">${rs(c.amz)}</td><td class="num small" data-l="QC ÷ Amazon">${c.amz ? (c.tot.n / c.amz).toFixed(2) + "x" : "—"}</td></tr>`).join("")}</tbody></table></div>
+      <p class="fine" style="margin-top:8px">Tap a category for its report card.</p>`;
+    document.querySelectorAll("tr.qrow").forEach(tr => tr.onclick = () => { qfil.cat = qfil.cat === tr.dataset.c ? "" : tr.dataset.c; catTbl(); catDet(true); });
+  };
+  const pcard = (k, x, rows) => x ? `<div class="qpc pb-${k}"><div class="qpn">${QP.find(p => p[0] === k)[1]}</div><div class="qbig2">${rs(x.n)}</div><div class="qcap">net a month</div>
+      ${rows.map(([l, v]) => `<div class="qkv"><span>${l}</span><b>${v}</b></div>`).join("")}</div>`
+    : `<div class="qpc absent"><div class="qpn">${QP.find(p => p[0] === k)[1]}</div><div class="qcap" style="margin-top:10px">Not sold here</div></div>`;
+  const catDet = scroll => {
+    const el = document.getElementById("qcdet"); const c = QV.cats.find(x => x.slug === qfil.cat);
+    if (!c) { el.innerHTML = ""; return; }
+    const tot = c.tot.n || 1;
+    const fair = QP.map(([k, n]) => { const sh = (c[k] ? c[k].n : 0) / tot, f = QV.fair[k], idx = f ? sh / f : 0, up = f * tot - (c[k] ? c[k].n : 0); return { k, n, sh, f, idx, up }; });
+    const t = c.tiers, tl = t ? [`under ₹${t.edges[0]}`, ...t.edges.slice(1).map((e, i) => `₹${t.edges[i]}–${e}`), `₹${t.edges[t.edges.length - 1]}+`] : [];
+    el.innerHTML = `<div class="qdet">
+      <div class="qhero sm"><div class="ql">${esc(c.s)} · category report card</div><div class="qbig">${esc(c.c)}</div>
+        <div class="qcap">${rs(c.tot.n)} net a month on quick commerce${c.amz ? ` · ${rs(c.amz)} on Amazon` : ""} · <a href="#/cat/${esc(TJslug(c.c))}">category page ›</a></div>
+        <div class="qmets">${qmets(c.tot).map(([l, v]) => `<div><b>${v}</b><span>${l}</span></div>`).join("")}</div></div>
+      <div class="qgrid">
+        <div class="qcard"><div class="qstep">Where the demand sits</div><div class="qspread">${fair.filter(f => f.sh > 0).map(f => `<i class="pc-${f.k}" style="flex:${f.sh}"><span>${f.n} ${Math.round(f.sh * 100)}%</span></i>`).join("")}</div>
+          <div class="qstep" style="margin-top:18px">Platform leaders · #1 brand</div><div class="qlead">${QP.map(([k, n]) => `<div><span class="qdot pc-${k}"></span>${n}: <b>${esc(c[k] && c[k].top || "—")}</b></div>`).join("")}</div></div>
+        <div class="qcard"><div class="qstep">Who leads · top 5 brands across quick commerce</div>${c.lead.map((b, i) => `<div class="qbar"><span>${i + 1}. ${esc(b[0])}</span><em>${rs(b[1])} · ${Math.round(b[1] / tot * 100)}%</em><i style="width:${b[1] / c.lead[0][1] * 100}%"></i></div>`).join("")}
+          <div class="fine" style="margin-top:8px">Top 5 hold ${c.c5}% of the category.</div></div>
+      </div>
+      <div class="qcard"><div class="qstep">Platform scorecard</div><div class="qpcs">${QP.map(([k]) => pcard(k, c[k], c[k] ? [["Gross (MRP)", rs(c[k].g)], ["Discount", qdisc(c[k])], ["Share of category", Math.round(c[k].n / tot * 100) + "%"], ["Brands", c[k].b], ["Products", c[k].k], ["Avg selling price", "₹" + (c[k].sp || 0).toLocaleString("en-IN")], ["Wt. availability", (c[k].o ?? "—") + "%"], ["Share of voice", c[k].sov], ["#1 brand", esc(c[k].top || "—")]] : [])).join("")}</div></div>
+      ${t ? `<div class="qcard"><div class="qstep">Price tiers · each platform's own mix on the same ₹ tiers</div><div class="h3sub fine">Tiers split the category's sales into five equal parts by selling price; a bar is that tier's share of the platform's sales in this category.</div>
+        <div class="qpcs">${QP.map(([k, n]) => t.mix[k] ? `<div class="qpc pb-${k}"><div class="qpn">${n}</div><div class="qcap">${rs(c[k].n)} net</div>${t.mix[k].map((v, i) => `<div class="qtier"><span>${tl[i]}</span><i style="width:${v * 100}%"></i><em>${Math.round(v * 100)}%</em></div>`).join("")}</div>` : pcard(k, null)).join("")}</div></div>` : ""}
+      <div class="qcard"><div class="qstep">Fair share · where a platform under-sells this category</div><div class="h3sub fine">Each platform's share of this category against its share of all quick commerce. Under 1.0x = the category is under-developed there; the ₹ is what it would add at fair share.</div>
+        <div class="qpcs">${fair.map(f => `<div class="qpc pb-${f.k}"><div class="qpn">${f.n}</div><div class="qbig2">${f.idx.toFixed(2)}x</div><div class="qcap">${Math.round(f.sh * 100)}% of the category vs ${Math.round(f.f * 100)}% fair share</div>
+          <div class="qkv"><span>${f.up > 0 ? "Untapped at fair share" : "Above fair share by"}</span><b>${rs(Math.abs(f.up))} a month</b></div></div>`).join("")}</div></div>
+      <div class="qcard"><div class="qstep">The aisles it comes from</div>${c.aisles.map(a => `<div class="qkv"><span><span class="qdot pc-${PLK[a[0]]}"></span>${esc(a[0])}: ${esc(a[1])}</span><b>${rs(a[2])}</b></div>`).join("")}</div>
+    </div>`;
+    if (scroll) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+  const brandTbl = () => {
+    const sup = qfil.bsup ? new Set(QV.cats.filter(c => c.s === qfil.bsup).map(c => c.c)) : null;
+    const q = qfil.bq.trim().toLowerCase();
+    const L = QV.brands.filter(b => (!sup || (b.types[0] && sup.has(b.types[0][0]))) && (!q || b.t.toLowerCase().includes(q)));
+    const show = L.slice(0, qfil.bn);
+    document.getElementById("qbtbl").innerHTML = `<div class="tbl-wrap" style="margin-top:14px"><table class="cards qbt"><thead><tr><th class="num">#</th><th>Brand</th><th class="num">Net a month</th><th class="num">Discount</th><th>Platform split ${qkey}</th><th class="num">Products</th><th class="num">Avail.</th><th>Main category</th><th class="num">Amazon, 30 days</th></tr></thead>
+      <tbody>${show.map((b, i) => `<tr class="brow" data-b="${esc(b.key)}"><td class="num small fine">${QV.brands.indexOf(b) + 1}</td><td class="tn">${esc(b.t)}${byKey[b.key] ? ' <span class="pill neutral" style="font-size:11px">screened</span>' : ""}</td><td class="num" data-l="Net">${rs(b.tot.n)}</td>
+        <td class="num small" data-l="Discount">${qdisc(b.tot)}</td><td class="ts">${qsplit(b)}</td><td class="num small" data-l="Products">${b.tot.k}</td><td class="num small" data-l="Avail.">${b.tot.o ?? "—"}%</td>
+        <td class="small" data-l="Main category">${esc(b.types[0] ? b.types[0][0] : "—")}</td><td class="num small" data-l="Amazon">${b.amz != null ? rs(b.amz) : `<span class="fine">${b.amzStatus === "no selling listing" ? "none selling" : "not pulled"}</span>`}</td></tr>`).join("")}</tbody></table></div>
+      <p class="fine" style="margin-top:8px">${L.length.toLocaleString("en-IN")} brand${L.length === 1 ? "" : "s"} selling ₹1 lakh+ a month${L.length > show.length ? ` · showing ${show.length} · <a href="#" id="qbmore">show 100 more</a>` : ""}. Tap a brand for its report card.</p>`;
+    const m = document.getElementById("qbmore"); if (m) m.onclick = e => { e.preventDefault(); qfil.bn += 100; brandTbl(); };
+    document.querySelectorAll("tr.brow").forEach(tr => tr.onclick = () => { qfil.brand = qfil.brand === tr.dataset.b ? "" : tr.dataset.b; brandDet(true); });
+  };
+  const brandDet = scroll => {
+    const el = document.getElementById("qbdet"); const b = QV.brands.find(x => x.key === qfil.brand);
+    if (!b) { el.innerHTML = ""; return; }
+    // gap diagnosis against the brand's strongest platform (its share of that platform's quick commerce)
+    const sh = k => b[k] ? b[k].n / QV.tot[k].n : 0;
+    const best = QP.map(p => p[0]).sort((x, y) => sh(y) - sh(x))[0];
+    const B = b[best];
+    const diag = QP.filter(([k]) => k !== best).map(([k, n]) => { const x = b[k];
+      if (!x) return { k, n, idx: 0, why: ["Not listed: distribution"] };
+      const why = [];
+      if (x.k < 0.6 * B.k) why.push(`Assortment: ${x.k} products vs ${B.k}`);
+      if (B.o != null && x.o != null && x.o < B.o - 10) why.push(`Availability: ${x.o}% vs ${B.o}%`);
+      if (B.sov > 0 && x.sov < 0.6 * B.sov * (QV.fair[k] / QV.fair[best])) why.push(`Visibility: share of voice ${x.sov} vs ${B.sov}`);
+      if (!why.length) why.push("Listing, availability and visibility comparable: competition or price");
+      return { k, n, idx: sh(k) / (sh(best) || 1), why }; });
+    const s = byKey[b.key];
+    el.innerHTML = `<div class="qdet">
+      <div class="qhero sm"><div class="ql">Brand report card${s ? ` · <a href="#/brand/${s.key}">screened: ${esc(s.tier)} ›</a>` : ""}</div><div class="qbig">${esc(b.t)}</div>
+        <div class="qcap">${rs(b.tot.n)} net a month on quick commerce · Amazon ${b.amz != null ? rs(b.amz) + " in 30 days" : (b.amzStatus === "no selling listing" ? "none selling" : "not pulled")}</div>
+        <div class="qmets">${qmets(b.tot).filter(([l]) => l !== "Brands").map(([l, v]) => `<div><b>${v}</b><span>${l}</span></div>`).join("")}</div></div>
+      <div class="qcard"><div class="qstep">Scorecard · total and platform by platform</div><div class="qpcs">${QP.map(([k]) => pcard(k, b[k], b[k] ? [["Gross (MRP)", rs(b[k].g)], ["Discount", qdisc(b[k])], ["Share of the platform", (sh(k) * 100).toFixed(2) + "%"], ["Products", b[k].k], ["Avg selling price", "₹" + (b[k].sp || 0).toLocaleString("en-IN")], ["Wt. availability", (b[k].o ?? "—") + "%"], ["Share of voice", b[k].sov], ["Top category", esc(b.pc[k] || "—")]] : [])).join("")}</div></div>
+      <div class="qgrid">
+        <div class="qcard"><div class="qstep">Where the brand sells · top categories</div>${b.types.map((t, i) => `<div class="qbar"><span>${i + 1}. ${esc(t[0])}</span><em>${rs(t[1])} · ${Math.round(t[1] / b.tot.n * 100)}%</em><i style="width:${t[1] / b.types[0][1] * 100}%"></i></div>`).join("")}</div>
+        <div class="qcard"><div class="qstep">Why it isn't scaling · against its strongest platform, ${QP.find(p => p[0] === best)[1]}</div>
+          ${diag.map(g => `<div class="qdiag"><div><span class="qdot pc-${g.k}"></span><b>${g.n}</b> <span class="fine">${g.idx ? (g.idx * 100).toFixed(0) + "% of its " + QP.find(p => p[0] === best)[1] + " strength" : "absent"}</span></div><ul>${g.why.map(w => `<li>${esc(w)}</li>`).join("")}</ul></div>`).join("")}
+          <div class="fine">Strength = the brand's share of each platform's quick commerce. Signals, not a verdict: assortment under 60% of the best platform's products, availability 10+ points lower, share of voice under 60% (scaled to platform size).</div></div>
+      </div></div>`;
+    if (scroll) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+  catTbl(); catDet(false); brandTbl(); brandDet(false);
+  document.getElementById("qsup").onchange = e => { qfil.sup = e.target.value; catTbl(); };
+  document.getElementById("qq").oninput = e => { qfil.q = e.target.value; catTbl(); };
+  document.getElementById("qbsup").onchange = e => { qfil.bsup = e.target.value; qfil.bn = 40; brandTbl(); };
+  document.getElementById("qbq").oninput = e => { qfil.bq = e.target.value; qfil.bn = 40; brandTbl(); };
 }
+const PLK = { Blinkit: "B", Zepto: "Z", Instamart: "I" };
+const TJslug = name => name.toLowerCase().replace(/[^a-z0-9]/g, "-");
 async function qcomCat(s) {
   const d = await qcData();
   const c = d.cats.find(x => x.slug === s);

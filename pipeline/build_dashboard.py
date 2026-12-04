@@ -379,6 +379,13 @@ def main():
     if tj:
         (OUT / "tree.json").write_text(json.dumps(tj, ensure_ascii=False, separators=(",", ":")))
         print(f"wrote tree.json ({len(tj['supers'])} super-categories, {len(tj['cats'])} categories)")
+    try:  # cross-platform quick-commerce view on the category tree (pipeline/qcom_view.py)
+        from pipeline.qcom_view import build as qview_build
+        qv = qview_build()
+        (OUT / "qview.json").write_text(json.dumps(qv, ensure_ascii=False, separators=(",", ":")))
+        print(f"wrote qview.json ({len(qv['cats'])} categories, {len(qv['brands']):,} brands)")
+    except FileNotFoundError as e:
+        print("qview.json skipped (raw GobbleCube rows not on this machine):", e)
     qj = qcom_json()
     if qj:
         (OUT / "qcom.json").write_text(json.dumps(qj, ensure_ascii=False, separators=(",", ":")))
