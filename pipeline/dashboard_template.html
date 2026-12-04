@@ -237,6 +237,17 @@ tr.rdet td { background: var(--bg-alt); font-size: 13px; }
 .qmets > div { display: flex; flex-direction: column; } .qmets b { font-size: 18px; } .qmets span { font-size: 12px; color: var(--ink-3); }
 .qmets.sm { grid-template-columns: repeat(3, minmax(0, 1fr)); } .qmets.sm b { font-size: 15px; }
 .qsup td.num, .qct td.num, .qbt td.num, .qsup th.num, .qct th.num, .qbt th.num { white-space: nowrap; }
+.qhow { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin-top: 16px; }
+.qhow > div { background: var(--card); border-radius: 14px; padding: 12px 14px; } .qhow b { display: block; font-size: 18px; } .qhow span { font-size: 12px; color: var(--ink-3); }
+.qxw td.xw { font-size: 13px; line-height: 1.5; vertical-align: top; } .qxw tr.xsup td { font-weight: 600; background: var(--bg-alt); padding-top: 14px; }
+.qdot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
+.qdot.pb-B { background: #e0a100; } .qdot.pb-Z { background: #7c3aed; } .qdot.pb-I { background: #ea580c; }
+.qxa { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 12px; } .qxr { padding: 8px 0; border-bottom: 1px solid var(--hair); }
+.mjump { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 22px; }
+.msteps { margin: 12px 0 0; padding-left: 22px; } .msteps li { margin: 10px 0; color: var(--ink-2, inherit); line-height: 1.55; }
+.mchecks { display: grid; gap: 18px; margin-top: 14px; } .mcheck { background: var(--tile); border-radius: 18px; padding: 16px 18px; }
+.mct { display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; margin-bottom: 8px; } .mct b { font-size: 17px; }
+.mtab td.tn { min-width: 220px; } .mtab .ok { color: #1f8a4c; font-size: 13px; } .mtab .warn { color: #b26b00; font-size: 13px; }
 .qplats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
 .qplat, .qpc { background: var(--tile); border-radius: 18px; padding: 18px 20px; border-top: 4px solid transparent; }
 .qsec.alt .qpc, .section.alt .qpc { background: var(--card); }
@@ -432,6 +443,9 @@ footer { border-top: 1px solid var(--hair); margin-top: 72px; padding: 22px 0 90
   .ttable th .fine, .tsub th .fine { display: none; }
   .rtable tr.rdet { display: block; padding: 4px 16px 16px; background: var(--bg-alt); }
   .rtable tr.rdet td:first-child { display: none; }
+  .qxw tr { grid-template-columns: repeat(2, minmax(0, 1fr)); } .qxw td.xw { grid-column: 1 / -1; } .qxw tr.xsup td { grid-column: 1 / -1; }
+  .qxa { grid-template-columns: 1fr; }
+  .mtab tr { grid-template-columns: repeat(3, minmax(0, 1fr)); } .mtab td.tn, .mtab td.small { grid-column: 1 / -1; }
   .qsup tr, .qct tr, .qbt tr { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .qsup td.tn, .qct td.tn, .qbt td.tn, .qsup td.ts, .qct td.ts, .qbt td.ts { grid-column: 1 / -1; }
   .qsup td.tn, .qct td.tn, .qbt td.tn { font-weight: 600; }
@@ -454,10 +468,10 @@ footer { border-top: 1px solid var(--hair); margin-top: 72px; padding: 22px 0 90
     <a href="#/brands" data-nav="brands">Brands</a>
     <a href="#/categories" data-nav="categories">Categories</a>
     <a href="#/radar" data-nav="radar">Radar</a>
-    <a href="#/sourcing" data-nav="sourcing">Sourcing</a>
     <a href="#/qcom" data-nav="qcom">Quick commerce</a>
     <a href="#/compare" data-nav="compare">Compare</a>
     <a href="#/method" data-nav="method">Method</a>
+    <a href="#/sourcing" data-nav="sourcing">Sourcing</a>
   </nav>
 </div></header>
 <main id="app"></main>
@@ -984,8 +998,10 @@ function competes(b) {
 function method() {
   app.innerHTML = `
   <section class="hero wrap"><p class="eyebrow">How it works</p><h1 class="headline">Signals in.<br>Decision out.</h1>
-    <p class="sub">Three layers turn outside-in marketplace data into a FIT or NO FIT you can trace back to its source.</p></section>
-  <section class="section alt"><div class="wrap">
+    <p class="sub">Two models. The Brand Fit Screen turns a brand's marketplace data into a FIT or NO FIT; the Subcategory Radar scores categories and sub-categories for where to hunt.</p>
+    <div class="mjump"><button class="btn" data-j="m-brand">Brand evaluation</button><button class="btn" data-j="m-radar">Category and sub-category evaluation</button></div></section>
+  <section class="section alt" id="m-brand"><div class="wrap">
+    <p class="eyebrow">Brand evaluation · Brand Fit Screen</p>
     <div class="glance" style="grid-template-columns:repeat(3,1fr)">
       <div class="g"><b>49</b><span>raw signals, each scored 0–100 between a floor and a ceiling</span></div>
       <div class="g"><b>13</b><span>mid-layer metrics, each a weighted average of its signals</span></div>
@@ -1014,6 +1030,64 @@ function method() {
     <p class="muted small">No verdict changed. HOKIPO now gets through both gates but meets 3 of 6 checks, one short of a FIT. The review correction is an estimate until run sheets record complaints by star level; the HOKIPO rating comparison rests on one sub-category.</p>
     <h2 class="h2" style="margin-top:40px">Sources.</h2>
     <p class="muted">Helium 10, Keepa, GobbleCube, and reads of Amazon, Flipkart, brand websites, Meta Ad Library, Instagram and quick-commerce apps. Sales are estimates for the 30 days to late November 2026, a window that includes Diwali. Each brand's full report carries the detail and caveats.</p>
+  </section>
+  <div id="m-radar"></div>`;
+  document.querySelectorAll(".mjump [data-j]").forEach(b => b.onclick = () => document.getElementById(b.dataset.j).scrollIntoView({ behavior: "smooth" }));
+  methodRadar();
+}
+
+/* Method: the Subcategory Radar, from radar.json (settings, checks and metric weights as the engine uses them) */
+async function methodRadar() {
+  if (!RJ) { try { RJ = await (await fetch("radar.json", { cache: "no-cache" })).json(); } catch (e) { RJ = { outs: [], rows: [], cats: [] }; } }
+  const el = document.getElementById("m-radar"), M = RJ.method;
+  if (!el || !M) return;
+  const st = M.settings, used = M.metrics.filter(m => m.w > 0), live = used.filter(m => m.n), nSub = RJ.rows.length, nCat = RJ.cats.length;
+  const nScoredCat = RJ.cats.filter(c => c.tier && !/gate|enough/i.test(c.tier)).length;
+  const what = {
+    "Demand Size": "How big the market is today.", "Momentum": "Whether it is growing, and how much of it is new products.",
+    "Qcomm Traction": "How much of it already sells on Blinkit, Zepto and Instamart, and whether it fits a dark store.",
+    "Price Resilience": "Whether shoppers pay for better products or only chase the lowest price.",
+    "Room to Win": "Whether a new brand can get in: how many brands share the market and how concentrated it is.",
+    "Economics": "Whether the unit economics work: ticket size and freight burden (returns and ad cost still to come)." };
+  el.innerHTML = `
+  <section class="section wrap"><p class="eyebrow">Category and sub-category evaluation · Subcategory Radar</p>
+    <h2 class="h2">Where to hunt.</h2>
+    <p class="muted">The Radar is the team's own model (the Subcategory Radar workbook). Its control towers (weights, floors, ceilings, the size gate, the bar and the tiers) are read from the workbook at run time, and our engine reproduces the workbook's own scores exactly. It runs at two levels on our category tree: ${nSub} sub-categories, and the categories above them (${nScoredCat} scored; Furniture waits for its wave 6 pull).</p>
+    <div class="glance" style="grid-template-columns:repeat(4,1fr);margin-top:20px">
+      <div class="g"><b>${M.metrics.length}</b><span>metrics in the model, ${used.length} carrying weight</span></div>
+      <div class="g"><b>${live.length}</b><span>of those measured today; the rest are blank and drop out</span></div>
+      <div class="g"><b>${M.outs.length}</b><span>checks, each met at ${M.outs[0] ? Math.round(M.outs[0].bar) : 60}</span></div>
+      <div class="g"><b>₹${Math.round(st.gate_lakh)} L</b><span>a month: the size gate, below it nothing is scored</span></div>
+    </div>
+    <h3 class="h3" style="margin-top:36px">How a score is built</h3>
+    <ol class="msteps">
+      <li><b>Products in.</b> Amazon: every listing selling 20+ a month in each sub-category (Helium 10 Black Box, 30 days; wave 1 floors 5, 20 or 50). Quick commerce: GobbleCube products on Blinkit, Zepto and Instamart, Sep-Oct 2026 monthly average, each product matched to a sub-category by name (product matcher, then name rules). Both sit on our category tree.</li>
+      <li><b>Size gate.</b> A sub-category (or category) selling under ₹${Math.round(st.gate_lakh)} lakh a month across Amazon and quick commerce is "Below size gate" and not scored.</li>
+      <li><b>Metric → 0-100.</b> Each metric is scored on its workbook scale. <i>Rank</i>: its position among the set being scored (0 lowest, 100 highest). <i>Fixed</i>: a straight line between a floor and a ceiling. Where lower is better (concentration, freight weight), the scale is flipped.</li>
+      <li><b>Check = weighted average</b> of its metrics that have a value. A blank metric drops out and the rest are re-weighted, so a check reads only what is measured.</li>
+      <li><b>Met at ${M.outs[0] ? Math.round(M.outs[0].bar) : 60}.</b> ${M.outs.some(o => o.must) ? "Must-clear checks: " + M.outs.filter(o => o.must).map(o => o.out).join(", ") + "." : "No check is a must-clear today."}</li>
+      <li><b>Tier.</b> <b>Priority</b> meets ${st.priority} or more of the checks; <b>Worth a look</b> meets ${st.worth}; anything else is Low priority. Fewer than ${st.min_outputs} checks with a score = Not enough data.</li>
+      <li><b>Two levels.</b> The category run uses the same model and the same product rows, rolled up to the category. Rank scales are relative to the set scored, so a category's tier is not an average of its sub-categories' tiers.</li>
+    </ol>
+    <h3 class="h3" style="margin-top:36px">The six checks and what feeds them</h3>
+    <div class="mchecks">${M.outs.map(o => { const ms = M.metrics.filter(m => m.out === o.out); return `<div class="mcheck"><div class="mct"><b>${esc(o.out)}</b><span class="muted small">${esc(what[o.out] || "")}</span></div>
+      <div class="tbl-wrap"><table class="cards mtab"><thead><tr><th>Metric</th><th class="num">Weight</th><th>Scale</th><th>Status</th><th>How it is measured</th></tr></thead><tbody>
+      ${ms.map(m => `<tr class="${m.w > 0 ? "" : "muted"}"><td class="tn">${esc(m.id)} · ${esc(m.name)}${m.lower ? ' <span class="fine">lower is better</span>' : ""}</td>
+        <td class="num" data-l="Weight">${m.w > 0 ? Math.round(m.w * 100) + "%" : "0"}</td><td data-l="Scale">${esc(m.scale)}</td>
+        <td data-l="Status">${m.w <= 0 ? '<span class="fine">not weighted</span>' : m.n ? '<span class="ok">measured</span>' : '<span class="warn">blank: no source yet</span>'}</td>
+        <td class="small muted" data-l="How">${esc(m.note || "")}</td></tr>`).join("")}</tbody></table></div></div>`; }).join("")}</div>
+    <p class="fine" style="margin-top:10px">Weights are the ones the engine uses (the workbook's, with the overrides below). A blank metric's weight goes to the measured ones in its check until it is filled.</p>
+    <h3 class="h3" style="margin-top:36px">Where we depart from the workbook</h3>
+    <div class="tbl-wrap changes"><table><thead><tr><th>What</th><th>Change</th><th>Why</th></tr></thead><tbody>
+      <tr><td>Quick-commerce traction</td><td>Platform count (3a) and broader-aisle presence (3g) carry no weight; presence is a flag: no quick-commerce sales = 0 on the check.</td><td>Team decision, 3 Dec: presence is a yes/no, not a score.</td></tr>
+      <tr><td>Price resilience</td><td>Re-weighted around five ideas: price-sales link 30%, premium share 15%, discount dependence 15%, price trend 10%, sale-event lift 10%, branded search 15%, price paid vs median 5%; branded share of revenue 0.</td><td>Team decision, 3 Dec.</td></tr>
+      <tr><td>Economics</td><td>Ticket size (6a) scores 100 for an average price of ₹500-3,000, falling to 0 at ₹150 and ₹10,000; freight burden (6c) = kg per ₹1,000 of price, lower is better.</td><td>Team decision, 3 Dec: price and weight scored separately cancelled out (their scores correlate −0.8). Returns (30%) and ad intensity (25%) are still blank.</td></tr>
+      <tr><td>Growth</td><td>Year-on-year growth = revenue ÷ implied last-year revenue − 1, summed over listings.</td><td>Raw averages of listings' growth percentages were unusable.</td></tr>
+      <tr><td>Product matching</td><td>Quick-commerce products go to a sub-category by Amazon leaf, then name rules where the matcher cannot reach (sofa covers, shoe racks, ceiling lights, gardening, tissues, wrapping paper); MILTON on Amazon is split by seller into Milton and Milton (Hydro Valves).</td><td>Keeps each product in the sub-category it really is, on both marketplaces.</td></tr>
+    </tbody></table></div>
+    <h3 class="h3" style="margin-top:36px">Not measured yet</h3>
+    <p class="muted">${used.filter(m => !m.n).map(m => `${esc(m.id)} ${esc(m.name)}`).join(" · ")}. Keepa price and sales history (in progress) will fill discount vs MRP, sale-event lift, the price trend and breakout / turnover measures; search, complaints and ad share need Helium 10 keyword and review pulls, planned after wave 5. Until then the checks they belong to read only the measured metrics, and "data measured" on each row shows how much of the weight is real.</p>
+    <p class="muted"><a href="#/radar">See the Radar ›</a> · <a href="#/categories">Categories ›</a></p>
   </section>`;
 }
 
@@ -1059,33 +1133,44 @@ async function qcomIndex() {
     <p class="eyebrow">Super-categories</p><h2 class="h2">Where quick commerce sells home.</h2>
     <div class="tbl-wrap" style="margin-top:14px"><table class="cards qsup"><thead><tr><th>Super-category</th><th class="num">Net a month</th><th class="num">Gross (MRP)</th><th class="num">Discount</th><th>Platform split ${qkey}</th>${QP.map(([k, n]) => `<th class="num">${n}</th>`).join("")}<th class="num">Amazon</th></tr></thead>
     <tbody>${sups.map(x => { const amz = (QV.cats.filter(c => c.s === x.s).reduce((a, c) => a + (c.amz || 0), 0)) || null; const tree = supOrder.includes(x.s); return `<tr${tree ? "" : ' class="muted"'}>
-      <td class="tn">${esc(x.s)}${tree ? "" : `<span class="fine note">${x.s === "Not matched" ? "home products we could not place on a category" : "stationery, sports, personal care, bags, clothing, chargers"}</span>`}</td>
+      <td class="tn">${esc(x.s)}${tree ? "" : `<span class="fine note">${x.s === "Home, not on our tree" ? "home products we could not place, and cleaning liquids we do not pull on Amazon" : "personal care, sports, electronics, stationery, bags, clothing"}</span>`}</td>
       <td class="num" data-l="Net">${rs(x.tot.n)}</td><td class="num small" data-l="Gross">${rs(x.tot.g)}</td><td class="num small" data-l="Discount">${qdisc(x.tot)}</td>
       <td class="ts">${qsplit(x, 140)}</td>${QP.map(([k, n]) => `<td class="num small" data-l="${n}">${rs(x[k] && x[k].n)}</td>`).join("")}<td class="num small" data-l="Amazon">${tree ? rs(amz) : "—"}</td></tr>`; }).join("")}</tbody></table></div>
     <p class="fine" style="margin-top:10px">Net = selling price, gross = MRP; discount = 1 − net ÷ gross. Amazon: our category pulls, 30 days.</p>
   </section>
   <section class="section alt"><div class="wrap wide">
-    <p class="eyebrow">Category report card</p><h2 class="h2">Every category, platform by platform.</h2>
-    <div class="sfilters"><select id="qsup" aria-label="Super-category"><option value="">All super-categories</option>${treeSups.map(x => `<option ${x.s === qfil.sup ? "selected" : ""}>${esc(x.s)}</option>`).join("")}</select>
-      <input id="qq" placeholder="Find a category" value="${esc(qfil.q)}" aria-label="Find a category"></div>
-    <div id="qctbl"></div><div id="qcdet"></div>
+    <p class="eyebrow">Common aisles</p><h2 class="h2">How the three platforms' aisles line up.</h2>
+    <p class="muted">The platforms shelve the same product differently: Blinkit's "Appliances" holds trimmers, hair dryers, massagers and ink cartridges next to egg boilers; Instamart gives personal-care appliances their own aisle; Zepto splits kitchen into nine aisles. So every product is put on one common shelf by what it is, and each platform's aisles are read off that.</p>
+    <div class="qhow">${[["tree (matcher)", "Product matcher (name → Amazon category)"], ["name rule", "Name rules, home"], ["aisle default", "Aisle default, home"], ["name rule (not home)", "Name rules, not home"], ["aisle default (not home)", "Aisle default, not home"], ["name rule (home, not pulled)", "Cleaning liquids (not pulled)"], ["unplaced", "Left unplaced"]].filter(([k]) => QV.how[k]).map(([k, l]) => `<div><b>${rs(QV.how[k])}</b><span>${l} · ${Math.round(QV.how[k] / T.n * 100)}%</span></div>`).join("")}</div>
+    <div class="tbl-wrap" style="margin-top:14px"><table class="cards qxw"><thead><tr><th>Common shelf</th><th class="num">Net a month</th>${QP.map(([k, n]) => `<th><span class="qdot pb-${k}"></span>${n} aisles that feed it</th>`).join("")}</tr></thead>
+    <tbody>${sups.map(sp => { const cs = QV.cats.filter(c => c.s === sp.s).sort((a, b) => b.tot.n - a.tot.n); return `<tr class="xsup"><td colspan="5">${esc(sp.s)} <span class="fine">${rs(sp.tot.n)}</span></td></tr>` + cs.map(c => `<tr><td class="tn">${esc(c.c)}</td><td class="num" data-l="Net">${rs(c.tot.n)}</td>${QP.map(([k, n]) => `<td class="xw" data-l="${n}">${(c.xw && c.xw[k]) ? c.xw[k].filter((a, i) => i < 3 && a[2] >= 0.03).map(a => `${esc(a[0])} <span class="fine">${Math.round(a[2] * 100)}%</span>`).join("<br>") || "<span class=fine>small aisles</span>" : '<span class="fine">not sold</span>'}</td>`).join("")}</tr>`).join(""); }).join("")}</tbody></table></div>
+    <p class="fine" style="margin-top:8px">% = share of that platform's sales on the shelf coming from the aisle (top three, 3%+). Home shelves are our category tree, so totals match the Categories and Radar pages.</p>
+    <details class="qais"><summary>The other way round: each platform aisle split across the common shelves</summary>
+      <div class="qxa">${QP.map(([k, pf]) => `<div><div class="qpn"><span class="qdot pb-${k}"></span>${pf} · ${QV.ais.filter(a => a.p === k).length} aisles</div>${QV.ais.filter(a => a.p === k).sort((a, b) => b.n - a.n).map(a => `<div class="qxr"><div><b>${esc(a.a)}</b> <span class="fine">${rs(a.n)}</span></div><div class="fine">${a.sh.slice(0, 5).map(([c, v]) => `${esc(c)} ${Math.round(v * 100)}%`).join(" · ")}</div></div>`).join("")}</div>`).join("")}</div>
+    </details>
   </div></section>
   <section class="section wrap wide">
+    <p class="eyebrow">Category report card</p><h2 class="h2">Every category, platform by platform.</h2>
+    <div class="sfilters"><select id="qsup" aria-label="Super-category"><option value="">All home categories</option>${sups.map(x => `<option ${x.s === qfil.sup ? "selected" : ""}>${esc(x.s)}</option>`).join("")}</select>
+      <input id="qq" placeholder="Find a category" value="${esc(qfil.q)}" aria-label="Find a category"></div>
+    <div id="qctbl"></div><div id="qcdet"></div>
+  </section>
+  <section class="section alt"><div class="wrap wide">
     <p class="eyebrow">Brand report card</p><h2 class="h2">Every brand, platform by platform.</h2>
     <div class="sfilters"><select id="qbsup" aria-label="Super-category"><option value="">All super-categories</option>${treeSups.map(x => `<option ${x.s === qfil.bsup ? "selected" : ""}>${esc(x.s)}</option>`).join("")}</select>
       <input id="qbq" placeholder="Find a brand, e.g. Desidiya" value="${esc(qfil.bq)}" aria-label="Find a brand"></div>
     <div id="qbtbl"></div><div id="qbdet"></div>
-  </section>
-  <section class="section alt"><div class="wrap wide">
+  </div></section>
+  <section class="section wrap wide">
     <p class="eyebrow">By platform aisle</p><h2 class="h2">Every brand on each shelf.</h2>
     <p class="muted">The platforms' own aisles, each with every brand's sales and its Amazon sales alongside.</p>
     ${QP.map(([k, pf]) => { const cs = d.cats.filter(c => c.p === pf).sort((a, b) => (b.s10 || 0) - (a.s10 || 0)); return `<details class="qais"><summary><b>${pf}</b> <span class="fine">${cs.length} aisles</span></summary>
       <div class="qtiles">${cs.map(c => `<a class="qtile" href="#/qcom/${c.slug}"><div class="n">${esc(c.c)}</div><div class="v">${c.s10 == null ? "—" : "₹" + c.s10.toFixed(1) + " Cr"}</div>
       <div class="fine">Oct 2026, selling price · ${c.n} brands · led by ${esc(c.rows[0] ? c.rows[0][0] : "—")}</div></a>`).join("")}</div></details>`; }).join("")}
     <p class="fine" style="margin-top:16px">${esc(QV.asof)} Sales = the product's estimated category share × category size. Availability = net-weighted on-shelf availability; share of voice = summed search visibility.</p>
-  </div></section>`;
+  </section>`;
   const catTbl = () => {
-    const L = QV.cats.filter(c => supOrder.includes(c.s) && (!qfil.sup || c.s === qfil.sup) && (!qfil.q || c.c.toLowerCase().includes(qfil.q.toLowerCase()))).sort((a, b) => b.tot.n - a.tot.n);
+    const L = QV.cats.filter(c => (qfil.sup ? c.s === qfil.sup : supOrder.includes(c.s)) && (!qfil.q || c.c.toLowerCase().includes(qfil.q.toLowerCase()))).sort((a, b) => b.tot.n - a.tot.n);
     document.getElementById("qctbl").innerHTML = `<div class="tbl-wrap" style="margin-top:14px"><table class="cards qct"><thead><tr><th>Category</th><th class="num">Net a month</th><th class="num">Discount</th><th>Platform split ${qkey}</th><th class="num">Brands</th><th class="num">Products</th><th class="num">Avail.</th><th class="num">Avg SP</th><th class="num">Top 5</th><th class="num">Amazon</th><th class="num">QC ÷ Amazon</th></tr></thead>
       <tbody>${L.map(c => `<tr class="qrow" data-c="${esc(c.slug)}" aria-pressed="${qfil.cat === c.slug}"><td class="tn">${esc(c.c)}<span class="fine note">${esc(c.s)}</span></td><td class="num" data-l="Net">${rs(c.tot.n)}</td>
         <td class="num small" data-l="Discount">${qdisc(c.tot)}</td><td class="ts">${qsplit(c)}</td><td class="num small" data-l="Brands">${c.tot.b}</td><td class="num small" data-l="Products">${c.tot.k.toLocaleString("en-IN")}</td>

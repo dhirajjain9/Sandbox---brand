@@ -102,7 +102,11 @@ QC_NAME_RULES = {
     "Decorative Lamps": r"decorative lamp|lantern|moon lamp|salt lamp|table lamp shade",
     "Home Safety & Security": r"\bsafe locker|digital safe|smoke detector|fire extinguisher|door alarm|security alarm",
     "Deity Idols & Frames": r"\bidol|murti|god photo|deity|bhagwan",
-    "Pooja Thalis & Sets": r"pooja thali|puja thali|aarti thali|thali set"}
+    "Pooja Thalis & Sets": r"pooja thali|puja thali|aarti thali|thali set",
+    # seen in the common-aisle view (4 Dec): the model had put face-tissue boxes in Bathroom Accessories and food
+    # wrapping paper in Bakeware
+    "Tissues & Paper Towels": r"face tissue|facial tissue|tissue box|toilet roll|toilet tissue|kitchen tissue|kitchen roll|paper napkin",
+    "Foil, Cling Wrap & Baking Paper": r"wrapping paper|food wrap|cling (film|wrap)|aluminium foil"}
 # Gardening (wave 4). The leaf matcher ran before these sub-categories existed: in the gardening aisles live potted
 # plants had gone to Artificial Plants and fresh rose/carnation bouquets to Artificial Flowers, and outside them gym and
 # disposable gloves had gone to Gardening Tools and lotus seeds (pooja) to Live Plants. Products in a gardening aisle are

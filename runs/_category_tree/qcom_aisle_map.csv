@@ -1,73 +1,73 @@
 platform,aisle,products,sales_cr,mapped_cr,mapped_pct,main_category,main_share_of_mapped,super_category,split
-Blinkit,Appliances,924,82.7,34.03,41.1,Cooking & Beverage Appliances,0.33,Home Appliances,"Cooking & Beverage Appliances 33%; Food Prep Appliances 24%; Floor & Garment Care 17%; Kitchen Tools 12%; Fans, Heating & Cooling 6%"
-Blinkit,Kitchen & Dining Needs,1743,45.6,40.88,89.7,Tableware & Drinkware,0.283,Kitchen & Dining,"Tableware & Drinkware 28%; Bottles, Flasks & Lunch Boxes 15%; Kitchen Storage 13%; Cookware & Bakeware 12%; Kitchen Tools 10%; Cooking & Beverage Appliances 9%; Cleaning Tools 5%"
-Blinkit,Tissues & Disposables,342,42.25,25.84,61.2,Household Consumables & Waste,0.486,Home Improvement & Decor,Household Consumables & Waste 49%; Tableware & Drinkware 15%; Bathroom 15%; Cookware & Bakeware 11%
-Blinkit,Pooja Needs,656,33.5,29.71,88.7,Pooja,0.978,Home Improvement & Decor,Pooja 98%
-Blinkit,Home Furnishing,2124,32.8,30.22,92.1,Bedding,0.626,Furnishings,"Bedding 63%; Curtains, Rugs & Covers 20%; Bath & Table Linen 16%"
-Blinkit,Cleaning Tools,119,16.35,15.79,96.6,Cleaning Tools,0.87,Home Improvement & Decor,Cleaning Tools 87%; Bathroom 8%
-Blinkit,Decorative Lights,681,15.45,13.31,86.1,Lighting,0.886,Home Improvement & Decor,"Lighting 89%; Curtains, Rugs & Covers 9%"
-Blinkit,Stationery Needs,412,14.85,,,,,,
-Blinkit,Sports & Fitness,447,14.55,1.02,7.0,Bath & Table Linen,0.746,Furnishings,"Bath & Table Linen 75%; Bottles, Flasks & Lunch Boxes 13%; Home Decor 6%; Cleaning Tools 6%"
-Blinkit,Bathroom Essentials,225,12.9,11.87,92.0,Laundry & Wardrobe,0.312,Home Improvement & Decor,Laundry & Wardrobe 31%; Bath & Table Linen 23%; Cleaning Tools 17%; Bathroom 14%
-Blinkit,Bags,498,12.25,0.1,0.8,"Festive, Party & Gifting",0.742,Home Improvement & Decor,"Festive, Party & Gifting 74%; Bathroom 15%; Kitchen Storage 11%"
-Blinkit,"Flowers, Plants & Gardening",170,11.0,8.96,81.4,Garden Care,0.362,Home Improvement & Decor,Garden Care 36%; Home Decor 34%; Plants & Planters 29%
+Blinkit,Appliances,924,82.7,39.24,47.4,Cooking & Beverage Appliances,0.34,Home Appliances,"Cooking & Beverage Appliances 34%; Food Prep Appliances 21%; Floor & Garment Care 17%; Kitchen Tools 11%; Fans, Heating & Cooling 5%"
+Blinkit,Kitchen & Dining Needs,1743,45.6,44.11,96.7,Tableware & Drinkware,0.292,Kitchen & Dining,"Tableware & Drinkware 29%; Bottles, Flasks & Lunch Boxes 15%; Kitchen Storage 12%; Cookware & Bakeware 12%; Kitchen Tools 10%; Cooking & Beverage Appliances 9%; Cleaning Tools 5%"
+Blinkit,Tissues & Disposables,342,42.25,42.13,99.7,Household Consumables & Waste,0.828,Home Improvement & Decor,Household Consumables & Waste 83%; Tableware & Drinkware 9%
+Blinkit,Pooja Needs,656,33.5,33.49,100.0,Pooja,0.972,Home Improvement & Decor,Pooja 97%
+Blinkit,Home Furnishing,2124,32.8,31.04,94.6,Bedding,0.613,Furnishings,"Bedding 61%; Curtains, Rugs & Covers 21%; Bath & Table Linen 15%"
+Blinkit,Cleaning Tools,119,16.35,16.35,100.0,Cleaning Tools,0.858,Home Improvement & Decor,Cleaning Tools 86%; Bathroom 9%
+Blinkit,Decorative Lights,681,15.45,15.43,99.9,Lighting,0.889,Home Improvement & Decor,"Lighting 89%; Curtains, Rugs & Covers 8%"
+Blinkit,Stationery Needs,412,14.85,0.12,0.8,Cleaning Tools,0.988,Home Improvement & Decor,Cleaning Tools 99%
+Blinkit,Sports & Fitness,447,14.55,1.09,7.5,Bath & Table Linen,0.701,Furnishings,"Bath & Table Linen 70%; Bottles, Flasks & Lunch Boxes 13%; Home Decor 6%; Cleaning Tools 6%"
+Blinkit,Bathroom Essentials,225,12.9,12.9,100.0,Laundry & Wardrobe,0.287,Home Improvement & Decor,Laundry & Wardrobe 29%; Bath & Table Linen 22%; Cleaning Tools 19%; Bathroom 16%
+Blinkit,Bags,498,12.25,0.14,1.2,"Festive, Party & Gifting",0.534,Home Improvement & Decor,"Festive, Party & Gifting 53%; Bedding 23%; Bathroom 11%; Kitchen Storage 8%"
+Blinkit,"Flowers, Plants & Gardening",170,11.0,9.75,88.6,Plants & Planters,0.342,Home Improvement & Decor,Plants & Planters 34%; Garden Care 34%; Home Decor 32%
 Blinkit,"Clothing, Footwear & Accessories",959,9.85,0.0,0.0,Tableware & Drinkware,,Kitchen & Dining,
-Blinkit,Garbage Bags,96,9.55,9.52,99.7,Household Consumables & Waste,1.0,Home Improvement & Decor,Household Consumables & Waste 100%
-Blinkit,Home Decor,500,7.6,5.65,74.3,Home Decor,0.611,Home Improvement & Decor,Home Decor 61%; Pooja 19%; Laundry & Wardrobe 9%; Home Storage 7%
-Blinkit,Festive & Occasion Needs,603,5.6,3.84,68.5,"Festive, Party & Gifting",0.627,Home Improvement & Decor,"Festive, Party & Gifting 63%; Home Decor 24%; Pooja 11%"
-Blinkit,Home Improvement,81,5.6,3.98,71.1,"Hardware, Tools & Electricals",0.609,Home Improvement & Decor,"Hardware, Tools & Electricals 61%; Home Storage 19%; Kitchen Tools 10%"
-Blinkit,Party Essentials,98,4.05,3.36,82.9,"Festive, Party & Gifting",0.733,Home Improvement & Decor,"Festive, Party & Gifting 73%; Curtains, Rugs & Covers 9%; Kitchen Tools 6%"
-Blinkit,Festive Gifting,95,2.25,1.29,57.5,Bedding,0.299,Furnishings,Bedding 30%; Cookware & Bakeware 29%; Home Decor 21%; Home Storage 10%
-Instamart,Pooja Needs,897,11.4,8.08,70.9,Pooja,0.901,Home Improvement & Decor,Pooja 90%; Home Decor 9%
-Instamart,Sports & Gym,980,10.35,0.15,1.4,"Bottles, Flasks & Lunch Boxes",0.409,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes 41%; Cleaning Tools 34%; Bedding 14%; Home Storage 7%"
-Instamart,Kitchen Appliances,243,10.25,9.81,95.8,Cooking & Beverage Appliances,0.822,Home Appliances,Cooking & Beverage Appliances 82%; Food Prep Appliances 17%
-Instamart,Cleaning Tools,431,10.1,9.56,94.6,Cleaning Tools,0.798,Home Improvement & Decor,Cleaning Tools 80%; Household Consumables & Waste 12%; Bathroom 7%
-Instamart,Tissues & Disposables,243,10.0,3.13,31.3,Household Consumables & Waste,0.714,Home Improvement & Decor,Household Consumables & Waste 71%; Cookware & Bakeware 12%; Tableware & Drinkware 5%
-Instamart,Home Furnishing,2091,9.75,9.12,93.5,Bedding,0.512,Furnishings,"Bedding 51%; Bath & Table Linen 25%; Curtains, Rugs & Covers 19%"
-Instamart,Bottles Flasks Tiffins,1280,9.3,8.81,94.8,"Bottles, Flasks & Lunch Boxes",0.845,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes 84%; Kitchen Storage 14%"
+Blinkit,Garbage Bags,96,9.55,9.55,100.0,Household Consumables & Waste,1.0,Home Improvement & Decor,Household Consumables & Waste 100%
+Blinkit,Home Decor,500,7.6,7.17,94.4,Home Decor,0.544,Home Improvement & Decor,Home Decor 54%; Home Storage 19%; Pooja 15%; Laundry & Wardrobe 7%
+Blinkit,Festive & Occasion Needs,603,5.6,5.03,89.9,"Festive, Party & Gifting",0.697,Home Improvement & Decor,"Festive, Party & Gifting 70%; Home Decor 18%; Pooja 9%"
+Blinkit,Home Improvement,81,5.6,4.57,81.5,"Hardware, Tools & Electricals",0.553,Home Improvement & Decor,"Hardware, Tools & Electricals 55%; Home Storage 23%; Kitchen Tools 12%"
+Blinkit,Party Essentials,98,4.05,4.05,100.0,"Festive, Party & Gifting",0.779,Home Improvement & Decor,"Festive, Party & Gifting 78%; Curtains, Rugs & Covers 8%; Kitchen Tools 5%"
+Blinkit,Festive Gifting,95,2.25,2.22,98.6,"Festive, Party & Gifting",0.435,Home Improvement & Decor,"Festive, Party & Gifting 44%; Bedding 17%; Cookware & Bakeware 17%; Home Decor 12%; Home Storage 6%"
+Instamart,Pooja Needs,897,11.4,11.18,98.1,Pooja,0.926,Home Improvement & Decor,Pooja 93%; Home Decor 7%
+Instamart,Sports & Gym,980,10.35,0.28,2.7,"Bottles, Flasks & Lunch Boxes",0.212,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes 21%; Hardware, Tools & Electricals 18%; Cleaning Tools 18%; Lighting 16%; Household Consumables & Waste 13%; Bedding 7%"
+Instamart,Kitchen Appliances,243,10.25,10.25,100.0,Cooking & Beverage Appliances,0.822,Home Appliances,Cooking & Beverage Appliances 82%; Food Prep Appliances 17%
+Instamart,Cleaning Tools,431,10.1,10.1,100.0,Cleaning Tools,0.806,Home Improvement & Decor,Cleaning Tools 81%; Household Consumables & Waste 11%; Bathroom 7%
+Instamart,Tissues & Disposables,243,10.0,9.97,99.7,Household Consumables & Waste,0.887,Home Improvement & Decor,Household Consumables & Waste 89%
+Instamart,Home Furnishing,2091,9.75,9.66,99.1,Bedding,0.507,Furnishings,"Bedding 51%; Bath & Table Linen 24%; Curtains, Rugs & Covers 18%"
+Instamart,Bottles Flasks Tiffins,1280,9.3,9.01,96.9,"Bottles, Flasks & Lunch Boxes",0.843,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes 84%; Kitchen Storage 13%"
 Instamart,Powerbanks Chargers Cables,358,9.15,0.16,1.7,"Hardware, Tools & Electricals",0.993,Home Improvement & Decor,"Hardware, Tools & Electricals 99%"
-Instamart,Storage & Organizers,774,8.05,1.85,22.9,Laundry & Wardrobe,0.577,Home Improvement & Decor,Laundry & Wardrobe 58%; Home Storage 20%; Bath & Table Linen 5%
-Instamart,Home Decor,2384,8.0,6.35,79.4,Lighting,0.456,Home Improvement & Decor,Lighting 46%; Home Decor 38%; Pooja 9%
-Instamart,Cookware,395,7.4,7.07,95.5,Cookware & Bakeware,0.905,Kitchen & Dining,Cookware & Bakeware 90%
-Instamart,Bathware & Laundry,678,7.3,6.65,91.1,Bathroom,0.286,Home Improvement & Decor,Bathroom 29%; Cleaning Tools 26%; Laundry & Wardrobe 23%; Home Storage 9%; Kitchen Storage 5%
-Instamart,Utility & Tools,1052,6.75,2.41,35.7,"Hardware, Tools & Electricals",0.593,Home Improvement & Decor,"Hardware, Tools & Electricals 59%; Bath & Table Linen 13%; Kitchen Tools 7%; Bottles, Flasks & Lunch Boxes 6%"
-Instamart,Home Appliances,201,5.8,4.7,81.0,"Fans, Heating & Cooling",0.497,Home Appliances,"Fans, Heating & Cooling 50%; Floor & Garment Care 35%; Air & Water Purification 12%"
-Instamart,Jars Containers Holders,1059,5.35,5.28,98.7,Kitchen Storage,0.895,Kitchen & Dining,"Kitchen Storage 89%; Bottles, Flasks & Lunch Boxes 6%"
+Instamart,Storage & Organizers,774,8.05,2.21,27.5,Laundry & Wardrobe,0.482,Home Improvement & Decor,Laundry & Wardrobe 48%; Home Storage 30%
+Instamart,Home Decor,2384,8.0,7.39,92.3,Lighting,0.477,Home Improvement & Decor,Lighting 48%; Home Decor 34%; Pooja 8%
+Instamart,Cookware,395,7.4,7.4,100.0,Cookware & Bakeware,0.894,Kitchen & Dining,Cookware & Bakeware 89%
+Instamart,Bathware & Laundry,678,7.3,6.97,95.5,Bathroom,0.276,Home Improvement & Decor,Bathroom 28%; Cleaning Tools 25%; Laundry & Wardrobe 25%; Home Storage 10%; Kitchen Storage 5%
+Instamart,Utility & Tools,1052,6.75,4.28,63.5,"Hardware, Tools & Electricals",0.681,Home Improvement & Decor,"Hardware, Tools & Electricals 68%; Bath & Table Linen 7%"
+Instamart,Home Appliances,201,5.8,5.15,88.8,"Fans, Heating & Cooling",0.454,Home Appliances,"Fans, Heating & Cooling 45%; Floor & Garment Care 41%; Air & Water Purification 11%"
+Instamart,Jars Containers Holders,1059,5.35,5.35,100.0,Kitchen Storage,0.886,Kitchen & Dining,"Kitchen Storage 89%; Bottles, Flasks & Lunch Boxes 6%"
 Instamart,Personal Care Appliances,173,5.1,0.02,0.4,"Hardware, Tools & Electricals",1.0,Home Improvement & Decor,"Hardware, Tools & Electricals 100%"
-Instamart,Plates Bowls Crockery,760,3.55,3.1,87.4,Tableware & Drinkware,0.916,Kitchen & Dining,Tableware & Drinkware 92%; Kitchen Storage 6%
-Instamart,Kitchen Tools,278,3.45,2.7,78.2,Kitchen Tools,0.796,Kitchen & Dining,Kitchen Tools 80%; Cookware & Bakeware 7%
-Instamart,Kitchen Cleaning,93,3.1,2.34,75.3,Cleaning Tools,0.935,Home Improvement & Decor,Cleaning Tools 94%; Bathroom 6%
-Instamart,Glasses Cups Mugs,770,3.05,2.91,95.5,Tableware & Drinkware,0.786,Kitchen & Dining,"Tableware & Drinkware 79%; Kitchen Storage 12%; Bottles, Flasks & Lunch Boxes 10%"
-Instamart,Travel And Luggage,252,1.65,0.06,3.8,"Hardware, Tools & Electricals",0.372,Home Improvement & Decor,"Hardware, Tools & Electricals 37%; Bottles, Flasks & Lunch Boxes 32%; Laundry & Wardrobe 23%"
-Instamart,Lights & Bulbs,152,1.5,1.49,99.5,Lighting,0.934,Home Improvement & Decor,"Lighting 93%; Hardware, Tools & Electricals 5%"
-Instamart,Bakeware & Bbq,172,1.15,0.82,71.4,Cookware & Bakeware,0.683,Kitchen & Dining,Cookware & Bakeware 68%; Kitchen Tools 18%; Bath & Table Linen 13%
-Instamart,Linen And Furnishing,464,0.95,0.48,51.0,Bedding,0.609,Furnishings,"Bedding 61%; Bath & Table Linen 22%; Curtains, Rugs & Covers 17%"
-Instamart,Gardening,271,0.87,0.82,94.9,Garden Care,0.76,Home Improvement & Decor,Garden Care 76%; Plants & Planters 24%
-Instamart,Serveware,165,0.76,0.68,89.5,Tableware & Drinkware,0.941,Kitchen & Dining,Tableware & Drinkware 94%
-Instamart,Barware,399,0.68,0.61,90.4,Tableware & Drinkware,0.61,Kitchen & Dining,"Tableware & Drinkware 61%; Kitchen Tools 21%; Bottles, Flasks & Lunch Boxes 13%"
-Instamart,Cutlery & Ladles,174,0.19,0.19,99.6,Tableware & Drinkware,0.641,Kitchen & Dining,Tableware & Drinkware 64%; Kitchen Tools 36%
-Zepto,Pooja & Worship Needs,1442,20.7,15.82,76.4,Pooja,0.866,Home Improvement & Decor,Pooja 87%; Home Decor 7%
-Zepto,Cleaning Aids,462,16.8,15.87,94.4,Cleaning Tools,0.591,Home Improvement & Decor,Cleaning Tools 59%; Household Consumables & Waste 35%; Bathroom 6%
-Zepto,Home Furnishing,2735,13.55,12.01,88.6,Bedding,0.52,Furnishings,"Bedding 52%; Curtains, Rugs & Covers 26%; Bath & Table Linen 14%"
-Zepto,Tissues & Disposables,429,12.45,4.84,38.9,Household Consumables & Waste,0.48,Home Improvement & Decor,Household Consumables & Waste 48%; Cookware & Bakeware 33%; Tableware & Drinkware 7%; Kitchen Storage 6%
-Zepto,Kitchen Appliances,399,10.6,9.71,91.6,Cooking & Beverage Appliances,0.497,Home Appliances,Cooking & Beverage Appliances 50%; Food Prep Appliances 46%
-Zepto,Household Utility,419,7.65,4.16,54.4,Laundry & Wardrobe,0.389,Home Improvement & Decor,"Laundry & Wardrobe 39%; Home Storage 28%; Hardware, Tools & Electricals 20%; Kitchen Storage 6%; Bath & Table Linen 5%"
-Zepto,Home Appliances,419,7.65,6.86,89.7,"Fans, Heating & Cooling",0.449,Home Appliances,"Fans, Heating & Cooling 45%; Floor & Garment Care 37%; Air & Water Purification 12%"
-Zepto,Bulbs & Lights,404,5.55,4.27,76.9,Lighting,0.899,Home Improvement & Decor,Lighting 90%
-Zepto,Kitchen Tools,696,4.45,3.75,84.2,Kitchen Tools,0.738,Kitchen & Dining,"Kitchen Tools 74%; Cookware & Bakeware 8%; Bottles, Flasks & Lunch Boxes 7%; Tableware & Drinkware 7%"
-Zepto,Kitchen Storage,560,3.75,3.36,89.7,Kitchen Storage,0.692,Kitchen & Dining,"Kitchen Storage 69%; Bottles, Flasks & Lunch Boxes 12%; Tableware & Drinkware 12%"
-Zepto,Cookware,443,3.7,3.49,94.4,Cookware & Bakeware,0.882,Kitchen & Dining,Cookware & Bakeware 88%; Kitchen Storage 8%
-Zepto,Home Decor,1148,3.45,2.77,80.2,Home Decor,0.798,Home Improvement & Decor,Home Decor 80%; Pooja 15%
-Zepto,Kitchen Aids,89,3.3,2.15,65.1,Cleaning Tools,0.988,Home Improvement & Decor,Cleaning Tools 99%
-Zepto,Extensions & Switches,74,2.7,1.05,39.0,"Hardware, Tools & Electricals",1.0,Home Improvement & Decor,"Hardware, Tools & Electricals 100%"
-Zepto,Lunch Boxes,226,2.0,1.97,98.7,"Bottles, Flasks & Lunch Boxes",0.959,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes 96%"
-Zepto,Drinkware & Bar,362,1.95,1.63,83.6,Tableware & Drinkware,0.956,Kitchen & Dining,Tableware & Drinkware 96%
-Zepto,Bath & Laundry,266,1.75,1.57,89.8,Cleaning Tools,0.52,Home Improvement & Decor,Cleaning Tools 52%; Bathroom 44%
+Instamart,Plates Bowls Crockery,760,3.55,3.55,99.9,Tableware & Drinkware,0.921,Kitchen & Dining,Tableware & Drinkware 92%
+Instamart,Kitchen Tools,278,3.45,3.13,90.8,Kitchen Tools,0.77,Kitchen & Dining,Kitchen Tools 77%; Cookware & Bakeware 6%
+Instamart,Kitchen Cleaning,93,3.1,3.1,100.0,Cleaning Tools,0.95,Home Improvement & Decor,Cleaning Tools 95%
+Instamart,Glasses Cups Mugs,770,3.05,3.05,100.0,Tableware & Drinkware,0.794,Kitchen & Dining,"Tableware & Drinkware 79%; Kitchen Storage 11%; Bottles, Flasks & Lunch Boxes 9%"
+Instamart,Travel And Luggage,252,1.65,0.18,10.7,Bedding,0.367,Furnishings,"Bedding 37%; Hardware, Tools & Electricals 23%; Bottles, Flasks & Lunch Boxes 11%; Bathroom 11%; Home Storage 9%; Laundry & Wardrobe 8%"
+Instamart,Lights & Bulbs,152,1.5,1.5,100.0,Lighting,0.934,Home Improvement & Decor,"Lighting 93%; Hardware, Tools & Electricals 5%"
+Instamart,Bakeware & Bbq,172,1.15,1.01,88.2,Cookware & Bakeware,0.683,Kitchen & Dining,Cookware & Bakeware 68%; Kitchen Tools 17%; Bath & Table Linen 11%
+Instamart,Linen And Furnishing,464,0.95,0.8,84.4,"Curtains, Rugs & Covers",0.472,Furnishings,"Curtains, Rugs & Covers 47%; Bedding 38%; Bath & Table Linen 14%"
+Instamart,Gardening,271,0.87,0.87,100.0,Garden Care,0.772,Home Improvement & Decor,Garden Care 77%; Plants & Planters 23%
+Instamart,Serveware,165,0.76,0.75,99.4,Tableware & Drinkware,0.947,Kitchen & Dining,Tableware & Drinkware 95%
+Instamart,Barware,399,0.68,0.64,94.6,Tableware & Drinkware,0.62,Kitchen & Dining,"Tableware & Drinkware 62%; Kitchen Tools 20%; Bottles, Flasks & Lunch Boxes 13%"
+Instamart,Cutlery & Ladles,174,0.19,0.19,99.8,Tableware & Drinkware,0.642,Kitchen & Dining,Tableware & Drinkware 64%; Kitchen Tools 36%
+Zepto,Pooja & Worship Needs,1442,20.7,18.74,90.5,Pooja,0.879,Home Improvement & Decor,Pooja 88%; Home Decor 6%
+Zepto,Cleaning Aids,462,16.8,16.76,99.8,Cleaning Tools,0.611,Home Improvement & Decor,Cleaning Tools 61%; Household Consumables & Waste 33%; Bathroom 5%
+Zepto,Home Furnishing,2735,13.55,13.31,98.3,Bedding,0.51,Furnishings,"Bedding 51%; Curtains, Rugs & Covers 24%; Bath & Table Linen 13%; Cleaning Tools 5%"
+Zepto,Tissues & Disposables,429,12.45,12.43,99.8,Household Consumables & Waste,0.883,Home Improvement & Decor,Household Consumables & Waste 88%
+Zepto,Kitchen Appliances,399,10.6,10.36,97.8,Cooking & Beverage Appliances,0.516,Home Appliances,Cooking & Beverage Appliances 52%; Food Prep Appliances 44%
+Zepto,Household Utility,419,7.65,4.97,65.0,Laundry & Wardrobe,0.372,Home Improvement & Decor,"Laundry & Wardrobe 37%; Home Storage 26%; Hardware, Tools & Electricals 20%; Furniture 7%"
+Zepto,Home Appliances,419,7.65,7.41,96.8,"Fans, Heating & Cooling",0.418,Home Appliances,"Fans, Heating & Cooling 42%; Floor & Garment Care 38%; Air & Water Purification 14%"
+Zepto,Bulbs & Lights,404,5.55,5.44,98.0,Lighting,0.92,Home Improvement & Decor,Lighting 92%
+Zepto,Kitchen Tools,696,4.45,4.39,98.7,Kitchen Tools,0.72,Kitchen & Dining,"Kitchen Tools 72%; Cookware & Bakeware 9%; Bottles, Flasks & Lunch Boxes 6%; Tableware & Drinkware 6%"
+Zepto,Kitchen Storage,560,3.75,3.47,92.5,Kitchen Storage,0.672,Kitchen & Dining,"Kitchen Storage 67%; Bottles, Flasks & Lunch Boxes 12%; Tableware & Drinkware 12%"
+Zepto,Cookware,443,3.7,3.68,99.4,Cookware & Bakeware,0.863,Kitchen & Dining,Cookware & Bakeware 86%; Kitchen Storage 8%
+Zepto,Home Decor,1148,3.45,3.38,97.9,Home Decor,0.826,Home Improvement & Decor,Home Decor 83%; Pooja 12%
+Zepto,Kitchen Aids,89,3.3,3.26,98.8,Cleaning Tools,0.851,Home Improvement & Decor,Cleaning Tools 85%; Household Consumables & Waste 11%
+Zepto,Extensions & Switches,74,2.7,2.01,74.3,"Hardware, Tools & Electricals",0.997,Home Improvement & Decor,"Hardware, Tools & Electricals 100%"
+Zepto,Lunch Boxes,226,2.0,2.0,100.0,"Bottles, Flasks & Lunch Boxes",0.959,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes 96%"
+Zepto,Drinkware & Bar,362,1.95,1.94,99.7,Tableware & Drinkware,0.908,Kitchen & Dining,Tableware & Drinkware 91%
+Zepto,Bath & Laundry,266,1.75,1.72,98.2,Bathroom,0.486,Home Improvement & Decor,Bathroom 49%; Cleaning Tools 48%
 Zepto,Pressure Cooker,93,1.7,1.7,100.0,Cookware & Bakeware,1.0,Kitchen & Dining,Cookware & Bakeware 100%
-Zepto,Stationery & Crafts,252,1.3,0.15,11.6,Cookware & Bakeware,0.507,Kitchen & Dining,"Cookware & Bakeware 51%; Festive, Party & Gifting 25%; Home Decor 19%"
-Zepto,Gas Stove & Accessories,57,1.2,1.15,95.9,Kitchen Tools,0.503,Kitchen & Dining,Kitchen Tools 50%; Cooking & Beverage Appliances 50%
-Zepto,Steel Utensils,217,1.15,0.98,85.2,Tableware & Drinkware,0.755,Kitchen & Dining,Tableware & Drinkware 76%; Cookware & Bakeware 8%; Kitchen Storage 7%; Kitchen Tools 7%
-Zepto,Gardening,460,1.05,1.03,98.0,Garden Care,0.781,Home Improvement & Decor,Garden Care 78%; Plants & Planters 20%
-Zepto,Hardware & Fittings,164,0.93,0.86,92.9,Bathroom,0.804,Home Improvement & Decor,"Bathroom 80%; Hardware, Tools & Electricals 16%"
-Zepto,Tableware,280,0.88,0.72,82.2,Tableware & Drinkware,0.788,Kitchen & Dining,Tableware & Drinkware 79%; Kitchen Storage 10%
+Zepto,Stationery & Crafts,252,1.3,0.28,21.9,Cookware & Bakeware,0.301,Kitchen & Dining,"Cookware & Bakeware 30%; Festive, Party & Gifting 29%; Hardware, Tools & Electricals 24%; Home Decor 10%"
+Zepto,Gas Stove & Accessories,57,1.2,1.17,97.9,Kitchen Tools,0.496,Kitchen & Dining,Kitchen Tools 50%; Cooking & Beverage Appliances 49%
+Zepto,Steel Utensils,217,1.15,1.15,99.8,Tableware & Drinkware,0.791,Kitchen & Dining,Tableware & Drinkware 79%; Cookware & Bakeware 7%; Kitchen Storage 6%; Kitchen Tools 6%
+Zepto,Gardening,460,1.05,1.05,100.0,Garden Care,0.785,Home Improvement & Decor,Garden Care 79%; Plants & Planters 20%
+Zepto,Hardware & Fittings,164,0.93,0.92,99.0,Bathroom,0.794,Home Improvement & Decor,"Bathroom 79%; Hardware, Tools & Electricals 15%"
+Zepto,Tableware,280,0.88,0.87,99.5,Tableware & Drinkware,0.821,Kitchen & Dining,Tableware & Drinkware 82%; Kitchen Storage 8%
 Zepto,Kitchen Cleaning,23,0.67,,,,,,

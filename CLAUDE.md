@@ -85,7 +85,7 @@ sub-categories' tiers. Shown on the Categories page (Radar column, check table o
 Rebuild after a new pull: qcom_to_amazon, subcat_radar, category_tree, subcat_radar --category, build_dashboard
 (--category reads the tree's product placement, runs/_category_tree/qcom_products.csv.gz, so its quick commerce equals
 the Categories page, category-only products included; Furniture's few products are dropped there until wave 6).
-Consistency (4 Dec): Amazon Rs 2,119 Cr and quick commerce Rs 441 Cr placed (of Rs 665 Cr) are identical on home, Categories,
+Consistency (4 Dec): Amazon Rs 2,119 Cr and quick commerce Rs 441 Cr placed (Rs 519 Cr after the common-aisle rescue, same day) (of Rs 665 Cr) are identical on home, Categories,
 Radar (both levels) and category pages; sub-category leader/top-5/brands/growth and top-10 brands come from the Radar's own
 rows (radar_inputs, runs/_category_tree/sub_top_brands.csv). Only the brand page's "Where it competes" keeps the brand's
 screening-time pull (labelled), and the old #/category/<group> pages are no longer linked.
@@ -100,7 +100,7 @@ GobbleCube 'Milton' cannot be split (no seller). Add a rule there for any other 
 ## Quick commerce page (redesigned 4 Dec, modelled on the user's qcom-gsheetdashboard compare page)
 
 `pipeline/qcom_view.py` -> `outputs/dashboard/qview.json` (written by build_dashboard). Blinkit / Zepto / Instamart compared
-on our category tree (their aisles do not line up). It uses the same products and placement as the Categories page: net Rs 665 Cr, of which Rs 441 Cr is on the tree;
+on our category tree (their aisles do not line up). It uses the same products and placement as the Categories page: net Rs 665 Cr, of which Rs 519 Cr is on the tree;
 gross = MRP, net = selling price, average selling price = net / units. GobbleCube SP above Rs 2 lakh is treated as bad data.
 Sections:
 - hero and platform banners;
@@ -109,6 +109,15 @@ Sections:
 - brand report card: brands at Rs 1 lakh+ a month, with a scorecard, top categories and a "why it isn't scaling" check against the brand's strongest platform;
 - old per-aisle pages under "By platform aisle".
 BIS compliance from the user's page is not replicated (no data).
+Common aisles (4 Dec, user asked to line the platforms' aisles up): `pipeline/qcom_common_aisles.py`, applied in category_tree,
+gives every product one common shelf (columns common_aisle / common_how in qcom_products.csv.gz): tree category from the matcher;
+else name rules (non-home shelves first: personal care appliances, health & wellness, sports, bags, electronics, ...; then home
+rules into a tree category); else the aisle's default (out-of-scope aisle -> its non-home shelf; a home aisle with 70%+ of
+its placed sales in one category -> that category). Home rescues become category-only links, so the tree's quick commerce
+went from Rs 441 Cr to Rs 519 Cr (Household Consumables +31 Cr, mostly tissues and disposables the matcher had called out of
+scope; Pooja +10 Cr). Cleaning liquids stay off the tree ("Home care liquids (not pulled)"). The page shows a shelf x platform
+crosswalk and each aisle's split. QC_NAME_RULES also got Tissues & Paper Towels and Foil, Cling Wrap & Baking Paper (the model had
+put face-tissue boxes in Bathroom Accessories, wrapping paper in Bakeware). No Radar tier changed at either level.
 
 ## Sourcing universe (the team's brand list)
 
@@ -123,5 +132,6 @@ its quick commerce both cover the festive Sep-Oct/Nov period.
 
 - Brand verdict is FIT / NO FIT (never "pass"); checks are Met / Not met; the two must-clear checks are Gates; bar 60.
 - Do not change the scoring method without asking the user first.
+- Dashboard nav order (user, 4 Dec): Brands, Categories, Radar, Quick commerce, Compare, Method, Sourcing. Method has two parts: brand evaluation and category / sub-category evaluation (the Radar, built from radar.json 'method' = the engine's settings, weights and metric coverage).
 - Brand registry: `pipeline/brands.json`; dashboard: `python -m pipeline.build_dashboard` (Vercel redeploys on push).
 - Customer Quality inputs 9b-9d are category-relative: `python -m pipeline.customer_quality runs/<run>`.

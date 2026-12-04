@@ -233,13 +233,28 @@ def radar_json():
                            key=lambda x: x["rank"] or 1e9)
     try:  # which metrics feed each check, with the weights in use (workbook + WEIGHT_OVERRIDES), for the hover explanations
         from pipeline import subcat_radar
-        mets = [{"id": x["id"], "out": x["output"], "w": x["weight"]} for x in subcat_radar.ours(subcat_radar.read_model())["metrics"] if x["weight"] > 0]
+        model = subcat_radar.ours(subcat_radar.read_model())
+        mets = [{"id": x["id"], "out": x["output"], "w": x["weight"]} for x in model["metrics"] if x["weight"] > 0]
+        # the full metric list for the Method page: name, scale, direction, weight in use, coverage and how it is measured
+        cov = {}
+        summ = ROOT / "runs" / "_radar" / "radar_summary.md"
+        if summ.exists():
+            for ln in summ.read_text().splitlines():
+                f = [x.strip() for x in ln.strip().strip("|").split("|")]
+                if len(f) == 4 and re.fullmatch(r"\d[a-z]", f[0]):
+                    cov[f[0]] = {"n": int(f[2].split()[0]), "note": f[3]}
+        method = {"settings": {k: model["settings"][k] for k in ("gate_lakh", "min_outputs", "priority", "worth")},
+                  "outs": [{"out": o, "bar": model["outputs"][o]["threshold"], "must": model["outputs"][o]["must"]} for o in model["output_order"]],
+                  "metrics": [{"id": x["id"], "out": x["output"], "name": x["name"], "scale": x["scale"], "lower": bool(x["lower_better"]),
+                               "w": round(x["weight"], 3), "n": cov.get(x["id"], {}).get("n"), "note": cov.get(x["id"], {}).get("note", "")}
+                              for x in model["metrics"]]}
     except Exception:
-        mets = None
+        mets, method = None, None
     if mets is None and (OUT / "radar.json").exists():  # workbook not on this machine: keep the last metric map
-        mets = json.loads((OUT / "radar.json").read_text()).get("mets")
+        prev = json.loads((OUT / "radar.json").read_text())
+        mets, method = prev.get("mets"), prev.get("method")
     supers = list(dict.fromkeys(t.super_category))
-    return {"outs": RADAR_OUTS, "rows": subs, "cats": cats, "mets": mets, "supers": supers,
+    return {"outs": RADAR_OUTS, "rows": subs, "cats": cats, "mets": mets, "method": method, "supers": supers,
             "catOrder": list(dict.fromkeys(t.category)),
             "note": "Subcategory Radar (the team's model, data/raw/models/Subcategory_Radar_Sandbox.xlsx; weights, thresholds and tiers read from it). "
                     "Amazon: Helium 10 Black Box, every listing selling 20+ a month (wave 1: 5, 20 or 50), 30 days to 26 Nov-2 Dec 2026. "

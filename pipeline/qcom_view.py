@@ -20,8 +20,8 @@ TREE_PRODUCTS = "runs/_category_tree/qcom_products.csv.gz"
 TREE_CATS = "runs/_category_tree/categories.csv"
 AMZ_BRANDS = "runs/_qcom/amazon_brand_sales_30d.csv"
 PL = {"Blinkit": "B", "Zepto": "Z", "Instamart": "I"}
-OUTSIDE = "Outside our categories"   # out-of-scope aisles and products (stationery, sports, personal care, ...)
-UNPLACED = "Not matched"             # home products the matcher could not place
+NOT_HOME = "Not home"                 # common shelves outside home (personal care, sports, electronics, ...)
+OFF_TREE = "Home, not on our tree"    # home products we could not place, or chose not to pull on Amazon
 
 
 def slug(s):
@@ -48,10 +48,15 @@ def products():
         osa=("Wt. OSA %", "mean"), sp=("SP", "mean"), sov=("Overall SOV", "mean")).reset_index()
     g[["gross", "net", "units", "w_osa", "w_sp", "w_sov"]] /= len(QC_MONTHS)
     g["wsum"] /= len(QC_MONTHS)
-    t = pd.read_csv(TREE_PRODUCTS, dtype={"Product ID": str})[["Platform", "Product ID", "aisle", "method", "category", "super_category"]]
+    t = pd.read_csv(TREE_PRODUCTS, dtype={"Product ID": str})[["Platform", "Product ID", "aisle", "method", "category",
+                                                                 "super_category", "common_aisle", "common_how"]]
     g = g.merge(t, left_on=["Platform", "Product ID", "Category"], right_on=["Platform", "Product ID", "aisle"], how="left")
-    g["category"] = g.category.fillna(pd.Series(np.where(g.method.eq("out_of_scope"), OUTSIDE, UNPLACED), index=g.index))
-    g["super_category"] = g.super_category.fillna(g.category)
+    # the common shelf: our tree category, else a non-home or off-tree home shelf (pipeline/qcom_common_aisles.py)
+    from pipeline.qcom_common_aisles import NONHOME, OTHER_NONHOME
+    g["common_aisle"] = g.common_aisle.fillna(OTHER_NONHOME)
+    off = g.category.isna()
+    g.loc[off, "super_category"] = np.where(g.loc[off, "common_aisle"].isin(NONHOME + [OTHER_NONHOME]), NOT_HOME, OFF_TREE)
+    g["category"] = g.common_aisle
     g["p"] = g.Platform.map(PL)
     g["brand"] = g.brand.fillna("Unbranded").astype(str).str.strip()
     g["bkey"] = g.brand.map(slug)
@@ -118,6 +123,10 @@ def build():
                "tiers": tiers(d)}
         aisles = d.groupby(["Platform", "Category"]).net.sum().sort_values(ascending=False)
         row["aisles"] = [[pf, a, round(float(v))] for (pf, a), v in aisles.head(8).items() if v > 0]
+        # crosswalk: which aisles of each platform feed this shelf (share of the platform's sales on the shelf)
+        row["xw"] = {PL[pf]: [[a, round(float(v)), round(float(v / x.sum()), 3)] for a, v in x.sort_values(ascending=False).items() if v > 0]
+                     for pf, x in d.groupby(["Platform", "Category"]).net.sum().groupby(level=0)
+                     for x in [x.droplevel(0)]}
         cat_rows.append(row)
     cat_rows.sort(key=lambda r: (order.index(r["c"]) if r["c"] in order else 99, -r["tot"]["n"]))
     brand_rows = []
@@ -133,10 +142,20 @@ def build():
                            "amz": None if a is None or pd.isna(a.amazon_revenue_30d_lakh) else round(float(a.amazon_revenue_30d_lakh) * 1e5),
                            "amzStatus": None if a is None or pd.isna(a.amazon_status) else a.amazon_status})
     brand_rows.sort(key=lambda r: -r["tot"]["n"])
-    onTree = g[~g.category.isin([OUTSIDE, UNPLACED])]
+    onTree = g[~g.super_category.isin([NOT_HOME, OFF_TREE])]
+    # each platform aisle split onto the common shelves (the reverse view)
+    ais = []
+    for (pf, a), d in g.groupby(["Platform", "Category"]):
+        x = d.groupby("category").net.sum().sort_values(ascending=False)
+        if x.sum() <= 0:
+            continue
+        ais.append({"p": PL[pf], "a": a, "n": round(float(x.sum())), "k": int((d.net > 0).sum()),
+                    "sh": [[c, round(float(v / x.sum()), 3)] for c, v in x.items() if v / x.sum() >= 0.02]})
+    how = g.groupby("common_how").net.sum()
     return {"asof": "GobbleCube, Sep-Oct 2026 monthly average (gross at MRP, net at selling price). Amazon: Helium 10, 30 days to 26 Nov-2 Dec 2026.",
             "tot": tot, "fair": {k: round(v, 4) for k, v in share.items()}, "onTree": stats(onTree),
-            "supers": sup_rows, "cats": cat_rows, "brands": brand_rows}
+            "supers": sup_rows, "cats": cat_rows, "brands": brand_rows, "ais": ais,
+            "how": {k: round(float(v)) for k, v in how.items()}}
 
 
 if __name__ == "__main__":

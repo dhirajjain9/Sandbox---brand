@@ -275,6 +275,9 @@ def main():
     p.loc[fb, "category"] = p.loc[fb, "amazon_leaf"].map(lc)
     p.loc[fb, "super_category"] = p.loc[fb, "category"].map(t.drop_duplicates("category").set_index("category").super_category)
     p.loc[fb, "link"] = "category (Amazon leaf outside our sub-categories)"
+    # common aisles: name rules and aisle defaults place what the matcher could not (pipeline/qcom_common_aisles.py)
+    from pipeline.qcom_common_aisles import assign
+    p = assign(p, t.drop_duplicates("category").set_index("category").super_category.to_dict())
     aisle = p.groupby(["Platform", "Category"]).agg(products=("Product ID", "size"), sales_cr=("sales", "sum")).reset_index()
     aisle["sales_cr"] /= 1e7
     m = p[p.category.notna()].groupby(["Platform", "Category", "category"]).sales.sum().reset_index()
@@ -327,7 +330,7 @@ def main():
     team.to_csv(os.path.join(OUT, "team_subcategory_map.csv"), index=False)
     rnd(aisle).to_csv(os.path.join(OUT, "qcom_aisle_map.csv"), index=False)
     p.assign(sales_cr=p.sales / 1e7)[["Platform", "Product ID", "name", "Category", "amazon_leaf", "method", "link",
-                                      "sub_category", "category", "super_category", "sales_cr"]].rename(
+                                      "sub_category", "category", "super_category", "common_aisle", "common_how", "sales_cr"]].rename(
         columns={"Category": "aisle"}).round({"sales_cr": 4}).to_csv(os.path.join(OUT, "qcom_products.csv.gz"), index=False)
 
     print(f"tree: {len(sup)} super-categories, {len(cat)} categories, {len(t)} sub-categories "
