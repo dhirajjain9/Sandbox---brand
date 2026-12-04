@@ -82,7 +82,13 @@ Category-level Radar (user, 4 Dec): `python -m pipeline.subcat_radar --category`
 products, rolled up to the 27 tree categories (group = super-category) -> runs/_radar_category/; 26 scored (Furniture has
 no data until wave 6); rank scales are relative to the categories, so a category tier is not an average of its
 sub-categories' tiers. Shown on the Categories page (Radar column, check table on #/cat/<slug>).
-Rebuild after a new pull: qcom_to_amazon, subcat_radar, subcat_radar --category, category_tree, build_dashboard.
+Rebuild after a new pull: qcom_to_amazon, subcat_radar, category_tree, subcat_radar --category, build_dashboard
+(--category reads the tree's product placement, runs/_category_tree/qcom_products.csv.gz, so its quick commerce equals
+the Categories page, category-only products included; Furniture's few products are dropped there until wave 6).
+Consistency (4 Dec): Amazon Rs 2,119 Cr and quick commerce Rs 441 Cr placed (of Rs 665 Cr) are identical on home, Categories,
+Radar (both levels) and category pages; sub-category leader/top-5/brands/growth and top-10 brands come from the Radar's own
+rows (radar_inputs, runs/_category_tree/sub_top_brands.csv). Only the brand page's "Where it competes" keeps the brand's
+screening-time pull (labelled), and the old #/category/<group> pages are no longer linked.
 Dashboard on the tree (4 Dec): Radar page has Categories / Sub-categories views with a tree-at-a-glance; Brands page groups
 screened brands by super-category > category, placed by where their Amazon sales sit in our pulls (build_dashboard.tree_place;
 under Rs 0.25 Cr in the pulls -> GROUP_TO_TREE by screening group: TEKAVO -> Furniture). Amazon brand 'MILTON' = two companies, told apart only by seller (user, 4 Dec): `pipeline/brand_splits.json` +

@@ -262,20 +262,25 @@ def tree_json(cats):
     rc = pd.read_csv(cc).set_index("subcategory") if cc.exists() else pd.DataFrame()
     checks = ["Demand Size", "Momentum", "Qcomm Traction", "Price Resilience", "Room to Win", "Economics"]
     n = lambda v, k=2: None if pd.isna(v) else round(float(v), k)
-    old = {x["name"]: (g["slug"], x) for g in cats for x in g["subs"]}  # wave sub-category detail pages (top brands)
+    # sub-category brand stats from the same product rows the Radar scores (radar_inputs + sub_top_brands)
+    ri = ROOT / "runs" / "_radar" / "radar_inputs.csv"
+    ri = pd.read_csv(ri).set_index("subcategory") if ri.exists() else pd.DataFrame()
+    tb = pd.read_csv(d / "sub_top_brands.csv") if (d / "sub_top_brands.csv").exists() else pd.DataFrame(columns=["sub_category"])
+    tops = {k: [{"b": x.brand, "cr": n(x.amazon_cr, 2), "s": n(x.share * 100, 1)} for x in g.itertuples()] for k, g in tb.groupby("sub_category")}
     out_c = []
     for r in c.itertuples():
         subs = []
         for x in t[t.category == r.category].itertuples():
-            o = old.get(x.sub_category)
             q = rs.loc[x.sub_category] if x.sub_category in rs.index else None
+            i = ri.loc[x.sub_category] if x.sub_category in ri.index else None
             subs.append({"name": x.sub_category, "status": x.status, "amz": n(x.amazon_cr), "bl": n(x.blinkit_cr),
                          "ze": n(x.zepto_cr), "im": n(x.instamart_cr), "qc": n(x.qcom_cr),
                          "tier": None if q is None else q.tier, "rank": None if q is None else n(q["rank"], 0),
                          "cleared": None if q is None else n(q.checks_cleared, 0),
-                         "leader": o[1]["leader"] if o else None, "lshare": o[1]["top"][0]["revShare"] if o and o[1]["top"] else None,
-                         "top5": o[1]["top5"] if o else None, "brands": o[1]["brands"] if o else None,
-                         "yoy": o[1]["yoy"] if o else None, "detail": o[0] if o else None,
+                         "leader": None if i is None or pd.isna(i.leading_brand) else str(i.leading_brand),
+                         "lshare": None if i is None else n(i["5g"] * 100, 0), "top5": None if i is None else n(i["5b"] * 100, 0),
+                         "brands": None if i is None else n(i["5f"], 0), "yoy": None if i is None else n(i["2a"] * 100, 1),
+                         "top": tops.get(x.sub_category, []),
                          "team": None if pd.isna(x.team_subcategories) else x.team_subcategories})
         a = am[am.split.fillna("").str.contains(re.escape(r.category) + r" \d", regex=True)].copy()
         a["share"] = a.split.str.extract(re.escape(r.category) + r" (\d+)%")[0].astype(float) / 100

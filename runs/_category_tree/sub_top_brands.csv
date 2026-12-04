@@ -1,0 +1,1231 @@
+sub_category,rank,brand,amazon_cr,share
+Air Fryers,1,PHILIPS,44.989,0.3701
+Air Fryers,2,SOLARA,19.304,0.1588
+Air Fryers,3,Ninja,13.215,0.1087
+Air Fryers,4,Inalsa,10.861,0.0893
+Air Fryers,5,Pigeon,3.632,0.0299
+Air Fryers,6,NUTRICOOK,3.298,0.0271
+Air Fryers,7,Havells,3.085,0.0254
+Air Fryers,8,KENT,2.42,0.0199
+Air Fryers,9,Milton (Hydro Valves),2.178,0.0179
+Air Fryers,10,Faber,1.983,0.0163
+Air Purifiers,1,Honeywell,21.852,0.1997
+Air Purifiers,2,PHILIPS,20.228,0.1848
+Air Purifiers,3,XIAOMI,12.723,0.1163
+Air Purifiers,4,Dyson,11.659,0.1065
+Air Purifiers,5,CUCKOO,10.645,0.0973
+Air Purifiers,6,Qubo,7.923,0.0724
+Air Purifiers,7,Coway,6.213,0.0568
+Air Purifiers,8,Shark,3.49,0.0319
+Air Purifiers,9,Eureka Forbes,2.799,0.0256
+Air Purifiers,10,Levoit,2.197,0.0201
+Artificial Flowers,1,Dekorly,1.12,0.0966
+Artificial Flowers,2,SATYAM KRAFT,0.93,0.0802
+Artificial Flowers,3,VRB Dec,0.812,0.07
+Artificial Flowers,4,Divyakosh,0.758,0.0654
+Artificial Flowers,5,fancymart,0.473,0.0408
+Artificial Flowers,6,TIED RIBBONS,0.335,0.0289
+Artificial Flowers,7,CURATED CART,0.325,0.028
+Artificial Flowers,8,amazon basics,0.321,0.0277
+Artificial Flowers,9,DRYPHON,0.304,0.0262
+Artificial Flowers,10,SAUDEEP INDIA,0.302,0.0261
+Bakeware,1,ZELKEY,0.465,0.0586
+Bakeware,2,PureBake,0.339,0.0427
+Bakeware,3,katbite,0.279,0.0352
+Bakeware,4,CURATED CART,0.276,0.0348
+Bakeware,5,Beco,0.262,0.033
+Bakeware,6,PHILIPS,0.259,0.0327
+Bakeware,7,upyog,0.25,0.0316
+Bakeware,8,Xacton,0.238,0.03
+Bakeware,9,SNMMIFER,0.155,0.0195
+Bakeware,10,JAIPUR ACE,0.151,0.019
+Bath Towels,1,TRIDENT,0.959,0.1371
+Bath Towels,2,HEELIUM,0.696,0.0994
+Bath Towels,3,MAXOSHINE,0.355,0.0507
+Bath Towels,4,UrbanLeaf,0.344,0.0491
+Bath Towels,5,Story@Home,0.331,0.0473
+Bath Towels,6,Amazon Brand - Solimo,0.326,0.0466
+Bath Towels,7,Welspun,0.296,0.0424
+Bath Towels,8,MYTRIDENT,0.293,0.0419
+Bath Towels,9,Mush,0.282,0.0402
+Bath Towels,10,United Colors of Benetton,0.253,0.0361
+Bathroom Accessories,1,ALOXE,0.35,0.0454
+Bathroom Accessories,2,Zollyss,0.296,0.0385
+Bathroom Accessories,3,KOLORR,0.295,0.0384
+Bathroom Accessories,4,Nayasa,0.233,0.0302
+Bathroom Accessories,5,Robustt,0.22,0.0286
+Bathroom Accessories,6,Birch & Co.,0.207,0.0269
+Bathroom Accessories,7,Boniry,0.182,0.0237
+Bathroom Accessories,8,EUDELE,0.156,0.0203
+Bathroom Accessories,9,XMART INDIA,0.154,0.02
+Bathroom Accessories,10,HASTHIP,0.147,0.0191
+Bathroom Fixtures,1,waterscience,4.208,0.2129
+Bathroom Fixtures,2,Hindware,2.04,0.1032
+Bathroom Fixtures,3,Plantex,1.66,0.084
+Bathroom Fixtures,4,Kohler,1.607,0.0813
+Bathroom Fixtures,5,RiverSoft,1.132,0.0572
+Bathroom Fixtures,6,ALTON,1.101,0.0557
+Bathroom Fixtures,7,amazon basics,0.429,0.0217
+Bathroom Fixtures,8,Ruhe,0.428,0.0217
+Bathroom Fixtures,9,Purifit,0.252,0.0127
+Bathroom Fixtures,10,Jaquar,0.231,0.0117
+Bathroom Hardware,1,Plantex,4.415,0.2725
+Bathroom Hardware,2,iSTAR,0.656,0.0405
+Bathroom Hardware,3,DALUCI,0.566,0.0349
+Bathroom Hardware,4,Oslen,0.477,0.0294
+Bathroom Hardware,5,amazon basics,0.46,0.0284
+Bathroom Hardware,6,GLOXY,0.434,0.0268
+Bathroom Hardware,7,BATH GURU,0.289,0.0178
+Bathroom Hardware,8,HOUSE OF VIPA,0.278,0.0172
+Bathroom Hardware,9,Hallstatt,0.278,0.0171
+Bathroom Hardware,10,Kohler,0.264,0.0163
+Bedsheets,1,Story@Home,2.442,0.0771
+Bedsheets,2,BSB HOME,2.392,0.0755
+Bedsheets,3,haus & kinder,2.19,0.0691
+Bedsheets,4,Trance Home Linen,1.385,0.0437
+Bedsheets,5,DECOMIZER,1.252,0.0395
+Bedsheets,6,Jaipur Weaves,1.169,0.0369
+Bedsheets,7,HUESLAND,0.996,0.0314
+Bedsheets,8,LORETO - A QUALITY LINEN BRAND,0.946,0.0298
+Bedsheets,9,LOOMLYFE,0.884,0.0279
+Bedsheets,10,DECORUM,0.815,0.0257
+Blankets & Dohars,1,BSB HOME,2.032,0.1644
+Blankets & Dohars,2,VAS COLLECTIONS,1.368,0.1107
+Blankets & Dohars,3,Cloth Fusion,1.02,0.0825
+Blankets & Dohars,4,Signature,0.74,0.0599
+Blankets & Dohars,5,Trance Home Linen,0.702,0.0568
+Blankets & Dohars,6,Story@Home,0.544,0.044
+Blankets & Dohars,7,Bell electric blankets,0.445,0.036
+Blankets & Dohars,8,Homestan,0.429,0.0347
+Blankets & Dohars,9,ABRAZO,0.258,0.0209
+Blankets & Dohars,10,Utopia Bedding,0.233,0.0189
+Brooms & Dustpans,1,Zureni,0.407,0.2148
+Brooms & Dustpans,2,Gala,0.365,0.1925
+Brooms & Dustpans,3,Scotch-Brite,0.311,0.1638
+Brooms & Dustpans,4,UMD,0.07,0.0371
+Brooms & Dustpans,5,CHAND SURAJ,0.063,0.0332
+Brooms & Dustpans,6,MinuteToCleanIt,0.045,0.0236
+Brooms & Dustpans,7,BBT,0.036,0.0188
+Brooms & Dustpans,8,OGFC,0.03,0.0157
+Brooms & Dustpans,9,RITSAN,0.03,0.0157
+Brooms & Dustpans,10,Chakaachak,0.028,0.0148
+Buckets & Bowls,1,Kuber Industries,0.167,0.2234
+Buckets & Bowls,2,AIR O MATIC,0.091,0.1221
+Buckets & Bowls,3,KOLORR,0.063,0.0837
+Buckets & Bowls,4,Zollyss,0.048,0.0642
+Buckets & Bowls,5,Nayasa,0.032,0.0434
+Buckets & Bowls,6,MILTON,0.029,0.0384
+Buckets & Bowls,7,HASTHIP,0.026,0.0354
+Buckets & Bowls,8,CELLO,0.024,0.0321
+Buckets & Bowls,9,URBANFIX,0.019,0.0248
+Buckets & Bowls,10,Flair,0.017,0.0224
+Cabinet & Furniture Hardware,1,LAPO,0.279,0.0961
+Cabinet & Furniture Hardware,2,VOLO,0.243,0.0837
+Cabinet & Furniture Hardware,3,Godrej Locking Solutions and Systems,0.179,0.0618
+Cabinet & Furniture Hardware,4,Plantex,0.168,0.0579
+Cabinet & Furniture Hardware,5,HASTHIP,0.117,0.0402
+Cabinet & Furniture Hardware,6,INOVERA (LABEL),0.078,0.0269
+Cabinet & Furniture Hardware,7,Hafele,0.073,0.0253
+Cabinet & Furniture Hardware,8,Ansible,0.066,0.0229
+Cabinet & Furniture Hardware,9,AAMATY,0.049,0.0168
+Cabinet & Furniture Hardware,10,ZPCCOT,0.048,0.0167
+Candles,1,VERVENIX,1.539,0.1686
+Candles,2,SATYAM KRAFT,0.981,0.1074
+Candles,3,VRB Dec,0.501,0.0548
+Candles,4,JD FRESH,0.477,0.0523
+Candles,5,PROSPERRO LUMO,0.426,0.0466
+Candles,6,Floryn Decor,0.425,0.0465
+Candles,7,Ein Sof,0.402,0.044
+Candles,8,AuraDecor,0.363,0.0397
+Candles,9,Amazon Brand - Solimo,0.334,0.0366
+Candles,10,Homesake,0.257,0.0282
+Carpets & Rugs,1,ishro home,1.372,0.2934
+Carpets & Rugs,2,SARAL HOME EASY LIVING,0.294,0.0629
+Carpets & Rugs,3,HOMETHREADS,0.161,0.0345
+Carpets & Rugs,4,DECOMIZER,0.153,0.0327
+Carpets & Rugs,5,Purav Light,0.119,0.0254
+Carpets & Rugs,6,HOMADORN,0.114,0.0244
+Carpets & Rugs,7,elaris,0.103,0.022
+Carpets & Rugs,8,GLOFY,0.093,0.02
+Carpets & Rugs,9,Yellow Weaves,0.093,0.0199
+Carpets & Rugs,10,AYUS,0.088,0.0187
+Ceiling Fans,1,atomberg,23.211,0.3694
+Ceiling Fans,2,Crompton,8.658,0.1378
+Ceiling Fans,3,Orient Electric,8.06,0.1283
+Ceiling Fans,4,Havells,7.126,0.1134
+Ceiling Fans,5,LONGWAY,3.178,0.0506
+Ceiling Fans,6,Polycab,2.98,0.0474
+Ceiling Fans,7,Colorbot,2.243,0.0357
+Ceiling Fans,8,ACTIVA,1.796,0.0286
+Ceiling Fans,9,KUHL,1.117,0.0178
+Ceiling Fans,10,CADLEC,1.085,0.0173
+Ceiling Lights,1,swanart,0.627,0.1104
+Ceiling Lights,2,Desidiya,0.37,0.0652
+Ceiling Lights,3,Murphy,0.362,0.0638
+Ceiling Lights,4,AKWAY,0.335,0.0589
+Ceiling Lights,5,Lamp master,0.319,0.0562
+Ceiling Lights,6,Homesake,0.287,0.0505
+Ceiling Lights,7,woodiography,0.251,0.0441
+Ceiling Lights,8,ELEPHANTBOAT,0.209,0.0368
+Ceiling Lights,9,INTERIOR HANDICRAFT,0.176,0.031
+Ceiling Lights,10,Mahganya,0.173,0.0305
+Choppers & Graters,1,GANESH,0.589,0.1525
+Choppers & Graters,2,GO STORE,0.194,0.0503
+Choppers & Graters,3,Bmado,0.175,0.0455
+Choppers & Graters,4,Victorinox,0.169,0.0437
+Choppers & Graters,5,STARFRIT,0.104,0.0268
+Choppers & Graters,6,TASMAX,0.085,0.022
+Choppers & Graters,7,Nestasia,0.083,0.0215
+Choppers & Graters,8,Alincoln Groups,0.081,0.0209
+Choppers & Graters,9,SKYTONE,0.076,0.0196
+Choppers & Graters,10,WISE Innovations,0.062,0.0161
+Cleaning Cloths & Dusters,1,ShineXPro,0.983,0.1722
+Cleaning Cloths & Dusters,2,Hallstatt,0.473,0.0828
+Cleaning Cloths & Dusters,3,Amazon Brand – Presto!,0.353,0.0617
+Cleaning Cloths & Dusters,4,SOFTSPUN,0.322,0.0563
+Cleaning Cloths & Dusters,5,Fulminare,0.253,0.0442
+Cleaning Cloths & Dusters,6,MAXOSHINE,0.22,0.0385
+Cleaning Cloths & Dusters,7,Dishmatic,0.204,0.0357
+Cleaning Cloths & Dusters,8,Scotch-Brite,0.197,0.0345
+Cleaning Cloths & Dusters,9,Gala,0.171,0.0299
+Cleaning Cloths & Dusters,10,Happy Murti,0.109,0.0191
+Cleaning Gloves,1,Robustt,0.634,0.3669
+Cleaning Gloves,2,Scotch-Brite,0.284,0.1643
+Cleaning Gloves,3,Eopzo,0.147,0.0853
+Cleaning Gloves,4,F8WARES,0.126,0.0729
+Cleaning Gloves,5,Shalimar,0.066,0.0383
+Cleaning Gloves,6,DAZIBAO,0.054,0.0312
+Cleaning Gloves,7,CFGROW,0.029,0.0168
+Cleaning Gloves,8,QUIQSHIPP,0.027,0.0153
+Cleaning Gloves,9,Bamllum,0.025,0.0143
+Cleaning Gloves,10,EAYIRA,0.022,0.0127
+Clocks,1,Titan,2.349,0.1567
+Clocks,2,Amazon Brand - Solimo,1.511,0.1008
+Clocks,3,Ajanta Quartz,1.228,0.0819
+Clocks,4,CRAFTEL,0.79,0.0527
+Clocks,5,AERYS,0.64,0.0427
+Clocks,6,AUROMIN ; THE ART OF INGENUITY,0.556,0.0371
+Clocks,7,AJANTA,0.515,0.0344
+Clocks,8,HARRIS & CO. CLOCKMASTERS,0.475,0.0317
+Clocks,9,Vintage Clock,0.416,0.0277
+Clocks,10,Decor incredible,0.383,0.0256
+Cloth Drying Stands,1,LiMETRO STEEL,3.69,0.2205
+Cloth Drying Stands,2,amazon basics,1.872,0.1118
+Cloth Drying Stands,3,Happer,1.407,0.0841
+Cloth Drying Stands,4,homWell,1.111,0.0664
+Cloth Drying Stands,5,Synergy,0.987,0.059
+Cloth Drying Stands,6,Rainbow Drywell,0.879,0.0525
+Cloth Drying Stands,7,BonKaso,0.773,0.0462
+Cloth Drying Stands,8,FLIPZON,0.528,0.0315
+Cloth Drying Stands,9,Lifelong,0.412,0.0246
+Cloth Drying Stands,10,Amiraj,0.359,0.0215
+Clothes Covers & Storage Bags,1,HomeStrap,2.626,0.1886
+Clothes Covers & Storage Bags,2,SOLSTICE,2.234,0.1605
+Clothes Covers & Storage Bags,3,amazon basics,0.94,0.0675
+Clothes Covers & Storage Bags,4,Smart Saver,0.773,0.0555
+Clothes Covers & Storage Bags,5,Kuber Industries,0.602,0.0432
+Clothes Covers & Storage Bags,6,RAAHII,0.542,0.0389
+Clothes Covers & Storage Bags,7,LAXIS,0.516,0.037
+Clothes Covers & Storage Bags,8,enem,0.379,0.0272
+Clothes Covers & Storage Bags,9,JD FRESH,0.358,0.0257
+Clothes Covers & Storage Bags,10,TAKIVA,0.345,0.0248
+Coffee Makers,1,DeLonghi,7.123,0.394
+Coffee Makers,2,AGARO,1.547,0.0856
+Coffee Makers,3,VANTRO,1.341,0.0742
+Coffee Makers,4,Wonderchef,1.184,0.0655
+Coffee Makers,5,Nespresso,1.134,0.0628
+Coffee Makers,6,Nester,0.921,0.051
+Coffee Makers,7,COSTAR,0.8,0.0443
+Coffee Makers,8,Morphy Richards,0.763,0.0422
+Coffee Makers,9,Borosil,0.383,0.0212
+Coffee Makers,10,Pigeon,0.351,0.0194
+Comforters & Quilts,1,Amazon Brand - Solimo,1.793,0.2331
+Comforters & Quilts,2,BSB HOME,1.583,0.2059
+Comforters & Quilts,3,VAS COLLECTIONS,0.501,0.0651
+Comforters & Quilts,4,HOMEKART,0.414,0.0538
+Comforters & Quilts,5,AYKA,0.342,0.0445
+Comforters & Quilts,6,Story@Home,0.338,0.044
+Comforters & Quilts,7,Cloth Fusion,0.309,0.0401
+Comforters & Quilts,8,Wakefit,0.219,0.0285
+Comforters & Quilts,9,THE HOME STYLE,0.213,0.0276
+Comforters & Quilts,10,SleepyCat,0.185,0.0241
+Cookware Sets,1,BERGNER,3.241,0.183
+Cookware Sets,2,MILTON Pro cook,2.386,0.1347
+Cookware Sets,3,Prestige,2.367,0.1337
+Cookware Sets,4,Hawkins,1.272,0.0718
+Cookware Sets,5,Pigeon,1.167,0.0659
+Cookware Sets,6,The Indus Valley,1.095,0.0618
+Cookware Sets,7,Vinod,0.99,0.0559
+Cookware Sets,8,Lifelong,0.976,0.0551
+Cookware Sets,9,Amazon Brand - Solimo,0.737,0.0416
+Cookware Sets,10,TRAMONTINA,0.663,0.0375
+Curtains,1,Story@Home,2.467,0.1405
+Curtains,2,Urban Space,2.274,0.1295
+Curtains,3,LINENWALAS,2.12,0.1208
+Curtains,4,HOMEMONDE,1.832,0.1043
+Curtains,5,amazon basics,1.004,0.0572
+Curtains,6,THE LINEN COMPANY,0.794,0.0452
+Curtains,7,FRESH FROM LOOM,0.602,0.0343
+Curtains,8,Homefab India,0.503,0.0286
+Curtains,9,Amazon Brand - Solimo,0.451,0.0257
+Curtains,10,Fabrilia,0.423,0.0241
+Cushion Covers,1,STITCHNEST,0.51,0.0616
+Cushion Covers,2,Clasiko,0.37,0.0447
+Cushion Covers,3,Yellow Weaves,0.368,0.0444
+Cushion Covers,4,AYKA,0.362,0.0437
+Cushion Covers,5,Furnistitchs,0.306,0.0369
+Cushion Covers,6,Vendola,0.282,0.0341
+Cushion Covers,7,AMAZE ATTIRES,0.265,0.0321
+Cushion Covers,8,JDX,0.257,0.031
+Cushion Covers,9,Amazon Brand - Umi,0.241,0.0291
+Cushion Covers,10,ishro home,0.233,0.0281
+Cutlery,1,FNS,0.294,0.1904
+Cutlery,2,Parage,0.186,0.1203
+Cutlery,3,KitchAntique,0.066,0.0429
+Cutlery,4,TIED RIBBONS,0.066,0.0426
+Cutlery,5,Montavo,0.061,0.0393
+Cutlery,6,HomeCloud,0.047,0.0304
+Cutlery,7,BonZeal,0.043,0.0279
+Cutlery,8,AGARO,0.042,0.0274
+Cutlery,9,PURAM,0.039,0.0251
+Cutlery,10,BLLUEX,0.037,0.0242
+Decorative Lamps,1,PulGos,0.351,0.2951
+Decorative Lamps,2,One94Store,0.214,0.1799
+Decorative Lamps,3,CraftVatika,0.103,0.0868
+Decorative Lamps,4,TIED RIBBONS,0.1,0.0843
+Decorative Lamps,5,NYRWANA,0.099,0.0835
+Decorative Lamps,6,XERGY,0.049,0.0415
+Decorative Lamps,7,LTETTES,0.047,0.0396
+Decorative Lamps,8,BONZELLA,0.037,0.0313
+Decorative Lamps,9,amazon basics,0.032,0.027
+Decorative Lamps,10,VERVENIX,0.03,0.0248
+Decorative Trays & Bowls,1,BEHOMA,1.134,0.1984
+Decorative Trays & Bowls,2,LUXEOASIS,0.891,0.156
+Decorative Trays & Bowls,3,CraftVatika,0.27,0.0473
+Decorative Trays & Bowls,4,eCraftIndia,0.241,0.0421
+Decorative Trays & Bowls,5,TIED RIBBONS,0.234,0.041
+Decorative Trays & Bowls,6,Webelkart,0.216,0.0378
+Decorative Trays & Bowls,7,Ekhasa,0.203,0.0356
+Decorative Trays & Bowls,8,The Purple Tree,0.192,0.0335
+Decorative Trays & Bowls,9,TRENDING DECOR,0.11,0.0193
+Decorative Trays & Bowls,10,Klassic,0.099,0.0173
+Deity Idols & Frames,1,AMRUTAM,0.06,0.1945
+Deity Idols & Frames,2,CraftVatika,0.051,0.1652
+Deity Idols & Frames,3,Virasit,0.034,0.1095
+Deity Idols & Frames,4,BHAKTI LEHAR - Premium Range Of Pooja Accessories,0.015,0.0474
+Deity Idols & Frames,5,Collectible India,0.014,0.0439
+Deity Idols & Frames,6,PUYANGAM,0.012,0.0393
+Deity Idols & Frames,7,Dulhan,0.012,0.0386
+Deity Idols & Frames,8,SPIRITUAL HOMES,0.011,0.0371
+Deity Idols & Frames,9,Electrum Kala udyam,0.008,0.0274
+Deity Idols & Frames,10,NEO CLASSIC,0.008,0.026
+Dinner Sets,1,La Opala,3.701,0.2683
+Dinner Sets,2,CELLO,2.473,0.1792
+Dinner Sets,3,Larah by BOROSIL,2.142,0.1553
+Dinner Sets,4,Shri & Sam,0.805,0.0583
+Dinner Sets,5,Bodhi House,0.789,0.0572
+Dinner Sets,6,neelam,0.782,0.0567
+Dinner Sets,7,The Earth Store,0.254,0.0184
+Dinner Sets,8,Treo,0.215,0.0156
+Dinner Sets,9,Amazon Brand - Solimo,0.206,0.015
+Dinner Sets,10,THE HEALING STORE,0.206,0.015
+Door Hardware & Locks,1,Godrej Locking Solutions and Systems,2.817,0.3446
+Door Hardware & Locks,2,Qubo,0.791,0.0968
+Door Hardware & Locks,3,VOLO,0.76,0.093
+Door Hardware & Locks,4,Godrej,0.597,0.073
+Door Hardware & Locks,5,Plantex,0.505,0.0618
+Door Hardware & Locks,6,LAPO,0.431,0.0527
+Door Hardware & Locks,7,Native by UC,0.404,0.0494
+Door Hardware & Locks,8,Link,0.186,0.0228
+Door Hardware & Locks,9,AIDO,0.103,0.0125
+Door Hardware & Locks,10,DOCOSS,0.083,0.0101
+Doormats,1,ishro home,0.255,0.1029
+Doormats,2,amazelo cart,0.217,0.0874
+Doormats,3,Onlymat,0.214,0.0862
+Doormats,4,HOKIPO,0.188,0.0755
+Doormats,5,ULOM,0.162,0.0651
+Doormats,6,Encasa XO,0.15,0.0606
+Doormats,7,Yellow Weaves,0.145,0.0585
+Doormats,8,ATMAH,0.101,0.0406
+Doormats,9,AAZEEM,0.096,0.0388
+Doormats,10,Kuber Industries,0.07,0.0284
+Drawer & Wardrobe Organisers,1,Lukzer,1.656,0.1161
+Drawer & Wardrobe Organisers,2,AYSIS,0.966,0.0677
+Drawer & Wardrobe Organisers,3,EXVITO,0.909,0.0637
+Drawer & Wardrobe Organisers,4,amazon basics,0.886,0.0621
+Drawer & Wardrobe Organisers,5,Mevigo,0.862,0.0604
+Drawer & Wardrobe Organisers,6,HomeStrap,0.658,0.0461
+Drawer & Wardrobe Organisers,7,JD FRESH,0.598,0.0419
+Drawer & Wardrobe Organisers,8,mechdel,0.537,0.0376
+Drawer & Wardrobe Organisers,9,Kuber Industries,0.495,0.0347
+Drawer & Wardrobe Organisers,10,BAMEOS,0.455,0.0319
+Dustbins,1,KOLORR,0.657,0.1026
+Dustbins,2,Robustt,0.54,0.0843
+Dustbins,3,Mumma's LIFE,0.528,0.0824
+Dustbins,4,Nayasa,0.518,0.0808
+Dustbins,5,MPL MANGO,0.437,0.0682
+Dustbins,6,RATAN PLASTICWARE,0.413,0.0646
+Dustbins,7,Kuber Industries,0.377,0.0588
+Dustbins,8,TRAMONTINA,0.281,0.0439
+Dustbins,9,HiBi,0.27,0.0421
+Dustbins,10,BonKaso,0.253,0.0395
+Electric Kettles,1,Milton (Hydro Valves),4.177,0.1635
+Electric Kettles,2,Pigeon,2.996,0.1173
+Electric Kettles,3,AGARO,2.12,0.083
+Electric Kettles,4,MILTON,1.874,0.0734
+Electric Kettles,5,COOKWELL,1.532,0.06
+Electric Kettles,6,Prestige,1.381,0.0541
+Electric Kettles,7,Borosil,1.243,0.0486
+Electric Kettles,8,Havells,1.182,0.0463
+Electric Kettles,9,Xech,0.827,0.0324
+Electric Kettles,10,amazon basics,0.608,0.0238
+Electrical Accessories,1,Qubo,1.285,0.1436
+Electrical Accessories,2,GLOBOMOTIVE,1.001,0.1119
+Electrical Accessories,3,COSTAR,0.77,0.086
+Electrical Accessories,4,Tapo,0.517,0.0578
+Electrical Accessories,5,UN1QUE,0.479,0.0536
+Electrical Accessories,6,wipro,0.41,0.0458
+Electrical Accessories,7,ANCHOR,0.275,0.0307
+Electrical Accessories,8,Havells,0.269,0.03
+Electrical Accessories,9,AZIOT,0.23,0.0257
+Electrical Accessories,10,INOVERA (LABEL),0.216,0.0241
+Extension Boards,1,Portronics,1.045,0.1649
+Extension Boards,2,GM,0.972,0.1533
+Extension Boards,3,CABLET,0.742,0.117
+Extension Boards,4,EMBOX,0.636,0.1003
+Extension Boards,5,Ambrane,0.43,0.0679
+Extension Boards,6,Robustt,0.359,0.0566
+Extension Boards,7,Goldmedal,0.244,0.0385
+Extension Boards,8,Hoteon,0.212,0.0335
+Extension Boards,9,ZEBRONICS,0.211,0.0332
+Extension Boards,10,Lifelong,0.197,0.0311
+Flasks & Thermos,1,MILTON,14.426,0.3969
+Flasks & Thermos,2,Borosil,3.179,0.0875
+Flasks & Thermos,3,Go24 pexpo,3.131,0.0861
+Flasks & Thermos,4,House of Quirk,2.081,0.0572
+Flasks & Thermos,5,Nestasia,1.418,0.039
+Flasks & Thermos,6,SOLARA,1.196,0.0329
+Flasks & Thermos,7,CELLO,1.169,0.0322
+Flasks & Thermos,8,Basil,1.005,0.0276
+Flasks & Thermos,9,rabitat,0.784,0.0216
+Flasks & Thermos,10,Perch,0.66,0.0181
+Flower Pots & Planters,1,Eha,0.382,0.114
+Flower Pots & Planters,2,BonKaso,0.282,0.0842
+Flower Pots & Planters,3,Amazon Brand - Solimo,0.205,0.0611
+Flower Pots & Planters,4,StyleX Store,0.198,0.0592
+Flower Pots & Planters,5,ORGANIC BAZAR,0.182,0.0543
+Flower Pots & Planters,6,Anandi Green's,0.179,0.0536
+Flower Pots & Planters,7,Kraft Seeds,0.143,0.0426
+Flower Pots & Planters,8,BEHOMA,0.108,0.0321
+Flower Pots & Planters,9,YUCCABE ITALIA,0.105,0.0314
+Flower Pots & Planters,10,DIYAGREEN,0.098,0.0292
+"Foil, Cling Wrap & Baking Paper",1,Robustt,0.566,0.2486
+"Foil, Cling Wrap & Baking Paper",2,amazon basics,0.499,0.2189
+"Foil, Cling Wrap & Baking Paper",3,HOMEFOIL,0.399,0.1752
+"Foil, Cling Wrap & Baking Paper",4,Ezee,0.193,0.0849
+"Foil, Cling Wrap & Baking Paper",5,Oddy Uniwraps,0.158,0.0692
+"Foil, Cling Wrap & Baking Paper",6,House wrap,0.057,0.0249
+"Foil, Cling Wrap & Baking Paper",7,Daffodil,0.056,0.0247
+"Foil, Cling Wrap & Baking Paper",8,Freshwrapp,0.053,0.0232
+"Foil, Cling Wrap & Baking Paper",9,Prokart,0.026,0.0113
+"Foil, Cling Wrap & Baking Paper",10,CINTROTECH,0.014,0.0063
+Garbage Bags,1,Amazon Brand – Presto!,4.338,0.4656
+Garbage Bags,2,Shalimar,2.075,0.2227
+Garbage Bags,3,Ezee,1.244,0.1336
+Garbage Bags,4,Beco,0.439,0.0471
+Garbage Bags,5,ELLA,0.247,0.0265
+Garbage Bags,6,NEWTONE,0.232,0.0249
+Garbage Bags,7,Godrej Ezee,0.149,0.016
+Garbage Bags,8,G 1,0.053,0.0056
+Garbage Bags,9,HEAN,0.045,0.0048
+Garbage Bags,10,Warmfinity,0.038,0.004
+Garden Decor & Solar Lights,1,Homehop,1.252,0.3202
+Garden Decor & Solar Lights,2,XERGY,0.465,0.1189
+Garden Decor & Solar Lights,3,hardoll,0.349,0.0892
+Garden Decor & Solar Lights,4,Hmcity,0.221,0.0566
+Garden Decor & Solar Lights,5,Btag,0.19,0.0486
+Garden Decor & Solar Lights,6,Aootek,0.162,0.0415
+Garden Decor & Solar Lights,7,BrightLyt,0.078,0.0199
+Garden Decor & Solar Lights,8,Robustt,0.052,0.0132
+Garden Decor & Solar Lights,9,DERAYSION,0.051,0.0129
+Garden Decor & Solar Lights,10,WIDEWINGS,0.045,0.0115
+Gardening Tools,1,FESTEL,0.3,0.152
+Gardening Tools,2,Sharpex,0.148,0.075
+Gardening Tools,3,Udyanika,0.14,0.0708
+Gardening Tools,4,JD FRESH,0.133,0.0674
+Gardening Tools,5,HASTHIP,0.108,0.0548
+Gardening Tools,6,Amazon Brand - Solimo,0.074,0.0373
+Gardening Tools,7,Spanco,0.064,0.0325
+Gardening Tools,8,Kraft Seeds,0.056,0.0285
+Gardening Tools,9,IFFCO URBAN GARDENS,0.055,0.0281
+Gardening Tools,10,TrustBasket,0.044,0.0225
+Gas Stoves,1,Prestige,8.337,0.1704
+Gas Stoves,2,Glen,5.155,0.1054
+Gas Stoves,3,ELICA,3.328,0.068
+Gas Stoves,4,Lifelong,3.322,0.0679
+Gas Stoves,5,BEYOND BY MUKUNDA FOODS,3.227,0.066
+Gas Stoves,6,Milton (Hydro Valves),2.998,0.0613
+Gas Stoves,7,Everflame,2.793,0.0571
+Gas Stoves,8,Faber,2.659,0.0543
+Gas Stoves,9,Sujata,2.512,0.0513
+Gas Stoves,10,Butterfly,1.98,0.0405
+Gift Hampers,1,SATYAM KRAFT,0.14,0.4379
+Gift Hampers,2,Habere India-All the Cultures Fabricating India,0.034,0.1066
+Gift Hampers,3,Rarejoy,0.033,0.1022
+Gift Hampers,4,SIRI DECORE,0.019,0.0593
+Gift Hampers,5,Kaameri Bazaar,0.016,0.0499
+Gift Hampers,6,HOLY MUD,0.011,0.0342
+Gift Hampers,7,THE URBAN ARTISTIC,0.011,0.0334
+Gift Hampers,8,RUSTIC RELICS,0.009,0.027
+Gift Hampers,9,BEHOMA,0.005,0.0159
+Gift Hampers,10,DESIGN MAGNIFIQUE,0.004,0.0135
+Glasses,1,PrimeWorld,0.788,0.1107
+Glasses,2,INDIAN ART VILLA,0.444,0.0624
+Glasses,3,Nestasia,0.391,0.055
+Glasses,4,MILTON,0.359,0.0504
+Glasses,5,Borosil,0.358,0.0503
+Glasses,6,AGARO,0.294,0.0413
+Glasses,7,Mintage,0.23,0.0324
+Glasses,8,CELLO,0.212,0.0298
+Glasses,9,Treo,0.186,0.0261
+Glasses,10,Ocean,0.169,0.0238
+Grow Kits & Grow Lights,1,Green warrior,0.069,0.1628
+Grow Kits & Grow Lights,2,Fluortronix Luminance of Imagination,0.036,0.0845
+Grow Kits & Grow Lights,3,Casa De Amor,0.03,0.0703
+Grow Kits & Grow Lights,4,S.J ORGANICS,0.025,0.06
+Grow Kits & Grow Lights,5,OPENBEAUTY,0.021,0.0507
+Grow Kits & Grow Lights,6,TRENDSETTERS,0.02,0.047
+Grow Kits & Grow Lights,7,GREENLOOP,0.014,0.0332
+Grow Kits & Grow Lights,8,UTKARSH,0.012,0.0286
+Grow Kits & Grow Lights,9,SDLDEER,0.012,0.0282
+Grow Kits & Grow Lights,10,Blackt Electrotech,0.01,0.0226
+Hand Blenders,1,PHILIPS,1.647,0.1937
+Hand Blenders,2,Inalsa,1.514,0.1781
+Hand Blenders,3,NUTRIPRO,1.462,0.172
+Hand Blenders,4,Orpat,0.657,0.0773
+Hand Blenders,5,KENT,0.559,0.0658
+Hand Blenders,6,AGARO,0.424,0.0498
+Hand Blenders,7,BOSS,0.356,0.0419
+Hand Blenders,8,Braun,0.278,0.0327
+Hand Blenders,9,atomberg,0.191,0.0224
+Hand Blenders,10,Maharaja Whiteline,0.177,0.0208
+Hand Tools & Tool Kits,1,Bosch,2.038,0.1118
+Hand Tools & Tool Kits,2,Taparia,1.447,0.0794
+Hand Tools & Tool Kits,3,STANLEY,1.426,0.0782
+Hand Tools & Tool Kits,4,FREEMANS,0.769,0.0422
+Hand Tools & Tool Kits,5,IBELL,0.595,0.0326
+Hand Tools & Tool Kits,6,Serplex,0.585,0.0321
+Hand Tools & Tool Kits,7,Inditrust,0.483,0.0265
+Hand Tools & Tool Kits,8,amazon basics,0.474,0.026
+Hand Tools & Tool Kits,9,SPARTAN,0.408,0.0224
+Hand Tools & Tool Kits,10,Kwetmo,0.364,0.02
+Hangers,1,HomeStrap,0.436,0.1193
+Hangers,2,WEWEL,0.378,0.1034
+Hangers,3,STAR WORK,0.324,0.0888
+Hangers,4,ROLLYWARE,0.307,0.0839
+Hangers,5,PulGos,0.221,0.0604
+Hangers,6,Zollyss,0.173,0.0474
+Hangers,7,amazon basics,0.166,0.0454
+Hangers,8,Evolluxi,0.155,0.0425
+Hangers,9,Copelle,0.143,0.0392
+Hangers,10,House of Quirk,0.142,0.0388
+Hanging & Railing Planters,1,Go Hooked,0.094,0.1814
+Hanging & Railing Planters,2,BonKaso,0.074,0.143
+Hanging & Railing Planters,3,KORREL SEEDS,0.056,0.1074
+Hanging & Railing Planters,4,"Bombay Greens ; Sow, grow, eat, repeat",0.055,0.1051
+Hanging & Railing Planters,5,TrustBasket,0.035,0.0673
+Hanging & Railing Planters,6,ecofynd,0.03,0.0577
+Hanging & Railing Planters,7,Ocean Mart,0.022,0.0426
+Hanging & Railing Planters,8,GARDENS NEED,0.021,0.0399
+Hanging & Railing Planters,9,URBAN SENSE,0.019,0.0358
+Hanging & Railing Planters,10,WANDCRAFT EXPORTS,0.013,0.0241
+Home Safety & Security,1,Godrej Security Solutions,5.108,0.2252
+Home Safety & Security,2,amazon basics,2.907,0.1281
+Home Safety & Security,3,LAVNA,2.069,0.0912
+Home Safety & Security,4,Godrej Locking Solutions and Systems,1.55,0.0683
+Home Safety & Security,5,O-Zone,1.016,0.0448
+Home Safety & Security,6,Lifelong,0.983,0.0434
+Home Safety & Security,7,CP PLUS,0.807,0.0356
+Home Safety & Security,8,Yale,0.638,0.0281
+Home Safety & Security,9,Team Office,0.613,0.027
+Home Safety & Security,10,Clocite,0.437,0.0193
+Incense & Dhoop,1,Cycle,0.595,0.107
+Incense & Dhoop,2,Mangaldeep,0.427,0.0767
+Incense & Dhoop,3,Sadhna.co,0.372,0.0669
+Incense & Dhoop,4,DSH CRAFTING YOUR CURIOSITY,0.343,0.0616
+Incense & Dhoop,5,Nirmalaya,0.25,0.0449
+Incense & Dhoop,6,Hem,0.227,0.0408
+Incense & Dhoop,7,SIGNAMIO,0.203,0.0364
+Incense & Dhoop,8,Pure Source India,0.142,0.0256
+Incense & Dhoop,9,Ajmal,0.119,0.0214
+Incense & Dhoop,10,Parag fragrances,0.112,0.0201
+Induction Cooktops,1,Prestige,12.016,0.3047
+Induction Cooktops,2,PHILIPS,8.428,0.2137
+Induction Cooktops,3,Pigeon,4.142,0.105
+Induction Cooktops,4,IBELL,2.842,0.0721
+Induction Cooktops,5,Hawkins,1.426,0.0362
+Induction Cooktops,6,Bosch,1.337,0.0339
+Induction Cooktops,7,CADLEC,1.304,0.0331
+Induction Cooktops,8,LONGWAY,1.238,0.0314
+Induction Cooktops,9,Bajaj,0.954,0.0242
+Induction Cooktops,10,Glen,0.856,0.0217
+Ironing Boards & Accessories,1,Happer,2.835,0.433
+Ironing Boards & Accessories,2,Bathla,0.747,0.1141
+Ironing Boards & Accessories,3,Lifelong,0.549,0.0839
+Ironing Boards & Accessories,4,FLIPZON,0.44,0.0673
+Ironing Boards & Accessories,5,BonKaso,0.353,0.0539
+Ironing Boards & Accessories,6,Amazon Brand - Solimo,0.294,0.045
+Ironing Boards & Accessories,7,ZOLMIX,0.235,0.0359
+Ironing Boards & Accessories,8,Encasa XO,0.227,0.0346
+Ironing Boards & Accessories,9,Neo homemart,0.152,0.0232
+Ironing Boards & Accessories,10,SD Standalone,0.088,0.0135
+Irons,1,PHILIPS,11.451,0.4603
+Irons,2,Havells,2.356,0.0947
+Irons,3,Bajaj,2.348,0.0944
+Irons,4,Orient Electric,1.627,0.0654
+Irons,5,USHA,1.253,0.0504
+Irons,6,wipro,1.217,0.0489
+Irons,7,Hamilton Beach,0.894,0.0359
+Irons,8,Rico,0.635,0.0255
+Irons,9,DOCOSS,0.546,0.022
+Irons,10,Crompton,0.483,0.0194
+Juicers,1,kuvings,4.74,0.223
+Juicers,2,SOLARA,4.64,0.2182
+Juicers,3,atomberg,3.249,0.1528
+Juicers,4,Rico,1.744,0.082
+Juicers,5,PHILIPS,1.215,0.0571
+Juicers,6,Sujata,1.208,0.0568
+Juicers,7,AGARO,1.016,0.0478
+Juicers,8,Borosil,0.667,0.0314
+Juicers,9,Brewine,0.449,0.0211
+Juicers,10,Hurom,0.448,0.0211
+Kadhais & Woks,1,Vinod,2.011,0.1512
+Kadhais & Woks,2,BERGNER,1.561,0.1174
+Kadhais & Woks,3,The Indus Valley,1.348,0.1013
+Kadhais & Woks,4,Stahl,0.972,0.0731
+Kadhais & Woks,5,Sumeet,0.879,0.0661
+Kadhais & Woks,6,Amazon Brand - Solimo,0.77,0.0579
+Kadhais & Woks,7,Prestige,0.751,0.0565
+Kadhais & Woks,8,Hawkins,0.73,0.0549
+Kadhais & Woks,9,Lifelong,0.697,0.0524
+Kadhais & Woks,10,MILTON Pro cook,0.457,0.0344
+Kitchen Chimneys,1,Faber,16.67,0.3613
+Kitchen Chimneys,2,ELICA,16.559,0.3589
+Kitchen Chimneys,3,BEYOND BY MUKUNDA FOODS,5.752,0.1247
+Kitchen Chimneys,4,Livpure,2.392,0.0518
+Kitchen Chimneys,5,Glen,2.254,0.0488
+Kitchen Chimneys,6,Whirlpool,0.69,0.015
+Kitchen Chimneys,7,Crompton,0.463,0.01
+Kitchen Chimneys,8,CADLEC,0.271,0.0059
+Kitchen Chimneys,9,HINDWARE SMART APPLIANCES,0.256,0.0055
+Kitchen Chimneys,10,Wonderchef,0.163,0.0035
+Kitchen Fixtures,1,Kohler,1.886,0.2443
+Kitchen Fixtures,2,Plantex,0.611,0.0791
+Kitchen Fixtures,3,HOUZA,0.402,0.0521
+Kitchen Fixtures,4,CROCODILE,0.394,0.051
+Kitchen Fixtures,5,HAPPY HOMES,0.336,0.0436
+Kitchen Fixtures,6,waterscience,0.315,0.0408
+Kitchen Fixtures,7,ALTON,0.269,0.0349
+Kitchen Fixtures,8,Hindware,0.252,0.0326
+Kitchen Fixtures,9,10X,0.19,0.0246
+Kitchen Fixtures,10,ARQUIN,0.178,0.023
+Kitchen Knives,1,Victorinox,0.719,0.1535
+Kitchen Knives,2,AGARO,0.479,0.1022
+Kitchen Knives,3,KAI,0.417,0.089
+Kitchen Knives,4,Pigeon,0.285,0.0608
+Kitchen Knives,5,Cartini,0.127,0.0272
+Kitchen Knives,6,amazon basics,0.102,0.0218
+Kitchen Knives,7,E-COSMOS,0.101,0.0217
+Kitchen Knives,8,Stahl,0.091,0.0194
+Kitchen Knives,9,PARYO ENTERPRISES,0.088,0.0187
+Kitchen Knives,10,Amazon Brand - Solimo,0.071,0.0152
+Kitchen Storage Containers,1,Amazon Brand - Solimo,3.078,0.0849
+Kitchen Storage Containers,2,CELLO,2.45,0.0676
+Kitchen Storage Containers,3,Nestasia,1.72,0.0475
+Kitchen Storage Containers,4,MILTON,1.709,0.0472
+Kitchen Storage Containers,5,Sumeet,1.272,0.0351
+Kitchen Storage Containers,6,GOLWYN,1.087,0.03
+Kitchen Storage Containers,7,SIGNORA WARE,0.97,0.0268
+Kitchen Storage Containers,8,Borosil,0.809,0.0223
+Kitchen Storage Containers,9,Tupperware,0.707,0.0195
+Kitchen Storage Containers,10,VOLTURI,0.654,0.018
+Kitchen Tools & Utensils,1,Nestasia,1.785,0.0461
+Kitchen Tools & Utensils,2,Clazkit,1.565,0.0405
+Kitchen Tools & Utensils,3,HealthSense,1.134,0.0293
+Kitchen Tools & Utensils,4,GANESH,0.972,0.0251
+Kitchen Tools & Utensils,5,Misamo Enterprise,0.887,0.0229
+Kitchen Tools & Utensils,6,Herrlich Homes,0.74,0.0191
+Kitchen Tools & Utensils,7,OrganizeMee,0.658,0.017
+Kitchen Tools & Utensils,8,STRAW&WEAVE,0.619,0.016
+Kitchen Tools & Utensils,9,AGARO,0.57,0.0147
+Kitchen Tools & Utensils,10,SIGNORA WARE,0.537,0.0139
+LED Bulbs,1,PHILIPS,4.199,0.3168
+LED Bulbs,2,Halonix,2.645,0.1996
+LED Bulbs,3,EVEREADY,2.256,0.1702
+LED Bulbs,4,Orient Electric,1.132,0.0854
+LED Bulbs,5,Crompton,0.862,0.065
+LED Bulbs,6,wipro,0.707,0.0533
+LED Bulbs,7,Panasonic,0.323,0.0244
+LED Bulbs,8,Bajaj,0.197,0.0148
+LED Bulbs,9,Murphy,0.123,0.0093
+LED Bulbs,10,Auto-ON,0.122,0.0092
+LED Strips,1,Desidiya,4.864,0.3399
+LED Strips,2,Gesto,2.942,0.2056
+LED Strips,3,One94Store,1.853,0.1295
+LED Strips,4,MoonlitDreams,1.381,0.0965
+LED Strips,5,PHILIPS,0.974,0.0681
+LED Strips,6,Spectra Lights,0.299,0.0209
+LED Strips,7,Halonix,0.297,0.0207
+LED Strips,8,Errol,0.267,0.0187
+LED Strips,9,XERGY,0.199,0.0139
+LED Strips,10,Murphy,0.179,0.0125
+Ladders,1,Plantex,5.106,0.2958
+Ladders,2,BonKaso,4.743,0.2748
+Ladders,3,amazon basics,2.832,0.1641
+Ladders,4,HOUZA,1.395,0.0808
+Ladders,5,Bathla,0.914,0.0529
+Ladders,6,FLIPZON,0.488,0.0283
+Ladders,7,JIALTO,0.482,0.0279
+Ladders,8,Corvids,0.423,0.0245
+Ladders,9,GOBBLER,0.241,0.014
+Ladders,10,LAPO,0.101,0.0058
+Laundry Baskets & Bags,1,Amazon Brand - Solimo,1.477,0.2957
+Laundry Baskets & Bags,2,PrettyKrafts,0.59,0.1182
+Laundry Baskets & Bags,3,Kuber Industries,0.394,0.0789
+Laundry Baskets & Bags,4,ALBY,0.197,0.0395
+Laundry Baskets & Bags,5,MPL MANGO,0.184,0.0369
+Laundry Baskets & Bags,6,Zollyss,0.156,0.0312
+Laundry Baskets & Bags,7,KITCHIVO,0.099,0.0198
+Laundry Baskets & Bags,8,F8WARES,0.078,0.0156
+Laundry Baskets & Bags,9,BB BACKBENCHERS,0.077,0.0153
+Laundry Baskets & Bags,10,Yellow Weaves,0.069,0.0139
+Live Plants,1,UGAOO,0.219,0.1888
+Live Plants,2,KYARI,0.112,0.0967
+Live Plants,3,Nurturing Green,0.043,0.0374
+Live Plants,4,Greenkin,0.022,0.0191
+Live Plants,5,Abana Homes,0.018,0.0155
+Live Plants,6,EROANVIA,0.013,0.011
+Live Plants,7,Indian Gardens,0.011,0.0094
+Live Plants,8,DIVINE TREE,0.011,0.0092
+Live Plants,9,MYPlantsBazar,0.011,0.0091
+Live Plants,10,Amulya FARMS & NURSERY,0.01,0.0085
+Lunch Boxes,1,MILTON,5.024,0.26
+Lunch Boxes,2,Borosil,2.467,0.1276
+Lunch Boxes,3,WARMEO,2.118,0.1096
+Lunch Boxes,4,CELLO,1.047,0.0542
+Lunch Boxes,5,Basil,1.013,0.0524
+Lunch Boxes,6,Treo,0.878,0.0454
+Lunch Boxes,7,VAYA,0.502,0.026
+Lunch Boxes,8,SIGNORA WARE,0.476,0.0246
+Lunch Boxes,9,SOPL-OLIVEWARE,0.316,0.0164
+Lunch Boxes,10,Nayasa,0.245,0.0127
+Mattress Protectors,1,Wakefit,4.432,0.3887
+Mattress Protectors,2,Trance Home Linen,1.551,0.1361
+Mattress Protectors,3,AYKA,1.117,0.098
+Mattress Protectors,4,GADDA CO,1.035,0.0907
+Mattress Protectors,5,MY ARMOR,0.677,0.0594
+Mattress Protectors,6,TRANCE,0.385,0.0337
+Mattress Protectors,7,BSB HOME,0.26,0.0228
+Mattress Protectors,8,Amazon Brand - Solimo,0.217,0.019
+Mattress Protectors,9,AVI,0.195,0.0171
+Mattress Protectors,10,9villa,0.181,0.0159
+Mixer Grinders,1,Sujata,17.54,0.178
+Mixer Grinders,2,Preethi,14.955,0.1518
+Mixer Grinders,3,Bosch,9.446,0.0959
+Mixer Grinders,4,PHILIPS,9.112,0.0925
+Mixer Grinders,5,Prestige,8.591,0.0872
+Mixer Grinders,6,atomberg,7.455,0.0757
+Mixer Grinders,7,Bajaj,7.269,0.0738
+Mixer Grinders,8,Butterfly,4.754,0.0482
+Mixer Grinders,9,LONGWAY,2.883,0.0293
+Mixer Grinders,10,COOKWELL,2.666,0.0271
+Mops & Mopping Supplies,1,Gala,2.041,0.1513
+Mops & Mopping Supplies,2,Spotzero By Milton,1.794,0.133
+Mops & Mopping Supplies,3,Scotch-Brite,1.702,0.1261
+Mops & Mopping Supplies,4,Amazon Brand – Presto!,1.494,0.1108
+Mops & Mopping Supplies,5,BonKaso,1.107,0.082
+Mops & Mopping Supplies,6,AGARO,0.763,0.0565
+Mops & Mopping Supplies,7,Shark,0.484,0.0359
+Mops & Mopping Supplies,8,Livronic,0.371,0.0275
+Mops & Mopping Supplies,9,Zureni,0.318,0.0235
+Mops & Mopping Supplies,10,Chakaachak,0.289,0.0214
+Mugs,1,NYRWANA,0.712,0.0747
+Mugs,2,Clay Craft,0.652,0.0685
+Mugs,3,Nestasia,0.517,0.0543
+Mugs,4,Borosil,0.487,0.0511
+Mugs,5,Femora,0.442,0.0464
+Mugs,6,GOLDEN QUEEN'S,0.417,0.0437
+Mugs,7,The Earth Store,0.399,0.0418
+Mugs,8,KiKiluxxa,0.343,0.036
+Mugs,9,Shay,0.34,0.0357
+Mugs,10,Eha,0.283,0.0296
+Night Lights,1,One94Store,2.295,0.2958
+Night Lights,2,Desidiya,0.804,0.1036
+Night Lights,3,FLYNGO,0.654,0.0843
+Night Lights,4,STAR-SPANGLED,0.406,0.0523
+Night Lights,5,Toy Imagine,0.285,0.0367
+Night Lights,6,Gesto,0.276,0.0356
+Night Lights,7,MAZ-TEK,0.217,0.028
+Night Lights,8,Niwlix,0.186,0.024
+Night Lights,9,VazzLox,0.183,0.0236
+Night Lights,10,PHILIPS,0.14,0.0181
+Oven Toaster Grills,1,Morphy Richards,3.915,0.2861
+Oven Toaster Grills,2,AGARO,3.377,0.2468
+Oven Toaster Grills,3,CADLEC,1.399,0.1023
+Oven Toaster Grills,4,Glen,1.064,0.0778
+Oven Toaster Grills,5,IBELL,0.985,0.072
+Oven Toaster Grills,6,Pigeon,0.837,0.0612
+Oven Toaster Grills,7,Wonderchef,0.565,0.0413
+Oven Toaster Grills,8,Bajaj,0.418,0.0305
+Oven Toaster Grills,9,Faber,0.298,0.0218
+Oven Toaster Grills,10,Milton (Hydro Valves),0.285,0.0208
+Paint & Painting Tools,1,Nippon Paint,0.699,0.2036
+Paint & Painting Tools,2,Asian Paints,0.455,0.1324
+Paint & Painting Tools,3,Dr. Fixit,0.365,0.1063
+Paint & Painting Tools,4,GRANOTONE,0.16,0.0467
+Paint & Painting Tools,5,Elephant Shield,0.149,0.0434
+Paint & Painting Tools,6,Truly Textures,0.112,0.0327
+Paint & Painting Tools,7,IBELL,0.107,0.0311
+Paint & Painting Tools,8,Rushwak,0.093,0.027
+Paint & Painting Tools,9,Ingco,0.082,0.0239
+Paint & Painting Tools,10,CELLUX,0.078,0.0226
+Party Decorations,1,Desidiya,2.051,0.25
+Party Decorations,2,One94Store,1.603,0.1955
+Party Decorations,3,FLYNGO,0.663,0.0809
+Party Decorations,4,XERGY,0.629,0.0766
+Party Decorations,5,Party Propz,0.434,0.0529
+Party Decorations,6,fizzytech,0.34,0.0414
+Party Decorations,7,The Purple Tree,0.258,0.0315
+Party Decorations,8,Pop The Party,0.204,0.0249
+Party Decorations,9,Lexton,0.17,0.0208
+Party Decorations,10,MIRADH,0.169,0.0206
+Photo Frames,1,Art Street,0.814,0.2778
+Photo Frames,2,Stuthi Arts,0.154,0.0524
+Photo Frames,3,Amazon Brand - Solimo,0.134,0.0459
+Photo Frames,4,ArtzFolio,0.121,0.0412
+Photo Frames,5,NAKHRAHUB,0.111,0.038
+Photo Frames,6,ArtX,0.083,0.0284
+Photo Frames,7,Giftway,0.066,0.0225
+Photo Frames,8,SNAPTRAP,0.062,0.021
+Photo Frames,9,Giftplease,0.058,0.0199
+Photo Frames,10,ZippyLiva,0.04,0.0138
+Pillows,1,Wakefit,2.258,0.1242
+Pillows,2,MY ARMOR,2.252,0.1239
+Pillows,3,FOVERA,1.59,0.0874
+Pillows,4,SleepyCat,1.481,0.0815
+Pillows,5,CareFoam,1.45,0.0798
+Pillows,6,Frido,1.44,0.0792
+Pillows,7,amazon basics,0.727,0.04
+Pillows,8,Utopia Bedding,0.663,0.0365
+Pillows,9,OYO BABY,0.518,0.0285
+Pillows,10,AYKA,0.466,0.0256
+Plant Stands,1,Robustt,1.163,0.1904
+Plant Stands,2,ecofynd,0.774,0.1267
+Plant Stands,3,BonKaso,0.674,0.1104
+Plant Stands,4,Urban Plant,0.51,0.0835
+Plant Stands,5,TrustBasket,0.341,0.0558
+Plant Stands,6,Amazon Brand - Solimo,0.316,0.0518
+Plant Stands,7,BEE CREATIVE,0.207,0.0339
+Plant Stands,8,Kundi,0.204,0.0335
+Plant Stands,9,ORILEY,0.175,0.0286
+Plant Stands,10,AMORITE,0.168,0.0275
+Plant Supports & Trellises,1,ecofynd,0.101,0.1465
+Plant Supports & Trellises,2,HASTHIP,0.072,0.1055
+Plant Supports & Trellises,3,EXALT,0.069,0.1012
+Plant Supports & Trellises,4,Navagraha,0.054,0.079
+Plant Supports & Trellises,5,SAI PRASEEDA,0.045,0.0662
+Plant Supports & Trellises,6,CINAGRO,0.033,0.0487
+Plant Supports & Trellises,7,Amazon Brand - Solimo,0.029,0.0419
+Plant Supports & Trellises,8,Urban Plant,0.022,0.0323
+Plant Supports & Trellises,9,TrustBasket,0.018,0.0256
+Plant Supports & Trellises,10,Supvox,0.017,0.0247
+"Pooja Lamps, Diyas & Bells",1,Gesto,1.093,0.0792
+"Pooja Lamps, Diyas & Bells",2,Shreeji Creations,0.978,0.0709
+"Pooja Lamps, Diyas & Bells",3,CraftVatika,0.757,0.0548
+"Pooja Lamps, Diyas & Bells",4,Om Shanthi POOJA MADE PURE,0.613,0.0444
+"Pooja Lamps, Diyas & Bells",5,Desidiya,0.55,0.0399
+"Pooja Lamps, Diyas & Bells",6,Collectible India,0.503,0.0365
+"Pooja Lamps, Diyas & Bells",7,BEHOMA,0.485,0.0351
+"Pooja Lamps, Diyas & Bells",8,Ekhasa,0.42,0.0304
+"Pooja Lamps, Diyas & Bells",9,SAUDEEP INDIA,0.374,0.0271
+"Pooja Lamps, Diyas & Bells",10,One94Store,0.36,0.0261
+Pooja Mandir & Chowki,1,CraftVatika,0.573,0.1213
+Pooja Mandir & Chowki,2,Alpine Willow,0.468,0.099
+Pooja Mandir & Chowki,3,Gesto,0.399,0.0844
+Pooja Mandir & Chowki,4,SATYAM KRAFT,0.38,0.0805
+Pooja Mandir & Chowki,5,CHISELCHANT,0.367,0.0778
+Pooja Mandir & Chowki,6,ascension,0.351,0.0744
+Pooja Mandir & Chowki,7,Heartily,0.255,0.054
+Pooja Mandir & Chowki,8,Griha Mandir,0.159,0.0336
+Pooja Mandir & Chowki,9,VRB Dec,0.136,0.0288
+Pooja Mandir & Chowki,10,Rellon,0.093,0.0197
+Pooja Supplies,1,Om Shanthi POOJA MADE PURE,0.798,0.1455
+Pooja Supplies,2,MANGALAM,0.737,0.1344
+Pooja Supplies,3,CamPure,0.523,0.0954
+Pooja Supplies,4,Malabar Gold & Diamonds,0.445,0.0811
+Pooja Supplies,5,anciently,0.155,0.0282
+Pooja Supplies,6,AuraCam,0.098,0.0179
+Pooja Supplies,7,Amazon Brand – Presto!,0.091,0.0167
+Pooja Supplies,8,NATURELIVE,0.087,0.0158
+Pooja Supplies,9,Vastu Vardan,0.084,0.0153
+Pooja Supplies,10,GOW DURBAR,0.078,0.0142
+Pooja Thalis & Sets,1,Aksharveda,0.015,0.3114
+Pooja Thalis & Sets,2,Bhimonee Decor,0.007,0.1479
+Pooja Thalis & Sets,3,The Spiritual Living,0.005,0.1011
+Pooja Thalis & Sets,4,Webelkart,0.005,0.0992
+Pooja Thalis & Sets,5,ESTAILO,0.002,0.0479
+Pooja Thalis & Sets,6,Comelyns,0.002,0.0388
+Pooja Thalis & Sets,7,brown leaf,0.001,0.0236
+Pooja Thalis & Sets,8,Mantapa,0.001,0.0226
+Pooja Thalis & Sets,9,Navti Creations,0.001,0.0182
+Pooja Thalis & Sets,10,Lushure,0.001,0.0167
+Power Tools,1,AGARO,5.53,0.2587
+Power Tools,2,Bosch,2.932,0.1371
+Power Tools,3,IBELL,1.52,0.0711
+Power Tools,4,Ingco,1.445,0.0676
+Power Tools,5,nexlev,1.049,0.0491
+Power Tools,6,BISSELL,0.953,0.0446
+Power Tools,7,BLACK+DECKER,0.9,0.0421
+Power Tools,8,KÄRCHER,0.647,0.0303
+Power Tools,9,STANLEY,0.564,0.0264
+Power Tools,10,Inditrust,0.498,0.0233
+Pressure Cookers,1,Prestige,18.142,0.2995
+Pressure Cookers,2,Hawkins,15.753,0.2601
+Pressure Cookers,3,Pigeon,8.588,0.1418
+Pressure Cookers,4,Butterfly,8.409,0.1388
+Pressure Cookers,5,BERGNER,1.96,0.0324
+Pressure Cookers,6,Lifelong,1.788,0.0295
+Pressure Cookers,7,MILTON Pro cook,1.346,0.0222
+Pressure Cookers,8,Stahl,1.023,0.0169
+Pressure Cookers,9,The Indus Valley,0.836,0.0138
+Pressure Cookers,10,Vinod,0.796,0.0131
+Rice Cookers,1,Prestige,2.348,0.2396
+Rice Cookers,2,Pigeon,2.104,0.2147
+Rice Cookers,3,Panasonic,1.117,0.114
+Rice Cookers,4,AGARO,1.059,0.1081
+Rice Cookers,5,Milton (Hydro Valves),0.987,0.1007
+Rice Cookers,6,V-Guard,0.726,0.0741
+Rice Cookers,7,KENT,0.232,0.0236
+Rice Cookers,8,CUCKOO,0.229,0.0233
+Rice Cookers,9,DIVYA,0.213,0.0217
+Rice Cookers,10,USHA,0.164,0.0167
+Room Heaters,1,Havells,4.056,0.301
+Room Heaters,2,Orient Electric,1.794,0.1331
+Room Heaters,3,PHILIPS,1.388,0.103
+Room Heaters,4,USHA,1.12,0.0831
+Room Heaters,5,Bajaj,0.827,0.0613
+Room Heaters,6,NUUK,0.772,0.0573
+Room Heaters,7,Orpat,0.64,0.0475
+Room Heaters,8,Morphy Richards,0.519,0.0385
+Room Heaters,9,Sujata,0.456,0.0338
+Room Heaters,10,Amazon Brand - Solimo,0.421,0.0312
+Sandwich Makers,1,Milton (Hydro Valves),2.306,0.2883
+Sandwich Makers,2,Prestige,1.203,0.1504
+Sandwich Makers,3,IBELL,1.142,0.1428
+Sandwich Makers,4,Borosil,0.494,0.0617
+Sandwich Makers,5,wipro,0.483,0.0603
+Sandwich Makers,6,PHILIPS,0.418,0.0523
+Sandwich Makers,7,Tosaa,0.291,0.0364
+Sandwich Makers,8,truTRTL,0.238,0.0297
+Sandwich Makers,9,Inalsa,0.209,0.0261
+Sandwich Makers,10,KENT,0.192,0.024
+"Scrubs, Sponges & Brushes",1,Happi Planet,2.57,0.2877
+"Scrubs, Sponges & Brushes",2,Scotch-Brite,1.368,0.1531
+"Scrubs, Sponges & Brushes",3,Kleenest,0.881,0.0986
+"Scrubs, Sponges & Brushes",4,DODGE 'N WOLVES,0.697,0.078
+"Scrubs, Sponges & Brushes",5,Rushwak,0.274,0.0307
+"Scrubs, Sponges & Brushes",6,Kaccha Nimbu,0.167,0.0187
+"Scrubs, Sponges & Brushes",7,Hasselt,0.147,0.0164
+"Scrubs, Sponges & Brushes",8,Kitchen Clean,0.141,0.0158
+"Scrubs, Sponges & Brushes",9,urban Wipe,0.139,0.0155
+"Scrubs, Sponges & Brushes",10,Amazon Brand – Presto!,0.135,0.0151
+Seeds & Bulbs,1,UGAOO,0.091,0.2017
+Seeds & Bulbs,2,plantogallery,0.046,0.1028
+Seeds & Bulbs,3,KORREL SEEDS,0.029,0.0643
+Seeds & Bulbs,4,Urban Gardens,0.028,0.0617
+Seeds & Bulbs,5,BOSI Leaf,0.018,0.0402
+Seeds & Bulbs,6,SK ORGANIC,0.016,0.0354
+Seeds & Bulbs,7,SRI SAI FORESTRY,0.011,0.0254
+Seeds & Bulbs,8,Countgreen Plus,0.011,0.0248
+Seeds & Bulbs,9,BloomTopia,0.01,0.0232
+Seeds & Bulbs,10,Saphirre Seeds,0.01,0.0232
+Serveware,1,MILTON,4.816,0.2134
+Serveware,2,Nestasia,1.106,0.049
+Serveware,3,CELLO,1.064,0.0471
+Serveware,4,WARMEO,0.834,0.037
+Serveware,5,SELVEL Giving shape to life!,0.707,0.0313
+Serveware,6,Jaypee Plus,0.566,0.0251
+Serveware,7,Borosil,0.403,0.0179
+Serveware,8,AGARO,0.366,0.0162
+Serveware,9,PrimeWorld,0.295,0.013
+Serveware,10,Nayasa,0.277,0.0123
+Shelves & Drawer Units,1,BonKaso,1.009,0.0918
+Shelves & Drawer Units,2,JD FRESH,0.996,0.0905
+Shelves & Drawer Units,3,SMARTTEX,0.755,0.0687
+Shelves & Drawer Units,4,Robustt,0.746,0.0678
+Shelves & Drawer Units,5,Lukzer,0.719,0.0654
+Shelves & Drawer Units,6,TEX-RO,0.622,0.0566
+Shelves & Drawer Units,7,amazon basics,0.608,0.0553
+Shelves & Drawer Units,8,Kuber Industries,0.598,0.0544
+Shelves & Drawer Units,9,AVZEEGO,0.433,0.0394
+Shelves & Drawer Units,10,STORACK,0.386,0.0351
+Shoe Racks,1,BOXJOY,1.64,0.1089
+Shoe Racks,2,Nilkamal,1.372,0.0911
+Shoe Racks,3,DeckUp,1.174,0.078
+Shoe Racks,4,HOOBRO,0.852,0.0566
+Shoe Racks,5,ALOXE,0.708,0.047
+Shoe Racks,6,AYSIS,0.707,0.0469
+Shoe Racks,7,EXVITO,0.687,0.0456
+Shoe Racks,8,StayHappy,0.441,0.0293
+Shoe Racks,9,Zemic,0.408,0.0271
+Shoe Racks,10,CELLO,0.349,0.0232
+Shower Curtains & Rods,1,SITTELLA,0.615,0.2642
+Shower Curtains & Rods,2,Story@Home,0.412,0.177
+Shower Curtains & Rods,3,amazon basics,0.227,0.0975
+Shower Curtains & Rods,4,JD FRESH,0.127,0.0545
+Shower Curtains & Rods,5,Wakefit,0.12,0.0517
+Shower Curtains & Rods,6,SUNVIBE,0.116,0.05
+Shower Curtains & Rods,7,Raggle,0.11,0.0471
+Shower Curtains & Rods,8,Encasa XO,0.101,0.0434
+Shower Curtains & Rods,9,CANWAY,0.07,0.03
+Shower Curtains & Rods,10,Herrlich Homes,0.068,0.0291
+Showpieces & Figurines,1,Dev Aastha,3.074,0.1955
+Showpieces & Figurines,2,BEHOMA,1.273,0.0809
+Showpieces & Figurines,3,Collectible India,0.642,0.0408
+Showpieces & Figurines,4,Xtore,0.527,0.0335
+Showpieces & Figurines,5,CraftVatika,0.391,0.0249
+Showpieces & Figurines,6,Gold Art India,0.388,0.0247
+Showpieces & Figurines,7,amazon basics,0.33,0.021
+Showpieces & Figurines,8,The Spiritual Living,0.328,0.0209
+Showpieces & Figurines,9,Global Grabbers,0.31,0.0197
+Showpieces & Figurines,10,Ekhasa,0.31,0.0197
+Sofa Covers,1,HOKIPO,2.113,0.1814
+Sofa Covers,2,STITCHNEST,1.643,0.141
+Sofa Covers,3,Outlay Home,1.129,0.0969
+Sofa Covers,4,House of Quirk,0.818,0.0703
+Sofa Covers,5,Story@Home,0.582,0.0499
+Sofa Covers,6,Lukzer,0.467,0.0401
+Sofa Covers,7,Gifts Island,0.46,0.0395
+Sofa Covers,8,AMAZE ATTIRES,0.375,0.0322
+Sofa Covers,9,Decorian,0.34,0.0292
+Sofa Covers,10,Homerz,0.329,0.0283
+"Soil, Fertiliser & Plant Care",1,UGAOO,1.499,0.1926
+"Soil, Fertiliser & Plant Care",2,IFFCO URBAN GARDENS,0.934,0.1199
+"Soil, Fertiliser & Plant Care",3,TrustBasket,0.9,0.1156
+"Soil, Fertiliser & Plant Care",4,BLOOMBUDDY,0.545,0.07
+"Soil, Fertiliser & Plant Care",5,Balwaan Krishi,0.448,0.0576
+"Soil, Fertiliser & Plant Care",6,UTKARSH,0.274,0.0352
+"Soil, Fertiliser & Plant Care",7,Casa De Amor,0.248,0.0319
+"Soil, Fertiliser & Plant Care",8,Kraft Seeds,0.225,0.0289
+"Soil, Fertiliser & Plant Care",9,S.J ORGANICS,0.196,0.0251
+"Soil, Fertiliser & Plant Care",10,Go Garden,0.179,0.023
+Spice Racks & Organisers,1,CÜRAA,1.383,0.2305
+Spice Racks & Organisers,2,Sumeet,1.08,0.18
+Spice Racks & Organisers,3,MEKIT,0.212,0.0353
+Spice Racks & Organisers,4,ExclusiveLane,0.178,0.0297
+Spice Racks & Organisers,5,AVIAS,0.157,0.0261
+Spice Racks & Organisers,6,neelam,0.132,0.0221
+Spice Racks & Organisers,7,ATROCK,0.122,0.0203
+Spice Racks & Organisers,8,Brick Brown,0.11,0.0183
+Spice Racks & Organisers,9,STEEPLE,0.106,0.0176
+Spice Racks & Organisers,10,NATULIX,0.105,0.0175
+Squeegees & Wipers,1,Scotch-Brite,0.506,0.2435
+Squeegees & Wipers,2,NETANY,0.332,0.1599
+Squeegees & Wipers,3,Gala,0.29,0.1397
+Squeegees & Wipers,4,DSV Standard,0.114,0.055
+Squeegees & Wipers,5,DUKAAN,0.074,0.0356
+Squeegees & Wipers,6,QUIQSHIPP,0.059,0.0283
+Squeegees & Wipers,7,UB Unity Brand,0.035,0.0169
+Squeegees & Wipers,8,Solitude,0.035,0.0169
+Squeegees & Wipers,9,PADAR,0.035,0.0168
+Squeegees & Wipers,10,Odvra,0.029,0.0141
+Storage Boxes & Baskets,1,The Artment your artistic apartment,0.792,0.0661
+Storage Boxes & Baskets,2,Kuber Industries,0.599,0.05
+Storage Boxes & Baskets,3,ARISTO,0.501,0.0419
+Storage Boxes & Baskets,4,House of Quirk,0.438,0.0366
+Storage Boxes & Baskets,5,FLYNGO,0.427,0.0357
+Storage Boxes & Baskets,6,TEX-RO,0.403,0.0337
+Storage Boxes & Baskets,7,JD FRESH,0.369,0.0308
+Storage Boxes & Baskets,8,PulGos,0.361,0.0301
+Storage Boxes & Baskets,9,mechdel,0.284,0.0238
+Storage Boxes & Baskets,10,Ash & Roh,0.273,0.0228
+String & Fairy Lights,1,Desidiya,2.073,0.2363
+String & Fairy Lights,2,One94Store,1.706,0.1945
+String & Fairy Lights,3,XERGY,0.927,0.1056
+String & Fairy Lights,4,The Purple Tree,0.822,0.0937
+String & Fairy Lights,5,PHILIPS,0.341,0.0388
+String & Fairy Lights,6,MIRADH,0.304,0.0347
+String & Fairy Lights,7,Litehom,0.301,0.0343
+String & Fairy Lights,8,Halonix,0.268,0.0306
+String & Fairy Lights,9,Crompton,0.249,0.0284
+String & Fairy Lights,10,Lexton,0.175,0.02
+Table & Pedestal Fans,1,atomberg,2.219,0.2249
+Table & Pedestal Fans,2,V-Guard,1.213,0.1229
+Table & Pedestal Fans,3,Bajaj,0.866,0.0878
+Table & Pedestal Fans,4,Orient Electric,0.853,0.0865
+Table & Pedestal Fans,5,Portronics,0.719,0.0728
+Table & Pedestal Fans,6,Havells,0.673,0.0682
+Table & Pedestal Fans,7,Crompton,0.474,0.0481
+Table & Pedestal Fans,8,NUUK,0.473,0.0479
+Table & Pedestal Fans,9,Gesto,0.433,0.0438
+Table & Pedestal Fans,10,USHA,0.372,0.0377
+Table Lamps,1,Homesake,0.637,0.1804
+Table Lamps,2,NYRWANA,0.395,0.1118
+Table Lamps,3,ZOCI VOCI,0.235,0.0665
+Table Lamps,4,Lexton,0.218,0.0619
+Table Lamps,5,FIG,0.197,0.0559
+Table Lamps,6,Ikari Homes,0.175,0.0497
+Table Lamps,7,Divine Trends,0.118,0.0334
+Table Lamps,8,wipro,0.117,0.0331
+Table Lamps,9,Crompton,0.109,0.031
+Table Lamps,10,ExclusiveLane,0.098,0.0278
+Table Linen,1,Homerz,1.045,0.0804
+Table Linen,2,Cloth Fusion,0.611,0.0471
+Table Linen,3,Senego,0.607,0.0467
+Table Linen,4,Encasa XO,0.575,0.0443
+Table Linen,5,ElastPro,0.528,0.0406
+Table Linen,6,Kuber Industries,0.478,0.0368
+Table Linen,7,Porslin,0.393,0.0302
+Table Linen,8,CASA-NEST,0.379,0.0292
+Table Linen,9,STITCHNEST,0.371,0.0286
+Table Linen,10,MR.CLEAR,0.295,0.0227
+Tawas & Griddles,1,Prestige,3.401,0.2181
+Tawas & Griddles,2,Hawkins,2.893,0.1856
+Tawas & Griddles,3,The Indus Valley,1.398,0.0896
+Tawas & Griddles,4,SOLARA,1.273,0.0816
+Tawas & Griddles,5,Vinod,0.649,0.0416
+Tawas & Griddles,6,Pigeon,0.647,0.0415
+Tawas & Griddles,7,Stahl,0.474,0.0304
+Tawas & Griddles,8,Amazon Brand - Solimo,0.411,0.0263
+Tawas & Griddles,9,BERGNER,0.377,0.0242
+Tawas & Griddles,10,Wonderchef,0.343,0.022
+Tissues & Paper Towels,1,Origami,2.857,0.2305
+Tissues & Paper Towels,2,Beco,2.208,0.1782
+Tissues & Paper Towels,3,Amazon Brand – Presto!,1.643,0.1325
+Tissues & Paper Towels,4,Amazon Brand - Solimo,0.973,0.0785
+Tissues & Paper Towels,5,Softouch,0.796,0.0642
+Tissues & Paper Towels,6,SELPAK,0.651,0.0525
+Tissues & Paper Towels,7,Careswipe,0.398,0.0321
+Tissues & Paper Towels,8,Daffodil,0.343,0.0277
+Tissues & Paper Towels,9,PREMIER,0.304,0.0245
+Tissues & Paper Towels,10,KareIn,0.293,0.0236
+Toasters,1,PHILIPS,1.061,0.3201
+Toasters,2,Bajaj,0.519,0.1567
+Toasters,3,Pigeon,0.278,0.0839
+Toasters,4,Morphy Richards,0.215,0.0648
+Toasters,5,KENT,0.212,0.0641
+Toasters,6,Sujata,0.149,0.0449
+Toasters,7,IBELL,0.143,0.0432
+Toasters,8,Hamilton Beach,0.137,0.0414
+Toasters,9,Russell Hobbs,0.109,0.0329
+Toasters,10,Westinghouse,0.105,0.0317
+Toilet Brushes,1,YETI,0.459,0.2126
+Toilet Brushes,2,Gala,0.246,0.1139
+Toilet Brushes,3,Clyton,0.237,0.11
+Toilet Brushes,4,Scotch-Brite,0.125,0.0578
+Toilet Brushes,5,Kleeno,0.107,0.0498
+Toilet Brushes,6,Riviox,0.078,0.036
+Toilet Brushes,7,HomeCloud,0.076,0.0353
+Toilet Brushes,8,DODGE 'N WOLVES,0.058,0.027
+Toilet Brushes,9,Wsedor,0.056,0.0257
+Toilet Brushes,10,Eyliden,0.055,0.0254
+Vacuum Cleaners,1,ECOVACS,64.82,0.4416
+Vacuum Cleaners,2,dreame,29.218,0.199
+Vacuum Cleaners,3,SEZNIK,10.305,0.0702
+Vacuum Cleaners,4,PHILIPS,6.891,0.0469
+Vacuum Cleaners,5,Eureka Forbes,6.339,0.0432
+Vacuum Cleaners,6,AGARO,4.584,0.0312
+Vacuum Cleaners,7,Tineco,4.566,0.0311
+Vacuum Cleaners,8,ILIFE,4.174,0.0284
+Vacuum Cleaners,9,Inalsa,3.832,0.0261
+Vacuum Cleaners,10,Dyson,1.783,0.0121
+Vases,1,BEHOMA,0.738,0.2215
+Vases,2,PUREZENTO,0.642,0.1926
+Vases,3,SPHINX,0.355,0.1064
+Vases,4,THE UNIQUE DESIGNS,0.141,0.0423
+Vases,5,TIED RIBBONS,0.127,0.038
+Vases,6,Ekhasa,0.099,0.0297
+Vases,7,Urban Born,0.097,0.0292
+Vases,8,CraftVatika,0.092,0.0277
+Vases,9,The Purple Tree,0.064,0.0191
+Vases,10,METALLICON,0.061,0.0182
+Wall Decor,1,kotart,0.349,0.0617
+Wall Decor,2,ArtX,0.327,0.058
+Wall Decor,3,Livin'luxe,0.319,0.0566
+Wall Decor,4,SAF,0.225,0.0399
+Wall Decor,5,AntarYuga,0.169,0.0299
+Wall Decor,6,Amazon Brand - Solimo,0.167,0.0296
+Wall Decor,7,ZOVE,0.157,0.0279
+Wall Decor,8,Artsense,0.14,0.0247
+Wall Decor,9,PAINTINGMANTRA,0.127,0.0225
+Wall Decor,10,Sehaz Artworks,0.122,0.0217
+Wall Hooks & Key Holders,1,Command,1.148,0.1909
+Wall Hooks & Key Holders,2,DALUCI,0.973,0.1618
+Wall Hooks & Key Holders,3,JIALTO,0.445,0.074
+Wall Hooks & Key Holders,4,Q1 Beads,0.148,0.0246
+Wall Hooks & Key Holders,5,CentraLit,0.122,0.0203
+Wall Hooks & Key Holders,6,Dargoba,0.101,0.0168
+Wall Hooks & Key Holders,7,Khushansh Crafts,0.1,0.0167
+Wall Hooks & Key Holders,8,APPUCOCO,0.095,0.0158
+Wall Hooks & Key Holders,9,InoSlashed,0.085,0.0141
+Wall Hooks & Key Holders,10,Webelkart,0.083,0.0137
+Wall Lamps,1,Murphy,5.188,0.4617
+Wall Lamps,2,Groeien,0.693,0.0616
+Wall Lamps,3,One94Store,0.578,0.0515
+Wall Lamps,4,Xech,0.296,0.0264
+Wall Lamps,5,FILLISKA,0.287,0.0255
+Wall Lamps,6,PHILIPS,0.28,0.025
+Wall Lamps,7,Homesake,0.262,0.0234
+Wall Lamps,8,Lyse Decor,0.212,0.0189
+Wall Lamps,9,Green House,0.197,0.0176
+Wall Lamps,10,NYRWANA,0.191,0.017
+Wallpaper & Wall Stickers,1,Barebeauty,1.385,0.2508
+Wallpaper & Wall Stickers,2,ELTON,0.861,0.1559
+Wallpaper & Wall Stickers,3,JENTOKA,0.199,0.036
+Wallpaper & Wall Stickers,4,SUNBIRD,0.145,0.0263
+Wallpaper & Wall Stickers,5,wolpin,0.124,0.0225
+Wallpaper & Wall Stickers,6,ANNACREATIONS,0.108,0.0195
+Wallpaper & Wall Stickers,7,WallDesign,0.101,0.0183
+Wallpaper & Wall Stickers,8,ONETON,0.094,0.017
+Wallpaper & Wall Stickers,9,HOME13,0.092,0.0166
+Wallpaper & Wall Stickers,10,WISDOM,0.085,0.0154
+Water Bottles,1,MILTON,5.487,0.2501
+Water Bottles,2,CELLO,2.809,0.1281
+Water Bottles,3,Go24 pexpo,1.234,0.0562
+Water Bottles,4,SOLARA,0.781,0.0356
+Water Bottles,5,The Better Home,0.774,0.0353
+Water Bottles,6,Amazon Brand - Solimo,0.746,0.034
+Water Bottles,7,Boldfit,0.66,0.0301
+Water Bottles,8,Clazkit,0.629,0.0287
+Water Bottles,9,Lifelong,0.435,0.0198
+Water Bottles,10,Tupperware,0.425,0.0194
+Water Heaters / Geysers,1,Havells,23.911,0.1787
+Water Heaters / Geysers,2,A. O. Smith,22.95,0.1715
+Water Heaters / Geysers,3,Crompton,20.533,0.1534
+Water Heaters / Geysers,4,Orient Electric,14.22,0.1063
+Water Heaters / Geysers,5,V-Guard,13.82,0.1033
+Water Heaters / Geysers,6,Bajaj,12.313,0.092
+Water Heaters / Geysers,7,Racold,7.306,0.0546
+Water Heaters / Geysers,8,ACTIVA,4.195,0.0313
+Water Heaters / Geysers,9,LONGWAY,3.851,0.0288
+Water Heaters / Geysers,10,VENUS,2.322,0.0174
+Water Purifiers,1,Aquaguard,43.558,0.3351
+Water Purifiers,2,Native by UC,31.985,0.2461
+Water Purifiers,3,KENT,13.882,0.1068
+Water Purifiers,4,atomberg,8.984,0.0691
+Water Purifiers,5,Pureit,7.714,0.0594
+Water Purifiers,6,Livpure,4.308,0.0331
+Water Purifiers,7,Havells,4.127,0.0318
+Water Purifiers,8,AQUA D PURE,3.431,0.0264
+Water Purifiers,9,Kinsco,1.991,0.0153
+Water Purifiers,10,A. O. Smith,1.933,0.0149
+Watering Equipment,1,CINAGRO,0.29,0.1026
+Watering Equipment,2,garbnoire,0.199,0.0704
+Watering Equipment,3,UGAOO,0.154,0.0546
+Watering Equipment,4,Leafly,0.15,0.0533
+Watering Equipment,5,HASTHIP,0.118,0.0418
+Watering Equipment,6,AHYRA,0.117,0.0413
+Watering Equipment,7,Rushwak,0.098,0.0346
+Watering Equipment,8,Sharpex,0.095,0.0337
+Watering Equipment,9,Crompton,0.094,0.0334
+Watering Equipment,10,Urban Plant,0.093,0.0329

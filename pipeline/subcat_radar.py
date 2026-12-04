@@ -30,7 +30,8 @@ import pandas as pd
 
 WB = "data/raw/models/Subcategory_Radar_Sandbox.xlsx"
 OUT = "runs/_radar"
-OUT_CATEGORY = "runs/_radar_category"   # python -m pipeline.subcat_radar --category: the same model on the 27 tree categories
+OUT_CATEGORY = "runs/_radar_category"
+TREE_PRODUCTS = "runs/_category_tree/qcom_products.csv.gz"   # product -> category placement used at category level   # python -m pipeline.subcat_radar --category: the same model on the 27 tree categories
 W1 = "data/raw/helium10/wave1/w1_category_market_partA.csv"
 W2_FINAL = "data/raw/helium10/wave2/final"
 W2_BANDS = "data/raw/helium10/wave2/partA_bands2"
@@ -555,8 +556,15 @@ def load_qcom(a, products=False, relabel=None):
     p.loc[stray, "sub_category"] = np.nan
     fresh = (p.sub_category == "Artificial Flowers") & name.str.contains(QC_FRESH_FLOWERS, regex=True) & ~name.str.contains(QC_ARTIFICIAL, regex=True)
     p.loc[fresh, "sub_category"] = np.nan
-    if relabel is not None:  # category level: sub-category names (from the leaf map and the name rules) -> category
-        p["sub_category"] = p.sub_category.map(lambda x: relabel.get(x, x) if isinstance(x, str) else x)
+    if relabel is not None:  # category level: each product's category exactly as the category tree placed it
+        # (sub-category match, or category-only when its Amazon leaf is outside our sub-categories), so category
+        # figures here equal the Categories page; run `python -m pipeline.category_tree` first
+        if not os.path.exists(TREE_PRODUCTS):
+            raise SystemExit(f"{TREE_PRODUCTS} missing: run python -m pipeline.category_tree before --category")
+        tp = pd.read_csv(TREE_PRODUCTS, dtype={"Product ID": str}).set_index(["Platform", "Product ID", "aisle"]).category
+        key = pd.MultiIndex.from_arrays([p.Platform, p["Product ID"].astype(str), p.Category])
+        p["sub_category"] = tp.reindex(key).values
+        p.loc[~p.sub_category.isin(set(a.sub_category)), "sub_category"] = np.nan  # Furniture: no Amazon pull until wave 6
     cov = {"qcom_sales_total": p.sales.sum(), "qcom_sales_matched_leaf": p.loc[p.method.isin(["rule", "model"]), "sales"].sum(),
            "qcom_sales_mapped": p.loc[p.sub_category.notna(), "sales"].sum(),
            "leaves_matched": p.loc[p.method.isin(["rule", "model"]), "amazon_leaf"].nunique(),

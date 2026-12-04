@@ -314,6 +314,13 @@ def main():
     sup["categories"] = sup.super_category.map(cat.groupby("super_category").size())
 
     rnd = lambda d: d.round({c: 2 for c in d.columns if c.endswith("_cr")})
+    # top brands per sub-category from the same product rows the Radar scores (not the screened brands' run snapshots)
+    b = a[~a.generic].groupby(["sub_category", "brand"])["ASIN Revenue"].sum().reset_index()
+    b["share"] = b["ASIN Revenue"] / b.sub_category.map(a.groupby("sub_category")["ASIN Revenue"].sum())
+    b = b.sort_values(["sub_category", "ASIN Revenue"], ascending=[True, False]).groupby("sub_category").head(10)
+    b["rank"] = b.groupby("sub_category").cumcount() + 1
+    b.assign(amazon_cr=b["ASIN Revenue"] / 1e7)[["sub_category", "rank", "brand", "amazon_cr", "share"]].round(
+        {"amazon_cr": 3, "share": 4}).to_csv(os.path.join(OUT, "sub_top_brands.csv"), index=False)
     rnd(t.drop(columns="order")).to_csv(os.path.join(OUT, "tree.csv"), index=False)
     rnd(cat).to_csv(os.path.join(OUT, "categories.csv"), index=False)
     rnd(sup).to_csv(os.path.join(OUT, "super_categories.csv"), index=False)

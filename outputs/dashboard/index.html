@@ -94,6 +94,9 @@ select.sort { appearance: none; -webkit-appearance: none; border: 1px solid var(
 
 /* Groups and tiles */
 .group { padding: 44px 0 8px; }
+.tbrands { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px 22px; }
+.tbrands > div { display: grid; grid-template-columns: auto 1fr; gap: 2px 8px; align-items: center; font-size: 14px; }
+.tbrands .sharebar, .tbrands .small { grid-column: 1 / -1; }
 .subhead { display: flex; align-items: baseline; gap: 10px; margin: 22px 0 12px; font-size: 17px; font-weight: 600; }
 .subhead a { color: var(--ink); }
 .subhead .count { font-size: 13px; font-weight: 400; color: var(--ink-3); }
@@ -789,7 +792,6 @@ async function categoriesIndex() {
   const T = await treeData();
   if (location.hash.replace(/^#\/?/, "").split("/")[0] !== "categories") return;
   const byC = T ? Object.fromEntries(T.cats.map(c => [c.slug, c])) : {};
-  const old = CATS.filter(c => c.brandKeys.length);
   app.innerHTML = `
   <section class="hero wrap"><p class="eyebrow">Categories</p><h1 class="headline">One tree.<br>Every channel.</h1>
     <p class="sub">${T ? `${T.supers.length} super-categories, ${T.cats.length} categories, ${T.cats.reduce((a, c) => a + c.n, 0)} sub-categories. Amazon, Blinkit, Zepto and Instamart side by side, a month.` : "The category tree is not built yet."}</p></section>
@@ -811,13 +813,7 @@ async function categoriesIndex() {
     <details style="margin-top:8px"><summary class="small">Out of scope</summary><div class="small muted" style="margin-top:8px">${Object.entries(T.team.oos).map(([k, v]) => `<div style="margin-bottom:6px"><b>${esc(k)}:</b> ${v.map(esc).join(", ")}</div>`).join("")}</div></details>
     <p class="fine" style="margin-top:14px">${esc(T.note)}</p>
   </div></section>` : ""}
-  ${old.length ? `<section class="section wrap"><p class="eyebrow">Screened brands' markets</p><h2 class="h2">Where our screened brands compete.</h2>
-  <div class="tiles" style="margin-top:18px">${old.map(c => { const t = catTotals(c); return `
-    <a class="tile" href="#/category/${c.slug}" style="color:inherit;text-decoration:none;min-height:0">
-      <div class="cat">${t.n} sub-categories</div><h3 class="name" style="font-size:22px">${esc(c.name)}</h3>
-      <div class="small muted">₹${cr(t.rev)} cr a month on Amazon, covered listings</div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">${c.brandKeys.map(k => `<span class="pill neutral">${esc(byKey[k].name)}</span>`).join("")}</div>
-      <div class="foot"><span class="more">Explore ›</span></div></a>`; }).join("")}</div></section>` : ""}`;
+`;
 }
 async function treeCat(slugv) {
   const T = await treeData();
@@ -847,14 +843,16 @@ async function treeCat(slugv) {
   <section class="section wrap">
     <p class="eyebrow">Sub-categories</p><h2 class="h2">Size, channel and score.</h2>
     <div class="tbl-wrap" style="margin-top:14px"><table class="cards tsub"><thead><tr><th>Sub-category</th><th>Size a month ${sizeKey}</th><th class="num">Amazon</th><th class="num">Quick commerce<br><span class="fine">B · Z · I</span></th><th>Radar</th><th>Leader on Amazon</th><th class="num">Top 5 share</th><th class="num">Growth YoY</th></tr></thead>
-    <tbody>${subs.map(x => `<tr><td class="tn">${x.detail ? `<a href="#/category/${x.detail}">${esc(x.name)}</a>` : esc(x.name)}${x.status !== "covered" ? ` <span class="fine">${esc(x.status)}</span>` : ""}</td>
+    <tbody>${subs.map((x, ix) => `<tr class="srow" data-sx="${ix}" style="${x.top && x.top.length ? "cursor:pointer" : ""}"><td class="tn">${esc(x.name)}${x.top && x.top.length ? ' <span class="fine">▾</span>' : ""}${x.status !== "covered" ? ` <span class="fine">${esc(x.status)}</span>` : ""}</td>
       <td class="ts">${x.status === "covered" ? splitBar(x.amz, x.qc, mx, 150) : '<span class="fine">not pulled yet</span>'}</td>
       <td class="num small" data-l="Amazon">${crc(x.amz)}</td>
       <td class="num small" data-l="Quick commerce">${crc(x.qc)}<span class="fine note">${[x.bl, x.ze, x.im].map(v => v == null ? "—" : v.toFixed(1)).join(" · ")}</span></td>
       <td data-l="Radar">${tpill(x.tier)}${x.rank ? `<span class="fine note">#${x.rank} of ${T.nSubRanked}</span>` : ""}</td>
-      <td class="small" data-l="Leader">${x.leader ? `${esc(x.leader)} <span class="fine">${x.lshare}%</span>` : "—"}</td>
+      <td class="small" data-l="Leader">${x.leader ? `${esc(x.leader)} <span class="fine">${x.lshare ?? "—"}%</span>` : "—"}</td>
       <td class="num small" data-l="Top 5 share">${x.top5 == null ? "—" : Math.round(x.top5) + "%"}</td>
-      <td class="num small" data-l="Growth YoY">${pct(x.yoy)}</td></tr>`).join("")}</tbody></table></div>
+      <td class="num small" data-l="Growth YoY">${pct(x.yoy)}</td></tr>
+      ${x.top && x.top.length ? `<tr class="sdet" id="sd-${ix}" hidden><td colspan="8"><div class="small" style="font-weight:600;margin-bottom:8px">Top brands on Amazon, ${esc(x.name)} <span class="fine">(${x.brands ?? "—"} brands selling)</span></div>
+        <div class="tbrands">${x.top.map((t, k) => `<div><span class="fine">${k + 1}</span> ${esc(t.b)}<div class="sharebar"><i style="width:${Math.min(100, t.s / x.top[0].s * 100)}%"></i></div><span class="small">${t.s}% · ${crc(t.cr)}</span></div>`).join("")}</div></td></tr>` : ""}`).join("")}</tbody></table></div>
     <p class="fine" style="margin-top:10px">Tap a sub-category for its top brands. Quick commerce is split Blinkit · Zepto · Instamart (₹ Cr).${c.qcCat ? ` A further ${crc(c.qcCat)} of quick commerce sits in this category but in Amazon categories outside these sub-categories; it counts in the totals above.` : ""}</p>
   </section>
   <section class="section alt"><div class="wrap">
@@ -865,6 +863,7 @@ async function treeCat(slugv) {
     ${Object.entries(grp).map(([k, L]) => `<div style="margin-top:12px"><div class="small" style="font-weight:600">${esc(k)} (${L.length})</div><div class="small muted">${L.map(x => esc(x.name) + (x.sub && x.sub !== x.name ? ` → ${esc(x.sub)}` : "")).join(", ")}</div></div>`).join("")}
     <p class="fine" style="margin-top:18px">${esc(T.note)}</p>
   </div></section>`;
+  document.querySelectorAll("tr.srow").forEach(tr => tr.onclick = () => { const d = document.getElementById("sd-" + tr.dataset.sx); if (d) d.hidden = !d.hidden; });
 }
 function category(slugv) {
   const c = catBySlug[slugv];
@@ -927,13 +926,13 @@ function competes(b) {
   const rows = c.subs.map(x => ({ x, s: x.screened.find(s => s.key === b.key) })).filter(r => r.s);
   if (!rows.length) return "";
   return `<section class="section wrap">
-    <p class="eyebrow">Where it competes</p><h2 class="h2">Its place in each market.</h2>
+    <p class="eyebrow">Where it competes · at screening, ${esc(b.asof)}</p><h2 class="h2">Its place in each market.</h2>
     <div class="tbl-wrap"><table>
       <thead><tr><th>Sub-category</th><th class="num">Market, ₹ cr/month</th><th class="num">Rank</th><th>Share of sales</th><th>Leader</th><th class="num">Market YoY*</th></tr></thead>
       <tbody>${rows.map(({x, s}) => `<tr><td>${esc(x.name)}</td><td class="num">${cr(x.revenue)}</td><td class="num">#${s.rank}</td>
         <td><div style="display:flex;align-items:center;gap:8px"><div class="sharebar" style="flex:1;max-width:160px"><i style="width:${Math.min(100, s.revShare / x.top[0].revShare * 100)}%"></i></div><span class="small">${s.revShare}%</span></div></td>
         <td>${esc(x.leader)} (${x.top[0].revShare}%)</td><td class="num">${pct(x.yoy)}</td></tr>`).join("")}</tbody></table></div>
-    <p class="fine" style="margin-top:10px">Amazon India, Helium 10 estimates. Share bars are relative to the sub-category leader. <a href="#/category/${c.slug}">See the full ${esc(c.name)} view ›</a></p>
+    <p class="fine" style="margin-top:10px">Amazon India, Helium 10 estimates pulled for this brand's screening (the inputs behind its scores), so market sizes can differ from the Categories pages, which use our later category pulls. Share bars are relative to the sub-category leader.${b.treeSlug ? ` <a href="#/cat/${b.treeSlug}">See ${esc(b.treeCat)} today ›</a>` : ""}</p>
   </section>`;
 }
 
@@ -1238,7 +1237,7 @@ async function radar() {
     const inside = r => lv === "cat" && r.subs ? `<div class="small" style="margin:4px 0 10px"><b>Sub-categories inside</b> (their own tiers, ranked among ${RJ.rows.length}):
         <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px">${r.subs.map(x => `<span class="pill ${x.tier === "Priority" ? "good" : "neutral"}" style="${x.tier === "Worth a look" ? "color:var(--accent)" : ""}">${esc(x.name)} · #${x.rank ?? "—"}</span>`).join("") || '<span class="muted">none scored</span>'}</div></div>` : "";
     const links = r => lv === "cat" ? `<div><a href="#/cat/${esc(r.slug)}">${esc(r.name)}: size, channels and aisles ›</a></div>`
-      : `<div><a href="#/cat/${esc(r.catSlug || "")}">${esc(r.cat || "")} ›</a></div>${(c => c ? `<div><a href="#/category/${esc(c.slug)}">Brands in ${esc(r.name)} ›</a></div>` : "")(CATS.find(c => c.subs.some(s => s.slug === r.slug)))}`;
+      : `<div><a href="#/cat/${esc(r.catSlug || "")}">${esc(r.cat || "")}: top brands by sub-category ›</a></div>`;
     document.getElementById("rtbl").innerHTML = `<p class="small muted" style="margin:16px 0 0">${L.length} ${L.length === 1 ? unitName[0] : unitName[1]}${rfil.cat ? ` in ${esc(rfil.cat)}` : rfil.sup ? ` in ${esc(rfil.sup)}` : ""}</p>
       <div class="tbl-wrap"><table class="cards rtable"><thead><tr><th class="num">#</th><th>${lv === "cat" ? "Category" : "Sub-category"}</th><th>Tier</th><th title="Six checks, left to right: ${short.join(", ")}">Six checks</th>
       <th>Size a month</th><th class="num">Brands</th><th class="num">Top brand's share</th><th class="num">Avg price</th><th class="num">Growth YoY</th></tr></thead>
