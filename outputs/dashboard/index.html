@@ -176,6 +176,9 @@ tr.rdet td { background: var(--bg-alt); font-size: 13px; }
 .sizebar { display: flex; align-items: center; gap: 8px; min-width: 150px; }
 .sizebar span { display: block; height: 8px; border-radius: 4px; background: var(--bar); }
 .sizebar span.qc { background: var(--chg); }
+.kdot { display: inline-block; width: 10px; height: 8px; border-radius: 4px; background: var(--bar); vertical-align: middle; }
+.kdot.qc { background: var(--chg); }
+.ttable td.tn, .tsub td.tn { font-weight: 600; }
 .sizebar em { font-style: normal; font-size: 13px; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .obars { display: grid; grid-template-columns: max-content 1fr 34px; gap: 6px 10px; align-items: center; max-width: 520px; padding: 6px 2px 10px; }
 .obars .t { height: 10px; background: var(--track); border-radius: 5px; position: relative; }
@@ -343,6 +346,14 @@ footer { border-top: 1px solid var(--hair); margin-top: 72px; padding: 22px 0 90
   .rtable .strip i { width: 16px; height: 38px; }
   .rtable .strip::after { bottom: 22.8px; }
   .rtable tr.rdet[hidden] { display: none; }
+  .ttable tr { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .ttable td.tn, .ttable td.ts { grid-column: 1 / -1; }
+  .tsub tr { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tsub td.tn, .tsub td.ts { grid-column: 1 / -1; }
+  .ttable .sizebar, .tsub .sizebar { min-width: 0; }
+  .tais tr { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tais td:nth-child(2) { grid-column: 1 / -1; order: -1; font-weight: 600; }
+  .ttable th .fine, .tsub th .fine { display: none; }
   .rtable tr.rdet { display: block; padding: 4px 16px 16px; background: var(--bg-alt); }
   .rtable tr.rdet td:first-child { display: none; }
   /* Sourcing */
@@ -717,19 +728,91 @@ const b0must = i => SCORED[0].checks[i].must;
 const cr = v => (v / 1e7).toLocaleString("en-IN", {maximumFractionDigits: v >= 1e8 ? 0 : 1});
 const pct = v => v == null ? "—" : (v > 0 ? "+" : "") + Math.round(v) + "%";
 function catTotals(c) { const rev = c.subs.reduce((a, x) => a + x.revenue, 0); return { rev, n: c.subs.length }; }
-function categoriesIndex() {
+let TJ = null;
+async function treeData() {
+  if (!TJ) { try { TJ = await (await fetch("tree.json", { cache: "no-cache" })).json(); } catch (e) { TJ = null; } }
+  return TJ;
+}
+const crc = v => v == null ? "—" : "₹" + (v >= 100 ? v.toFixed(0) : v.toFixed(v < 10 ? 1 : 0)) + " Cr";
+function splitBar(amz, qc, mx, w) {
+  const t = (amz || 0) + (qc || 0);
+  return `<div class="sizebar"><div style="display:flex;width:${Math.max(3, w * t / mx)}px">${amz ? `<span style="flex:${amz}"></span>` : ""}${qc ? `<span class="qc" style="flex:${qc}"></span>` : ""}</div><em>${crc(t)}</em></div>`;
+}
+const sizeKey = `<span class="fine" style="display:inline-flex;gap:14px;align-items:center"><span><i class="kdot"></i> Amazon</span><span><i class="kdot qc"></i> Quick commerce</span></span>`;
+async function categoriesIndex() {
+  app.innerHTML = `<section class="hero wrap"><p class="eyebrow">Categories</p><h1 class="headline">One tree.<br>Every channel.</h1></section><div class="wrap"><p class="muted">Loading…</p></div>`;
+  const T = await treeData();
+  if (location.hash.replace(/^#\/?/, "").split("/")[0] !== "categories") return;
+  const byC = T ? Object.fromEntries(T.cats.map(c => [c.slug, c])) : {};
+  const old = CATS.filter(c => c.brandKeys.length);
   app.innerHTML = `
-  <section class="hero wrap"><p class="eyebrow">Categories</p><h1 class="headline">Know the field.<br>Then judge the brand.</h1>
-    <p class="sub">Market size, growth and the leaders in every sub-category our brands compete in.</p></section>
-  <div class="wrap wide"><div class="tiles">${CATS.map(c => { const t = catTotals(c); return `
-    <a class="tile" href="#/category/${c.slug}" style="color:inherit;text-decoration:none;min-height:280px">
-      <div class="cat">${t.n} sub-categories</div>
-      <h3 class="name">${esc(c.name)}</h3>
-      <div class="kpis" style="grid-template-columns:repeat(2,1fr)"><div><b>₹${cr(t.rev)} cr</b><span>a month on Amazon, covered listings</span></div>
-        <div><b>${c.brandKeys.length}</b><span>brand${c.brandKeys.length > 1 ? "s" : ""} screened</span></div></div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap">${c.brandKeys.map(k => `<span class="pill neutral">${esc(byKey[k].name)}</span>`).join("")}</div>
-      <div class="foot"><span class="more">Explore the category ›</span></div>
-    </a>`; }).join("")}</div></div>`;
+  <section class="hero wrap"><p class="eyebrow">Categories</p><h1 class="headline">One tree.<br>Every channel.</h1>
+    <p class="sub">${T ? `${T.supers.length} super-categories, ${T.cats.length} categories, ${T.cats.reduce((a, c) => a + c.n, 0)} sub-categories. Amazon, Blinkit, Zepto and Instamart side by side, a month.` : "The category tree is not built yet."}</p></section>
+  ${T ? T.supers.map(S => { const cs = S.cats.map(k => byC[k]); const mx = Math.max(...cs.map(c => (c.amz || 0) + (c.qc || 0)), 1); return `
+  <section class="section wrap" style="padding-top:8px">
+    <p class="eyebrow">${S.n} sub-categories · Amazon ${crc(S.amz)} · quick commerce ${crc(S.qc)} a month</p>
+    <h2 class="h2">${esc(S.name)}</h2>
+    <div class="tbl-wrap" style="margin-top:14px"><table class="cards ttable"><thead><tr><th>Category</th><th>Size a month ${sizeKey}</th><th class="num">Amazon</th><th class="num">Blinkit</th><th class="num">Zepto</th><th class="num">Instamart</th><th class="num">Sub-categories</th></tr></thead>
+    <tbody>${cs.map(c => `<tr><td class="tn"><a href="#/cat/${c.slug}">${esc(c.name)}</a></td><td class="ts">${splitBar(c.amz, c.qc, mx, 150)}</td>
+      <td class="num small" data-l="Amazon">${crc(c.amz)}</td><td class="num small" data-l="Blinkit">${crc(c.bl)}</td><td class="num small" data-l="Zepto">${crc(c.ze)}</td><td class="num small" data-l="Instamart">${crc(c.im)}</td>
+      <td class="num small" data-l="Sub-categories">${c.covered}${c.covered < c.n ? ` <span class="fine">+${c.n - c.covered} wave 6</span>` : ""}</td></tr>`).join("")}</tbody></table></div>
+  </section>`; }).join("") : ""}
+  ${T ? `<section class="section alt"><div class="wrap">
+    <p class="eyebrow">Coverage</p><h2 class="h2">What is linked, and what is not.</h2>
+    <p class="muted">Quick commerce: ${crc(T.qcom.linked)} of ${crc(T.qcom.total)} a month is placed on the tree (${Math.round(T.qcom.linked / T.qcom.total * 100)}%). The largest unplaced aisles:</p>
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 18px">${T.qcom.unlinked.map(u => `<span class="pill neutral">${esc(u.p)}: ${esc(u.a)} · ${crc(u.cr)}</span>`).join("")}</div>
+    <p class="muted">The team's Amazon map (${T.team.total} sub-categories): ${Object.entries(T.team.status).map(([k, v]) => `${v} ${esc(k)}`).join(", ")}.</p>
+    <details style="margin-top:8px"><summary class="small">Out of scope</summary><div class="small muted" style="margin-top:8px">${Object.entries(T.team.oos).map(([k, v]) => `<div style="margin-bottom:6px"><b>${esc(k)}:</b> ${v.map(esc).join(", ")}</div>`).join("")}</div></details>
+    <p class="fine" style="margin-top:14px">${esc(T.note)}</p>
+  </div></section>` : ""}
+  ${old.length ? `<section class="section wrap"><p class="eyebrow">Screened brands' markets</p><h2 class="h2">Where our screened brands compete.</h2>
+  <div class="tiles" style="margin-top:18px">${old.map(c => { const t = catTotals(c); return `
+    <a class="tile" href="#/category/${c.slug}" style="color:inherit;text-decoration:none;min-height:0">
+      <div class="cat">${t.n} sub-categories</div><h3 class="name" style="font-size:22px">${esc(c.name)}</h3>
+      <div class="small muted">₹${cr(t.rev)} cr a month on Amazon, covered listings</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">${c.brandKeys.map(k => `<span class="pill neutral">${esc(byKey[k].name)}</span>`).join("")}</div>
+      <div class="foot"><span class="more">Explore ›</span></div></a>`; }).join("")}</div></section>` : ""}`;
+}
+async function treeCat(slugv) {
+  const T = await treeData();
+  const c = T && T.cats.find(x => x.slug === slugv);
+  if (!c) { app.innerHTML = `<div class="empty wrap"><p class="h3">Category not found.</p><p><a href="#/categories">See all categories ›</a></p></div>`; return; }
+  const subs = c.subs.slice().sort((a, b) => ((b.amz || 0) + (b.qc || 0)) - ((a.amz || 0) + (a.qc || 0)));
+  const mx = Math.max(...subs.map(x => (x.amz || 0) + (x.qc || 0)), 1);
+  const tot = (c.amz || 0) + (c.qc || 0);
+  const tpill = t => t ? `<span class="pill ${t === "Priority" ? "good" : "neutral"}" style="${t === "Worth a look" ? "color:var(--accent)" : ""}">${esc(t)}</span>` : "";
+  const grp = {}; c.team.forEach(x => (grp[x.status] = grp[x.status] || []).push(x));
+  app.innerHTML = `
+  <section class="hero wrap" style="padding-bottom:24px"><p class="eyebrow"><a class="eyelink" href="#/categories">Categories</a> · ${esc(c.super)}</p>
+    <h1 class="headline">${esc(c.name)}</h1>
+    <p class="sub">${crc(tot)} a month across Amazon and quick commerce, in ${c.covered} sub-categor${c.covered === 1 ? "y" : "ies"}${c.covered < c.n ? ` (+${c.n - c.covered} planned in wave 6)` : ""}.</p>
+    <div class="stats">
+      <div class="stat"><b>${crc(c.amz)}</b><span>Amazon</span></div>
+      <div class="stat"><b>${crc(c.bl)}</b><span>Blinkit</span></div>
+      <div class="stat"><b>${crc(c.ze)}</b><span>Zepto</span></div>
+      <div class="stat"><b>${crc(c.im)}</b><span>Instamart</span></div>
+    </div></section>
+  <section class="section wrap">
+    <p class="eyebrow">Sub-categories</p><h2 class="h2">Size, channel and score.</h2>
+    <div class="tbl-wrap" style="margin-top:14px"><table class="cards tsub"><thead><tr><th>Sub-category</th><th>Size a month ${sizeKey}</th><th class="num">Amazon</th><th class="num">Quick commerce<br><span class="fine">B · Z · I</span></th><th>Radar</th><th>Leader on Amazon</th><th class="num">Top 5 share</th><th class="num">Growth YoY</th></tr></thead>
+    <tbody>${subs.map(x => `<tr><td class="tn">${x.detail ? `<a href="#/category/${x.detail}">${esc(x.name)}</a>` : esc(x.name)}${x.status !== "covered" ? ` <span class="fine">${esc(x.status)}</span>` : ""}</td>
+      <td class="ts">${x.status === "covered" ? splitBar(x.amz, x.qc, mx, 150) : '<span class="fine">not pulled yet</span>'}</td>
+      <td class="num small" data-l="Amazon">${crc(x.amz)}</td>
+      <td class="num small" data-l="Quick commerce">${crc(x.qc)}<span class="fine note">${[x.bl, x.ze, x.im].map(v => v == null ? "—" : v.toFixed(1)).join(" · ")}</span></td>
+      <td data-l="Radar">${tpill(x.tier)}${x.rank ? `<span class="fine note">#${x.rank} of 123</span>` : ""}</td>
+      <td class="small" data-l="Leader">${x.leader ? `${esc(x.leader)} <span class="fine">${x.lshare}%</span>` : "—"}</td>
+      <td class="num small" data-l="Top 5 share">${x.top5 == null ? "—" : Math.round(x.top5) + "%"}</td>
+      <td class="num small" data-l="Growth YoY">${pct(x.yoy)}</td></tr>`).join("")}</tbody></table></div>
+    <p class="fine" style="margin-top:10px">Tap a sub-category for its top brands. Quick commerce is split Blinkit · Zepto · Instamart (₹ Cr).${c.qcCat ? ` A further ${crc(c.qcCat)} of quick commerce sits in this category but in Amazon categories outside these sub-categories; it counts in the totals above.` : ""}</p>
+  </section>
+  <section class="section alt"><div class="wrap">
+    <p class="eyebrow">Quick commerce</p><h2 class="h2">The aisles that feed it.</h2>
+    <div class="tbl-wrap" style="margin-top:14px"><table class="cards tais"><thead><tr><th>Platform</th><th>Aisle</th><th class="num">Into this category, a month</th><th class="num">Share of the aisle's placed sales</th></tr></thead>
+    <tbody>${c.aisles.map(a => `<tr><td class="small" data-l="Platform">${esc(a.p)}</td><td>${esc(a.a)}</td><td class="num small" data-l="A month">${crc(a.cr)}</td><td class="num small" data-l="Share of aisle">${Math.round(a.share * 100)}%</td></tr>`).join("") || `<tr><td colspan="4" class="muted small">No aisle sends 5% or more of its sales here.</td></tr>`}</tbody></table></div>
+    <p class="eyebrow" style="margin-top:36px">The team's Amazon map</p><h2 class="h2">${c.team.length} team sub-categories land here.</h2>
+    ${Object.entries(grp).map(([k, L]) => `<div style="margin-top:12px"><div class="small" style="font-weight:600">${esc(k)} (${L.length})</div><div class="small muted">${L.map(x => esc(x.name) + (x.sub && x.sub !== x.name ? ` → ${esc(x.sub)}` : "")).join(", ")}</div></div>`).join("")}
+    <p class="fine" style="margin-top:18px">${esc(T.note)}</p>
+  </div></section>`;
 }
 function category(slugv) {
   const c = catBySlug[slugv];
@@ -1097,12 +1180,13 @@ async function radar() {
 function route() {
   const h = location.hash.replace(/^#\/?/, "");
   const [page, arg] = h.split("/");
-  document.querySelectorAll("[data-nav]").forEach(a => a.setAttribute("aria-current", (a.dataset.nav === (page || "home") || (a.dataset.nav === "home" && page === "brand") || (a.dataset.nav === "categories" && page === "category")) ? "page" : "false"));
+  document.querySelectorAll("[data-nav]").forEach(a => a.setAttribute("aria-current", (a.dataset.nav === (page || "home") || (a.dataset.nav === "home" && page === "brand") || (a.dataset.nav === "categories" && (page === "category" || page === "cat"))) ? "page" : "false"));
   if (page === "brand") brand(arg);
   else if (page === "compare") compare(arg ? arg.split(",").filter(Boolean) : null);
   else if (page === "method") method();
   else if (page === "categories") categoriesIndex();
   else if (page === "category") category(arg);
+  else if (page === "cat") treeCat(arg);
   else if (page === "sourcing") sourcing();
   else if (page === "radar") radar();
   else if (page === "qcom") (arg ? qcomCat(arg) : qcomIndex());

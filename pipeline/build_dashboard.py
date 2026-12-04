@@ -9,6 +9,7 @@ screen_scoring_outputs.csv, embeds them as JSON in one self-contained HTML page 
 scripts), and writes it to outputs/dashboard/. Re-run after any rescore, then redeploy.
 """
 import json
+import re
 from pathlib import Path
 
 import pandas as pd
@@ -224,6 +225,59 @@ def radar_json():
                     "19 of 35 metrics have data; search, complaints, ads, D2C and quick-commerce growth are still blank. Festive window."}
 
 
+def tree_json(cats):
+    """The category tree (runs/_category_tree): super-category > category > sub-category with Amazon and quick
+    commerce side by side, Radar tier, and the quick-commerce aisles and team sub-categories behind each category."""
+    d = ROOT / "runs" / "_category_tree"
+    if not (d / "tree.csv").exists():
+        return None
+    t, c, s = pd.read_csv(d / "tree.csv"), pd.read_csv(d / "categories.csv"), pd.read_csv(d / "super_categories.csv")
+    am, tm = pd.read_csv(d / "qcom_aisle_map.csv"), pd.read_csv(d / "team_subcategory_map.csv")
+    sc = ROOT / "runs" / "_radar" / "radar_scores.csv"
+    rs = pd.read_csv(sc).set_index("subcategory") if sc.exists() else pd.DataFrame()
+    n = lambda v, k=2: None if pd.isna(v) else round(float(v), k)
+    old = {x["name"]: (g["slug"], x) for g in cats for x in g["subs"]}  # wave sub-category detail pages (top brands)
+    out_c = []
+    for r in c.itertuples():
+        subs = []
+        for x in t[t.category == r.category].itertuples():
+            o = old.get(x.sub_category)
+            q = rs.loc[x.sub_category] if x.sub_category in rs.index else None
+            subs.append({"name": x.sub_category, "status": x.status, "amz": n(x.amazon_cr), "bl": n(x.blinkit_cr),
+                         "ze": n(x.zepto_cr), "im": n(x.instamart_cr), "qc": n(x.qcom_cr),
+                         "tier": None if q is None else q.tier, "rank": None if q is None else n(q["rank"], 0),
+                         "cleared": None if q is None else n(q.checks_cleared, 0),
+                         "leader": o[1]["leader"] if o else None, "lshare": o[1]["top"][0]["revShare"] if o and o[1]["top"] else None,
+                         "top5": o[1]["top5"] if o else None, "brands": o[1]["brands"] if o else None,
+                         "yoy": o[1]["yoy"] if o else None, "detail": o[0] if o else None,
+                         "team": None if pd.isna(x.team_subcategories) else x.team_subcategories})
+        a = am[am.split.fillna("").str.contains(re.escape(r.category) + r" \d", regex=True)].copy()
+        a["share"] = a.split.str.extract(re.escape(r.category) + r" (\d+)%")[0].astype(float) / 100
+        a["cr"] = a.mapped_cr * a.share
+        a = a.sort_values("cr", ascending=False)
+        team = tm[tm.category == r.category]
+        out_c.append({"name": r.category, "slug": slug(r.category), "super": r.super_category, "n": int(r.sub_categories),
+                      "covered": int(r.covered), "amz": n(r.amazon_cr), "bl": n(r.blinkit_cr), "ze": n(r.zepto_cr),
+                      "im": n(r.instamart_cr), "qc": n(r.qcom_cr), "qcCat": n(r.qcom_category_only_cr),
+                      "aisles": [{"p": x.platform, "a": x.aisle, "share": n(x.share, 3), "cr": n(x.cr)} for x in a.itertuples()],
+                      "team": [{"name": x.team_subcategory, "status": x.status, "sub": None if pd.isna(x.sub_category) else x.sub_category}
+                               for x in team.itertuples()],
+                      "subs": subs})
+    oos = tm[tm.status == "out of scope"]
+    sup = [{"name": r.super_category, "slug": slug(r.super_category), "amz": n(r.amazon_cr), "qc": n(r.qcom_cr),
+            "n": int(r.sub_categories), "cats": [x["slug"] for x in out_c if x["super"] == r.super_category]} for r in s.itertuples()]
+    unl = am.assign(un=am.sales_cr - am.mapped_cr.fillna(0)).sort_values("un", ascending=False)
+    return {"supers": sup, "cats": out_c,
+            "qcom": {"total": n(am.sales_cr.sum()), "linked": n(am.mapped_cr.sum()),
+                     "unlinked": [{"p": x.platform, "a": x.aisle, "cr": n(x.un)} for x in unl.head(12).itertuples()]},
+            "team": {"total": len(tm), "status": tm.status.value_counts().to_dict(),
+                     "oos": oos.groupby("amazon_category").team_subcategory.apply(list).to_dict()},
+            "note": "Amazon: Helium 10 Black Box, our sub-category pulls (listings selling 5-50+ a month), 30 days to 26 Nov-2 Dec 2026. "
+                    "Quick commerce: GobbleCube, Sep-Oct 2026 monthly average at selling price; each product matched to an Amazon "
+                    "category by name, then to our sub-category (or only to a category when its Amazon category is outside our "
+                    "sub-categories). Team sub-categories: CH dashboard, 'Sub Categories Updated' (281)."}
+
+
 def main():
     data = [{**load(b), **customer_quality(b)} for b in BRANDS]
     changes = []
@@ -248,6 +302,10 @@ def main():
     if rj:
         (OUT / "radar.json").write_text(json.dumps(rj, ensure_ascii=False, separators=(",", ":")))
         print(f"wrote radar.json ({len(rj['rows'])} sub-categories)")
+    tj = tree_json(cats)
+    if tj:
+        (OUT / "tree.json").write_text(json.dumps(tj, ensure_ascii=False, separators=(",", ":")))
+        print(f"wrote tree.json ({len(tj['supers'])} super-categories, {len(tj['cats'])} categories)")
     qj = qcom_json()
     if qj:
         (OUT / "qcom.json").write_text(json.dumps(qj, ensure_ascii=False, separators=(",", ":")))

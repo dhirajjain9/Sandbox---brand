@@ -29,8 +29,7 @@ PLATFORMS = ["Blinkit", "Zepto", "Instamart"]
 # super-category -> category -> our sub-categories (waves 1-4; wave 6 planned ones marked in WAVE6 below)
 TREE = {
     "Kitchen & Dining": {
-        "Cookware & Bakeware": ["Cookware Sets", "Kadhais & Woks", "Pressure Cookers", "Tawas & Griddles", "Bakeware",
-                                "Gas Stoves"],
+        "Cookware & Bakeware": ["Cookware Sets", "Kadhais & Woks", "Pressure Cookers", "Tawas & Griddles", "Bakeware"],
         "Tableware & Drinkware": ["Dinner Sets", "Serveware", "Cutlery", "Glasses", "Mugs"],
         "Kitchen Tools": ["Kitchen Tools & Utensils", "Choppers & Graters", "Kitchen Knives"],
         "Kitchen Storage": ["Kitchen Storage Containers", "Spice Racks & Organisers"],
@@ -39,17 +38,20 @@ TREE = {
     "Home Appliances": {
         "Food Prep Appliances": ["Mixer Grinders", "Hand Blenders", "Juicers"],
         "Cooking & Beverage Appliances": ["Air Fryers", "Oven Toaster Grills", "Toasters", "Sandwich Makers", "Rice Cookers",
-                                          "Induction Cooktops", "Electric Kettles", "Coffee Makers", "Microwave Ovens"],
+                                          "Induction Cooktops", "Gas Stoves", "Electric Kettles", "Coffee Makers",
+                                          "Microwave Ovens"],
         "Large Kitchen Appliances": ["Kitchen Chimneys"],
         "Fans, Heating & Cooling": ["Ceiling Fans", "Table & Pedestal Fans", "Room Heaters", "Water Heaters / Geysers",
                                     "Air Coolers"],
         "Air & Water Purification": ["Air Purifiers", "Water Purifiers", "Humidifiers & Dehumidifiers"],
         "Floor & Garment Care": ["Vacuum Cleaners", "Irons"],
     },
-    "Furnishing & Decor": {
+    "Furnishings": {
         "Bedding": ["Bedsheets", "Blankets & Dohars", "Comforters & Quilts", "Pillows", "Mattress Protectors", "Mattresses"],
         "Bath & Table Linen": ["Bath Towels", "Table Linen"],
         "Curtains, Rugs & Covers": ["Curtains", "Carpets & Rugs", "Doormats", "Cushion Covers", "Sofa Covers"],
+    },
+    "Home Improvement & Decor": {
         "Home Decor": ["Wall Decor", "Showpieces & Figurines", "Vases", "Clocks", "Photo Frames", "Decorative Trays & Bowls",
                        "Artificial Flowers", "Candles", "Wallpaper & Wall Stickers"],
         "Lighting": ["LED Bulbs", "Ceiling Lights", "Wall Lamps", "Table Lamps", "Decorative Lamps", "LED Strips",
@@ -57,8 +59,6 @@ TREE = {
         "Festive, Party & Gifting": ["Party Decorations", "Gift Hampers"],
         "Pooja": ["Deity Idols & Frames", "Incense & Dhoop", "Pooja Lamps, Diyas & Bells", "Pooja Mandir & Chowki",
                   "Pooja Supplies", "Pooja Thalis & Sets"],
-    },
-    "Home Care & Improvement": {
         "Cleaning Tools": ["Brooms & Dustpans", "Mops & Mopping Supplies", "Squeegees & Wipers", "Scrubs, Sponges & Brushes",
                            "Cleaning Cloths & Dusters", "Cleaning Gloves", "Buckets & Bowls"],
         "Household Consumables & Waste": ["Tissues & Paper Towels", "Foil, Cling Wrap & Baking Paper", "Garbage Bags",
@@ -71,8 +71,6 @@ TREE = {
         "Hardware, Tools & Electricals": ["Cabinet & Furniture Hardware", "Door Hardware & Locks", "Kitchen Fixtures",
                                           "Home Safety & Security", "Hand Tools & Tool Kits", "Power Tools", "Ladders",
                                           "Paint & Painting Tools", "Extension Boards", "Electrical Accessories"],
-    },
-    "Furniture & Outdoor": {
         "Furniture": ["Study Tables & Laptop Desks", "Study & Office Chairs", "Bean Bags & Poufs", "Side, Coffee & End Tables",
                       "Stools & Folding Chairs", "Kids' Furniture", "Hallway & Entryway Furniture",
                       "Bathroom Cabinets & Furniture", "Kitchen Trolleys & Carts", "Balcony & Outdoor Furniture"],
@@ -224,6 +222,25 @@ def team_links(a, t):
     return m.reindex(columns=cols)
 
 
+def leaf_categories(team):
+    """Amazon leaf -> tree category, through the team sub-category it sits under (deepest node first)."""
+    on = team[team.category.notna() & (team.category != "Out of scope")]
+    cat = {_norm(r.team_subcategory): r.category for r in on.itertuples()}
+    paths = {}
+    for f, lc, pc in ((LEAF_MAP, "amazon_leaf", "path"), ("runs/_taxonomy/amazon_leaves.csv", "amazon_leaf", "amazon_path")):
+        d = pd.read_csv(f)
+        for leaf, path in zip(d[lc], d[pc]):
+            if isinstance(path, str) and path:
+                paths.setdefault(leaf, path)
+    out = {}
+    for leaf in set(paths) | set(pd.read_csv("runs/_taxonomy/amazon_leaves.csv").amazon_leaf):
+        for n in [leaf] + list(reversed(str(paths.get(leaf, "")).split(" > "))):
+            if _norm(n) in cat:
+                out[leaf] = cat[_norm(n)]
+                break
+    return pd.Series(out)
+
+
 def main():
     from pipeline.subcat_radar import load_amazon, load_qcom
     os.makedirs(OUT, exist_ok=True)
@@ -250,6 +267,14 @@ def main():
     # quick commerce: product level -> our sub-category; aisle level -> categories
     _, cov, _, p = load_qcom(a, products=True)
     p = p.merge(t[["sub_category", "category", "super_category"]], on="sub_category", how="left")
+    p["link"] = np.where(p.sub_category.notna(), "sub-category", None)
+    # category-level fallback: a product matched to an Amazon leaf outside our sub-categories (container lids, saucepans)
+    # goes to the category of the team sub-category its leaf sits under in Amazon's tree
+    lc = leaf_categories(team)
+    fb = p.category.isna() & p.method.isin(["rule", "model"]) & p.amazon_leaf.isin(lc.index)
+    p.loc[fb, "category"] = p.loc[fb, "amazon_leaf"].map(lc)
+    p.loc[fb, "super_category"] = p.loc[fb, "category"].map(t.drop_duplicates("category").set_index("category").super_category)
+    p.loc[fb, "link"] = "category (Amazon leaf outside our sub-categories)"
     aisle = p.groupby(["Platform", "Category"]).agg(products=("Product ID", "size"), sales_cr=("sales", "sum")).reset_index()
     aisle["sales_cr"] /= 1e7
     m = p[p.category.notna()].groupby(["Platform", "Category", "category"]).sales.sum().reset_index()
@@ -274,6 +299,13 @@ def main():
            .agg(sub_categories=("sub_category", "size"), covered=("status", lambda s: (s == "covered").sum()),
                 amazon_cr=("amazon_cr", "sum"), blinkit_cr=("blinkit_cr", "sum"), zepto_cr=("zepto_cr", "sum"),
                 instamart_cr=("instamart_cr", "sum"), qcom_cr=("qcom_cr", "sum"), total_cr=("total_cr", "sum")).reset_index())
+    # quick commerce per category from products: sub-category links plus category-only links
+    pc = p[p.category.notna()].pivot_table(index="category", columns="Platform", values="sales", aggfunc="sum") / 1e7
+    for pl in PLATFORMS:
+        cat[pl.lower() + "_cr"] = cat.category.map(pc[pl]) if pl in pc else np.nan
+    cat["qcom_cr"] = cat[[pl.lower() + "_cr" for pl in PLATFORMS]].sum(axis=1, min_count=1)
+    cat["qcom_category_only_cr"] = cat.category.map(p[p.link.astype(str).str.startswith("category")].groupby("category").sales.sum() / 1e7)
+    cat["total_cr"] = cat[["amazon_cr", "qcom_cr"]].sum(axis=1, min_count=1)
     cat["qcom_aisles"] = cat.category.map(al)
     tc = team.groupby("category").size()
     cat["team_subcategories"] = cat.category.map(tc).fillna(0).astype(int)
@@ -287,8 +319,8 @@ def main():
     rnd(sup).to_csv(os.path.join(OUT, "super_categories.csv"), index=False)
     team.to_csv(os.path.join(OUT, "team_subcategory_map.csv"), index=False)
     rnd(aisle).to_csv(os.path.join(OUT, "qcom_aisle_map.csv"), index=False)
-    p.assign(sales_cr=p.sales / 1e7)[["Platform", "Product ID", "name", "Category", "amazon_leaf", "method", "sub_category",
-                                      "category", "super_category", "sales_cr"]].rename(
+    p.assign(sales_cr=p.sales / 1e7)[["Platform", "Product ID", "name", "Category", "amazon_leaf", "method", "link",
+                                      "sub_category", "category", "super_category", "sales_cr"]].rename(
         columns={"Category": "aisle"}).round({"sales_cr": 4}).to_csv(os.path.join(OUT, "qcom_products.csv.gz"), index=False)
 
     print(f"tree: {len(sup)} super-categories, {len(cat)} categories, {len(t)} sub-categories "
@@ -298,7 +330,7 @@ def main():
         print("UNPLACED:", list(team.loc[team.link == "UNPLACED", "team_subcategory"]))
     q_tot = aisle.sales_cr.sum()
     print(f"quick commerce: Rs {q_tot:.0f} Cr a month in {len(aisle)} aisles; on the tree Rs {aisle.mapped_cr.sum():.0f} Cr "
-          f"({aisle.mapped_cr.sum() / q_tot:.0%})")
+          f"({aisle.mapped_cr.sum() / q_tot:.0%}; sub-category level Rs {p.loc[p.link == 'sub-category', 'sales'].sum() / 1e7:.0f} Cr)")
     print(sup.to_string(index=False))
 
 

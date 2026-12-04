@@ -38,7 +38,8 @@ import pandas as pd
 from pipeline.category_groups import QCOM_TO_GROUP
 
 QCOM_SRC = "data/raw/gobblecube/rca_JulOct.csv.gz"
-BB_GLOBS = ["data/raw/helium10/wave1/**/*.csv", "data/raw/helium10/wave2/**/*.csv", "data/raw/sourcing/**/*.csv",
+BB_GLOBS = ["data/raw/helium10/wave1/**/*.csv", "data/raw/helium10/wave2/**/*.csv", "data/raw/helium10/wave3/**/*.csv",
+            "data/raw/helium10/wave4/**/*.csv", "data/raw/sourcing/**/*.csv",
             "data/raw/helium10/*blackbox*.csv", "data/raw/helium10/*/bb_*.csv"]
 KEEPA = "runs/_taxonomy/keepa_in_tree.jsonl"
 WAVES = "runs/_target/master_list_waves.csv"
@@ -151,10 +152,11 @@ LEAF_RULES = [
 
 
 # Product kinds with no Amazon leaf in the pulled data yet: never force a model match.
-AWAIT_RULE = (r"\b(?:balloons?|diyas?|deepak|rangoli|gulal|abir|pichkari|fairy lights?|string lights?|led batten|tube ?lights?|"
-              r"bandhanwar|ladi|jhalar|kulhad|kulhar|kullad|lantern|bath(?:room)? mugs?|pendant lights?|ceiling lights?|"
-              r"hanging lights?|chandeliers?|jhoomar|egg boilers?|curtain\\b.*\\blights?|mixing bowls?|tds|gift (?:box|hamper|set)|hampers?|"
-              r"(?:basket|foot|volley|cricket|tennis) ?balls?|rackets?|racquets?|shuttlecocks?|stumps|skipping ropes?)\b")
+# (4 Dec 2026: waves 1-4 are pulled, so diyas, fairy lights, ceiling lights, hampers, balloons etc. now have Amazon leaves
+# and go to the model; only kinds still without a leaf stay here.)
+AWAIT_RULE = (r"\b(?:egg boilers?|(?:basket|foot|volley|cricket|tennis) ?balls?|rackets?|racquets?|shuttlecocks?|stumps|"
+              r"skipping ropes?)\b")
+LAST_WAVE_PULLED = 4   # products from aisles of waves up to this one are "Unmatched" when low-confidence, not "Awaiting"
 
 
 def _bb_files():
@@ -292,7 +294,7 @@ def assign(u, vec, clf, iso, lv):
         leaf[hit], method[hit], conf[hit] = OUT_OF_SCOPE, "out_of_scope", 1.0
     wv = u.platform_category.map(wave_of_category()).fillna(4).astype(int)
     hit = (method == "") & names.str.contains(AWAIT_RULE, case=False, regex=True)
-    leaf[hit] = np.where(wv[hit] > 1, "Awaiting wave " + wv[hit].astype(str), UNMATCHED)
+    leaf[hit] = np.where(wv[hit] > LAST_WAVE_PULLED, "Awaiting wave " + wv[hit].astype(str), UNMATCHED)
     method[hit] = "unmatched"
     known = set(lv.amazon_leaf)
     for lab, rx in LEAF_RULES:
@@ -313,7 +315,7 @@ def assign(u, vec, clf, iso, lv):
     oos = todo & leaf.map(scope).eq(False) & (conf >= THRESHOLD)
     leaf[oos], method[oos] = OUT_OF_SCOPE, "out_of_scope"
     low = todo & (conf < THRESHOLD)
-    leaf[low] = np.where(wv[low] > 1, "Awaiting wave " + wv[low].astype(str), UNMATCHED)
+    leaf[low] = np.where(wv[low] > LAST_WAVE_PULLED, "Awaiting wave " + wv[low].astype(str), UNMATCHED)
     method[low] = "unmatched"
     u = u.assign(amazon_leaf=leaf, confidence=conf, method=method, wave=wv)
     u["model_guess"] = ""

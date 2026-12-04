@@ -1,8 +1,8 @@
-# Category tree (DRAFT for sign-off, 4 Dec 2026)
+# Category tree (set by the user, 4 Dec 2026)
 
 Built by `python -m pipeline.category_tree` (tree itself = `TREE` in `pipeline/category_tree.py`).
 
-**Levels:** 5 super-categories > 27 categories > 137 sub-categories. The sub-categories are our 123 Black Box
+**Levels:** 4 super-categories (Kitchen & Dining, Home Appliances, Furnishings, Home Improvement & Decor) > 27 categories > 137 sub-categories. The sub-categories are our 123 Black Box
 sub-categories (waves 1-4) plus 14 planned in wave 6. Sub-category is the working unit: Radar scores, brand pulls and
 quick commerce all attach there.
 

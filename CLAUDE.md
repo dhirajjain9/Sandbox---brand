@@ -67,6 +67,19 @@ Price Resilience re-weighted (user decision, 3 Dec; WEIGHT_OVERRIDES): 4a 0.30, 
 Economics redesigned (user decision, 3 Dec; WEIGHT_OVERRIDES + METRIC_OVERRIDES): price (6a) and weight (6c) cancelled out (scores correlate -0.8). Now 6a = ticket size, band score (100 for average price Rs 500-3,000, log-linear to 0 at Rs 150 and Rs 10,000, Fixed 0-100), weight 0.20; 6c = freight burden, kg per Rs 1,000 of price (lower better, Rank), 0.25; 6b damage/returns 0.30 and 6d ad intensity 0.25 still blank, so today 44% / 56%. The filled workbook carries it (Calc 6a band formula, CT_Raw_to_Mid rows, 6c input as the ratio); radar_inputs keeps raw 6a_asp / 6c_kg. Repeat purchase is a known gap, left out.
 Current run (123 sub-categories incl. 11 Gardening): Priority 6 (Bedsheets, Flasks & Thermos, Table Linen, Electric Kettles, Candles, Pillows), Worth a look 11, Low priority 105, below size gate 1 (Grow Kits); Price Resilience cleared by 40, Economics by 68 (was 32).
 
+## Category tree (set by the user, 4 Dec 2026)
+
+`pipeline/category_tree.py` (TREE) -> `runs/_category_tree/`; dashboard Categories page (`tree.json`, #/cat/<slug>).
+4 super-categories "the way we have always defined it": Kitchen & Dining (5 categories), Home Appliances (6; Gas Stoves
+under Cooking & Beverage Appliances), Furnishings (3: Bedding, Bath & Table Linen, Curtains, Rugs & Covers), Home
+Improvement & Decor (13: decor, lighting, festive, pooja, cleaning, consumables, bathroom, laundry, storage, hardware,
+furniture, plants, garden care). 27 categories, 137 sub-categories (our 123 + 14 wave 6). The team's 281 Amazon
+sub-categories (CH dashboard 'Sub Categories Updated') are placed on it (team_subcategory_map.csv: by revenue in our
+pulls, else MANUAL; out of scope = craft, white goods, fresh flowers, niche). Quick commerce: product -> Amazon leaf ->
+sub-category, or category-only when the leaf is outside our sub-categories; qcom_aisle_map.csv splits each of the 72
+aisles across categories. Out-of-scope aisles: stationery, sports, bags, clothing, chargers, personal care, luggage.
+Rebuild after a new pull: qcom_to_amazon, subcat_radar, category_tree, build_dashboard.
+
 ## Sourcing universe (the team's brand list)
 
 `runs/_sourcing/universe.csv`, from the team's CH dashboard workbook (`data/raw/sourcing/`, gitignored):
