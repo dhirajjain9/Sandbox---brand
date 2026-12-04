@@ -210,6 +210,17 @@ tr.rdet td { background: var(--bg-alt); font-size: 13px; }
 .gchip.w em { color: var(--accent); }
 .gchip[aria-pressed="true"] { border-color: var(--ink); }
 @media (max-width: 900px) { .rglance { grid-template-columns: repeat(2, minmax(0, 1fr)); } .gchip span { white-space: normal; } }
+.ovsteps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 20px; }
+.ovstep { display: flex; flex-direction: column; gap: 6px; background: var(--tile); border-radius: 18px; padding: 20px; color: inherit; text-decoration: none; border: 2px solid transparent; }
+.ovstep:hover { border-color: var(--line); }
+.ovstep .ovn { width: 26px; height: 26px; border-radius: 50%; background: var(--ink); color: var(--bg); font-size: 13px; font-weight: 700; display: grid; place-items: center; }
+.ovstep h3 { margin: 6px 0 0; font-size: 19px; }
+.ovstep b { font-size: 20px; line-height: 1.25; }
+.ovstep p { margin: 0; font-size: 14px; color: var(--ink-2); flex: 1; }
+.ovhunt { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 18px; }
+.ovp { display: flex; flex-wrap: wrap; gap: 6px; }
+@media (max-width: 900px) { .ovsteps { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ovhunt { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .ovsteps { grid-template-columns: 1fr; } }
 .stiles { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 18px; }
 .stiles .f { background: var(--tile); border-radius: 16px; padding: 14px 16px; cursor: pointer; border: 2px solid transparent; }
 .stiles .f[aria-pressed="true"] { border-color: var(--ink); }
@@ -393,7 +404,7 @@ footer { border-top: 1px solid var(--hair); margin-top: 72px; padding: 22px 0 90
 <header class="gnav"><div class="wrap wide">
   <a class="mark" href="#/">Brand Fit Screen</a>
   <nav aria-label="Main">
-    <a href="#/" data-nav="home">Brands</a>
+    <a href="#/brands" data-nav="brands">Brands</a>
     <a href="#/categories" data-nav="categories">Categories</a>
     <a href="#/radar" data-nav="radar">Radar</a>
     <a href="#/sourcing" data-nav="sourcing">Sourcing</a>
@@ -630,7 +641,7 @@ function cqSection(b) {
 
 function brand(key) {
   const b = byKey[key];
-  if (!b) { app.innerHTML = `<div class="empty wrap"><p class="h3">Brand not found.</p><p><a href="#/">See all brands ›</a></p></div>`; return; }
+  if (!b) { app.innerHTML = `<div class="empty wrap"><p class="h3">Brand not found.</p><p><a href="#/brands">See all brands ›</a></p></div>`; return; }
   if (!b.checks.length) { screeningPage(b); return; }
   const peers = DATA.filter(x => x.super === b.super && x.key !== b.key && x.checks.length);
   app.innerHTML = `
@@ -766,7 +777,7 @@ async function treeData() {
   if (!TJ) { try { TJ = await (await fetch("tree.json", { cache: "no-cache" })).json(); } catch (e) { TJ = null; } }
   return TJ;
 }
-const crc = v => v == null ? "—" : "₹" + (v >= 100 ? v.toFixed(0) : v.toFixed(v < 10 ? 1 : 0)) + " Cr";
+const crc = v => v == null ? "—" : "₹" + (v >= 100 ? Math.round(v).toLocaleString("en-IN") : v.toFixed(v < 10 ? 1 : 0)) + " Cr";
 function splitBar(amz, qc, mx, w) {
   const t = (amz || 0) + (qc || 0);
   return `<div class="sizebar"><div style="display:flex;width:${Math.max(3, w * t / mx)}px">${amz ? `<span style="flex:${amz}"></span>` : ""}${qc ? `<span class="qc" style="flex:${qc}"></span>` : ""}</div><em>${crc(t)}</em></div>`;
@@ -1259,11 +1270,75 @@ async function radar() {
   document.getElementById("rsort").onchange = e => { rfil.sort = e.target.value; draw(); };
 }
 
+/* Overview (the Brand Fit Screen landing page): the four steps from market to brand, with headline numbers */
+async function overview() {
+  app.innerHTML = `<section class="hero wrap"><p class="eyebrow">Brand Fit Screen</p><h1 class="headline">From market<br>to brand.</h1></section><div class="wrap"><p class="muted">Loading…</p></div>`;
+  const loadRJ = async () => { if (!RJ) { try { RJ = await (await fetch("radar.json", { cache: "no-cache" })).json(); } catch (e) { RJ = { outs: [], rows: [], cats: [] }; } } return RJ; };
+  const loadSJ = async () => { if (!SJ) { try { const j = await (await fetch("sourcing.json", { cache: "no-cache" })).json(); SJ = j.rows.map(r => Object.fromEntries(j.cols.map((c, i) => [c, r[i]]))); SJ.note = j.note; } catch (e) { SJ = []; } } return SJ; };
+  const [T, R, S] = await Promise.all([treeData(), loadRJ(), loadSJ()]);
+  if (location.hash.replace(/^#\/?/, "").split("/")[0] !== "") return;
+  const amz = T ? T.supers.reduce((a, x) => a + (x.amz || 0), 0) : 0, qc = T ? T.supers.reduce((a, x) => a + (x.qc || 0), 0) : 0;
+  const nSub = T ? T.cats.reduce((a, c) => a + c.n, 0) : 0;
+  const cats = R.cats || [], subs = R.rows || [];
+  const top = (L, t) => L.filter(r => r.tier === t).sort((a, b) => a.rank - b.rank);
+  const tgt = S.filter(r => r.status === "Part of existing list" || r.status === "New").length, nNew = S.filter(r => r.status === "New").length;
+  const fit = DATA.filter(b => b.tier === "FIT").length, nofit = DATA.filter(b => b.tier === "NO FIT").length;
+  const recent = DATA.slice().sort((a, b) => b.asof.localeCompare(a.asof));
+  const catPill = (r, t) => `<a class="pill ${t === "Priority" ? "good" : "neutral"}" href="#/cat/${esc(r.catSlug || r.slug)}" style="text-decoration:none;${t === "Worth a look" ? "color:var(--accent)" : ""}">${esc(r.name)}<span class="fine" style="margin-left:6px">#${r.rank}</span></a>`;
+  const hunt = (L, label, n) => { const p = top(L, "Priority"), w = top(L, "Worth a look");
+    return `<div class="ovh"><div class="small" style="font-weight:600;margin-bottom:8px">${label} <span class="fine">ranked among ${n}</span></div>
+      ${p.length ? `<div class="fine" style="margin:0 0 6px">Priority</div><div class="ovp">${p.map(r => catPill(r, "Priority")).join("")}</div>` : ""}
+      ${w.length ? `<div class="fine" style="margin:10px 0 6px">Worth a look</div><div class="ovp">${w.map(r => catPill(r, "Worth a look")).join("")}</div>` : ""}
+      ${!p.length && !w.length ? '<div class="muted small">None yet.</div>' : ""}</div>`; };
+  const step = (n, href, title, big, line, more) => `<a class="ovstep" href="${href}"><span class="ovn">${n}</span><h3>${title}</h3><b>${big}</b><p>${line}</p><span class="more">${more} ›</span></a>`;
+  app.innerHTML = `
+  <section class="hero wrap"><p class="eyebrow">Brand Fit Screen</p><h1 class="headline">From market<br>to brand.</h1>
+    <p class="sub">One dataset, four steps: size every home category across Amazon and quick commerce, score where to hunt, line up the brands, then screen each one to FIT or NO FIT.</p>
+    <div class="stats">
+      <div class="stat"><b>${crc(amz + qc)}</b><span>home market a month, Amazon + quick commerce</span></div>
+      <a class="stat" href="#/categories" style="color:inherit"><b>${T ? T.cats.length : "—"}</b><span>categories ›</span></a>
+      <a class="stat" href="#/sourcing" style="color:inherit"><b>${S.length ? S.length.toLocaleString("en-IN") : "—"}</b><span>brands above ₹1 Cr ›</span></a>
+      <a class="stat" href="#/brands" style="color:inherit"><b>${DATA.length}</b><span>brands screened ›</span></a>
+    </div></section>
+  <section class="section wrap wide" style="padding-top:8px">
+    <p class="eyebrow">How it fits together</p><h2 class="h2">Market, radar, brands, verdict.</h2>
+    <div class="ovsteps">
+      ${step(1, "#/categories", "Categories", `${crc(amz)} + ${crc(qc)}`, `Amazon + quick commerce a month, on one tree: ${T ? T.supers.length : 4} super-categories, ${T ? T.cats.length : 27} categories, ${nSub} sub-categories.`, "See the tree")}
+      ${step(2, "#/radar", "Radar", `${top(cats, "Priority").length + top(cats, "Worth a look").length} categories · ${top(subs, "Priority").length + top(subs, "Worth a look").length} sub-categories`, `worth hunting in (Priority or Worth a look), out of ${cats.length} and ${subs.length} scored on the team's six checks.`, "Where to hunt")}
+      ${step(3, "#/sourcing", "Sourcing", `${tgt.toLocaleString("en-IN")} target brands`, `of the team's ${S.length.toLocaleString("en-IN")} above ₹1 Cr ARR (${nNew.toLocaleString("en-IN")} new), with our own Amazon and quick-commerce figures.`, "Who to call")}
+      ${step(4, "#/brands", "Brand Fit Screen", `${fit} FIT · ${nofit} NO FIT`, `${DATA.length} brands screened on 49 signals and six checks, each placed on the category tree.`, "See the verdicts")}
+    </div>
+  </section>
+  <section class="section alt"><div class="wrap wide">
+    <p class="eyebrow">Where to hunt now</p><h2 class="h2">The Radar's shortlist.</h2>
+    <div class="ovhunt">${hunt(cats, "Categories", cats.length)}${hunt(subs.map(r => ({ ...r, catSlug: r.catSlug })), "Sub-categories", subs.length)}</div>
+    <p class="fine" style="margin-top:12px">Each level is ranked within itself. Tap a name for its category page. <a href="#/radar">Full Radar ›</a></p>
+  </div></section>
+  ${T ? `<section class="section wrap wide">
+    <p class="eyebrow">The market</p><h2 class="h2">Four super-categories.</h2>
+    <div class="tiles" style="margin-top:18px">${T.supers.map(x => { const cs = cats.filter(c => c.super === x.name).sort((a, b) => a.rank - b.rank); const b = DATA.filter(d => d.super === x.name).length; return `
+      <a class="tile" href="#/categories" style="color:inherit;text-decoration:none;min-height:0">
+        <div class="cat">${x.cats.length} categories · ${x.n} sub-categories</div><h3 class="name" style="font-size:22px">${esc(x.name)}</h3>
+        <div style="margin-top:6px">${splitBar(x.amz, x.qc, Math.max(...T.supers.map(y => (y.amz || 0) + (y.qc || 0))), 150)}</div>
+        <div class="small muted" style="margin-top:8px">Amazon ${crc(x.amz)} · quick commerce ${crc(x.qc)} a month</div>
+        ${cs.length ? `<div class="small" style="margin-top:10px">Best on the Radar: <b>${esc(cs[0].name)}</b> <span class="fine">${esc(cs[0].tier)}, #${cs[0].rank}</span></div>` : ""}
+        <div class="fine" style="margin-top:6px">${b} brand${b === 1 ? "" : "s"} screened</div></a>`; }).join("")}</div>
+  </section>` : ""}
+  <section class="section wrap wide">
+    <p class="eyebrow">Latest verdicts</p><h2 class="h2">Brands screened.</h2>
+    <div class="tiles" style="margin-top:18px">${recent.slice(0, 6).map(b => `
+      <a class="tile" href="#/brand/${b.key}" style="color:inherit;text-decoration:none;min-height:0">
+        <div class="cat">${esc(b.treeCat || b.group)}</div><h3 class="name" style="font-size:22px">${esc(b.name)}</h3>
+        <div>${tierPill(b)}</div><p class="why" style="margin-top:12px">${esc(b.why)}</p><div class="fine">Screened ${esc(b.asof)}</div></a>`).join("")}</div>
+    <p style="margin-top:16px"><a href="#/brands">All brands ›</a></p>
+  </section>`;
+}
+
 /* Router */
 function route() {
   const h = location.hash.replace(/^#\/?/, "");
   const [page, arg] = h.split("/");
-  document.querySelectorAll("[data-nav]").forEach(a => a.setAttribute("aria-current", (a.dataset.nav === (page || "home") || (a.dataset.nav === "home" && page === "brand") || (a.dataset.nav === "categories" && (page === "category" || page === "cat"))) ? "page" : "false"));
+  document.querySelectorAll("[data-nav]").forEach(a => a.setAttribute("aria-current", (a.dataset.nav === page || (a.dataset.nav === "brands" && page === "brand") || (a.dataset.nav === "categories" && (page === "category" || page === "cat"))) ? "page" : "false"));
   if (page === "brand") brand(arg);
   else if (page === "compare") compare(arg ? arg.split(",").filter(Boolean) : null);
   else if (page === "method") method();
@@ -1273,7 +1348,8 @@ function route() {
   else if (page === "sourcing") sourcing();
   else if (page === "radar") radar();
   else if (page === "qcom") (arg ? qcomCat(arg) : qcomIndex());
-  else home();
+  else if (page === "brands") home();
+  else overview();
   syncTray();
   const cur = document.querySelector('.gnav nav a[aria-current="page"]');
   if (cur) cur.scrollIntoView({ block: "nearest", inline: "center" });
