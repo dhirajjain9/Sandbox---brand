@@ -509,8 +509,9 @@ def amazon_metrics(a, meaningful_rs_yr, qc_max_kg):
 
 
 # ------------------------------------------------------------------------------------------------- quick commerce
-def load_qcom(a):
-    """Quick-commerce Rs a month (Sep-Oct 2026 average) and est. units per our sub-category and platform."""
+def load_qcom(a, products=False):
+    """Quick-commerce Rs a month (Sep-Oct 2026 average) and est. units per our sub-category and platform.
+    products=True also returns the product-level table (Platform, Product ID, Category = aisle, sales, sub_category)."""
     leaf = (a.groupby(["Subcategory", "sub_category"])["ASIN Revenue"].sum().reset_index()
             .sort_values("ASIN Revenue", ascending=False))
     leaf_tot = leaf.groupby("Subcategory")["ASIN Revenue"].transform("sum")
@@ -583,6 +584,8 @@ def load_qcom(a):
     for k in ["qcomm_aisle", "aisle_platforms", "aisle_revenue"]:
         q[k] = [aisle[sc][k] for sc in q.index]
     leafmap = leaf.reset_index()[["Subcategory", "sub_category", "leaf_share"]]
+    if products:
+        return q, cov, leafmap, p
     return q, cov, leafmap
 
 
