@@ -235,6 +235,9 @@ def tree_json(cats):
     am, tm = pd.read_csv(d / "qcom_aisle_map.csv"), pd.read_csv(d / "team_subcategory_map.csv")
     sc = ROOT / "runs" / "_radar" / "radar_scores.csv"
     rs = pd.read_csv(sc).set_index("subcategory") if sc.exists() else pd.DataFrame()
+    cc = ROOT / "runs" / "_radar_category" / "radar_scores.csv"   # the same Radar run with categories as units
+    rc = pd.read_csv(cc).set_index("subcategory") if cc.exists() else pd.DataFrame()
+    checks = ["Demand Size", "Momentum", "Qcomm Traction", "Price Resilience", "Room to Win", "Economics"]
     n = lambda v, k=2: None if pd.isna(v) else round(float(v), k)
     old = {x["name"]: (g["slug"], x) for g in cats for x in g["subs"]}  # wave sub-category detail pages (top brands)
     out_c = []
@@ -256,7 +259,12 @@ def tree_json(cats):
         a["cr"] = a.mapped_cr * a.share
         a = a.sort_values("cr", ascending=False)
         team = tm[tm.category == r.category]
-        out_c.append({"name": r.category, "slug": slug(r.category), "super": r.super_category, "n": int(r.sub_categories),
+        k = rc.loc[r.category] if r.category in rc.index else None
+        radar = None if k is None else {
+            "tier": k.tier, "rank": n(k["rank"], 0), "cleared": n(k.checks_cleared, 0), "avg": n(k.average_score, 1),
+            "checks": [{"name": h, "score": n(k[h], 1), "met": bool(k["clear_" + h]) if pd.notna(k["clear_" + h]) else None}
+                       for h in checks]}
+        out_c.append({"radar": radar, "name": r.category, "slug": slug(r.category), "super": r.super_category, "n": int(r.sub_categories),
                       "covered": int(r.covered), "amz": n(r.amazon_cr), "bl": n(r.blinkit_cr), "ze": n(r.zepto_cr),
                       "im": n(r.instamart_cr), "qc": n(r.qcom_cr), "qcCat": n(r.qcom_category_only_cr),
                       "aisles": [{"p": x.platform, "a": x.aisle, "share": n(x.share, 3), "cr": n(x.cr)} for x in a.itertuples()],
@@ -267,7 +275,8 @@ def tree_json(cats):
     sup = [{"name": r.super_category, "slug": slug(r.super_category), "amz": n(r.amazon_cr), "qc": n(r.qcom_cr),
             "n": int(r.sub_categories), "cats": [x["slug"] for x in out_c if x["super"] == r.super_category]} for r in s.itertuples()]
     unl = am.assign(un=am.sales_cr - am.mapped_cr.fillna(0)).sort_values("un", ascending=False)
-    return {"supers": sup, "cats": out_c,
+    return {"supers": sup, "cats": out_c, "nSubRanked": int(rs["rank"].notna().sum()) if len(rs) else None,
+            "nCatRanked": int(rc["rank"].notna().sum()) if len(rc) else None,
             "qcom": {"total": n(am.sales_cr.sum()), "linked": n(am.mapped_cr.sum()),
                      "unlinked": [{"p": x.platform, "a": x.aisle, "cr": n(x.un)} for x in unl.head(12).itertuples()]},
             "team": {"total": len(tm), "status": tm.status.value_counts().to_dict(),

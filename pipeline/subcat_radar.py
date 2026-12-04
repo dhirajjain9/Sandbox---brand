@@ -30,6 +30,7 @@ import pandas as pd
 
 WB = "data/raw/models/Subcategory_Radar_Sandbox.xlsx"
 OUT = "runs/_radar"
+OUT_CATEGORY = "runs/_radar_category"   # python -m pipeline.subcat_radar --category: the same model on the 27 tree categories
 W1 = "data/raw/helium10/wave1/w1_category_market_partA.csv"
 W2_FINAL = "data/raw/helium10/wave2/final"
 W2_BANDS = "data/raw/helium10/wave2/partA_bands2"
@@ -509,7 +510,7 @@ def amazon_metrics(a, meaningful_rs_yr, qc_max_kg):
 
 
 # ------------------------------------------------------------------------------------------------- quick commerce
-def load_qcom(a, products=False):
+def load_qcom(a, products=False, relabel=None):
     """Quick-commerce Rs a month (Sep-Oct 2026 average) and est. units per our sub-category and platform.
     products=True also returns the product-level table (Platform, Product ID, Category = aisle, sales, sub_category)."""
     leaf = (a.groupby(["Subcategory", "sub_category"])["ASIN Revenue"].sum().reset_index()
@@ -552,6 +553,8 @@ def load_qcom(a, products=False):
     p.loc[stray, "sub_category"] = np.nan
     fresh = (p.sub_category == "Artificial Flowers") & name.str.contains(QC_FRESH_FLOWERS, regex=True) & ~name.str.contains(QC_ARTIFICIAL, regex=True)
     p.loc[fresh, "sub_category"] = np.nan
+    if relabel is not None:  # category level: sub-category names (from the leaf map and the name rules) -> category
+        p["sub_category"] = p.sub_category.map(lambda x: relabel.get(x, x) if isinstance(x, str) else x)
     cov = {"qcom_sales_total": p.sales.sum(), "qcom_sales_matched_leaf": p.loc[p.method.isin(["rule", "model"]), "sales"].sum(),
            "qcom_sales_mapped": p.loc[p.sub_category.notna(), "sales"].sum(),
            "leaves_matched": p.loc[p.method.isin(["rule", "model"]), "amazon_leaf"].nunique(),
@@ -590,13 +593,28 @@ def load_qcom(a, products=False):
 
 
 # ---------------------------------------------------------------------------------------------- build raw tabs
-def build_raw(model, qcom_missing="blank"):
+def tree_relabel():
+    """Sub-category -> (category, super-category) from the category tree (pipeline/category_tree.TREE)."""
+    from pipeline.category_tree import TREE
+    return {sc: (c, s) for s, cats in TREE.items() for c, subs in cats.items() for sc in subs}
+
+
+def build_raw(model, qcom_missing="blank", level="subcategory"):
     """Our sub-categories in the workbook's raw-tab shapes. qcom_missing='blank' leaves quick-commerce metrics blank
     for sub-categories with no mapped quick-commerce products (as asked); 'zero' reproduces what the workbook's own
     formulas do with blank platform revenue (3a = 0, 3b = 0, 3f = 0)."""
     a = load_amazon()
+    relabel = None
+    if level == "category":  # same products, rolled up to the 27 tree categories (group = super-category)
+        tr = tree_relabel()
+        miss = set(a.sub_category) - set(tr)
+        if miss:
+            raise SystemExit(f"sub-categories not on the category tree: {sorted(miss)}")
+        relabel = {k: v[0] for k, v in tr.items()}
+        a["group"] = a.sub_category.map(lambda x: tr[x][1])
+        a["sub_category"] = a.sub_category.map(relabel)
     am = amazon_metrics(a, DEFAULT_MEANINGFUL_RS_YR, DEFAULT_QC_MAX_KG)
-    q, cov, leafmap = load_qcom(a)
+    q, cov, leafmap = load_qcom(a, relabel=relabel)
     am = am.merge(q, left_on="subcategory", right_index=True, how="left")
     am = am.sort_values(["group", "amazon_revenue"], ascending=[True, False]).reset_index(drop=True)
     am.insert(0, "subcat_id", [f"SC{i + 1:03d}" for i in range(len(am))])
@@ -767,7 +785,8 @@ def fmt_cr(x):
 
 def summary_md(model, sc, inputs, cov, leafmap, verify_lines, lo_line, mode_diff, has_qc, cm_check):
     st = model["settings"]
-    L = ["# Subcategory Radar: our 112 Amazon sub-categories", "",
+    unit = "categories (the 27 of the category tree; group = super-category)" if OUT == OUT_CATEGORY else "sub-categories"
+    L = [f"# Subcategory Radar: our {len(sc)} Amazon {unit}", "",
          f"Model: `{WB}` (settings, scales, floors, ceilings, weights, thresholds and must-clear read from it at run time). "
          f"Size gate Rs {st['gate_lakh']:.0f} lakh a month; tiers Priority {st['priority']:.0f}/6, Worth a look {st['worth']:.0f}/6 "
          f"of scored checks; fewer than {st['min_outputs']} scored outputs = Not enough data. "
@@ -832,13 +851,17 @@ def summary_md(model, sc, inputs, cov, leafmap, verify_lines, lo_line, mode_diff
 
 
 def main():
+    global OUT
     model = read_model()
     ok, vlines = verify(model)
     if len(sys.argv) > 1 and sys.argv[1] == "verify":
         return
     if not ok:
         print("WARNING: engine does not reproduce the workbook; continuing so the differences can be inspected")
-    subs, snap, other, am, cov, leafmap, has_qc = build_raw(model)
+    level = "category" if "--category" in sys.argv else "subcategory"
+    if level == "category":
+        OUT = OUT_CATEGORY
+    subs, snap, other, am, cov, leafmap, has_qc = build_raw(model, level=level)
     mo = ours(model)
     c, sc = run_engine(subs, snap, other, mo, has_qc, "blank", QC_PRESENCE_FLAG)
     cz, scz = run_engine(subs, snap, other, mo, None, "zero")  # workbook formulas: zeros, no presence flag
@@ -855,7 +878,11 @@ def main():
     scores.sort_values(["rank", "subcategory"], na_position="last").to_csv(f"{OUT}/radar_scores.csv", index=False)
     leafmap.to_csv(f"{OUT}/qcom_leaf_to_subcategory.csv", index=False)
     # cross-checks
-    cm = pd.read_csv(CAT_MARKET).groupby("subcategory").revenue.sum()
+    cm = pd.read_csv(CAT_MARKET)
+    if level == "category":
+        tr = tree_relabel()
+        cm["subcategory"] = cm.subcategory.map(lambda x: tr.get(x, (x,))[0])
+    cm = cm.groupby("subcategory").revenue.sum()
     rv = am.set_index("subcategory").amazon_revenue
     d = (rv / cm.reindex(rv.index) - 1).dropna()
     cm_check = (f"{len(d)} sub-categories compared; median difference {d.median():+.1%}, {int((d.abs() <= 0.03).sum())} within 3%, "

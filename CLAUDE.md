@@ -78,7 +78,11 @@ sub-categories (CH dashboard 'Sub Categories Updated') are placed on it (team_su
 pulls, else MANUAL; out of scope = craft, white goods, fresh flowers, niche). Quick commerce: product -> Amazon leaf ->
 sub-category, or category-only when the leaf is outside our sub-categories; qcom_aisle_map.csv splits each of the 72
 aisles across categories. Out-of-scope aisles: stationery, sports, bags, clothing, chargers, personal care, luggage.
-Rebuild after a new pull: qcom_to_amazon, subcat_radar, category_tree, build_dashboard.
+Category-level Radar (user, 4 Dec): `python -m pipeline.subcat_radar --category` = the same model, overrides and
+products, rolled up to the 27 tree categories (group = super-category) -> runs/_radar_category/; 26 scored (Furniture has
+no data until wave 6); rank scales are relative to the categories, so a category tier is not an average of its
+sub-categories' tiers. Shown on the Categories page (Radar column, check table on #/cat/<slug>).
+Rebuild after a new pull: qcom_to_amazon, subcat_radar, subcat_radar --category, category_tree, build_dashboard.
 
 ## Sourcing universe (the team's brand list)
 
