@@ -1,120 +1,120 @@
 super_category,category,sub_category,status,wave_group,amazon_cr,blinkit_cr,zepto_cr,instamart_cr,qcom_cr,total_cr,radar_tier,team_subcategories
-Kitchen & Dining,Cookware & Bakeware,Cookware Sets,covered,Kitchen & Dining,17.71,0.93,0.72,1.59,3.24,20.95,,
-Kitchen & Dining,Cookware & Bakeware,Kadhais & Woks,covered,Kitchen & Dining,13.3,0.59,0.82,1.41,2.81,16.11,,
-Kitchen & Dining,Cookware & Bakeware,Pressure Cookers,covered,Kitchen & Dining,60.57,1.43,1.77,1.93,5.13,65.7,,Pots & Pans
-Kitchen & Dining,Cookware & Bakeware,Tawas & Griddles,covered,Kitchen & Dining,15.59,1.11,1.03,1.09,3.23,18.83,,
-Kitchen & Dining,Cookware & Bakeware,Bakeware,covered,Kitchen & Dining,7.93,9.54,2.57,2.03,14.14,22.08,,Bakeware; Baking Tools & Accessories
-Kitchen & Dining,Tableware & Drinkware,Dinner Sets,covered,Kitchen & Dining,13.8,2.0,0.4,1.43,3.84,17.63,,
-Kitchen & Dining,Tableware & Drinkware,Serveware,covered,Kitchen & Dining,22.57,5.13,1.63,2.5,9.26,31.83,,Living Room Furniture; Ashtrays; Bar Accessories; Cookware; Dinnerware & Serving Pieces
-Kitchen & Dining,Tableware & Drinkware,Cutlery,covered,Kitchen & Dining,1.54,2.14,0.41,0.13,2.69,4.23,,Tableware
-Kitchen & Dining,Tableware & Drinkware,Glasses,covered,Kitchen & Dining,7.12,4.43,1.34,1.5,7.27,14.38,,
-Kitchen & Dining,Tableware & Drinkware,Mugs,covered,Kitchen & Dining,9.53,2.51,0.53,1.36,4.4,13.93,,Glassware & Drinkware
-Kitchen & Dining,Kitchen Tools,Kitchen Tools & Utensils,covered,Kitchen & Dining,38.69,8.99,3.08,3.35,15.42,54.11,,"Digital Kitchen Scales; Kitchen Tools; Cooking Utensils; Digital Kitchen Scales; Food Strainers; Fruit & Vegetable Preparation Tools; Gas Lighters; Gas Stove Replacement Parts; Ice Crushers; Kitchen Thermometers; Knife Sharpeners; Manual Shaved Ice Machines; Meat, Fish and Poultry Tools; Oil Preparation & Dispensers; Potato Chippers; Seafood Preparation Tools; Specialty Tools and Gadgets; Splatter Screens; Tool and Gadget Sets; Toothpick Holders; Toothpicks"
-Kitchen & Dining,Kitchen Tools,Choppers & Graters,covered,Kitchen & Dining,3.86,0.81,0.36,0.24,1.41,5.27,,"Mini Food Processors & Choppers; Peeling, Grating & Slicing Tools"
-Kitchen & Dining,Kitchen Tools,Kitchen Knives,covered,Kitchen & Dining,4.68,0.21,0.45,0.13,0.79,5.48,,Kitchen Knives; Kitchen Knives & Accessories
-Kitchen & Dining,Kitchen Storage,Kitchen Storage Containers,covered,Kitchen Storage & Bottles,36.25,5.49,3.51,6.08,15.08,51.34,,Bedroom Furniture; Kitchen Storage & Containers; Food Storage; Jars & Containers; Kitchen Storage and Organisation Sets
-Kitchen & Dining,Kitchen Storage,Spice Racks & Organisers,covered,Kitchen Storage & Bottles,6.0,0.23,0.04,0.29,0.56,6.56,,"Dressing, Seasoning & Spice Dispensers"
-Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",Water Bottles,covered,Kitchen Storage & Bottles,21.94,3.91,0.98,3.37,8.26,30.19,,Water Bottles
-Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",Flasks & Thermos,covered,Kitchen Storage & Bottles,36.35,1.43,0.48,2.97,4.88,41.23,,Parts & Accessories; Parts & Accessories; Thermos & Vacuum Flasks
-Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",Lunch Boxes,covered,Kitchen Storage & Bottles,19.33,2.66,2.35,3.09,8.1,27.42,,Lunch Boxes
-Home Appliances,Food Prep Appliances,Mixer Grinders,covered,Appliances,98.52,7.01,3.8,1.4,12.21,110.74,,Juicer Mixer Grinders; Mixer Grinders
-Home Appliances,Food Prep Appliances,Hand Blenders,covered,Appliances,8.5,1.53,0.52,0.26,2.3,10.8,,Hand Blenders
+Kitchen & Dining,Cookware & Bakeware,Cookware Sets,covered,Kitchen & Dining,17.71,0.93,0.67,1.52,3.11,20.82,,
+Kitchen & Dining,Cookware & Bakeware,Kadhais & Woks,covered,Kitchen & Dining,13.3,0.59,0.82,1.41,2.81,16.12,,
+Kitchen & Dining,Cookware & Bakeware,Pressure Cookers,covered,Kitchen & Dining,60.57,1.43,1.75,1.92,5.1,65.67,,Pots & Pans
+Kitchen & Dining,Cookware & Bakeware,Tawas & Griddles,covered,Kitchen & Dining,15.59,1.09,1.03,1.09,3.22,18.81,,
+Kitchen & Dining,Cookware & Bakeware,Bakeware,covered,Kitchen & Dining,7.93,3.74,2.11,1.15,7.0,14.94,,Bakeware; Baking Tools & Accessories
+Kitchen & Dining,Tableware & Drinkware,Dinner Sets,covered,Kitchen & Dining,13.8,1.99,0.41,1.42,3.82,17.61,,
+Kitchen & Dining,Tableware & Drinkware,Serveware,covered,Kitchen & Dining,22.57,4.83,1.46,2.46,8.75,31.32,,Living Room Furniture; Ashtrays; Bar Accessories; Cookware; Dinnerware & Serving Pieces
+Kitchen & Dining,Tableware & Drinkware,Cutlery,covered,Kitchen & Dining,1.54,1.9,0.34,0.13,2.36,3.91,,Tableware
+Kitchen & Dining,Tableware & Drinkware,Glasses,covered,Kitchen & Dining,7.12,4.37,1.22,1.47,7.06,14.18,,
+Kitchen & Dining,Tableware & Drinkware,Mugs,covered,Kitchen & Dining,9.53,2.67,0.53,1.63,4.83,14.36,,Glassware & Drinkware
+Kitchen & Dining,Kitchen Tools,Kitchen Tools & Utensils,covered,Kitchen & Dining,38.69,7.65,3.0,2.95,13.6,52.29,,"Digital Kitchen Scales; Kitchen Tools; Cooking Utensils; Digital Kitchen Scales; Food Strainers; Fruit & Vegetable Preparation Tools; Gas Lighters; Gas Stove Replacement Parts; Ice Crushers; Kitchen Thermometers; Knife Sharpeners; Manual Shaved Ice Machines; Meat, Fish and Poultry Tools; Oil Preparation & Dispensers; Potato Chippers; Seafood Preparation Tools; Specialty Tools and Gadgets; Splatter Screens; Tool and Gadget Sets; Toothpick Holders; Toothpicks"
+Kitchen & Dining,Kitchen Tools,Choppers & Graters,covered,Kitchen & Dining,3.86,0.81,0.34,0.08,1.24,5.1,,"Mini Food Processors & Choppers; Peeling, Grating & Slicing Tools"
+Kitchen & Dining,Kitchen Tools,Kitchen Knives,covered,Kitchen & Dining,4.68,0.21,0.43,0.0,0.65,5.33,,Kitchen Knives; Kitchen Knives & Accessories
+Kitchen & Dining,Kitchen Storage,Kitchen Storage Containers,covered,Kitchen Storage & Bottles,36.25,4.98,2.54,4.75,12.27,48.53,,Bedroom Furniture; Kitchen Storage & Containers; Food Storage; Jars & Containers; Kitchen Storage and Organisation Sets
+Kitchen & Dining,Kitchen Storage,Spice Racks & Organisers,covered,Kitchen Storage & Bottles,6.0,0.21,0.03,0.27,0.52,6.52,,"Dressing, Seasoning & Spice Dispensers"
+Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",Water Bottles,covered,Kitchen Storage & Bottles,21.94,3.58,0.83,3.15,7.56,29.5,,Water Bottles
+Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",Flasks & Thermos,covered,Kitchen Storage & Bottles,36.35,0.91,0.29,1.95,3.15,39.5,,Parts & Accessories; Parts & Accessories; Thermos & Vacuum Flasks
+Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",Lunch Boxes,covered,Kitchen Storage & Bottles,19.33,1.86,2.31,3.22,7.39,26.72,,Lunch Boxes
+Home Appliances,Food Prep Appliances,Mixer Grinders,covered,Appliances,98.52,6.92,3.77,1.4,12.09,110.61,,Juicer Mixer Grinders; Mixer Grinders
+Home Appliances,Food Prep Appliances,Hand Blenders,covered,Appliances,8.5,1.21,0.5,0.24,1.95,10.45,,Hand Blenders
 Home Appliances,Food Prep Appliances,Juicers,covered,Appliances,21.26,0.08,0.19,0.01,0.27,21.53,,Juicers
 Home Appliances,Cooking & Beverage Appliances,Air Fryers,covered,Appliances,121.57,4.62,1.06,2.64,8.32,129.89,,Deep Fat Fryers
-Home Appliances,Cooking & Beverage Appliances,Oven Toaster Grills,covered,Appliances,13.68,0.0,0.13,0.15,0.28,13.96,,Oven Toaster Grills
+Home Appliances,Cooking & Beverage Appliances,Oven Toaster Grills,covered,Appliances,13.68,0.0,0.13,0.15,0.27,13.96,,Oven Toaster Grills
 Home Appliances,Cooking & Beverage Appliances,Toasters,covered,Appliances,3.31,0.65,0.16,0.16,0.97,4.29,,Pop-up Toasters
-Home Appliances,Cooking & Beverage Appliances,Sandwich Makers,covered,Appliances,8.0,1.15,0.43,0.27,1.84,9.84,,Sandwich Makers
-Home Appliances,Cooking & Beverage Appliances,Rice Cookers,covered,Appliances,9.8,0.27,0.28,0.25,0.8,10.6,,Rice & Pasta Cookers
-Home Appliances,Cooking & Beverage Appliances,Induction Cooktops,covered,Appliances,39.44,3.56,1.15,3.08,7.8,47.23,,Induction Cooktop
-Home Appliances,Cooking & Beverage Appliances,Gas Stoves,covered,Kitchen & Dining,48.93,0.46,0.61,0.13,1.2,50.12,,Gas Stoves
-Home Appliances,Cooking & Beverage Appliances,Electric Kettles,covered,Appliances,25.54,2.9,1.23,1.27,5.4,30.95,,Kettles & Hot Water Dispensers
+Home Appliances,Cooking & Beverage Appliances,Sandwich Makers,covered,Appliances,8.0,1.15,0.43,0.25,1.82,9.82,,Sandwich Makers
+Home Appliances,Cooking & Beverage Appliances,Rice Cookers,covered,Appliances,9.8,0.27,0.06,0.25,0.58,10.38,,Rice & Pasta Cookers
+Home Appliances,Cooking & Beverage Appliances,Induction Cooktops,covered,Appliances,39.44,3.56,1.12,3.08,7.77,47.2,,Induction Cooktop
+Home Appliances,Cooking & Beverage Appliances,Gas Stoves,covered,Kitchen & Dining,48.93,0.46,0.61,0.13,1.19,50.12,,Gas Stoves
+Home Appliances,Cooking & Beverage Appliances,Electric Kettles,covered,Appliances,25.54,2.9,1.22,1.27,5.39,30.93,,Kettles & Hot Water Dispensers
 Home Appliances,Cooking & Beverage Appliances,Coffee Makers,covered,Appliances,18.08,0.3,0.47,0.19,0.97,19.04,,Coffee Makers; Drip Coffee Machines; Espresso Machines
 Home Appliances,Cooking & Beverage Appliances,Microwave Ovens,wave 6 (planned),,,,,,,,,Microwave Ovens
-Home Appliances,Large Kitchen Appliances,Kitchen Chimneys,covered,Appliances,46.14,,0.0,,0.0,46.14,,Range Hoods & Chimneys
-Home Appliances,"Fans, Heating & Cooling",Ceiling Fans,covered,Appliances,62.84,0.76,1.36,1.31,3.44,66.28,,Fans
-Home Appliances,"Fans, Heating & Cooling",Table & Pedestal Fans,covered,Appliances,9.87,0.14,0.14,0.53,0.8,10.67,,
+Home Appliances,Large Kitchen Appliances,Kitchen Chimneys,covered,Appliances,46.14,,,,,46.14,,Range Hoods & Chimneys
+Home Appliances,"Fans, Heating & Cooling",Ceiling Fans,covered,Appliances,62.84,0.76,1.35,1.28,3.39,66.22,,Fans
+Home Appliances,"Fans, Heating & Cooling",Table & Pedestal Fans,covered,Appliances,9.87,0.13,0.13,0.53,0.8,10.67,,
 Home Appliances,"Fans, Heating & Cooling",Room Heaters,covered,Appliances,13.47,0.09,0.81,0.02,0.91,14.38,,Room Heaters
-Home Appliances,"Fans, Heating & Cooling",Water Heaters / Geysers,covered,Appliances,133.83,1.05,0.76,0.64,2.44,136.27,,Water Heaters & Geysers
+Home Appliances,"Fans, Heating & Cooling",Water Heaters / Geysers,covered,Appliances,133.83,0.87,0.73,0.5,2.1,135.93,,Water Heaters & Geysers
 Home Appliances,"Fans, Heating & Cooling",Air Coolers,wave 6 (planned),,,,,,,,,Air Coolers
-Home Appliances,Air & Water Purification,Air Purifiers,covered,Appliances,109.44,1.27,0.6,0.62,2.5,111.94,,Air Purifiers
-Home Appliances,Air & Water Purification,Water Purifiers,covered,Appliances,129.97,0.08,0.45,0.17,0.69,130.66,,Water Cartridges; Water Filters & Purifiers
+Home Appliances,Air & Water Purification,Air Purifiers,covered,Appliances,109.44,1.21,0.54,0.58,2.33,111.77,,Air Purifiers
+Home Appliances,Air & Water Purification,Water Purifiers,covered,Appliances,129.97,0.15,0.32,0.07,0.54,130.51,,Water Cartridges; Water Filters & Purifiers
 Home Appliances,Air & Water Purification,Humidifiers & Dehumidifiers,wave 6 (planned),,,,,,,,,Dehumidifiers; Humidifiers
-Home Appliances,Floor & Garment Care,Vacuum Cleaners,covered,Appliances,146.8,2.56,1.1,0.73,4.39,151.19,,Vacuums & Floor Care
+Home Appliances,Floor & Garment Care,Vacuum Cleaners,covered,Appliances,146.8,2.14,0.99,0.56,3.7,150.5,,Vacuums & Floor Care
 Home Appliances,Floor & Garment Care,Irons,covered,Appliances,24.88,3.45,1.58,1.08,6.11,30.99,,"Irons, Steamers & Accessories"
-Furnishings,Bedding,Bedsheets,covered,Home Furnishing,31.69,8.7,4.32,2.78,15.8,47.49,,Bedding & Linen
-Furnishings,Bedding,Blankets & Dohars,covered,Home Furnishing,12.36,2.18,0.27,0.28,2.73,15.09,,
-Furnishings,Bedding,Comforters & Quilts,covered,Home Furnishing,7.69,2.56,0.98,0.68,4.22,11.91,,
-Furnishings,Bedding,Pillows,covered,Home Furnishing,18.18,4.76,0.87,1.26,6.89,25.06,,Pillows & Accessories
+Furnishings,Bedding,Bedsheets,covered,Home Furnishing,31.69,8.72,3.88,2.75,15.34,47.04,,Bedding & Linen
+Furnishings,Bedding,Blankets & Dohars,covered,Home Furnishing,12.36,2.18,0.28,0.26,2.72,15.08,,
+Furnishings,Bedding,Comforters & Quilts,covered,Home Furnishing,7.69,2.56,0.96,0.71,4.22,11.91,,
+Furnishings,Bedding,Pillows,covered,Home Furnishing,18.18,4.76,0.94,1.27,6.97,25.15,,Pillows & Accessories
 Furnishings,Bedding,Mattress Protectors,covered,Home Furnishing,11.4,1.12,0.19,0.02,1.33,12.73,,
 Furnishings,Bedding,Mattresses,wave 6 (planned),,,,,,,,,
-Furnishings,Bath & Table Linen,Bath Towels,covered,Home Furnishing,7.0,7.85,1.27,2.22,11.34,18.34,,Bathroom Linen
-Furnishings,Bath & Table Linen,Table Linen,covered,Home Furnishing,12.99,1.78,0.42,0.68,2.87,15.86,,Kitchen Linens; Kitchen Linens
-Furnishings,"Curtains, Rugs & Covers",Curtains,covered,Home Furnishing,17.56,2.05,1.34,0.63,4.03,21.59,,Curtains & Accessories
-Furnishings,"Curtains, Rugs & Covers",Carpets & Rugs,covered,Home Furnishing,4.68,0.92,0.38,0.13,1.43,6.11,,Carpets & Rugs
-Furnishings,"Curtains, Rugs & Covers",Doormats,covered,Home Furnishing,2.48,3.05,0.96,1.02,5.03,7.51,,
-Furnishings,"Curtains, Rugs & Covers",Cushion Covers,covered,Home Furnishing,8.28,0.45,0.22,0.19,0.86,9.13,,Cushions & Cushion Covers; Cushions & Cushion Covers
+Furnishings,Bath & Table Linen,Bath Towels,covered,Home Furnishing,7.0,7.72,1.27,2.19,11.18,18.18,,Bathroom Linen
+Furnishings,Bath & Table Linen,Table Linen,covered,Home Furnishing,12.99,1.81,0.62,0.74,3.18,16.17,,Kitchen Linens; Kitchen Linens
+Furnishings,"Curtains, Rugs & Covers",Curtains,covered,Home Furnishing,17.56,3.3,1.71,0.73,5.74,23.3,,Curtains & Accessories
+Furnishings,"Curtains, Rugs & Covers",Carpets & Rugs,covered,Home Furnishing,4.68,0.63,0.34,0.04,1.01,5.69,,Carpets & Rugs
+Furnishings,"Curtains, Rugs & Covers",Doormats,covered,Home Furnishing,2.48,2.91,0.99,1.02,4.92,7.4,,
+Furnishings,"Curtains, Rugs & Covers",Cushion Covers,covered,Home Furnishing,8.28,0.47,0.24,0.23,0.93,9.21,,Cushions & Cushion Covers; Cushions & Cushion Covers
 Furnishings,"Curtains, Rugs & Covers",Sofa Covers,covered,Home Furnishing,11.65,0.25,0.09,0.02,0.36,12.01,,Diwan Cover Sets; Kids' Furniture; Scrapbooking
-Home Improvement & Decor,Home Decor,Wall Decor,covered,Home Decor & Gifting,5.65,0.01,0.34,0.01,0.36,6.01,,Artwork
-Home Improvement & Decor,Home Decor,Showpieces & Figurines,covered,Home Decor & Gifting,15.72,1.24,1.15,0.67,3.06,18.79,,Decorative Accessories
+Home Improvement & Decor,Home Decor,Wall Decor,covered,Home Decor & Gifting,5.65,0.01,0.24,0.0,0.26,5.91,,Artwork
+Home Improvement & Decor,Home Decor,Showpieces & Figurines,covered,Home Decor & Gifting,15.72,0.72,1.06,0.72,2.51,18.23,,Decorative Accessories
 Home Improvement & Decor,Home Decor,Vases,covered,Home Decor & Gifting,3.33,0.07,0.11,0.18,0.37,3.7,,Vases
-Home Improvement & Decor,Home Decor,Clocks,covered,Home Decor & Gifting,14.99,0.27,0.21,0.28,0.76,15.75,,Clocks
-Home Improvement & Decor,Home Decor,Photo Frames,covered,Home Decor & Gifting,2.93,0.49,0.22,0.28,1.0,3.93,,"Photo Albums, Frames & Accessories"
-Home Improvement & Decor,Home Decor,Decorative Trays & Bowls,covered,Home Decor & Gifting,5.71,0.17,0.06,0.11,0.34,6.06,,Decorative & Display Containers & Vases
-Home Improvement & Decor,Home Decor,Artificial Flowers,covered,Home Decor & Gifting,11.59,0.84,0.35,1.66,2.86,14.45,,Artificial Flora
-Home Improvement & Decor,Home Decor,Candles,covered,Home Decor & Gifting,9.13,3.91,1.12,0.68,5.71,14.84,,Candles
-Home Improvement & Decor,Home Decor,Wallpaper & Wall Stickers,covered,Home Improvement & Tools,5.52,,0.19,0.0,0.19,5.72,,
-Home Improvement & Decor,Lighting,LED Bulbs,covered,Lighting & Electricals,13.25,0.06,1.54,0.89,2.49,15.74,,Light Bulbs
-Home Improvement & Decor,Lighting,Ceiling Lights,covered,Lighting & Electricals,5.68,0.01,0.11,0.0,0.12,5.8,,Ceiling Lighting; Ceiling-Mounted Lights
-Home Improvement & Decor,Lighting,Wall Lamps,covered,Lighting & Electricals,11.24,0.01,0.02,0.03,0.06,11.29,,Fixtures
-Home Improvement & Decor,Lighting,Table Lamps,covered,Lighting & Electricals,3.53,1.49,0.08,0.16,1.73,5.26,,Table Lamps
-Home Improvement & Decor,Lighting,Decorative Lamps,covered,Lighting & Electricals,1.19,4.82,0.05,0.11,4.98,6.17,,"Lamps, Bases & Shades; Specialty & Decorative Lighting"
-Home Improvement & Decor,Lighting,LED Strips,covered,Lighting & Electricals,14.31,1.13,0.04,0.03,1.2,15.51,,Specialty Lighting
+Home Improvement & Decor,Home Decor,Clocks,covered,Home Decor & Gifting,14.99,0.29,0.21,0.28,0.77,15.76,,Clocks
+Home Improvement & Decor,Home Decor,Photo Frames,covered,Home Decor & Gifting,2.93,0.13,0.1,0.04,0.27,3.2,,"Photo Albums, Frames & Accessories"
+Home Improvement & Decor,Home Decor,Decorative Trays & Bowls,covered,Home Decor & Gifting,5.71,0.26,0.04,0.11,0.41,6.12,,Decorative & Display Containers & Vases
+Home Improvement & Decor,Home Decor,Artificial Flowers,covered,Home Decor & Gifting,11.59,0.82,0.38,1.25,2.45,14.04,,Artificial Flora
+Home Improvement & Decor,Home Decor,Candles,covered,Home Decor & Gifting,9.13,3.98,1.04,0.71,5.73,14.86,,Candles
+Home Improvement & Decor,Home Decor,Wallpaper & Wall Stickers,covered,Home Improvement & Tools,5.52,0.06,0.2,0.0,0.27,5.79,,
+Home Improvement & Decor,Lighting,LED Bulbs,covered,Lighting & Electricals,13.25,0.18,2.58,1.26,4.02,17.27,,Light Bulbs
+Home Improvement & Decor,Lighting,Ceiling Lights,covered,Lighting & Electricals,5.68,0.01,0.14,0.0,0.16,5.83,,Ceiling Lighting; Ceiling-Mounted Lights
+Home Improvement & Decor,Lighting,Wall Lamps,covered,Lighting & Electricals,11.24,0.0,0.05,0.01,0.06,11.3,,Fixtures
+Home Improvement & Decor,Lighting,Table Lamps,covered,Lighting & Electricals,3.53,2.06,0.13,0.36,2.56,6.09,,Table Lamps
+Home Improvement & Decor,Lighting,Decorative Lamps,covered,Lighting & Electricals,1.19,5.51,0.05,0.14,5.7,6.89,,"Lamps, Bases & Shades; Specialty & Decorative Lighting"
+Home Improvement & Decor,Lighting,LED Strips,covered,Lighting & Electricals,14.31,2.02,0.37,1.69,4.08,18.39,,Specialty Lighting
 Home Improvement & Decor,Lighting,String & Fairy Lights,covered,Lighting & Electricals,8.77,,,,,8.77,,
-Home Improvement & Decor,Lighting,Night Lights,covered,Lighting & Electricals,7.76,2.82,0.55,0.9,4.27,12.03,,Desk Lights; Lamp Bases; Under-Cabinet Lights
-Home Improvement & Decor,"Festive, Party & Gifting",Party Decorations,covered,Home Decor & Gifting,8.2,2.69,0.09,0.09,2.87,11.07,,Fabric; Dried & Preserved Flora; Signs & Plaques; Clip Lights; Lamp Shades; Art & Craft Supplies
-Home Improvement & Decor,"Festive, Party & Gifting",Gift Hampers,covered,Home Decor & Gifting,0.32,0.44,0.0,0.0,0.45,0.77,,Dream Catchers
-Home Improvement & Decor,Pooja,Deity Idols & Frames,covered,Pooja,0.31,0.22,0.06,0.02,0.31,0.62,,
-Home Improvement & Decor,Pooja,Incense & Dhoop,covered,Pooja,5.56,4.15,2.0,1.68,7.83,13.4,,Home Fragrance
-Home Improvement & Decor,Pooja,"Pooja Lamps, Diyas & Bells",covered,Pooja,13.81,0.02,0.08,0.22,0.32,14.13,,Candle Holders
-Home Improvement & Decor,Pooja,Pooja Mandir & Chowki,covered,Pooja,4.72,0.01,0.03,0.02,0.06,4.78,,
-Home Improvement & Decor,Pooja,Pooja Supplies,covered,Pooja,5.48,13.73,6.97,3.4,24.1,29.58,,
-Home Improvement & Decor,Pooja,Pooja Thalis & Sets,covered,Pooja,0.05,0.36,0.54,0.03,0.93,0.98,,
-Home Improvement & Decor,Cleaning Tools,Brooms & Dustpans,covered,Cleaning & Household,1.9,4.52,2.05,2.02,8.58,10.48,,
-Home Improvement & Decor,Cleaning Tools,Mops & Mopping Supplies,covered,Cleaning & Household,13.49,5.24,3.44,3.5,12.18,25.67,,Cleaning Supplies
-Home Improvement & Decor,Cleaning Tools,Squeegees & Wipers,covered,Cleaning & Household,2.08,2.58,1.23,1.04,4.85,6.93,,
-Home Improvement & Decor,Cleaning Tools,"Scrubs, Sponges & Brushes",covered,Cleaning & Household,8.93,,0.59,0.75,1.34,10.27,,
-Home Improvement & Decor,Cleaning Tools,Cleaning Cloths & Dusters,covered,Cleaning & Household,5.71,0.06,0.58,1.36,2.01,7.72,,
-Home Improvement & Decor,Cleaning Tools,Cleaning Gloves,covered,Cleaning & Household,1.73,0.6,0.11,0.11,0.83,2.56,,
-Home Improvement & Decor,Cleaning Tools,Buckets & Bowls,covered,Cleaning & Household,0.75,,0.05,0.29,0.34,1.09,,
-Home Improvement & Decor,Household Consumables & Waste,Tissues & Paper Towels,covered,Cleaning & Household,12.4,8.2,0.9,1.46,10.57,22.96,,
-Home Improvement & Decor,Household Consumables & Waste,"Foil, Cling Wrap & Baking Paper",covered,Cleaning & Household,2.28,1.21,1.02,0.29,2.53,4.8,,
+Home Improvement & Decor,Lighting,Night Lights,covered,Lighting & Electricals,7.76,2.02,0.53,0.82,3.38,11.13,,Desk Lights; Lamp Bases; Under-Cabinet Lights
+Home Improvement & Decor,"Festive, Party & Gifting",Party Decorations,covered,Home Decor & Gifting,8.2,4.97,0.09,0.11,5.17,13.38,,Fabric; Dried & Preserved Flora; Signs & Plaques; Clip Lights; Lamp Shades; Art & Craft Supplies
+Home Improvement & Decor,"Festive, Party & Gifting",Gift Hampers,covered,Home Decor & Gifting,0.32,0.12,0.02,0.0,0.14,0.46,,Dream Catchers
+Home Improvement & Decor,Pooja,Deity Idols & Frames,covered,Pooja,0.31,0.48,0.04,,0.53,0.83,,
+Home Improvement & Decor,Pooja,Incense & Dhoop,covered,Pooja,5.56,5.38,2.53,1.76,9.67,15.23,,Home Fragrance
+Home Improvement & Decor,Pooja,"Pooja Lamps, Diyas & Bells",covered,Pooja,13.81,0.02,0.09,0.22,0.33,14.14,,Candle Holders
+Home Improvement & Decor,Pooja,Pooja Mandir & Chowki,covered,Pooja,4.72,0.17,0.17,0.09,0.43,5.15,,
+Home Improvement & Decor,Pooja,Pooja Supplies,covered,Pooja,5.48,23.57,10.63,5.5,39.71,45.19,,
+Home Improvement & Decor,Pooja,Pooja Thalis & Sets,covered,Pooja,0.05,0.36,0.48,0.03,0.87,0.92,,
+Home Improvement & Decor,Cleaning Tools,Brooms & Dustpans,covered,Cleaning & Household,1.9,4.52,2.31,2.1,8.93,10.83,,
+Home Improvement & Decor,Cleaning Tools,Mops & Mopping Supplies,covered,Cleaning & Household,13.49,5.24,3.43,3.5,12.17,25.66,,Cleaning Supplies
+Home Improvement & Decor,Cleaning Tools,Squeegees & Wipers,covered,Cleaning & Household,2.08,2.58,1.55,1.07,5.19,7.27,,
+Home Improvement & Decor,Cleaning Tools,"Scrubs, Sponges & Brushes",covered,Cleaning & Household,8.93,,1.23,0.87,2.11,11.04,,
+Home Improvement & Decor,Cleaning Tools,Cleaning Cloths & Dusters,covered,Cleaning & Household,5.71,2.95,1.49,0.87,5.31,11.03,,
+Home Improvement & Decor,Cleaning Tools,Cleaning Gloves,covered,Cleaning & Household,1.73,2.27,0.57,0.22,3.07,4.8,,
+Home Improvement & Decor,Cleaning Tools,Buckets & Bowls,covered,Cleaning & Household,0.75,1.35,0.81,1.75,3.91,4.66,,
+Home Improvement & Decor,Household Consumables & Waste,Tissues & Paper Towels,covered,Cleaning & Household,12.4,10.55,1.28,1.71,13.55,25.94,,
+Home Improvement & Decor,Household Consumables & Waste,"Foil, Cling Wrap & Baking Paper",covered,Cleaning & Household,2.28,2.5,1.33,0.68,4.51,6.79,,
 Home Improvement & Decor,Household Consumables & Waste,Garbage Bags,covered,Cleaning & Household,9.32,9.52,4.77,0.0,14.28,23.6,,Waste & Recycling
-Home Improvement & Decor,Household Consumables & Waste,Dustbins,covered,Cleaning & Household,6.4,0.9,0.76,1.14,2.8,9.21,,
-Home Improvement & Decor,Bathroom,Bathroom Accessories,covered,Bath & Laundry,7.7,6.57,0.34,0.45,7.36,15.06,,Bathroom Furniture; Bathroom Accessories & Organization
-Home Improvement & Decor,Bathroom,Bathroom Fixtures,covered,Bath & Laundry,19.77,1.12,0.5,0.71,2.33,22.1,,Kitchen & Bath Fixtures
-Home Improvement & Decor,Bathroom,Bathroom Hardware,covered,Bath & Laundry,16.2,0.67,0.49,0.25,1.4,17.6,,Racks & Holders
-Home Improvement & Decor,Bathroom,Toilet Brushes,covered,Bath & Laundry,2.16,1.26,0.85,0.52,2.63,4.79,,
+Home Improvement & Decor,Household Consumables & Waste,Dustbins,covered,Cleaning & Household,6.4,0.9,0.77,1.14,2.82,9.22,,
+Home Improvement & Decor,Bathroom,Bathroom Accessories,covered,Bath & Laundry,7.7,4.13,0.25,0.82,5.2,12.89,,Bathroom Furniture; Bathroom Accessories & Organization
+Home Improvement & Decor,Bathroom,Bathroom Fixtures,covered,Bath & Laundry,19.77,1.35,0.66,1.04,3.05,22.82,,Kitchen & Bath Fixtures
+Home Improvement & Decor,Bathroom,Bathroom Hardware,covered,Bath & Laundry,16.2,0.67,0.6,0.41,1.67,17.88,,Racks & Holders
+Home Improvement & Decor,Bathroom,Toilet Brushes,covered,Bath & Laundry,2.16,1.26,0.84,0.63,2.73,4.89,,
 Home Improvement & Decor,Bathroom,Shower Curtains & Rods,covered,Bath & Laundry,2.33,0.02,0.05,0.01,0.08,2.41,,
-Home Improvement & Decor,Laundry & Wardrobe,Cloth Drying Stands,covered,Storage & Organisation,16.73,1.24,0.27,0.24,1.75,18.48,,Laundry Organization
-Home Improvement & Decor,Laundry & Wardrobe,Ironing Boards & Accessories,covered,Storage & Organisation,6.55,0.03,0.05,0.01,0.08,6.63,,
-Home Improvement & Decor,Laundry & Wardrobe,Laundry Baskets & Bags,covered,Storage & Organisation,4.99,0.44,0.27,0.42,1.13,6.12,,
-Home Improvement & Decor,Laundry & Wardrobe,Hangers,covered,Storage & Organisation,3.66,0.96,0.23,0.35,1.54,5.19,,
-Home Improvement & Decor,Laundry & Wardrobe,Clothes Covers & Storage Bags,covered,Storage & Organisation,13.92,0.6,0.09,0.61,1.3,15.23,,Storage
-Home Improvement & Decor,Laundry & Wardrobe,Drawer & Wardrobe Organisers,covered,Storage & Organisation,14.27,0.57,0.03,0.21,0.81,15.07,,Clothing & Wardrobe Storage
-Home Improvement & Decor,Home Storage,Shelves & Drawer Units,covered,Storage & Organisation,11.0,0.16,0.01,0.02,0.19,11.18,,"Hallway Furniture; Racks, Shelves & Drawers"
+Home Improvement & Decor,Laundry & Wardrobe,Cloth Drying Stands,covered,Storage & Organisation,16.73,2.49,0.61,0.78,3.88,20.61,,Laundry Organization
+Home Improvement & Decor,Laundry & Wardrobe,Ironing Boards & Accessories,covered,Storage & Organisation,6.55,0.03,0.05,0.02,0.1,6.64,,
+Home Improvement & Decor,Laundry & Wardrobe,Laundry Baskets & Bags,covered,Storage & Organisation,4.99,0.44,0.34,0.43,1.21,6.2,,
+Home Improvement & Decor,Laundry & Wardrobe,Hangers,covered,Storage & Organisation,3.66,0.96,0.6,0.39,1.94,5.6,,
+Home Improvement & Decor,Laundry & Wardrobe,Clothes Covers & Storage Bags,covered,Storage & Organisation,13.92,0.42,0.24,0.63,1.29,15.21,,Storage
+Home Improvement & Decor,Laundry & Wardrobe,Drawer & Wardrobe Organisers,covered,Storage & Organisation,14.27,0.17,0.03,0.4,0.59,14.86,,Clothing & Wardrobe Storage
+Home Improvement & Decor,Home Storage,Shelves & Drawer Units,covered,Storage & Organisation,11.0,0.44,0.06,0.06,0.55,11.55,,"Hallway Furniture; Racks, Shelves & Drawers"
 Home Improvement & Decor,Home Storage,Shoe Racks,covered,Storage & Organisation,15.06,0.04,,0.03,0.07,15.13,,
-Home Improvement & Decor,Home Storage,Storage Boxes & Baskets,covered,Storage & Organisation,11.97,0.49,0.0,0.19,0.68,12.65,,"Boxes, Baskets & Bins"
-Home Improvement & Decor,Home Storage,Wall Hooks & Key Holders,covered,Storage & Organisation,6.01,1.55,0.5,0.33,2.39,8.4,,Home Storage Hooks
-Home Improvement & Decor,"Hardware, Tools & Electricals",Cabinet & Furniture Hardware,covered,Home Improvement & Tools,2.9,0.0,0.02,0.24,0.27,3.17,,
-Home Improvement & Decor,"Hardware, Tools & Electricals",Door Hardware & Locks,covered,Home Improvement & Tools,8.17,1.61,0.65,0.29,2.55,10.73,,
-Home Improvement & Decor,"Hardware, Tools & Electricals",Kitchen Fixtures,covered,Home Improvement & Tools,7.72,0.02,0.02,0.06,0.1,7.82,,
-Home Improvement & Decor,"Hardware, Tools & Electricals",Home Safety & Security,covered,Home Improvement & Tools,22.68,0.0,0.08,,0.08,22.76,,Safety & Security
-Home Improvement & Decor,"Hardware, Tools & Electricals",Hand Tools & Tool Kits,covered,Home Improvement & Tools,18.22,,0.15,0.24,0.38,18.61,,
-Home Improvement & Decor,"Hardware, Tools & Electricals",Power Tools,covered,Home Improvement & Tools,21.38,,,0.13,0.13,21.51,,Power & Hand Tools
-Home Improvement & Decor,"Hardware, Tools & Electricals",Ladders,covered,Home Improvement & Tools,17.26,0.55,0.06,0.03,0.65,17.91,,Study & Home Office Furniture; Hardware
-Home Improvement & Decor,"Hardware, Tools & Electricals",Paint & Painting Tools,covered,Home Improvement & Tools,3.44,,,0.0,0.0,3.44,,
-Home Improvement & Decor,"Hardware, Tools & Electricals",Extension Boards,covered,Lighting & Electricals,6.34,,1.0,,1.0,7.34,,Electrical
-Home Improvement & Decor,"Hardware, Tools & Electricals",Electrical Accessories,covered,Home Improvement & Tools,8.95,0.16,0.17,0.09,0.43,9.38,,Canning and Preserving
+Home Improvement & Decor,Home Storage,Storage Boxes & Baskets,covered,Storage & Organisation,11.97,0.82,0.02,0.32,1.16,13.13,,"Boxes, Baskets & Bins"
+Home Improvement & Decor,Home Storage,Wall Hooks & Key Holders,covered,Storage & Organisation,6.01,1.63,1.15,0.61,3.38,9.4,,Home Storage Hooks
+Home Improvement & Decor,"Hardware, Tools & Electricals",Cabinet & Furniture Hardware,covered,Home Improvement & Tools,2.9,0.02,0.02,0.02,0.07,2.97,,
+Home Improvement & Decor,"Hardware, Tools & Electricals",Door Hardware & Locks,covered,Home Improvement & Tools,8.17,1.61,0.7,0.51,2.82,11.0,,
+Home Improvement & Decor,"Hardware, Tools & Electricals",Kitchen Fixtures,covered,Home Improvement & Tools,7.72,0.04,0.02,0.06,0.12,7.84,,
+Home Improvement & Decor,"Hardware, Tools & Electricals",Home Safety & Security,covered,Home Improvement & Tools,22.68,0.01,0.12,0.0,0.14,22.82,,Safety & Security
+Home Improvement & Decor,"Hardware, Tools & Electricals",Hand Tools & Tool Kits,covered,Home Improvement & Tools,18.22,0.21,0.21,0.66,1.08,19.3,,
+Home Improvement & Decor,"Hardware, Tools & Electricals",Power Tools,covered,Home Improvement & Tools,21.38,0.47,0.11,0.34,0.92,22.3,,Power & Hand Tools
+Home Improvement & Decor,"Hardware, Tools & Electricals",Ladders,covered,Home Improvement & Tools,17.26,0.56,0.06,0.03,0.65,17.91,,Study & Home Office Furniture; Hardware
+Home Improvement & Decor,"Hardware, Tools & Electricals",Paint & Painting Tools,covered,Home Improvement & Tools,3.44,0.01,0.05,0.08,0.14,3.57,,
+Home Improvement & Decor,"Hardware, Tools & Electricals",Extension Boards,covered,Lighting & Electricals,6.34,,0.83,,0.83,7.17,,Electrical
+Home Improvement & Decor,"Hardware, Tools & Electricals",Electrical Accessories,covered,Home Improvement & Tools,8.95,0.15,0.29,0.22,0.67,9.62,,Canning and Preserving
 Home Improvement & Decor,Furniture,Study Tables & Laptop Desks,wave 6 (planned),,,,,,,,,
 Home Improvement & Decor,Furniture,Study & Office Chairs,wave 6 (planned),,,,,,,,,Home Office Furniture
 Home Improvement & Decor,Furniture,Bean Bags & Poufs,wave 6 (planned),,,,,,,,,
@@ -125,14 +125,14 @@ Home Improvement & Decor,Furniture,Hallway & Entryway Furniture,wave 6 (planned)
 Home Improvement & Decor,Furniture,Bathroom Cabinets & Furniture,wave 6 (planned),,,,,,,,,
 Home Improvement & Decor,Furniture,Kitchen Trolleys & Carts,wave 6 (planned),,,,,,,,,Kitchen Furniture
 Home Improvement & Decor,Furniture,Balcony & Outdoor Furniture,wave 6 (planned),,,,,,,,,Garden & Outdoor Furniture
-Home Improvement & Decor,Plants & Planters,Live Plants,covered,Gardening,1.16,2.35,0.07,0.03,2.45,3.61,,
-Home Improvement & Decor,Plants & Planters,Flower Pots & Planters,covered,Gardening,3.35,0.01,0.09,0.12,0.22,3.57,,
+Home Improvement & Decor,Plants & Planters,Live Plants,covered,Gardening,1.16,2.3,0.04,0.03,2.36,3.52,,
+Home Improvement & Decor,Plants & Planters,Flower Pots & Planters,covered,Gardening,3.35,0.02,0.09,0.12,0.23,3.58,,
 Home Improvement & Decor,Plants & Planters,Hanging & Railing Planters,covered,Gardening,0.52,0.03,0.02,0.01,0.06,0.58,,
-Home Improvement & Decor,Plants & Planters,Plant Stands,covered,Gardening,6.11,0.21,0.09,0.01,0.31,6.42,,
+Home Improvement & Decor,Plants & Planters,Plant Stands,covered,Gardening,6.11,0.21,0.09,0.04,0.34,6.45,,
 Home Improvement & Decor,Plants & Planters,Plant Supports & Trellises,covered,Gardening,0.69,0.0,,0.0,0.0,0.69,,
-Home Improvement & Decor,Plants & Planters,Garden Decor & Solar Lights,covered,Gardening,3.91,0.11,0.02,0.02,0.16,4.07,,Decorative Pebbles & Vase Fillers; Wind Chimes
-Home Improvement & Decor,Garden Care,Seeds & Bulbs,covered,Gardening,0.45,0.21,,0.01,0.22,0.67,,
-Home Improvement & Decor,Garden Care,"Soil, Fertiliser & Plant Care",covered,Gardening,7.78,1.63,0.51,0.33,2.48,10.26,,
-Home Improvement & Decor,Garden Care,Watering Equipment,covered,Gardening,2.82,1.4,0.09,0.14,1.64,4.46,,
+Home Improvement & Decor,Plants & Planters,Garden Decor & Solar Lights,covered,Gardening,3.91,0.11,0.01,0.02,0.14,4.05,,Decorative Pebbles & Vase Fillers; Wind Chimes
+Home Improvement & Decor,Garden Care,Seeds & Bulbs,covered,Gardening,0.45,0.21,0.03,0.01,0.25,0.7,,
+Home Improvement & Decor,Garden Care,"Soil, Fertiliser & Plant Care",covered,Gardening,7.78,1.64,0.51,0.33,2.49,10.27,,
+Home Improvement & Decor,Garden Care,Watering Equipment,covered,Gardening,2.82,1.43,0.09,0.14,1.66,4.48,,
 Home Improvement & Decor,Garden Care,Gardening Tools,covered,Gardening,1.97,,0.2,0.14,0.34,2.31,,
-Home Improvement & Decor,Garden Care,Grow Kits & Grow Lights,covered,Gardening,0.42,,0.0,,0.0,0.43,,
+Home Improvement & Decor,Garden Care,Grow Kits & Grow Lights,covered,Gardening,0.42,,0.01,,0.01,0.43,,
