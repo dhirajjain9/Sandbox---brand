@@ -1,0 +1,124 @@
+sub_category,group,sampled,with_history,2b_rev_growth_3m,2b_n,2e_breakout_skus,2f_top_sku_turnover,4c_price_trend,4c_n,4d_discount_vs_mrp,4d_n,4e_sale_lift,4e_n
+Air Fryers,Appliances,20,20,0.4887,16,0,0.35,0.0016,13,0.3166,20,1.8524,18
+Air Purifiers,Appliances,20,20,2.6596,7,15,0.5,0.0893,11,0.284,19,0.9289,13
+Artificial Flowers,Home Decor & Gifting,20,18,0.9629,15,1,0.6,-0.0289,15,0.5564,20,1.1392,15
+Bakeware,Kitchen & Dining,20,17,0.3759,16,1,0.4,0.1408,15,0.5003,19,1.0683,16
+Bath Towels,Home Furnishing,20,20,0.1344,17,0,0.3,0.0657,17,0.5885,20,1.1206,18
+Bathroom Accessories,Bath & Laundry,20,19,0.2498,11,4,0.8,0.0199,12,0.4405,18,0.9891,14
+Bathroom Fixtures,Bath & Laundry,20,18,-0.052,16,0,0.35,-0.0321,19,0.3249,20,1.1071,18
+Bathroom Hardware,Bath & Laundry,20,19,0.1431,17,0,0.5,0.0092,14,0.6123,19,1.0773,17
+Bedsheets,Home Furnishing,20,19,0.3002,17,0,0.6,0.1088,15,0.6728,20,1.3711,18
+Blankets & Dohars,Home Furnishing,20,20,0.1556,3,10,0.5,0.0993,13,0.4782,16,1.225,8
+Brooms & Dustpans,Cleaning & Household,20,15,0.3578,11,2,0.75,0.0042,16,0.2151,18,0.9334,12
+Buckets & Bowls,Cleaning & Household,20,20,0.0354,6,2,0.9,0.0701,17,0.3718,19,0.933,16
+Cabinet & Furniture Hardware,Home Improvement & Tools,20,19,0.1772,14,0,0.85,0.0054,14,0.484,19,0.9843,16
+Candles,Home Decor & Gifting,20,20,3.6428,11,3,0.7,0.022,17,0.6123,19,0.8875,15
+Carpets & Rugs,Home Furnishing,20,14,0.658,8,1,0.85,-0.0206,13,0.5271,19,1.2546,10
+Ceiling Fans,Appliances,20,20,0.3457,18,1,0.5,0.0727,11,0.3554,20,1.4335,18
+Ceiling Lights,Lighting & Electricals,20,19,0.7349,11,0,0.95,0.0128,12,0.5876,18,1.4249,12
+Choppers & Graters,Kitchen & Dining,20,19,0.2388,10,2,0.65,0.0552,11,0.4598,16,1.0834,12
+Cleaning Cloths & Dusters,Cleaning & Household,20,20,0.3052,15,2,0.45,0.0494,12,0.5031,20,1.1546,16
+Cleaning Gloves,Cleaning & Household,20,15,0.4833,12,3,0.35,0.1947,18,0.4327,15,1.0144,15
+Clocks,Home Decor & Gifting,20,20,0.3573,17,2,0.35,0.0146,18,0.2481,20,1.1105,18
+Cloth Drying Stands,Storage & Organisation,20,19,-0.2569,17,1,0.45,-0.0362,16,0.6229,20,1.4507,19
+Clothes Covers & Storage Bags,Storage & Organisation,20,20,0.4518,16,2,0.3,0.0213,17,0.4607,20,1.0641,18
+Coffee Makers,Appliances,20,18,0.2806,12,1,0.6,0.0995,14,0.4752,20,1.5555,15
+Comforters & Quilts,Home Furnishing,20,20,0.7361,9,5,0.5,0.1212,15,0.5336,20,1.308,13
+Cookware Sets,Kitchen & Dining,20,18,0.7404,14,0,0.55,-0.0043,13,0.5113,20,1.4792,17
+Curtains,Home Furnishing,20,19,0.4337,15,0,0.7,0.0042,15,0.4948,19,1.0379,17
+Cushion Covers,Home Furnishing,20,20,0.6316,12,0,0.85,0.0117,13,0.5175,20,1.1958,16
+Cutlery,Kitchen & Dining,20,19,0.3164,8,1,0.9,-0.0146,17,0.4119,18,1.0852,12
+Decorative Lamps,Lighting & Electricals,20,17,0.4109,4,4,0.8,0.0308,15,0.6035,17,0.7338,7
+Decorative Trays & Bowls,Home Decor & Gifting,20,19,5.7166,5,1,0.9,-0.1342,17,0.613,18,2.3432,8
+Deity Idols & Frames,Pooja,20,12,0.1621,5,2,0.95,0.1551,10,0.3813,19,0.8011,6
+Dinner Sets,Kitchen & Dining,20,20,1.0219,12,0,0.8,0.0955,10,0.4606,20,1.8018,16
+Door Hardware & Locks,Home Improvement & Tools,20,17,0.2748,12,0,0.75,0.0991,18,0.3163,20,1.7235,16
+Doormats,Home Furnishing,20,20,0.481,10,1,0.9,0.0002,13,0.5534,19,1.2416,16
+Drawer & Wardrobe Organisers,Storage & Organisation,20,20,0.1172,11,2,0.7,0.0885,10,0.3698,19,1.0759,13
+Dustbins,Cleaning & Household,20,20,0.1895,9,1,0.6,0.0556,10,0.4387,20,1.0332,13
+Electric Kettles,Appliances,20,19,0.9337,17,8,0.25,0.0956,17,0.467,20,1.255,20
+Electrical Accessories,Home Improvement & Tools,20,17,0.2399,12,2,0.45,0.0845,18,0.4756,20,1.0925,16
+Extension Boards,Lighting & Electricals,20,20,0.2313,17,1,0.3,0.0534,18,0.44,20,1.1479,18
+Flasks & Thermos,Kitchen Storage & Bottles,19,19,0.3697,17,3,0.2105,-0.0188,19,0.2762,19,1.128,19
+Flower Pots & Planters,Gardening,20,17,0.3149,13,0,0.6,0.0228,13,0.524,20,1.0683,15
+"Foil, Cling Wrap & Baking Paper",Cleaning & Household,20,19,0.287,16,2,0.4,0.0219,18,0.3298,20,0.9986,17
+Garbage Bags,Cleaning & Household,20,20,0.1524,18,0,0.1,0.0218,20,0.3302,20,1.0213,19
+Garden Decor & Solar Lights,Gardening,20,18,0.9667,8,1,0.95,0.1096,13,0.489,15,1.2807,11
+Gardening Tools,Gardening,20,20,-0.0268,13,1,0.6,0.006,13,0.4151,20,1.0039,15
+Gas Stoves,Kitchen & Dining,20,19,1.0398,17,0,0.45,0.0667,19,0.4613,20,1.7775,20
+Gift Hampers,Home Decor & Gifting,20,15,0.2451,4,0,1.0,-0.0358,10,0.5168,14,0.9661,5
+Glasses,Kitchen & Dining,20,16,0.4862,13,1,0.6,0.1427,18,0.2625,20,1.0207,15
+Grow Kits & Grow Lights,Gardening,20,18,0.1722,4,1,1.0,0.0392,13,0.3418,18,1.0017,7
+Hand Blenders,Appliances,20,20,0.3249,16,1,0.4,-0.0041,16,0.3992,18,1.2538,17
+Hand Tools & Tool Kits,Home Improvement & Tools,20,20,0.3117,14,0,0.65,0.0113,17,0.4253,19,1.2666,17
+Hangers,Storage & Organisation,20,19,0.1626,13,4,0.5,0.0843,15,0.4396,20,1.0516,17
+Hanging & Railing Planters,Gardening,20,16,0.3762,12,0,0.95,0.1074,16,0.5359,20,1.0947,13
+Home Safety & Security,Home Improvement & Tools,20,20,0.6407,13,1,0.75,0.0379,17,0.3508,20,1.2884,18
+Incense & Dhoop,Pooja,20,20,0.5335,15,1,0.45,0.238,14,0.3,18,1.0231,16
+Induction Cooktops,Appliances,20,19,0.1908,10,1,0.2,0.1304,19,0.3589,20,0.8945,17
+Ironing Boards & Accessories,Storage & Organisation,20,19,0.1403,15,3,0.65,0.0427,13,0.6063,19,1.114,16
+Irons,Appliances,20,19,0.462,11,2,0.45,0.0316,18,0.2945,20,1.3228,13
+Juicers,Appliances,20,18,0.7627,13,0,0.65,0.0317,13,0.3936,20,1.9054,16
+Kadhais & Woks,Kitchen & Dining,20,20,0.3969,19,0,0.65,0.0314,19,0.3025,20,1.1749,20
+Kitchen Chimneys,Appliances,20,20,0.3556,15,0,0.85,0.0038,17,0.497,20,1.582,15
+Kitchen Fixtures,Home Improvement & Tools,20,20,0.4944,15,0,0.7,0.1078,17,0.4386,18,1.3843,16
+Kitchen Knives,Kitchen & Dining,20,20,0.0203,15,0,0.35,0.1086,17,0.3575,20,1.1641,17
+Kitchen Storage Containers,Kitchen Storage & Bottles,20,20,0.2285,17,1,0.2,0.054,19,0.5453,20,1.1713,19
+Kitchen Tools & Utensils,Kitchen & Dining,20,19,0.5354,13,0,0.6,0.0946,9,0.4961,19,1.3068,15
+LED Bulbs,Lighting & Electricals,20,17,0.4604,12,0,0.55,-0.0178,20,0.5944,20,1.3108,15
+LED Strips,Lighting & Electricals,16,15,3.1381,6,1,0.75,-0.1493,10,0.6229,15,1.0359,10
+Ladders,Home Improvement & Tools,20,20,0.8058,15,0,0.65,0.0545,14,0.6173,20,1.64,16
+Laundry Baskets & Bags,Storage & Organisation,20,19,0.2164,12,4,0.35,0.1142,15,0.5628,20,1.1617,14
+Live Plants,Gardening,20,19,0.0229,11,2,0.75,0.04,12,0.4735,19,0.9816,13
+Lunch Boxes,Kitchen Storage & Bottles,20,19,-0.0587,13,3,0.2,-0.0291,18,0.3789,20,0.9834,16
+Mattress Protectors,Home Furnishing,20,20,0.1024,13,0,0.5,0.0109,14,0.4462,20,1.2641,14
+Mixer Grinders,Appliances,20,20,0.8487,17,0,0.4,0.0483,14,0.4257,20,2.1061,18
+Mops & Mopping Supplies,Cleaning & Household,20,20,0.2282,19,2,0.25,0.0681,17,0.4283,20,1.0867,19
+Mugs,Kitchen & Dining,20,20,0.2975,16,4,0.4,0.0073,17,0.4442,20,0.9731,19
+Night Lights,Lighting & Electricals,20,19,0.3688,14,2,0.4,-0.0169,17,0.609,19,0.9471,16
+Oven Toaster Grills,Appliances,20,17,0.8773,8,1,0.55,-0.0322,16,0.4342,20,1.4934,16
+Paint & Painting Tools,Home Improvement & Tools,20,17,0.3952,11,0,0.7368,0.0603,14,0.4482,18,1.3571,13
+Party Decorations,Home Decor & Gifting,19,19,3.8795,7,2,0.6842,-0.072,11,0.6808,12,1.0006,10
+Photo Frames,Home Decor & Gifting,20,18,0.2503,13,3,0.6316,-0.0498,15,0.6075,19,1.0117,13
+Pillows,Home Furnishing,20,18,0.1035,12,0,0.4211,0.5846,13,0.4853,19,1.208,13
+Plant Stands,Gardening,20,19,0.1651,14,0,0.5263,0.0594,12,0.547,18,1.2809,15
+Plant Supports & Trellises,Gardening,20,15,-0.0181,9,1,0.8421,0.0111,15,0.4703,18,0.8733,11
+"Pooja Lamps, Diyas & Bells",Pooja,20,19,1.7396,7,3,0.8947,0.0913,13,0.5275,17,1.2189,8
+Pooja Mandir & Chowki,Pooja,20,19,1.4528,5,2,0.6842,0.0104,10,0.5373,16,1.0211,9
+Pooja Supplies,Pooja,20,18,0.7982,9,3,0.4737,0.0971,15,0.1638,19,0.9969,15
+Pooja Thalis & Sets,Pooja,17,7,,0,0,1.0,-0.0111,10,0.4847,12,,1
+Power Tools,Home Improvement & Tools,20,19,0.5341,16,0,0.8421,0.0489,17,0.3829,19,1.5361,17
+Pressure Cookers,Kitchen & Dining,20,19,1.0022,17,0,0.3158,0.0705,16,0.3526,19,1.4012,18
+Rice Cookers,Appliances,19,16,0.7931,9,0,0.4211,0.1122,19,0.3324,19,1.2004,15
+Room Heaters,Appliances,20,19,,1,8,0.4737,0.0912,15,0.3404,16,1.5823,7
+Sandwich Makers,Appliances,20,18,0.3166,11,2,0.3684,0.0829,17,0.3775,19,1.3074,17
+"Scrubs, Sponges & Brushes",Cleaning & Household,20,18,0.7609,15,0,0.3684,0.0408,13,0.32,17,1.1245,15
+Seeds & Bulbs,Gardening,20,17,0.5738,8,3,0.9474,-0.0462,12,0.4267,16,1.0934,10
+Serveware,Kitchen & Dining,20,19,0.5246,15,2,0.4737,0.0446,19,0.3632,19,1.2743,18
+Shelves & Drawer Units,Storage & Organisation,20,19,0.3834,15,0,0.7895,0.0567,17,0.5101,19,1.2549,19
+Shoe Racks,Storage & Organisation,20,19,0.4255,9,2,0.7895,0.0675,12,0.4118,15,1.1696,12
+Shower Curtains & Rods,Bath & Laundry,20,19,0.2309,11,3,0.6842,-0.044,15,0.5427,19,1.0846,17
+Showpieces & Figurines,Home Decor & Gifting,20,17,0.6423,15,2,0.8947,0.0281,11,0.5073,18,1.0471,15
+Sofa Covers,Home Furnishing,20,19,0.972,8,0,1.0,-0.0157,9,0.4206,18,1.3135,12
+"Soil, Fertiliser & Plant Care",Gardening,20,19,0.2511,17,0,0.3,0.2496,19,0.3591,19,1.021,18
+Spice Racks & Organisers,Kitchen Storage & Bottles,20,19,0.4161,16,0,0.55,0.0392,14,0.5279,20,1.2643,16
+Squeegees & Wipers,Cleaning & Household,20,17,0.1255,11,3,0.6,0.6103,11,0.2816,14,0.9918,12
+Storage Boxes & Baskets,Storage & Organisation,20,19,0.4915,15,3,0.3684,0.007,13,0.4277,18,1.0437,17
+String & Fairy Lights,Lighting & Electricals,17,17,13.0935,5,3,0.5882,-0.0366,13,0.694,16,1.0358,8
+Table & Pedestal Fans,Appliances,20,19,0.0201,15,0,0.6842,0.0748,16,0.4494,18,0.8114,16
+Table Lamps,Lighting & Electricals,20,18,0.5046,11,4,0.6842,0.0554,14,0.5429,18,1.0189,15
+Table Linen,Home Furnishing,20,17,0.4324,10,0,0.6316,-0.0222,11,0.557,17,1.0624,12
+Tawas & Griddles,Kitchen & Dining,20,19,0.2911,17,0,0.2105,0.051,19,0.2651,19,1.2577,18
+Tissues & Paper Towels,Cleaning & Household,20,19,0.1591,19,1,0.3684,0.0203,19,0.3354,19,1.0535,19
+Toasters,Appliances,20,15,0.4203,10,1,0.7368,0.0482,16,0.3014,19,1.2563,13
+Toilet Brushes,Bath & Laundry,20,15,0.2408,12,2,0.7895,0.3363,13,0.4505,17,0.933,12
+Vacuum Cleaners,Appliances,20,19,0.2755,10,0,0.6316,0.0689,8,0.497,18,2.0407,11
+Vases,Home Decor & Gifting,20,19,0.7531,16,0,0.7368,-0.092,15,0.6237,19,1.1716,16
+Wall Decor,Home Decor & Gifting,20,19,0.2202,6,1,0.7368,0.0209,11,0.6787,18,1.0006,8
+Wall Hooks & Key Holders,Storage & Organisation,20,18,0.3833,14,2,0.3684,-0.0203,15,0.4595,19,0.9822,17
+Wall Lamps,Lighting & Electricals,20,17,0.7605,8,2,0.7895,-0.2008,14,0.7104,17,1.2923,12
+Wallpaper & Wall Stickers,Home Improvement & Tools,20,15,0.4172,12,0,0.8421,-0.0779,17,0.6207,19,1.0963,13
+Water Bottles,Kitchen Storage & Bottles,20,18,0.2079,12,0,0.2632,-0.0102,16,0.3888,19,1.0586,15
+Water Heaters / Geysers,Appliances,20,19,2.0427,15,1,0.0,0.0476,19,0.408,19,1.9,19
+Water Purifiers,Appliances,20,19,0.1981,14,1,0.5263,0.0376,10,0.4078,19,1.8235,14
+Watering Equipment,Gardening,20,19,0.4867,14,1,0.6316,0.0209,15,0.4522,19,0.9373,17
