@@ -31,6 +31,10 @@ import pandas as pd
 WB = "data/raw/models/Subcategory_Radar_Sandbox.xlsx"
 OUT = "runs/_radar"
 OUT_CATEGORY = "runs/_radar_category"
+# Keepa history metrics (user, 6 Dec: "put keepa metrics into radar normalizing for festive"): metric id -> column of
+# runs/_keepa/history_metrics*.csv. All six use normal (non-event) months only, except 4e, the event lift itself.
+KEEPA_METRICS = {"2b": "2b_rev_growth_3m", "2e": "2e_breakout_skus", "2f": "2f_top_sku_turnover",
+                 "4c": "4c_price_trend", "4d": "4d_discount_vs_mrp", "4e": "4e_sale_lift"}
 TREE_PRODUCTS = "runs/_category_tree/qcom_products.csv.gz"   # product -> category placement used at category level   # python -m pipeline.subcat_radar --category: the same model on the 27 tree categories
 W1 = "data/raw/helium10/wave1/w1_category_market_partA.csv"
 W2_FINAL = "data/raw/helium10/wave2/final"
@@ -651,6 +655,11 @@ def build_raw(model, qcom_missing="blank", level="subcategory"):
         other[k] = am[k] if k in am else np.nan
     other["2f"] = np.nan
     other["6b"] = np.nan
+    if KEEPA_METRICS:  # Keepa history of each sub-category's top 20 (pipeline/keepa_metrics.py), normal months only
+        f = "runs/_keepa/history_metrics_category.csv" if level == "category" else "runs/_keepa/history_metrics.csv"
+        k = pd.read_csv(f).set_index("category" if level == "category" else "sub_category")
+        for mid, col in KEEPA_METRICS.items():
+            other[mid] = other.subcategory.map(k[col])  # replaces the Black Box proxies for 2b and 4c
     return subs, snap, other, am, cov, leafmap, has_qc
 
 
@@ -820,12 +829,14 @@ def summary_md(model, sc, inputs, cov, leafmap, verify_lines, lo_line, mode_diff
           "| Metric | Name | With value | Note |", "|---|---|---|---|"]
     notes = {"1a": "Amazon 30 days + quick commerce Sep-Oct monthly average",
              "1b": "Amazon units + quick-commerce est. units (sales / selling price)",
-             "2a": "listings with non-zero Sales YoY %: revenue / implied last-year revenue - 1", "2b": "PROXY: Sales Trend (90 days) %, same aggregation",
+             "2a": "listings with non-zero Sales YoY %: revenue / implied last-year revenue - 1", "2b": "Keepa: 3-month rate of the revenue trend over normal months (top 20 per sub-category)",
+             "2e": "Keepa: top-20 products with Sep units 25%+ above May-Jun and 300+ a month", "2f": "Keepa: share of the top 20 not selling 300+ a month in Dec 2025",
+             "4d": "Keepa: 1 - price / MRP over normal months, revenue-weighted", "4e": "Keepa: event-month revenue / normal-month revenue",
              "2d": "Listing Age < 12 months", "3a": "platforms with mapped sales > 0", "3b": "", "3f": "",
              "3g": "max(3a, platforms selling the aisle of the mapped products; group aisle when none map)",
              "3e": f"share of SKUs <= {DEFAULT_QC_MAX_KG:.0f} kg (no max weight in the workbook; Black Box weight in pounds)",
              "4h": "Amazon revenue / units / median listing price", "4a": "Spearman, price vs units, top 100 SKUs by revenue",
-             "4b": "", "4c": "PROXY: Price Trend (90 days) %, same aggregation; not 3 months vs a year earlier",
+             "4b": "", "4c": "Keepa: price Sep 2026 vs Dec 2025, annualised, revenue-weighted",
              "4f": "brand not Generic / blank", "5f": "non-generic brands with sales", "5g": "", "5b": "",
              "5a": "brands with 30-day revenue x 12 >= Rs 1 Cr (no Parameters tab in the workbook)",
              "5e": "bands <0.6x, 0.6-1x, 1-1.6x, >1.6x median price with >= 10% of revenue",
@@ -850,14 +861,18 @@ def summary_md(model, sc, inputs, cov, leafmap, verify_lines, lo_line, mode_diff
           f"- **Blank vs zero.** The workbook's own formulas treat blank platform revenue as 0 (3a = 0 platforms, 3b = 0%, 3f = Rs 0) "
           f"whenever Amazon revenue exists, so the filled workbook scores those {int((~has_qc).sum())} sub-categories with zeros. "
           f"{mode_diff}",
-          "- **Proxies and growth aggregation.** 2b uses Black Box Sales Trend (90 days) and 4c Price Trend (90 days), not "
-          "3-month-vs-3-month history. 2a, 2b and 4c are aggregated as revenue now / implied base revenue - 1, where each listing's "
+          "- **Keepa history (6 Dec).** 2b, 2e, 2f, 4c, 4d, 4e come from the Keepa history of each sub-category's top 20 "
+          "products (pipeline/keepa_metrics.py, runs/_keepa/history_metrics.csv). Festive-normalised: only normal months "
+          "(Dec 2025, Feb-Jun, Sep 2026) are used; Jan, Jul, Aug, Oct, Nov carry sale or Diwali lift (Oct was 2.4x a normal month). "
+          "4e is the event lift itself. Summer and winter seasonality is not removed (Electric Kettles' -20% trend is winter Dec "
+          "vs Sep). Category level: the same products pooled by tree category; 2e as breakouts per 20 sampled.",
+          "- **Growth aggregation.** 2a is aggregated as revenue now / implied base revenue - 1, where each listing's "
           "base is its revenue / (1 + its %): the growth of the listing set, weighted by revenue. A plain revenue-weighted mean of "
           "the listing %s (columns *_wmean_raw in radar_inputs.csv) is dominated by a few listings at +1,000% to +400,000% "
           "(pooled listing YoY: median +17%, 99th percentile +4,100%) and gives a median sub-category YoY of +150%; the aggregate "
           "gives +16%. 2a covers only listings reporting a non-zero YoY (new listings have none); coverage in 2a_coverage.",
-          "- **Not filled (no source yet):** 1c, 2c, 2e, 2f, 3c, 3d, 4d, 4e, 4g, 5c, 5d, 6b, 6d. Their weights drop out of each "
-          "output's average, so Momentum rests on 2a/2b/2d and Economics on 6a ticket size (44%) and 6c freight burden (56%).",
+          "- **Not filled (no source yet):** 1c, 2c, 3c, 3d, 4g, 5c, 5d, 6b, 6d. Their weights drop out of each "
+          "output's average, so Economics rests on 6a ticket size (44%) and 6c freight burden (56%).",
           "- **Brands.** Brand names case-folded; Generic / blank / (no brand) count as unbranded and are excluded from 5f, 5g, 5b, 5a.",
           f"- **Revenue check vs runs/_categories/category_market.csv:** {cm_check}",
           "- Data-quality ASIN exclusions (pipeline/data_quality.json) applied; wave 2 products seen only on 27 Nov are excluded."]
