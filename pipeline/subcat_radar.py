@@ -46,6 +46,7 @@ W2_BANDED = ["Wall Decor", "Showpieces & Figurines", "Vases", "Artificial Flower
              "Wall Lamps", "LED Bulbs", "Party Decorations", "Gift Hampers", "Night Lights"]
 W3 = "data/raw/helium10/wave3/partA_final"
 W4 = "data/raw/helium10/wave4/partA_final"
+W6 = "data/raw/helium10/wave6/partA_final"  # wave 6 (6 Dec): light furniture, mattresses, coolers, humidifiers, microwaves; + extra shoe racks / doormats
 CAT_MARKET = "runs/_categories/category_market.csv"
 QC_MATCH = "runs/_taxonomy/qcom_amazon_match.csv"
 QC_RCA = "data/raw/gobblecube/rca_JulOct.csv.gz"
@@ -399,7 +400,7 @@ def verify(model=None, path=WB, n_show=8):
 # ------------------------------------------------------------------------------------------------ our Amazon data
 def group_map():
     gm = {}
-    for w in (1, 2, 3, 4):
+    for w in (1, 2, 3, 4, 6):
         gm.update(json.load(open(f"runs/_target/waves/wave{w}_subcats.json")))
     cm = pd.read_csv(CAT_MARKET)
     gm.update(cm.drop_duplicates("subcategory").set_index("subcategory").group.to_dict())
@@ -437,7 +438,7 @@ def load_amazon():
         d["sub_category"] = names.get(_slug(label), label)
         d["wave"] = 2
         parts.append(d)
-    for w, folder in ((3, W3), (4, W4)):
+    for w, folder in ((3, W3), (4, W4), (6, W6)):
         for f in sorted(glob.glob(os.path.join(folder, f"w{w}_cat_*.csv"))):
             label = os.path.basename(f)[len(f"w{w}_cat_"):-4]
             d = pd.read_csv(f, low_memory=False)
