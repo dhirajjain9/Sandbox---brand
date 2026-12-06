@@ -8,6 +8,10 @@ Queue: runs/_keepa/history_queue.csv, top 20 ASINs by revenue per sub-category (
 Each ASIN's history comes from the Keepa get_price_history tool (locale in, 400 days, NEW / LISTPRICE / SALES /
 MONTHLY_SOLD, 40 points per series, 1 token) and is saved verbatim as data/raw/keepa/history/<ASIN>.json.
 Keepa refills 1 token a minute (bucket 60), so about 58 ASINs an hour: the full queue takes about 42 hours.
+
+Year-on-year job (user, 6 Dec): `--yoy` uses data/raw/keepa/history_yoy/ instead: same queue, get_price_history with
+days 480 (back to mid-Aug 2025), dataTypes NEW + MONTHLY_SOLD, maxPointsPerSeries 60, so 2b and 2e can compare
+Sep-Nov 2026 with Sep-Nov 2025 (both festive, both seasons alike).
 """
 import glob
 import os
@@ -17,6 +21,11 @@ import pandas as pd
 
 QUEUE = "runs/_keepa/history_queue.csv"
 DIR = "data/raw/keepa/history"
+
+
+if "--yoy" in sys.argv:
+    sys.argv.remove("--yoy")
+    DIR = "data/raw/keepa/history_yoy"
 
 
 def done():
