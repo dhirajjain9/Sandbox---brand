@@ -1,0 +1,275 @@
+kw_no,super_category,category,sub_category,keyword,rank,wave6
+K001,Kitchen & Dining,Cookware & Bakeware,Cookware Sets,cookware set,1,False
+K002,Kitchen & Dining,Cookware & Bakeware,Cookware Sets,non stick cookware set,2,False
+K003,Kitchen & Dining,Cookware & Bakeware,Kadhais & Woks,kadai,1,False
+K004,Kitchen & Dining,Cookware & Bakeware,Kadhais & Woks,wok,2,False
+K005,Kitchen & Dining,Cookware & Bakeware,Pressure Cookers,pressure cooker,1,False
+K006,Kitchen & Dining,Cookware & Bakeware,Pressure Cookers,cooker 5 litre,2,False
+K007,Kitchen & Dining,Cookware & Bakeware,Tawas & Griddles,tawa,1,False
+K008,Kitchen & Dining,Cookware & Bakeware,Tawas & Griddles,dosa tawa,2,False
+K009,Kitchen & Dining,Cookware & Bakeware,Bakeware,cake mould,1,False
+K010,Kitchen & Dining,Cookware & Bakeware,Bakeware,baking tray,2,False
+K011,Kitchen & Dining,Tableware & Drinkware,Dinner Sets,dinner set,1,False
+K012,Kitchen & Dining,Tableware & Drinkware,Dinner Sets,dinner set for 6,2,False
+K013,Kitchen & Dining,Tableware & Drinkware,Serveware,serving bowls,1,False
+K014,Kitchen & Dining,Tableware & Drinkware,Serveware,casserole,2,False
+K015,Kitchen & Dining,Tableware & Drinkware,Cutlery,cutlery set,1,False
+K016,Kitchen & Dining,Tableware & Drinkware,Cutlery,spoon set,2,False
+K017,Kitchen & Dining,Tableware & Drinkware,Glasses,glass set,1,False
+K018,Kitchen & Dining,Tableware & Drinkware,Glasses,drinking glasses,2,False
+K019,Kitchen & Dining,Tableware & Drinkware,Mugs,coffee mug,1,False
+K020,Kitchen & Dining,Tableware & Drinkware,Mugs,mug,2,False
+K021,Kitchen & Dining,Kitchen Tools,Kitchen Tools & Utensils,kitchen tools,1,False
+K022,Kitchen & Dining,Kitchen Tools,Kitchen Tools & Utensils,spatula,2,False
+K023,Kitchen & Dining,Kitchen Tools,Choppers & Graters,vegetable chopper,1,False
+K024,Kitchen & Dining,Kitchen Tools,Choppers & Graters,grater,2,False
+K025,Kitchen & Dining,Kitchen Tools,Kitchen Knives,kitchen knife,1,False
+K026,Kitchen & Dining,Kitchen Tools,Kitchen Knives,knife set,2,False
+K027,Kitchen & Dining,Kitchen Storage,Kitchen Storage Containers,kitchen containers,1,False
+K028,Kitchen & Dining,Kitchen Storage,Kitchen Storage Containers,storage containers,2,False
+K029,Kitchen & Dining,Kitchen Storage,Spice Racks & Organisers,spice rack,1,False
+K030,Kitchen & Dining,Kitchen Storage,Spice Racks & Organisers,masala box,2,False
+K031,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",Water Bottles,water bottle,1,False
+K032,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",Water Bottles,steel water bottle,2,False
+K033,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",Flasks & Thermos,flask,1,False
+K034,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",Flasks & Thermos,thermos,2,False
+K035,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",Lunch Boxes,lunch box,1,False
+K036,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",Lunch Boxes,tiffin box,2,False
+K037,Home Appliances,Food Prep Appliances,Mixer Grinders,mixer grinder,1,False
+K038,Home Appliances,Food Prep Appliances,Mixer Grinders,mixer,2,False
+K039,Home Appliances,Food Prep Appliances,Hand Blenders,hand blender,1,False
+K040,Home Appliances,Food Prep Appliances,Hand Blenders,blender,2,False
+K041,Home Appliances,Food Prep Appliances,Juicers,juicer,1,False
+K042,Home Appliances,Food Prep Appliances,Juicers,juicer machine,2,False
+K043,Home Appliances,Cooking & Beverage Appliances,Air Fryers,air fryer,1,False
+K044,Home Appliances,Cooking & Beverage Appliances,Air Fryers,air fryer for home,2,False
+K045,Home Appliances,Cooking & Beverage Appliances,Oven Toaster Grills,otg,1,False
+K046,Home Appliances,Cooking & Beverage Appliances,Oven Toaster Grills,oven toaster grill,2,False
+K047,Home Appliances,Cooking & Beverage Appliances,Toasters,toaster,1,False
+K048,Home Appliances,Cooking & Beverage Appliances,Toasters,pop up toaster,2,False
+K049,Home Appliances,Cooking & Beverage Appliances,Sandwich Makers,sandwich maker,1,False
+K050,Home Appliances,Cooking & Beverage Appliances,Sandwich Makers,sandwich toaster,2,False
+K051,Home Appliances,Cooking & Beverage Appliances,Rice Cookers,rice cooker,1,False
+K052,Home Appliances,Cooking & Beverage Appliances,Rice Cookers,electric rice cooker,2,False
+K053,Home Appliances,Cooking & Beverage Appliances,Induction Cooktops,induction,1,False
+K054,Home Appliances,Cooking & Beverage Appliances,Induction Cooktops,induction cooktop,2,False
+K055,Home Appliances,Cooking & Beverage Appliances,Gas Stoves,gas stove,1,False
+K056,Home Appliances,Cooking & Beverage Appliances,Gas Stoves,gas stove 2 burner,2,False
+K057,Home Appliances,Cooking & Beverage Appliances,Electric Kettles,electric kettle,1,False
+K058,Home Appliances,Cooking & Beverage Appliances,Electric Kettles,kettle,2,False
+K059,Home Appliances,Cooking & Beverage Appliances,Coffee Makers,coffee maker,1,False
+K060,Home Appliances,Cooking & Beverage Appliances,Coffee Makers,coffee machine,2,False
+K061,Home Appliances,Cooking & Beverage Appliances,Microwave Ovens,microwave oven,1,True
+K062,Home Appliances,Cooking & Beverage Appliances,Microwave Ovens,microwave,2,True
+K063,Home Appliances,Large Kitchen Appliances,Kitchen Chimneys,chimney,1,False
+K064,Home Appliances,Large Kitchen Appliances,Kitchen Chimneys,kitchen chimney,2,False
+K065,Home Appliances,"Fans, Heating & Cooling",Ceiling Fans,ceiling fan,1,False
+K066,Home Appliances,"Fans, Heating & Cooling",Ceiling Fans,fan,2,False
+K067,Home Appliances,"Fans, Heating & Cooling",Table & Pedestal Fans,table fan,1,False
+K068,Home Appliances,"Fans, Heating & Cooling",Table & Pedestal Fans,pedestal fan,2,False
+K069,Home Appliances,"Fans, Heating & Cooling",Room Heaters,room heater,1,False
+K070,Home Appliances,"Fans, Heating & Cooling",Room Heaters,heater,2,False
+K071,Home Appliances,"Fans, Heating & Cooling",Water Heaters / Geysers,geyser,1,False
+K072,Home Appliances,"Fans, Heating & Cooling",Water Heaters / Geysers,water heater,2,False
+K073,Home Appliances,"Fans, Heating & Cooling",Air Coolers,air cooler,1,True
+K074,Home Appliances,"Fans, Heating & Cooling",Air Coolers,cooler,2,True
+K075,Home Appliances,Air & Water Purification,Air Purifiers,air purifier,1,False
+K076,Home Appliances,Air & Water Purification,Air Purifiers,air purifier for home,2,False
+K077,Home Appliances,Air & Water Purification,Water Purifiers,water purifier,1,False
+K078,Home Appliances,Air & Water Purification,Water Purifiers,ro water purifier,2,False
+K079,Home Appliances,Air & Water Purification,Humidifiers & Dehumidifiers,humidifier,1,True
+K080,Home Appliances,Air & Water Purification,Humidifiers & Dehumidifiers,dehumidifier,2,True
+K081,Home Appliances,Floor & Garment Care,Vacuum Cleaners,vacuum cleaner,1,False
+K082,Home Appliances,Floor & Garment Care,Vacuum Cleaners,robot vacuum cleaner,2,False
+K083,Home Appliances,Floor & Garment Care,Irons,iron,1,False
+K084,Home Appliances,Floor & Garment Care,Irons,steam iron,2,False
+K085,Furnishings,Bedding,Bedsheets,bedsheet,1,False
+K086,Furnishings,Bedding,Bedsheets,bedsheet double bed,2,False
+K087,Furnishings,Bedding,Blankets & Dohars,blanket,1,False
+K088,Furnishings,Bedding,Blankets & Dohars,dohar,2,False
+K089,Furnishings,Bedding,Comforters & Quilts,comforter,1,False
+K090,Furnishings,Bedding,Comforters & Quilts,quilt,2,False
+K091,Furnishings,Bedding,Pillows,pillow,1,False
+K092,Furnishings,Bedding,Pillows,pillows for sleeping,2,False
+K093,Furnishings,Bedding,Mattress Protectors,mattress protector,1,False
+K094,Furnishings,Bedding,Mattress Protectors,waterproof mattress protector,2,False
+K095,Furnishings,Bedding,Mattresses,mattress,1,True
+K096,Furnishings,Bedding,Mattresses,mattress queen size,2,True
+K097,Furnishings,Bath & Table Linen,Bath Towels,towel,1,False
+K098,Furnishings,Bath & Table Linen,Bath Towels,bath towel,2,False
+K099,Furnishings,Bath & Table Linen,Table Linen,table cover,1,False
+K100,Furnishings,Bath & Table Linen,Table Linen,table runner,2,False
+K101,Furnishings,"Curtains, Rugs & Covers",Curtains,curtains,1,False
+K102,Furnishings,"Curtains, Rugs & Covers",Curtains,curtains for door,2,False
+K103,Furnishings,"Curtains, Rugs & Covers",Carpets & Rugs,carpet,1,False
+K104,Furnishings,"Curtains, Rugs & Covers",Carpets & Rugs,rug,2,False
+K105,Furnishings,"Curtains, Rugs & Covers",Doormats,doormat,1,False
+K106,Furnishings,"Curtains, Rugs & Covers",Doormats,door mat,2,False
+K107,Furnishings,"Curtains, Rugs & Covers",Cushion Covers,cushion cover,1,False
+K108,Furnishings,"Curtains, Rugs & Covers",Cushion Covers,cushion covers 16x16,2,False
+K109,Furnishings,"Curtains, Rugs & Covers",Sofa Covers,sofa cover,1,False
+K110,Furnishings,"Curtains, Rugs & Covers",Sofa Covers,sofa cover 3 seater,2,False
+K111,Home Improvement & Decor,Home Decor,Wall Decor,wall decor,1,False
+K112,Home Improvement & Decor,Home Decor,Wall Decor,wall decor items for living room,2,False
+K113,Home Improvement & Decor,Home Decor,Showpieces & Figurines,showpiece,1,False
+K114,Home Improvement & Decor,Home Decor,Showpieces & Figurines,showpiece for home decor,2,False
+K115,Home Improvement & Decor,Home Decor,Vases,flower vase,1,False
+K116,Home Improvement & Decor,Home Decor,Vases,vase,2,False
+K117,Home Improvement & Decor,Home Decor,Clocks,wall clock,1,False
+K118,Home Improvement & Decor,Home Decor,Clocks,clock,2,False
+K119,Home Improvement & Decor,Home Decor,Photo Frames,photo frame,1,False
+K120,Home Improvement & Decor,Home Decor,Photo Frames,photo frames for wall,2,False
+K121,Home Improvement & Decor,Home Decor,Decorative Trays & Bowls,decorative tray,1,False
+K122,Home Improvement & Decor,Home Decor,Decorative Trays & Bowls,urli bowl,2,False
+K123,Home Improvement & Decor,Home Decor,Artificial Flowers,artificial flowers,1,False
+K124,Home Improvement & Decor,Home Decor,Artificial Flowers,artificial plants,2,False
+K125,Home Improvement & Decor,Home Decor,Candles,candles,1,False
+K126,Home Improvement & Decor,Home Decor,Candles,scented candles,2,False
+K127,Home Improvement & Decor,Home Decor,Wallpaper & Wall Stickers,wallpaper,1,False
+K128,Home Improvement & Decor,Home Decor,Wallpaper & Wall Stickers,wall stickers,2,False
+K129,Home Improvement & Decor,Lighting,LED Bulbs,led bulb,1,False
+K130,Home Improvement & Decor,Lighting,LED Bulbs,bulb,2,False
+K131,Home Improvement & Decor,Lighting,Ceiling Lights,ceiling light,1,False
+K132,Home Improvement & Decor,Lighting,Ceiling Lights,jhumar,2,False
+K133,Home Improvement & Decor,Lighting,Wall Lamps,wall lamp,1,False
+K134,Home Improvement & Decor,Lighting,Wall Lamps,wall light,2,False
+K135,Home Improvement & Decor,Lighting,Table Lamps,table lamp,1,False
+K136,Home Improvement & Decor,Lighting,Table Lamps,study lamp,2,False
+K137,Home Improvement & Decor,Lighting,Decorative Lamps,decorative lamp,1,False
+K138,Home Improvement & Decor,Lighting,Decorative Lamps,lamp,2,False
+K139,Home Improvement & Decor,Lighting,LED Strips,led strip light,1,False
+K140,Home Improvement & Decor,Lighting,LED Strips,strip light,2,False
+K141,Home Improvement & Decor,Lighting,String & Fairy Lights,fairy lights,1,False
+K142,Home Improvement & Decor,Lighting,String & Fairy Lights,led lights for decoration,2,False
+K143,Home Improvement & Decor,Lighting,Night Lights,night lamp,1,False
+K144,Home Improvement & Decor,Lighting,Night Lights,night light,2,False
+K145,Home Improvement & Decor,"Festive, Party & Gifting",Party Decorations,birthday decoration,1,False
+K146,Home Improvement & Decor,"Festive, Party & Gifting",Party Decorations,balloons,2,False
+K147,Home Improvement & Decor,"Festive, Party & Gifting",Gift Hampers,gift hamper,1,False
+K148,Home Improvement & Decor,"Festive, Party & Gifting",Gift Hampers,gift hampers,2,False
+K149,Home Improvement & Decor,Pooja,Deity Idols & Frames,ganesh idol,1,False
+K150,Home Improvement & Decor,Pooja,Deity Idols & Frames,god idols,2,False
+K151,Home Improvement & Decor,Pooja,Incense & Dhoop,agarbatti,1,False
+K152,Home Improvement & Decor,Pooja,Incense & Dhoop,dhoop,2,False
+K153,Home Improvement & Decor,Pooja,"Pooja Lamps, Diyas & Bells",diya,1,False
+K154,Home Improvement & Decor,Pooja,"Pooja Lamps, Diyas & Bells",diyas for decoration,2,False
+K155,Home Improvement & Decor,Pooja,Pooja Mandir & Chowki,pooja mandir,1,False
+K156,Home Improvement & Decor,Pooja,Pooja Mandir & Chowki,chowki,2,False
+K157,Home Improvement & Decor,Pooja,Pooja Supplies,pooja items,1,False
+K158,Home Improvement & Decor,Pooja,Pooja Supplies,kapoor,2,False
+K159,Home Improvement & Decor,Pooja,Pooja Thalis & Sets,pooja thali,1,False
+K160,Home Improvement & Decor,Pooja,Pooja Thalis & Sets,pooja thali set,2,False
+K161,Home Improvement & Decor,Cleaning Tools,Brooms & Dustpans,broom,1,False
+K162,Home Improvement & Decor,Cleaning Tools,Brooms & Dustpans,dustpan,2,False
+K163,Home Improvement & Decor,Cleaning Tools,Mops & Mopping Supplies,mop,1,False
+K164,Home Improvement & Decor,Cleaning Tools,Mops & Mopping Supplies,spin mop,2,False
+K165,Home Improvement & Decor,Cleaning Tools,Squeegees & Wipers,wiper,1,False
+K166,Home Improvement & Decor,Cleaning Tools,Squeegees & Wipers,floor wiper,2,False
+K167,Home Improvement & Decor,Cleaning Tools,"Scrubs, Sponges & Brushes",scrub,1,False
+K168,Home Improvement & Decor,Cleaning Tools,"Scrubs, Sponges & Brushes",cleaning brush,2,False
+K169,Home Improvement & Decor,Cleaning Tools,Cleaning Cloths & Dusters,microfiber cloth,1,False
+K170,Home Improvement & Decor,Cleaning Tools,Cleaning Cloths & Dusters,duster,2,False
+K171,Home Improvement & Decor,Cleaning Tools,Cleaning Gloves,kitchen gloves,1,False
+K172,Home Improvement & Decor,Cleaning Tools,Cleaning Gloves,rubber gloves,2,False
+K173,Home Improvement & Decor,Cleaning Tools,Buckets & Bowls,bucket,1,False
+K174,Home Improvement & Decor,Cleaning Tools,Buckets & Bowls,plastic bucket,2,False
+K175,Home Improvement & Decor,Household Consumables & Waste,Tissues & Paper Towels,tissue paper,1,False
+K176,Home Improvement & Decor,Household Consumables & Waste,Tissues & Paper Towels,kitchen towel,2,False
+K177,Home Improvement & Decor,Household Consumables & Waste,"Foil, Cling Wrap & Baking Paper",aluminium foil,1,False
+K178,Home Improvement & Decor,Household Consumables & Waste,"Foil, Cling Wrap & Baking Paper",cling wrap,2,False
+K179,Home Improvement & Decor,Household Consumables & Waste,Garbage Bags,garbage bags,1,False
+K180,Home Improvement & Decor,Household Consumables & Waste,Garbage Bags,dustbin bags,2,False
+K181,Home Improvement & Decor,Household Consumables & Waste,Dustbins,dustbin,1,False
+K182,Home Improvement & Decor,Household Consumables & Waste,Dustbins,dustbin for kitchen,2,False
+K183,Home Improvement & Decor,Bathroom,Bathroom Accessories,bathroom accessories,1,False
+K184,Home Improvement & Decor,Bathroom,Bathroom Accessories,soap dispenser,2,False
+K185,Home Improvement & Decor,Bathroom,Bathroom Fixtures,shower,1,False
+K186,Home Improvement & Decor,Bathroom,Bathroom Fixtures,tap,2,False
+K187,Home Improvement & Decor,Bathroom,Bathroom Hardware,towel rack,1,False
+K188,Home Improvement & Decor,Bathroom,Bathroom Hardware,bathroom shelf,2,False
+K189,Home Improvement & Decor,Bathroom,Toilet Brushes,toilet brush,1,False
+K190,Home Improvement & Decor,Bathroom,Toilet Brushes,toilet cleaning brush,2,False
+K191,Home Improvement & Decor,Bathroom,Shower Curtains & Rods,shower curtain,1,False
+K192,Home Improvement & Decor,Bathroom,Shower Curtains & Rods,curtain rod,2,False
+K193,Home Improvement & Decor,Laundry & Wardrobe,Cloth Drying Stands,cloth drying stand,1,False
+K194,Home Improvement & Decor,Laundry & Wardrobe,Cloth Drying Stands,clothes stand,2,False
+K195,Home Improvement & Decor,Laundry & Wardrobe,Ironing Boards & Accessories,ironing board,1,False
+K196,Home Improvement & Decor,Laundry & Wardrobe,Ironing Boards & Accessories,ironing stand,2,False
+K197,Home Improvement & Decor,Laundry & Wardrobe,Laundry Baskets & Bags,laundry basket,1,False
+K198,Home Improvement & Decor,Laundry & Wardrobe,Laundry Baskets & Bags,laundry bag,2,False
+K199,Home Improvement & Decor,Laundry & Wardrobe,Hangers,hangers,1,False
+K200,Home Improvement & Decor,Laundry & Wardrobe,Hangers,cloth hangers,2,False
+K201,Home Improvement & Decor,Laundry & Wardrobe,Clothes Covers & Storage Bags,saree cover,1,False
+K202,Home Improvement & Decor,Laundry & Wardrobe,Clothes Covers & Storage Bags,storage bags for clothes,2,False
+K203,Home Improvement & Decor,Laundry & Wardrobe,Drawer & Wardrobe Organisers,wardrobe organizer,1,False
+K204,Home Improvement & Decor,Laundry & Wardrobe,Drawer & Wardrobe Organisers,drawer organizer,2,False
+K205,Home Improvement & Decor,Home Storage,Shelves & Drawer Units,wall shelf,1,False
+K206,Home Improvement & Decor,Home Storage,Shelves & Drawer Units,drawer storage,2,False
+K207,Home Improvement & Decor,Home Storage,Shoe Racks,shoe rack,1,False
+K208,Home Improvement & Decor,Home Storage,Shoe Racks,shoe rack for home,2,False
+K209,Home Improvement & Decor,Home Storage,Storage Boxes & Baskets,storage box,1,False
+K210,Home Improvement & Decor,Home Storage,Storage Boxes & Baskets,storage basket,2,False
+K211,Home Improvement & Decor,Home Storage,Wall Hooks & Key Holders,wall hooks,1,False
+K212,Home Improvement & Decor,Home Storage,Wall Hooks & Key Holders,key holder,2,False
+K213,Home Improvement & Decor,"Hardware, Tools & Electricals",Cabinet & Furniture Hardware,cabinet handles,1,False
+K214,Home Improvement & Decor,"Hardware, Tools & Electricals",Cabinet & Furniture Hardware,drawer channel,2,False
+K215,Home Improvement & Decor,"Hardware, Tools & Electricals",Door Hardware & Locks,door lock,1,False
+K216,Home Improvement & Decor,"Hardware, Tools & Electricals",Door Hardware & Locks,door handle,2,False
+K217,Home Improvement & Decor,"Hardware, Tools & Electricals",Kitchen Fixtures,kitchen sink,1,False
+K218,Home Improvement & Decor,"Hardware, Tools & Electricals",Kitchen Fixtures,kitchen tap,2,False
+K219,Home Improvement & Decor,"Hardware, Tools & Electricals",Home Safety & Security,cctv camera,1,False
+K220,Home Improvement & Decor,"Hardware, Tools & Electricals",Home Safety & Security,smart door lock,2,False
+K221,Home Improvement & Decor,"Hardware, Tools & Electricals",Hand Tools & Tool Kits,tool kit,1,False
+K222,Home Improvement & Decor,"Hardware, Tools & Electricals",Hand Tools & Tool Kits,screwdriver set,2,False
+K223,Home Improvement & Decor,"Hardware, Tools & Electricals",Power Tools,drill machine,1,False
+K224,Home Improvement & Decor,"Hardware, Tools & Electricals",Power Tools,power tools,2,False
+K225,Home Improvement & Decor,"Hardware, Tools & Electricals",Ladders,ladder,1,False
+K226,Home Improvement & Decor,"Hardware, Tools & Electricals",Ladders,ladder for home,2,False
+K227,Home Improvement & Decor,"Hardware, Tools & Electricals",Paint & Painting Tools,paint brush,1,False
+K228,Home Improvement & Decor,"Hardware, Tools & Electricals",Paint & Painting Tools,paint roller,2,False
+K229,Home Improvement & Decor,"Hardware, Tools & Electricals",Extension Boards,extension board,1,False
+K230,Home Improvement & Decor,"Hardware, Tools & Electricals",Extension Boards,extension cord,2,False
+K231,Home Improvement & Decor,"Hardware, Tools & Electricals",Electrical Accessories,switch board,1,False
+K232,Home Improvement & Decor,"Hardware, Tools & Electricals",Electrical Accessories,plug,2,False
+K233,Home Improvement & Decor,Furniture,Study Tables & Laptop Desks,study table,1,True
+K234,Home Improvement & Decor,Furniture,Study Tables & Laptop Desks,laptop table,2,True
+K235,Home Improvement & Decor,Furniture,Study & Office Chairs,office chair,1,True
+K236,Home Improvement & Decor,Furniture,Study & Office Chairs,study chair,2,True
+K237,Home Improvement & Decor,Furniture,Bean Bags & Poufs,bean bag,1,True
+K238,Home Improvement & Decor,Furniture,Bean Bags & Poufs,pouf,2,True
+K239,Home Improvement & Decor,Furniture,"Side, Coffee & End Tables",coffee table,1,True
+K240,Home Improvement & Decor,Furniture,"Side, Coffee & End Tables",side table,2,True
+K241,Home Improvement & Decor,Furniture,Stools & Folding Chairs,stool,1,True
+K242,Home Improvement & Decor,Furniture,Stools & Folding Chairs,folding chair,2,True
+K243,Home Improvement & Decor,Furniture,Kids' Furniture,kids study table,1,True
+K244,Home Improvement & Decor,Furniture,Kids' Furniture,kids chair,2,True
+K245,Home Improvement & Decor,Furniture,Hallway & Entryway Furniture,entryway bench,1,True
+K246,Home Improvement & Decor,Furniture,Hallway & Entryway Furniture,console table,2,True
+K247,Home Improvement & Decor,Furniture,Bathroom Cabinets & Furniture,bathroom cabinet,1,True
+K248,Home Improvement & Decor,Furniture,Bathroom Cabinets & Furniture,bathroom cabinet with mirror,2,True
+K249,Home Improvement & Decor,Furniture,Kitchen Trolleys & Carts,kitchen trolley,1,True
+K250,Home Improvement & Decor,Furniture,Kitchen Trolleys & Carts,kitchen rack,2,True
+K251,Home Improvement & Decor,Furniture,Balcony & Outdoor Furniture,balcony chair,1,True
+K252,Home Improvement & Decor,Furniture,Balcony & Outdoor Furniture,outdoor furniture,2,True
+K253,Home Improvement & Decor,Plants & Planters,Live Plants,plants,1,False
+K254,Home Improvement & Decor,Plants & Planters,Live Plants,indoor plants,2,False
+K255,Home Improvement & Decor,Plants & Planters,Flower Pots & Planters,flower pot,1,False
+K256,Home Improvement & Decor,Plants & Planters,Flower Pots & Planters,planter,2,False
+K257,Home Improvement & Decor,Plants & Planters,Hanging & Railing Planters,hanging planter,1,False
+K258,Home Improvement & Decor,Plants & Planters,Hanging & Railing Planters,railing planter,2,False
+K259,Home Improvement & Decor,Plants & Planters,Plant Stands,plant stand,1,False
+K260,Home Improvement & Decor,Plants & Planters,Plant Stands,plant stand for balcony,2,False
+K261,Home Improvement & Decor,Plants & Planters,Plant Supports & Trellises,plant support,1,False
+K262,Home Improvement & Decor,Plants & Planters,Plant Supports & Trellises,garden net,2,False
+K263,Home Improvement & Decor,Plants & Planters,Garden Decor & Solar Lights,solar lights,1,False
+K264,Home Improvement & Decor,Plants & Planters,Garden Decor & Solar Lights,garden decor,2,False
+K265,Home Improvement & Decor,Garden Care,Seeds & Bulbs,seeds,1,False
+K266,Home Improvement & Decor,Garden Care,Seeds & Bulbs,vegetable seeds,2,False
+K267,Home Improvement & Decor,Garden Care,"Soil, Fertiliser & Plant Care",fertilizer for plants,1,False
+K268,Home Improvement & Decor,Garden Care,"Soil, Fertiliser & Plant Care",potting soil,2,False
+K269,Home Improvement & Decor,Garden Care,Watering Equipment,garden hose,1,False
+K270,Home Improvement & Decor,Garden Care,Watering Equipment,watering can,2,False
+K271,Home Improvement & Decor,Garden Care,Gardening Tools,gardening tools,1,False
+K272,Home Improvement & Decor,Garden Care,Gardening Tools,garden tools kit,2,False
+K273,Home Improvement & Decor,Garden Care,Grow Kits & Grow Lights,grow light,1,False
+K274,Home Improvement & Decor,Garden Care,Grow Kits & Grow Lights,grow kit,2,False
