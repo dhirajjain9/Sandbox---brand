@@ -1,4 +1,14 @@
 sub_category,rank,brand,amazon_cr,share
+Air Coolers,1,Havai,0.331,0.2481
+Air Coolers,2,Crompton,0.293,0.22
+Air Coolers,3,Bajaj,0.215,0.1614
+Air Coolers,4,Kenstar,0.19,0.1423
+Air Coolers,5,Symphony,0.14,0.1048
+Air Coolers,6,BHABURLY,0.046,0.0341
+Air Coolers,7,Orient Electric,0.034,0.0259
+Air Coolers,8,Livpure,0.033,0.0251
+Air Coolers,9,FASTRON,0.019,0.0145
+Air Coolers,10,HINDWARE SMART APPLIANCES,0.017,0.0131
 Air Fryers,1,PHILIPS,44.989,0.3701
 Air Fryers,2,SOLARA,19.304,0.1588
 Air Fryers,3,Ninja,13.215,0.1087
@@ -39,6 +49,16 @@ Bakeware,7,upyog,0.25,0.0316
 Bakeware,8,Xacton,0.238,0.03
 Bakeware,9,SNMMIFER,0.155,0.0195
 Bakeware,10,JAIPUR ACE,0.151,0.019
+Balcony & Outdoor Furniture,1,DEVOKO,0.655,0.1351
+Balcony & Outdoor Furniture,2,Biggie Bean Bag,0.557,0.1147
+Balcony & Outdoor Furniture,3,Livzing,0.482,0.0993
+Balcony & Outdoor Furniture,4,Lifelong,0.38,0.0783
+Balcony & Outdoor Furniture,5,Corvids,0.312,0.0642
+Balcony & Outdoor Furniture,6,curio centre,0.249,0.0514
+Balcony & Outdoor Furniture,7,amazon basics,0.17,0.0351
+Balcony & Outdoor Furniture,8,Lotey,0.149,0.0306
+Balcony & Outdoor Furniture,9,Patiofy,0.145,0.0299
+Balcony & Outdoor Furniture,10,CANE CRAFTS,0.121,0.0249
 Bath Towels,1,TRIDENT,0.959,0.1371
 Bath Towels,2,HEELIUM,0.696,0.0994
 Bath Towels,3,MAXOSHINE,0.355,0.0507
@@ -59,6 +79,16 @@ Bathroom Accessories,7,Boniry,0.182,0.0237
 Bathroom Accessories,8,EUDELE,0.156,0.0203
 Bathroom Accessories,9,XMART INDIA,0.154,0.02
 Bathroom Accessories,10,HASTHIP,0.147,0.0191
+Bathroom Cabinets & Furniture,1,Nilkamal,1.289,0.2414
+Bathroom Cabinets & Furniture,2,Happer,1.22,0.2284
+Bathroom Cabinets & Furniture,3,Plantex,0.532,0.0997
+Bathroom Cabinets & Furniture,4,amazon basics,0.451,0.0844
+Bathroom Cabinets & Furniture,5,HOUZA,0.357,0.0669
+Bathroom Cabinets & Furniture,6,Kuber Industries,0.233,0.0436
+Bathroom Cabinets & Furniture,7,BRANCO,0.173,0.0324
+Bathroom Cabinets & Furniture,8,Kohler,0.12,0.0225
+Bathroom Cabinets & Furniture,9,CIPLA PLAST,0.115,0.0216
+Bathroom Cabinets & Furniture,10,Sunsyze,0.094,0.0175
 Bathroom Fixtures,1,waterscience,4.208,0.2129
 Bathroom Fixtures,2,Hindware,2.04,0.1032
 Bathroom Fixtures,3,Plantex,1.66,0.084
@@ -69,16 +99,26 @@ Bathroom Fixtures,7,amazon basics,0.429,0.0217
 Bathroom Fixtures,8,Ruhe,0.428,0.0217
 Bathroom Fixtures,9,Purifit,0.252,0.0127
 Bathroom Fixtures,10,Jaquar,0.231,0.0117
-Bathroom Hardware,1,Plantex,4.415,0.2725
-Bathroom Hardware,2,iSTAR,0.656,0.0405
-Bathroom Hardware,3,DALUCI,0.566,0.0349
-Bathroom Hardware,4,Oslen,0.477,0.0294
-Bathroom Hardware,5,amazon basics,0.46,0.0284
-Bathroom Hardware,6,GLOXY,0.434,0.0268
-Bathroom Hardware,7,BATH GURU,0.289,0.0178
-Bathroom Hardware,8,HOUSE OF VIPA,0.278,0.0172
-Bathroom Hardware,9,Hallstatt,0.278,0.0171
-Bathroom Hardware,10,Kohler,0.264,0.0163
+Bathroom Hardware,1,Plantex,4.415,0.2669
+Bathroom Hardware,2,iSTAR,0.656,0.0397
+Bathroom Hardware,3,DALUCI,0.566,0.0342
+Bathroom Hardware,4,Oslen,0.477,0.0288
+Bathroom Hardware,5,amazon basics,0.465,0.0281
+Bathroom Hardware,6,GLOXY,0.434,0.0262
+Bathroom Hardware,7,BATH GURU,0.289,0.0175
+Bathroom Hardware,8,HOUSE OF VIPA,0.278,0.0168
+Bathroom Hardware,9,Hallstatt,0.278,0.0168
+Bathroom Hardware,10,Kohler,0.264,0.016
+Bean Bags & Poufs,1,KAM'S LIEU,0.727,0.2503
+Bean Bags & Poufs,2,GIGLICK,0.243,0.0838
+Bean Bags & Poufs,3,Biggie Bean Bag,0.223,0.0768
+Bean Bags & Poufs,4,Mollismoons,0.163,0.056
+Bean Bags & Poufs,5,Homeaccex,0.113,0.0389
+Bean Bags & Poufs,6,Mythic Arts,0.113,0.0388
+Bean Bags & Poufs,7,ShadowKart,0.106,0.0364
+Bean Bags & Poufs,8,ABTRIX WITH AB,0.104,0.0359
+Bean Bags & Poufs,9,HROY,0.097,0.0332
+Bean Bags & Poufs,10,NACIA,0.054,0.0186
 Bedsheets,1,Story@Home,2.442,0.0771
 Bedsheets,2,BSB HOME,2.392,0.0755
 Bedsheets,3,haus & kinder,2.19,0.0691
@@ -339,16 +379,16 @@ Door Hardware & Locks,7,Native by UC,0.404,0.0494
 Door Hardware & Locks,8,Link,0.186,0.0228
 Door Hardware & Locks,9,AIDO,0.103,0.0125
 Door Hardware & Locks,10,DOCOSS,0.083,0.0101
-Doormats,1,ishro home,0.255,0.1029
-Doormats,2,amazelo cart,0.217,0.0874
-Doormats,3,Onlymat,0.214,0.0862
-Doormats,4,HOKIPO,0.188,0.0755
-Doormats,5,ULOM,0.162,0.0651
-Doormats,6,Encasa XO,0.15,0.0606
-Doormats,7,Yellow Weaves,0.145,0.0585
-Doormats,8,ATMAH,0.101,0.0406
-Doormats,9,AAZEEM,0.096,0.0388
-Doormats,10,Kuber Industries,0.07,0.0284
+Doormats,1,ishro home,0.255,0.1
+Doormats,2,amazelo cart,0.217,0.0849
+Doormats,3,Onlymat,0.214,0.0838
+Doormats,4,HOKIPO,0.206,0.0806
+Doormats,5,ULOM,0.162,0.0633
+Doormats,6,Encasa XO,0.152,0.0593
+Doormats,7,Yellow Weaves,0.147,0.0576
+Doormats,8,ATMAH,0.102,0.0399
+Doormats,9,AAZEEM,0.096,0.0377
+Doormats,10,Kuber Industries,0.075,0.0295
 Drawer & Wardrobe Organisers,1,Lukzer,1.656,0.1161
 Drawer & Wardrobe Organisers,2,AYSIS,0.966,0.0677
 Drawer & Wardrobe Organisers,3,EXVITO,0.909,0.0637
@@ -499,6 +539,16 @@ Grow Kits & Grow Lights,7,GREENLOOP,0.014,0.0332
 Grow Kits & Grow Lights,8,UTKARSH,0.012,0.0286
 Grow Kits & Grow Lights,9,SDLDEER,0.012,0.0282
 Grow Kits & Grow Lights,10,Blackt Electrotech,0.01,0.0226
+Hallway & Entryway Furniture,1,amazon basics,0.516,0.0976
+Hallway & Entryway Furniture,2,ABOUT SPACE,0.382,0.0724
+Hallway & Entryway Furniture,3,Nilkamal,0.378,0.0716
+Hallway & Entryway Furniture,4,FROVA,0.336,0.0636
+Hallway & Entryway Furniture,5,LUPPRA,0.32,0.0607
+Hallway & Entryway Furniture,6,Creative Arts n Frames,0.235,0.0445
+Hallway & Entryway Furniture,7,Studio Kook,0.214,0.0405
+Hallway & Entryway Furniture,8,The Artment your artistic apartment,0.154,0.0291
+Hallway & Entryway Furniture,9,LOCOMOTO,0.112,0.0212
+Hallway & Entryway Furniture,10,GOLAJI,0.103,0.0195
 Hand Blenders,1,PHILIPS,1.647,0.1937
 Hand Blenders,2,Inalsa,1.514,0.1781
 Hand Blenders,3,NUTRIPRO,1.462,0.172
@@ -549,6 +599,16 @@ Home Safety & Security,7,CP PLUS,0.807,0.0356
 Home Safety & Security,8,Yale,0.638,0.0281
 Home Safety & Security,9,Team Office,0.613,0.027
 Home Safety & Security,10,Clocite,0.437,0.0193
+Humidifiers & Dehumidifiers,1,COSTAR,0.529,0.0999
+Humidifiers & Dehumidifiers,2,Rosekm,0.521,0.0984
+Humidifiers & Dehumidifiers,3,SHARP,0.517,0.0977
+Humidifiers & Dehumidifiers,4,HINISO,0.47,0.0888
+Humidifiers & Dehumidifiers,5,raydrop,0.422,0.0798
+Humidifiers & Dehumidifiers,6,Humicure,0.395,0.0747
+Humidifiers & Dehumidifiers,7,AGARO,0.308,0.0583
+Humidifiers & Dehumidifiers,8,Dr Trust,0.269,0.0509
+Humidifiers & Dehumidifiers,9,ABSORBIA,0.175,0.033
+Humidifiers & Dehumidifiers,10,Reffair,0.164,0.0311
 Incense & Dhoop,1,Cycle,0.595,0.107
 Incense & Dhoop,2,Mangaldeep,0.427,0.0767
 Incense & Dhoop,3,Sadhna.co,0.372,0.0669
@@ -609,6 +669,16 @@ Kadhais & Woks,7,Prestige,0.751,0.0565
 Kadhais & Woks,8,Hawkins,0.73,0.0549
 Kadhais & Woks,9,Lifelong,0.697,0.0524
 Kadhais & Woks,10,MILTON Pro cook,0.457,0.0344
+Kids' Furniture,1,MPL MANGO,0.354,0.0979
+Kids' Furniture,2,Amazon Brand - Jam & Honey,0.309,0.0856
+Kids' Furniture,3,Nilkamal,0.305,0.0845
+Kids' Furniture,4,Sunderlook,0.295,0.0817
+Kids' Furniture,5,R for Rabbit,0.256,0.0707
+Kids' Furniture,6,CARTADEN,0.195,0.0541
+Kids' Furniture,7,TEX-RO,0.153,0.0424
+Kids' Furniture,8,AlexDaisy,0.137,0.038
+Kids' Furniture,9,Snazzy,0.137,0.038
+Kids' Furniture,10,Kuber Industries,0.124,0.0344
 Kitchen Chimneys,1,Faber,16.67,0.3613
 Kitchen Chimneys,2,ELICA,16.559,0.3589
 Kitchen Chimneys,3,BEYOND BY MUKUNDA FOODS,5.752,0.1247
@@ -659,6 +729,16 @@ Kitchen Tools & Utensils,7,OrganizeMee,0.661,0.0159
 Kitchen Tools & Utensils,8,iScale,0.651,0.0156
 Kitchen Tools & Utensils,9,STRAW&WEAVE,0.619,0.0149
 Kitchen Tools & Utensils,10,AGARO,0.573,0.0138
+Kitchen Trolleys & Carts,1,TEX-RO,1.249,0.1832
+Kitchen Trolleys & Carts,2,Rasvesh,0.761,0.1116
+Kitchen Trolleys & Carts,3,DECOWORLD,0.511,0.075
+Kitchen Trolleys & Carts,4,Privesh,0.401,0.0589
+Kitchen Trolleys & Carts,5,Amazon Brand - Solimo,0.376,0.0552
+Kitchen Trolleys & Carts,6,Homeor,0.277,0.0406
+Kitchen Trolleys & Carts,7,TARKAN,0.222,0.0326
+Kitchen Trolleys & Carts,8,BonKaso,0.183,0.0269
+Kitchen Trolleys & Carts,9,PULSBERY,0.167,0.0246
+Kitchen Trolleys & Carts,10,JD FRESH,0.148,0.0217
 LED Bulbs,1,PHILIPS,4.199,0.3168
 LED Bulbs,2,Halonix,2.645,0.1996
 LED Bulbs,3,EVEREADY,2.256,0.1702
@@ -729,6 +809,26 @@ Mattress Protectors,7,BSB HOME,0.26,0.0228
 Mattress Protectors,8,Amazon Brand - Solimo,0.217,0.019
 Mattress Protectors,9,AVI,0.195,0.0171
 Mattress Protectors,10,9villa,0.181,0.0159
+Mattresses,1,Wakefit,26.448,0.3605
+Mattresses,2,Sleepyhead,7.839,0.1069
+Mattresses,3,Centuary Mattresses,4.921,0.0671
+Mattresses,4,Kurl-On,3.689,0.0503
+Mattresses,5,SleepyCat,3.44,0.0469
+Mattresses,6,Sleepwell,3.388,0.0462
+Mattresses,7,Livpure Smart,3.227,0.044
+Mattresses,8,Flo,2.698,0.0368
+Mattresses,9,The Sleep Company,2.636,0.0359
+Mattresses,10,Wakeup India,1.901,0.0259
+Microwave Ovens,1,LG,14.786,0.395
+Microwave Ovens,2,IFB,10.067,0.269
+Microwave Ovens,3,Panasonic,8.702,0.2325
+Microwave Ovens,4,Midea,1.998,0.0534
+Microwave Ovens,5,Godrej,1.296,0.0346
+Microwave Ovens,6,Samsung,0.306,0.0082
+Microwave Ovens,7,SHARP,0.171,0.0046
+Microwave Ovens,8,Haier,0.047,0.0013
+Microwave Ovens,9,Voltas Beko,0.029,0.0008
+Microwave Ovens,10,Morphy Richards,0.028,0.0007
 Mixer Grinders,1,Sujata,17.54,0.178
 Mixer Grinders,2,Preethi,14.955,0.1518
 Mixer Grinders,3,Bosch,9.446,0.0959
@@ -969,16 +1069,16 @@ Shelves & Drawer Units,7,amazon basics,0.608,0.0553
 Shelves & Drawer Units,8,Kuber Industries,0.598,0.0544
 Shelves & Drawer Units,9,AVZEEGO,0.433,0.0394
 Shelves & Drawer Units,10,STORACK,0.386,0.0351
-Shoe Racks,1,BOXJOY,1.64,0.1089
-Shoe Racks,2,Nilkamal,1.372,0.0911
-Shoe Racks,3,DeckUp,1.174,0.078
-Shoe Racks,4,HOOBRO,0.852,0.0566
-Shoe Racks,5,ALOXE,0.708,0.047
-Shoe Racks,6,AYSIS,0.707,0.0469
-Shoe Racks,7,EXVITO,0.687,0.0456
-Shoe Racks,8,StayHappy,0.441,0.0293
-Shoe Racks,9,Zemic,0.408,0.0271
-Shoe Racks,10,CELLO,0.349,0.0232
+Shoe Racks,1,Nilkamal,2.656,0.1271
+Shoe Racks,2,BOXJOY,2.53,0.1211
+Shoe Racks,3,DeckUp,1.281,0.0613
+Shoe Racks,4,HOOBRO,1.05,0.0502
+Shoe Racks,5,AYSIS,0.952,0.0456
+Shoe Racks,6,ALOXE,0.725,0.0347
+Shoe Racks,7,EXVITO,0.693,0.0331
+Shoe Racks,8,StayHappy,0.581,0.0278
+Shoe Racks,9,Zemic,0.505,0.0242
+Shoe Racks,10,Rocco,0.448,0.0214
 Shower Curtains & Rods,1,SITTELLA,0.615,0.2642
 Shower Curtains & Rods,2,Story@Home,0.412,0.177
 Shower Curtains & Rods,3,amazon basics,0.227,0.0975
@@ -999,6 +1099,16 @@ Showpieces & Figurines,7,amazon basics,0.33,0.021
 Showpieces & Figurines,8,The Spiritual Living,0.328,0.0209
 Showpieces & Figurines,9,Global Grabbers,0.31,0.0197
 Showpieces & Figurines,10,Ekhasa,0.31,0.0197
+"Side, Coffee & End Tables",1,The Attic,1.708,0.1629
+"Side, Coffee & End Tables",2,Woodilla,0.376,0.0359
+"Side, Coffee & End Tables",3,Green Soul,0.369,0.0352
+"Side, Coffee & End Tables",4,FURNIFOX,0.351,0.0335
+"Side, Coffee & End Tables",5,UHUD CRAFTS,0.338,0.0323
+"Side, Coffee & End Tables",6,WuHouze,0.321,0.0306
+"Side, Coffee & End Tables",7,Device Bas with BROWN ART SHOPPEE,0.301,0.0287
+"Side, Coffee & End Tables",8,AAFIYA HANDICRAFTS,0.3,0.0286
+"Side, Coffee & End Tables",9,RIZIK HOMES,0.227,0.0217
+"Side, Coffee & End Tables",10,DECOWORLD,0.189,0.018
 Sofa Covers,1,HOKIPO,2.113,0.1814
 Sofa Covers,2,STITCHNEST,1.643,0.141
 Sofa Covers,3,Outlay Home,1.129,0.0969
@@ -1039,6 +1149,16 @@ Squeegees & Wipers,7,UB Unity Brand,0.035,0.0169
 Squeegees & Wipers,8,Solitude,0.035,0.0169
 Squeegees & Wipers,9,PADAR,0.035,0.0168
 Squeegees & Wipers,10,Odvra,0.029,0.0141
+Stools & Folding Chairs,1,Nilkamal,0.511,0.2387
+Stools & Folding Chairs,2,AVRO FURNITURE,0.15,0.0699
+Stools & Folding Chairs,3,Kuber Industries,0.118,0.0552
+Stools & Folding Chairs,4,Spacecrafts,0.107,0.0499
+Stools & Folding Chairs,5,Streetup India,0.084,0.0392
+Stools & Folding Chairs,6,Maharaja,0.081,0.0379
+Stools & Folding Chairs,7,PlankIt,0.076,0.0354
+Stools & Folding Chairs,8,Nayasa,0.074,0.0345
+Stools & Folding Chairs,9,IYB,0.068,0.0319
+Stools & Folding Chairs,10,Patiofy,0.065,0.0305
 Storage Boxes & Baskets,1,The Artment your artistic apartment,0.792,0.0661
 Storage Boxes & Baskets,2,Kuber Industries,0.599,0.05
 Storage Boxes & Baskets,3,ARISTO,0.501,0.0419
@@ -1059,6 +1179,26 @@ String & Fairy Lights,7,Litehom,0.301,0.0343
 String & Fairy Lights,8,Halonix,0.268,0.0306
 String & Fairy Lights,9,Crompton,0.249,0.0284
 String & Fairy Lights,10,Lexton,0.175,0.02
+Study & Office Chairs,1,Green Soul,8.447,0.2464
+Study & Office Chairs,2,CELLBELL,6.979,0.2036
+Study & Office Chairs,3,Wakefit,4.913,0.1433
+Study & Office Chairs,4,DROGO,2.364,0.069
+Study & Office Chairs,5,Da URBAN,2.246,0.0655
+Study & Office Chairs,6,beAAtho,2.216,0.0646
+Study & Office Chairs,7,The Sleep Company,1.894,0.0552
+Study & Office Chairs,8,INNOWIN,0.87,0.0254
+Study & Office Chairs,9,VALORXUSA,0.631,0.0184
+Study & Office Chairs,10,Interio by Godrej,0.606,0.0177
+Study Tables & Laptop Desks,1,Lukzer,2.784,0.1073
+Study Tables & Laptop Desks,2,The Sleep Company,2.523,0.0972
+Study Tables & Laptop Desks,3,Green Soul,2.317,0.0893
+Study Tables & Laptop Desks,4,Callas,2.132,0.0822
+Study Tables & Laptop Desks,5,Ergo throne,1.486,0.0573
+Study Tables & Laptop Desks,6,Torche,1.484,0.0572
+Study Tables & Laptop Desks,7,INNOWIN,1.397,0.0538
+Study Tables & Laptop Desks,8,ABOUT SPACE,1.356,0.0523
+Study Tables & Laptop Desks,9,JIN OFFICE,1.089,0.042
+Study Tables & Laptop Desks,10,Andca,1.045,0.0403
 Table & Pedestal Fans,1,atomberg,2.219,0.2249
 Table & Pedestal Fans,2,V-Guard,1.213,0.1229
 Table & Pedestal Fans,3,Bajaj,0.866,0.0878
