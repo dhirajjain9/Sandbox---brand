@@ -1,7 +1,7 @@
 # Wave 6: run sheet for Claude in Chrome (light Furniture, Mattresses, Air Coolers, Humidifiers, Microwaves)
 
 STARTED 6 Dec (wave 5 complete). Part A = categories (same method as wave 4 Part A); Part B = leftover extractions
-(optional nodes + one brand). Do Part A first; Part B only if the Black Box daily search limit allows, else next sitting.
+(optional nodes). Do Part A first; Part B only if the Black Box daily search limit allows, else next sitting.
 Why: the user's Subcategory Radar workbook scores Furniture and Heating & Cooling as in scope; our waves 1-4 had
 no Furniture and missed Air Coolers / Humidifiers. Kept out on purpose: ACs, fridges, washing machines, dishwashers
 (big-ticket, installation and service, MNC-led), beds, wardrobes, sofas, dining sets, TV units (heavy, slow), Craft
@@ -69,7 +69,6 @@ Same settings as Part A (Amazon India, ASIN Sales min 20, sort by ASIN Revenue, 
 | B05 | Indoor Insect & Pest Control | Health & Personal Care > Household Supplies > Indoor Insect & Pest Control | as above |
 | B06 | Outdoor Pest Control | Garden & Outdoors > Pest Control (outdoor) | not pulled in wave 4 |
 | B07 | Indoor Grow Lights | Garden & Outdoors > Gardening > Hydroponics / Grow Lights node | not pulled in wave 4 |
-| B08 | Bombay Greens (brand) | No category; Brand filter: type "Bombay Greens" and pick every spelling offered; **ASIN Sales min 1** | only benchmark brand with no rows; its Amazon name has commas ("Bombay Greens ; Sow, grow, eat, repeat") |
 
 B01-B05 are big consumables nodes (likely capped many times over); if a node needs more than 6 price bands, log it
 and move on rather than using up the day's searches.

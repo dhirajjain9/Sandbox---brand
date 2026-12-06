@@ -3,7 +3,7 @@
 | # | Extraction | Who / tool | Size | Status |
 |---|---|---|---|---|
 | 1 | **Wave 6 Part A**: 14 categories (light furniture incl. mattresses, air coolers, humidifiers, microwaves) | Claude in Chrome, Black Box | ~25-40 searches, one sitting | Ready: `runs/_target/waves/wave6_runsheet.md` |
-| 2 | **Wave 6 Part B**: household consumables nodes (cleaners, dishwashing, laundry, air fresheners, indoor pest), outdoor pest control, grow lights, Bombay Greens | Claude in Chrome, Black Box | ~15-30 searches | Ready, same run sheet; after Part A |
+| 2 | **Wave 6 Part B**: household consumables nodes (cleaners, dishwashing, laundry, air fresheners, indoor pest), outdoor pest control, grow lights (Bombay Greens done in the 6 Dec gap-fill) | Claude in Chrome, Black Box | ~15-30 searches | Ready, same run sheet; after Part A |
 | 3 | Wave 6 brand pulls: top-5 brands of each new sub-category not yet pulled | Claude in Chrome | sheet written after #1 is merged | After merge |
 | 4 | Keepa history for wave 6 sub-categories (top 20 each, ~280 products) so their Radar has the same history metrics | Us, Keepa | ~280 product calls, background | After merge |
 | 5 | Radar keyword metrics: 1c search volume, 2c 12-month search trend, 4g branded search share, 6d ad intensity | Us, Helium 10 tools | ~3-5 seed keywords per sub-category, ~250-450 calls of the 1,000/month | Not while Chrome is using Helium 10; run after #1-2 |
