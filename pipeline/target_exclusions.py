@@ -25,11 +25,12 @@ ESTABLISHED = [
     "Doms", "Linc", "Luxor", "Fevikwik", "Fevicol", "Pitambari", "Cosco", "Nivia", "Vega", "Tynor", "Dr Trust", "Beardo",
     "MuscleBlaze", "boAt", "Bombay Shaving Company", "Mokobara", "Cult", "Sanjeev Kapoor", "FNP", "IGP", "Astrotalk", "Astroyogi",
     "GoMechanic", "Zouk", "Urban Yog",
+    "Karpure",  # Cycle (NR Group) camphor line, 6 Dec
 ]
 
 # Brands owned by listed companies (parent in brackets); checked against the kept list on 26 Nov 2026
 LISTED = {
-    "Pidilite": ["Fevicreate", "Fevibond", "Fevistik", "Dr. Fixit", "Fevikwik", "Fevicol"],
+    "Pidilite": ["Steelgrip", "Fevicreate", "Fevibond", "Fevistik", "Dr. Fixit", "Fevikwik", "Fevicol"],
     "ITC": ["Fiama", "Paperkraft", "Classmate", "Aashirvaad"],
     "Hindustan Unilever": ["Lever Ayush", "Cif"],
     "3M": ["3M", "Scotch"],

@@ -30,9 +30,9 @@ Parage,Promoter rejected,Kitchenware & Cookware,Cookware,DK,parage,Master File,K
 Ganesh,Contact NA,Kitchenware & Cookware,Kitchen & Bakeware,,ganesh,Master File,Kitchen Tools,found,208.23,,100.0,97.0,Home & Kitchen,0.0,85.7,6.76,92.46000000000001,,,True
 Drape My Home,Contact NA,Home Furnishings,Curtains & Upholstery,,drapemyhome,Master File,Home Furnishing,found,0.28,,,0.0,,33.58,,,33.58,,,True
 Arlavya,CH rejected,Home Improvement,Furniture,DK,arlavya,Master File,Household Utility,found,0.08,,,0.0,,,,25.32,25.32,,,True
-Aristoplast,Currently interacting,Kitchenware & Cookware,Kitchen Storage & Organization,DJ,aristoplast,Master File,Barware,found,184.99,,98.0,86.0,Home & Kitchen,,31.74,,31.74,,,True
+Aristoplast,Currently interacting,Kitchenware & Cookware,Kitchen Storage & Organization,DJ,aristoplast,Master File,Barware,found,184.99,,98.0,87.0,Home & Kitchen,,31.74,,31.74,,,True
 Bharat Lifestyle,To contact,Home Improvement,Furniture,DK,bharatlifestyle,Master File,,found,3.33,,100.0,100.0,Home & Kitchen,,,,,,,True
-Krishna Furniture,To contact,Home Improvement,Furniture,,krishnafurniture,Master File,,no selling listing,,,,,,,,,,,,True
+Krishna Furniture,To contact,Home Improvement,Furniture,,krishnafurniture,Master File,,found,24.55,,100.0,100.0,Home & Kitchen,,,,,,,True
 Jyoti Appliances,Reached out & no response,Appliances,Kitchen Appliances,DK,jyotiappliances,Master File,,found,9.92,,90.0,100.0,Home & Kitchen,,,,,,,True
 Huesland,Currently interacting,Home Furnishings,Bedding & Mattresses,AN,huesland,Master File,Home Furnishing,found,190.65,,100.0,76.0,Home & Kitchen,29.37,12.12,,41.49,,,True
 Mason Home,Currently interacting,Home Improvement,Home Decor,DJ,masonhome,Master File,,found,15.99,,89.0,100.0,Home & Kitchen,,,,,,,True
@@ -40,8 +40,8 @@ The Baby Atelier,Promoter rejected,Home Furnishings,Bedding & Mattresses,AN,theb
 Address Home,Promoter rejected,Home Furnishings,Curtains & Upholstery,ST,addresshome,Master File,,no selling listing,,,,,,,,,,,,True
 Jarsome,To contact,Home Improvement,Kitchen Storage & Organization,,jarsome,Master File,Kitchen & Dining Needs,found,2.04,,100.0,100.0,Home & Kitchen,0.92,0.01,,0.93,,,True
 Chef Story,Promoter rejected,Kitchenware & Cookware,Cookware,,chefstory,Master File,,no selling listing,,,,,,,,,,,,True
-KCL,To contact,Kitchenware & Cookware,Kitchen & Bakeware,,kcl,Master File,Kitchen Tools,found,9.9,1.13,100.0,54.0,Home & Kitchen,,0.0,,0.0,,,True
-Femora,CH rejected,Kitchenware & Cookware,Kitchen & Bakeware,DK,femora,Master File,Kitchen & Dining Needs,found,76.45,,100.0,74.0,Home & Kitchen,135.64,15.71,10.72,162.07,,,True
+KCL,To contact,Kitchenware & Cookware,Kitchen & Bakeware,,kcl,Master File,Kitchen Tools,found,9.9,1.13,100.0,57.0,Home & Kitchen,,0.0,,0.0,,,True
+Femora,CH rejected,Kitchenware & Cookware,Kitchen & Bakeware,DK,femora,Master File,Kitchen & Dining Needs,found,76.45,,100.0,75.0,Home & Kitchen,135.64,15.71,10.72,162.07,,,True
 Mikara,To contact,Appliances,Kitchen Appliances,,mikara,Master File,,found,18.08,,99.0,100.0,Home & Kitchen,,,,,,,True
 Nayasa,Promoter rejected,Home Improvement,Kitchen Storage & Organization,ST,nayasa,Master File,Cleaning Tools,found,269.19,,100.0,91.0,Home & Kitchen,424.12,19.74,10.92,454.78000000000003,,,True
 Pexpo,Promoter rejected,Kitchenware & Cookware,Drinkware,ST,pexpo,Master File,Bottles Flasks Tiffins,found,4.11,1.16,100.0,100.0,Home & Kitchen,,,,,,,True
@@ -76,7 +76,7 @@ Dekor Company,Promoter rejected,Home Improvement,Wall Decor,ST,dekorcompany,Mast
 Avias,Promoter rejected,Appliances,Kitchen Appliances,ST,avias,Master File,Kitchen & Dining Needs,found,35.36,2.64,100.0,53.0,Home & Kitchen,8.71,2.18,,10.89,,,True
 Bestech,Promoter rejected,Kitchenware & Cookware,Cookware,ST,bestech,Master File,,no selling listing,,,,,,,,,,,,True
 Jaipur Fabrics,CH rejected,Home Furnishings,Bedding & Mattresses,DK,jaipurfabrics,Master File,,no selling listing,,,,,,,,,,,,True
-Anjali,CH rejected,Kitchenware & Cookware,Cookware,AN,anjali,Master File,Cookware,found,75.76,,100.0,44.0,Home & Kitchen,,34.06,14.44,48.5,,,True
+Anjali,CH rejected,Kitchenware & Cookware,Cookware,AN,anjali,Master File,Cookware,found,75.76,,100.0,45.0,Home & Kitchen,,34.06,14.44,48.5,,,True
 Classic Essentials,Promoter rejected,Kitchenware & Cookware,Cookware,ST,classicessentials,Master File,Kitchen & Dining Needs,found,31.42,,100.0,62.0,Home & Kitchen,4.76,43.54,0.28,48.58,,,True
 Clearline,Currently interacting,Kitchenware & Cookware,Cookware,ST,clearline,Master File,Kitchen & Dining Needs,found,40.44,3.65,100.0,1.0,Home & Kitchen,0.02,,,0.02,,,True
 Cpensus,CH rejected,Kitchenware & Cookware,Cookware,DK,cpensus,Master File,Home Furnishing,found,29.03,5.14,100.0,66.0,Home & Kitchen,8.98,0.0,,8.98,,,True
@@ -122,7 +122,7 @@ Bathla,CH rejected,Home Improvement,Home Organization & Storage,AN,bathla,Master
 Kreme Cookware,CH rejected,Kitchenware & Cookware,Cookware,ST,kremecookware,Master File,,found,22.32,2.54,100.0,93.0,Home & Kitchen,,,,,,,True
 Hokipo,Onboarded,Home Furnishings,Curtains & Upholstery,,hokipo,Master File,,found,445.24,23.26,100.0,74.0,Home & Kitchen,,,,,hokipo,,True
 Tied Ribbons,Promoter rejected,Home Improvement,Home Decor,ST,tiedribbons,Master File,Home Decor,found,344.0,,91.0,76.0,Home & Kitchen,28.78,67.0,22.26,118.04,,,True
-Allo innoware,CH rejected,Kitchenware & Cookware,Kitchen Storage & Organization,,alloinnoware,Master File,,found,72.05,6.26,100.0,67.0,Home & Kitchen,,,,,,,True
+Allo innoware,CH rejected,Kitchenware & Cookware,Kitchen Storage & Organization,,alloinnoware,Master File,,found,72.05,6.26,100.0,69.0,Home & Kitchen,,,,,,,True
 Sumeet,Promoter rejected,Kitchenware & Cookware,Cookware,ST,sumeet,Master File,Bottles Flasks Tiffins,found,588.54,,100.0,89.0,Home & Kitchen,,131.8,,131.8,,,True
 Divine Overseas,Promoter rejected,Home Furnishings,Bedding & Mattresses,AN,divineoverseas,Master File,,found,0.79,,100.0,100.0,Home & Kitchen,,,,,,,True
 Homesake,Promoter rejected,Home Improvement,Lighting,ST,homesake,Master File,Decorative Lights,found,279.31,18.87,100.0,60.0,Home & Kitchen,5.87,0.12,,5.99,,,True
@@ -181,11 +181,11 @@ Foam Home,CH rejected,Home Furnishings,Bedding & Mattresses,ST,foamhome,Master F
 Ibell Home Appliances,Promoter rejected,Appliances,Home Appliances,DJ,ibellhomeappliances,Master File,,found,2429.34,90.79,80.0,82.0,Home & Kitchen,,,,,,,True
 Kroslo,CH rejected,Kitchenware & Cookware,Cookware,,kroslo,Master File,,found,29.44,,100.0,100.0,Home & Kitchen,,,,,,,True
 Zishta,CH rejected,Kitchenware & Cookware,Cookware,DK,zishta,Master File,,found,4.2,,100.0,100.0,Home & Kitchen,,,,,,,True
-Cutting Edge,CH rejected,Kitchenware & Cookware,Kitchen & Bakeware,,cuttingedge,Master File,"Flowers, Plants & Gardening",found,30.94,,100.0,34.0,Home & Kitchen,97.0,0.06,0.64,97.7,,,True
+Cutting Edge,CH rejected,Kitchenware & Cookware,Kitchen & Bakeware,,cuttingedge,Master File,"Flowers, Plants & Gardening",found,30.94,,100.0,39.0,Home & Kitchen,97.0,0.06,0.64,97.7,,,True
 Elegant Weavers,Currently interacting,Home Furnishings,Rugs & Carpets,ST,elegantweavers,Master File,Home Furnishing,found,0.11,,,0.0,,318.08,,142.95,461.03,,,True
 Eco Soul,To contact,Kitchenware & Cookware,Serveware & Tableware,,ecosoul,Master File,Tissues & Disposables,found,22.57,,35.0,43.0,Health & Personal Care,171.57,,166.85,338.41999999999996,,,True
-Yera,Promoter rejected,Kitchenware & Cookware,Cookware,DK,yera,Master File,Barware,found,4.81,0.57,100.0,46.0,Home & Kitchen,,0.06,11.17,11.23,,,True
-Neelam Stainless Steel,Currently interacting,Kitchenware & Cookware,Cookware,,neelamstainlesssteel,Master File,Barware,found,121.81,6.39,100.0,92.0,Home & Kitchen,,0.62,,0.62,,,True
+Yera,Promoter rejected,Kitchenware & Cookware,Cookware,DK,yera,Master File,Barware,found,4.81,0.57,100.0,52.0,Home & Kitchen,,0.06,11.17,11.23,,,True
+Neelam Stainless Steel,Currently interacting,Kitchenware & Cookware,Cookware,,neelamstainlesssteel,Master File,Barware,found,121.81,6.39,100.0,93.0,Home & Kitchen,,0.62,,0.62,,,True
 Jd Fresh,Reached out & no response,Home Improvement,Home Organization & Storage,AN,jdfresh,Master File,Decorative Lights,found,827.37,69.9,98.0,59.0,Home & Kitchen,0.1,,,0.1,,,True
 Home Sizzler,Promoter rejected,Home Furnishings,Bedding & Mattresses,AN,homesizzler,Master File,Home Furnishing,found,71.69,,100.0,65.0,Home & Kitchen,244.82,0.0,3.85,248.67,,,True
 YouBee,CH rejected,Kitchenware & Cookware,Kitchen Storage & Organization,DK,youbee,Master File,Bottles Flasks Tiffins,found,0.04,,,0.0,,,37.54,66.91,104.44999999999999,,,True
@@ -227,7 +227,7 @@ Ouch Cart,Reached out & no response,Kitchenware & Cookware,Serveware & Tableware
 Servewell,Reached out & no response,Kitchenware & Cookware,Serveware & Tableware,AN,servewell,Master File,,found,0.96,,99.0,100.0,Home & Kitchen,,,,,,,True
 PE Birds,Contact NA,Kitchenware & Cookware,Drinkware,,pebirds,Master File,,found,0.01,,100.0,100.0,Home & Kitchen,,,,,,,True
 Isaaka,Reached out & no response,Kitchenware & Cookware,Serveware & Tableware,DK,isaaka,Master File,,no selling listing,,,,,,,,,,,,True
-Snapple Appliances,Reached out & no response,Kitchenware & Cookware,Serveware & Tableware,AN,snappleappliances,Master File,Cookware,no selling listing,,,,,,,,4.73,4.73,,,True
+Snapple Appliances,Reached out & no response,Kitchenware & Cookware,Serveware & Tableware,AN,snappleappliances,Master File,Cookware,found,10.0,,97.0,100.0,Home & Kitchen,,,4.73,4.73,,,True
 Aquench,Reached out & no response,Kitchenware & Cookware,Drinkware,DK,aquench,Master File,,found,6.22,,100.0,100.0,Home & Kitchen,,,,,,,True
 Blluex,Reached out & no response,Kitchenware & Cookware,Serveware & Tableware,DK,blluex,Master File,,found,27.1,1.85,100.0,91.0,Home & Kitchen,,,,,,,True
 Mohh,Reached out & no response,Home Improvement,Furniture,DK,mohh,Master File,,no selling listing,,,,,,,,,,,,True
@@ -326,7 +326,7 @@ Corepac,To contact,Home Improvement,Home Decor,,corepac,Master File,Pooja Needs,
 CRAE,To contact,Kitchenware & Cookware,Cookware,,crae,Master File,,found,2.51,0.46,0.0,28.0,Baby,,,,,,,True
 AMERICAN,To contact,Appliances,Home Appliances,,american,Master File,,no selling listing,,,,,,,,,,,,True
 Kian,To contact,Home Improvement,Lighting,,kian,Master File,,found,9.0,0.0,,0.0,,,,,,,,True
-2mech,,,,,2mech,Quick commerce only,Kitchen Storage,found,0.05,0.0,,0.0,,,,15.72,15.72,,,True
+2mech,,,,,2mech,Quick commerce only,Kitchen Storage,found,0.05,0.0,100.0,100.0,Home & Kitchen,,,15.72,15.72,,,True
 3R,,,,,3r,Quick commerce only,Home Furnishing,no selling listing,,,,,,,,0.0,0.0,,,True
 7stars,,,,,7stars,Quick commerce only,Stationery Needs,no selling listing,,,,,,1.9,,,1.9,,,True
 Aazeem,,,,,aazeem,Quick commerce only,Home Furnishing,found,22.59,1.23,100.0,73.0,Home & Kitchen,,0.0,,0.0,,,True
@@ -384,7 +384,7 @@ Bodh Gem and Crystals,,,,,bodhgemandcrystals,Quick commerce only,Pooja & Worship
 Bohofy,,,,,bohofy,Quick commerce only,Home Decor,found,0.54,,100.0,100.0,Home & Kitchen,,6.99,,6.99,,,True
 Boltsip,,,,,boltsip,Quick commerce only,Bottles Flasks Tiffins,no selling listing,,,,,,,0.08,,0.08,,,True
 Bombae,,,,,bombae,Quick commerce only,Appliances,found,279.97,,,0.0,,140.24,3.9,,144.14000000000001,,,True
-Bombay Greens,,,,,bombaygreens,Quick commerce only,"Flowers, Plants & Gardening",no selling listing,,,,,,0.03,,,0.03,,,True
+Bombay Greens,,,,,bombaygreens,Quick commerce only,"Flowers, Plants & Gardening",found,14.74,,100.0,100.0,Outdoor Living,0.03,,,0.03,,,True
 Bosco,,,,,bosco,Quick commerce only,Home Decor,found,7.15,,91.0,100.0,Home Improvement,,0.09,,0.09,,,True
 Boss,,,,,boss,Quick commerce only,Festive & Occasion Needs,found,100.72,19.81,100.0,36.0,Home & Kitchen,0.0,,2.52,2.52,,,True
 Boutique Living,,,,,boutiqueliving,Quick commerce only,Home Furnishing,found,0.1,,100.0,100.0,Home & Kitchen,,,0.06,0.06,,,True
@@ -504,16 +504,14 @@ Forus,,,,,forus,Quick commerce only,Decorative Lights,found,49.21,0.6,100.0,35.0
 Freemans,,,,,freemans,Quick commerce only,Home Improvement,found,98.93,,100.0,71.0,Home Improvement,20.98,9.07,,30.05,,,True
 Freshbury,,,,,freshbury,Quick commerce only,"Flowers, Plants & Gardening",no selling listing,,,,,,0.58,,,0.58,,,True
 Freshee,,,,,freshee,Quick commerce only,Tissues & Disposables,found,7.49,,61.0,100.0,Home & Kitchen,0.01,0.48,,0.49,,,True
-Fresh Ones,,,,,freshones,Quick commerce only,Tissues & Disposables,no selling listing,,,,,,0.0,,,0.0,,,True
 Fumato,,,,,fumato,Quick commerce only,Appliances,found,1.96,,100.0,100.0,Home & Kitchen,0.02,,,0.02,,,True
 FunBlast,,,,,funblast,Quick commerce only,Bags,found,139.03,,100.0,8.0,Home & Kitchen,29.47,,,29.47,,,True
 FurShine,,,,,furshine,Quick commerce only,Home Furnishing,found,1.79,,100.0,100.0,Home & Kitchen,0.54,,,0.54,,,True
 Fybros,,,,,fybros,Quick commerce only,Decorative Lights,found,14.76,,62.0,100.0,Electronics,0.06,,,0.06,,,True
 Gaachi Home,,,,,gaachihome,Quick commerce only,Home Furnishing,no selling listing,,,,,,0.02,,,0.02,,,True
-Gab,,,,,gab,Quick commerce only,Home Furnishing,no selling listing,,,,,,0.18,,,0.18,,,True
+Gab,,,,,gab,Quick commerce only,Home Furnishing,found,0.03,,100.0,100.0,Home & Kitchen,0.18,,,0.18,,,True
 Garden Genie,,,,,gardengenie,Quick commerce only,Gardening,found,21.02,,100.0,100.0,Outdoor Living,,,7.88,7.88,,,True
 Gardens Coir,,,,,gardenscoir,Quick commerce only,Gardening,no selling listing,,,,,,,,8.86,8.86,,,True
-Genius,,,,,genius,Quick commerce only,Bags,no selling listing,,,,,,0.08,,,0.08,,,True
 GG Copper,,,,,ggcopper,Quick commerce only,Pooja Needs,no selling listing,,,,,,1.36,,,1.36,,,True
 GHH,,,,,ghh,Quick commerce only,Festive Gifting,no selling listing,,,,,,0.03,,,0.03,,,True
 gibox,,,,,gibox,Quick commerce only,Pooja & Worship Needs,found,0.59,,81.0,100.0,Home & Kitchen,,,2.23,2.23,,,True
@@ -526,7 +524,6 @@ Go24,,,,,go24,Quick commerce only,Bottles Flasks Tiffins,found,33.64,,100.0,99.0
 GOEKA,,,,,goeka,Quick commerce only,Bathware & Laundry,found,1.75,,96.0,100.0,Home Improvement,,0.82,,0.82,,,True
 Go Green,,,,,gogreen,Quick commerce only,Gardening,no selling listing,,,,,,,,0.04,0.04,,,True
 Gold Winner,,,,,goldwinner,Quick commerce only,Pooja Needs,no selling listing,,,,,,,36.02,,36.02,,,True
-Greenland,,,,,greenland,Quick commerce only,Sports & Gym,no selling listing,,,,,,,0.0,,0.0,,,True
 Grihokon,,,,,grihokon,Quick commerce only,Bathware & Laundry,no selling listing,,,,,,,0.04,,0.04,,,True
 Grishva,,,,,grishva,Quick commerce only,Home Furnishing,found,0.19,,,0.0,,10.36,,,10.36,,,True
 Groovydudz,,,,,groovydudz,Quick commerce only,Festive & Occasion Needs,found,3.27,,100.0,100.0,Home & Kitchen,3.46,,,3.46,,,True
@@ -604,9 +601,8 @@ Kacool,,,,,kacool,Quick commerce only,Decorative Lights,found,4.01,,86.0,100.0,H
 Kalas,,,,,kalas,Quick commerce only,Glasses Cups Mugs,no selling listing,,,,,,,,,,,,True
 Kalenji,,,,,kalenji,Quick commerce only,Sports & Gym,no selling listing,,,,,,,0.0,,0.0,,,True
 Kamal,,,,,kamal,Quick commerce only,Hardware & Fittings,found,5.92,,99.0,100.0,Home Improvement,,,0.12,0.12,,,True
-Karpure,,,,,karpure,Quick commerce only,Pooja Needs,no selling listing,,,,,,,13.23,6.06,19.29,,,True
 Kavi The Poetry-Art Project,,,,,kavithepoetryartproject,Quick commerce only,Decorative Lights,found,12.46,,98.0,100.0,Home & Kitchen,6.28,3.95,0.15,10.38,,,True
-Keep-It-Fresh,,,,,keepitfresh,Quick commerce only,Kitchen Storage,no selling listing,,,,,,,,0.0,0.0,,,True
+Keep-It-Fresh,,,,,keepitfresh,Quick commerce only,Kitchen Storage,found,0.07,,100.0,100.0,Home & Kitchen,,,0.0,0.0,,,True
 Keyroad,,,,,keyroad,Quick commerce only,Stationery Needs,no selling listing,,,,,,,,,,,,True
 khatana,,,,,khatana,Quick commerce only,Cookware,no selling listing,,,,,,,,0.14,0.14,,,True
 Kidara,,,,,kidara,Quick commerce only,Decorative Lights,found,2.07,,,0.0,,66.02,0.08,1.5,67.6,,,True
@@ -751,7 +747,6 @@ Ramila,,,,,ramila,Quick commerce only,Kitchen & Dining Needs,found,0.35,,100.0,1
 Rangeela,,,,,rangeela,Quick commerce only,Festive & Occasion Needs,no selling listing,,,,,,0.02,,0.06,0.08,,,True
 Ranvika,,,,,ranvika,Quick commerce only,Cleaning Tools,no selling listing,,,,,,,0.12,20.06,20.18,,,True
 Ratan Plastics,,,,,ratanplastics,Quick commerce only,Bath & Laundry,found,90.79,1.67,100.0,93.0,Home & Kitchen,,,1.98,1.98,,,True
-Ratnas,,,,,ratnas,Quick commerce only,Stationery & Crafts,no selling listing,,,,,,,,9.82,9.82,,,True
 Raybrite,,,,,raybrite,Quick commerce only,Decorative Lights,no selling listing,,,,,,1.3,,,1.3,,,True
 ReCleno,,,,,recleno,Quick commerce only,Home Furnishing,no selling listing,,,,,,0.32,,,0.32,,,True
 ReeQ,,,,,reeq,Quick commerce only,Home Furnishing,found,0.06,,100.0,100.0,Home & Kitchen,1.37,,,1.37,,,True
@@ -770,7 +765,7 @@ Roots,,,,,roots,Quick commerce only,Utility & Tools,no selling listing,,,,,,,0.0
 Rosha,,,,,rosha,Quick commerce only,Decorative Lights,found,0.82,,100.0,100.0,Home & Kitchen,1.78,,0.08,1.86,,,True
 Rousrie,,,,,rousrie,Quick commerce only,Kitchen & Dining Needs,found,42.03,,95.0,100.0,Home & Kitchen,1.89,0.92,,2.81,,,True
 Roxmac,,,,,roxmac,Quick commerce only,Decorative Lights,found,0.04,,,0.0,,18.27,0.04,,18.31,,,True
-Royalkart,,,,,royalkart,Quick commerce only,Cleaning Tools,found,9.52,,100.0,13.0,Home & Kitchen,9.97,1.25,,11.22,,,True
+Royalkart,,,,,royalkart,Quick commerce only,Cleaning Tools,found,9.52,,100.0,16.0,Home & Kitchen,9.97,1.25,,11.22,,,True
 Ruhe,,,,,ruhe,Quick commerce only,Hardware & Fittings,found,143.68,,99.0,100.0,Home Improvement,,0.4,0.18,0.5800000000000001,,,True
 Ruhi Home Furnishing,,,,,ruhihomefurnishing,Quick commerce only,Home Furnishing,found,0.26,,91.0,100.0,Home & Kitchen,1.4,,,1.4,,,True
 rumeha,,,,,rumeha,Quick commerce only,Festive & Occasion Needs,no selling listing,,,,,,8.64,,,8.64,,,True
@@ -837,7 +832,6 @@ Star,,,,,star,Quick commerce only,Tissues & Disposables,no selling listing,,,,,,
 Star Ever White,,,,,stareverwhite,Quick commerce only,Bakeware & Bbq,no selling listing,,,,,,,0.76,,0.76,,,True
 Star Toys India,,,,,startoysindia,Quick commerce only,Festive & Occasion Needs,no selling listing,,,,,,0.0,0.0,,0.0,,,True
 Stash Pro,,,,,stashpro,Quick commerce only,Party Essentials,found,8.29,,73.0,100.0,Home & Kitchen,1.42,,,1.42,,,True
-Steelgrip,,,,,steelgrip,Quick commerce only,Utility & Tools,no selling listing,,,,,,,2.73,0.09,2.82,,,True
 Stehlen,,,,,stehlen,Quick commerce only,Kitchen Storage,no selling listing,,,,,,,,0.09,0.09,,,True
 Sterling,,,,,sterling,Quick commerce only,Stationery & Crafts,no selling listing,,,,,,,,0.01,0.01,,,True
 Stona,,,,,stona,Quick commerce only,Steel Utensils,no selling listing,,,,,,,,0.62,0.62,,,True
@@ -858,7 +852,6 @@ Swachh Touch,,,,,swachhtouch,Quick commerce only,Cleaning Aids,no selling listin
 Swadeshi Style,,,,,swadeshistyle,Quick commerce only,Home Furnishing,no selling listing,,,,,,,,0.01,0.01,,,True
 Swaha,,,,,swaha,Quick commerce only,Pooja & Worship Needs,found,0.06,,69.0,100.0,Home & Kitchen,,,0.72,0.72,,,True
 Swami Ji,,,,,swamiji,Quick commerce only,Pooja Needs,no selling listing,,,,,,,0.05,,0.05,,,True
-Swarajya,,,,,swarajya,Quick commerce only,Pooja Needs,no selling listing,,,,,,0.85,,20.69,21.540000000000003,,,True
 Swastika,,,,,swastika,Quick commerce only,Festive & Occasion Needs,no selling listing,,,,,,5.52,,,5.52,,,True
 Swayam,,,,,swayam,Quick commerce only,Home Furnishing,found,4.95,,95.0,100.0,Home & Kitchen,,,3.08,3.08,,,True
 Swell,,,,,swell,Quick commerce only,Pooja & Worship Needs,no selling listing,,,,,,,,4.07,4.07,,,True
@@ -895,7 +888,7 @@ Trap Star,,,,,trapstar,Quick commerce only,Home Improvement,no selling listing,,
 Travalate,,,,,travalate,Quick commerce only,Bags,found,63.98,,100.0,0.0,Home & Kitchen,98.84,21.98,,120.82000000000001,,,True
 Travel Additions,,,,,traveladditions,Quick commerce only,Travel And Luggage,no selling listing,,,,,,,0.36,,0.36,,,True
 Travel Likes Me,,,,,travellikesme,Quick commerce only,Home Furnishing,found,4.7,,64.0,100.0,Home & Kitchen,0.1,,,0.1,,,True
-Trendy Home,,,,,trendyhome,Quick commerce only,Home Decor,no selling listing,,,,,,15.3,,,15.3,,,True
+Trendy Home,,,,,trendyhome,Quick commerce only,Home Decor,found,108.68,,90.0,97.0,Home & Kitchen,15.3,,,15.3,,,True
 Tri-Activ,,,,,triactiv,Quick commerce only,Home Furnishing,found,27.04,,52.0,100.0,Health & Personal Care,,0.7,,0.7,,,True
 Triban,,,,,triban,Quick commerce only,Festive & Occasion Needs,no selling listing,,,,,,0.0,,,0.0,,,True
 Triphop,,,,,triphop,Quick commerce only,Travel And Luggage,no selling listing,,,,,,,,,,,,True
@@ -907,7 +900,7 @@ Tyohaar,,,,,tyohaar,Quick commerce only,Decorative Lights,found,0.06,,100.0,100.
 Ultracare PRO,,,,,ultracarepro,Quick commerce only,Appliances,found,50.76,,,0.0,,21.1,,,21.1,,,True
 Umami Studio,,,,,umamistudio,Quick commerce only,Kitchen & Dining Needs,no selling listing,,,,,,0.01,,,0.01,,,True
 Unbranded,,,,,unbranded,Quick commerce only,Home Decor,found,1.17,,,0.0,,37.61,265.23,0.02,302.86,,,True
-Unify,,,,,unify,Quick commerce only,Kitchen & Dining Needs,found,48.65,,100.0,43.0,Home & Kitchen,21.34,,,21.34,,,True
+Unify,,,,,unify,Quick commerce only,Kitchen & Dining Needs,found,48.65,,100.0,44.0,Home & Kitchen,21.34,,,21.34,,,True
 Unleash,,,,,unleash,Quick commerce only,Appliances,found,0.65,,82.0,100.0,Home & Kitchen,0.0,,,0.0,,,True
 Untumble,,,,,untumble,Quick commerce only,Home Decor,found,4.71,,74.0,100.0,Home & Kitchen,,0.01,,0.01,,,True
 Unwynd,,,,,unwynd,Quick commerce only,Bathware & Laundry,found,1.86,,78.0,100.0,Home & Kitchen,,0.0,,0.0,,,True

@@ -10,13 +10,13 @@ Pressure Cookers,Cookware & Bakeware,1.0
 Gas Stoves,Cooking & Beverage Appliances,1.0
 Wall-Mount Hoods,Large Kitchen Appliances,1.0
 Induction Cooktop,Cooking & Beverage Appliances,1.0
-Jars & Containers,Kitchen Storage,0.9997792295219946
+Jars & Containers,Kitchen Storage,0.9997943509472504
 Instant Water Heaters,"Fans, Heating & Cooling",1.0
 Electric Kettles,Cooking & Beverage Appliances,1.0
 Water Bottles,"Bottles, Flasks & Lunch Boxes",0.999218708359449
-Bottles,"Bottles, Flasks & Lunch Boxes",0.8779419950257258
+Bottles,"Bottles, Flasks & Lunch Boxes",0.8735133432058041
+Kitchen Tools,Kitchen Tools,0.9886564355409776
 Handheld Vacuums,Floor & Garment Care,1.0
-Kitchen Tools,Kitchen Tools,0.9876907609041985
 Lunch Boxes,"Bottles, Flasks & Lunch Boxes",1.0
 Curtains & Drapes,"Curtains, Rugs & Covers",0.9991735846618612
 Pot & Pan Sets,Cookware & Bakeware,1.0
@@ -75,14 +75,14 @@ Comforters,Bedding,0.998811213878613
 Table Cloths,Bath & Table Linen,1.0
 Tea Lights,Home Decor,1.0
 Hotel Safes,"Hardware, Tools & Electricals",1.0
-Baking Tools & Accessories,Cookware & Bakeware,0.9925179635277944
+Baking Tools & Accessories,Cookware & Bakeware,0.9792654771218346
 Glassware & Drinkware,Tableware & Drinkware,0.8669528715415652
 Tumblers,"Bottles, Flasks & Lunch Boxes",1.0
 Decorative Bowls,Home Decor,1.0
 Pedestal Fans,"Fans, Heating & Cooling",1.0
+Gas Lighters,Kitchen Tools,1.0
 Wet & Dry Mops,Cleaning Tools,1.0
 Place Mats,Bath & Table Linen,0.9985704064629883
-Gas Lighters,Kitchen Tools,1.0
 Power Strips,"Hardware, Tools & Electricals",1.0
 Bath Towels,Bath & Table Linen,1.0
 "Dressing, Seasoning & Spice Dispensers",Kitchen Storage,1.0
@@ -92,8 +92,8 @@ Immersion Rods,"Fans, Heating & Cooling",1.0
 Sponges,Cleaning Tools,1.0
 Laundry Baskets,Laundry & Wardrobe,0.995361287650359
 Household Wet-Dry Vacuums,Floor & Garment Care,1.0
-Wallpaper,Home Decor,1.0
 Digital Scales,Kitchen Tools,1.0
+Wallpaper,Home Decor,1.0
 Artificial Plants,Home Decor,0.9976359926901603
 Serving Trays,Tableware & Drinkware,0.9983635875009474
 Paper Towels,Household Consumables & Waste,1.0
@@ -102,7 +102,7 @@ Storage Drawer Units,Home Storage,1.0
 Toilet Tissue,Household Consumables & Waste,1.0
 Drawer Organisers,Laundry & Wardrobe,1.0
 Cleaning Cloths,Cleaning Tools,1.0
-Kitchen Knives,Kitchen Tools,0.9970523010199304
+Kitchen Knives,Kitchen Tools,0.9970591103085312
 Racks & Holders,Bathroom,0.9947444937530868
 Table Lamps,Lighting,1.0
 Box Tissues,Household Consumables & Waste,1.0
@@ -132,12 +132,12 @@ Carpets,"Curtains, Rugs & Covers",1.0
 Flower Pots,Plants & Planters,1.0
 Doormats,"Curtains, Rugs & Covers",1.0
 Drill Drivers,"Hardware, Tools & Electricals",1.0
-Serveware,Tableware & Drinkware,0.9934393335643681
+Food Strainers,Kitchen Tools,1.0
+Serveware,Tableware & Drinkware,0.9931082507714882
 Soap Holders & Dispensers,Bathroom,1.0
 Screwdriver Sets,"Hardware, Tools & Electricals",1.0
 Brushes,Cleaning Tools,1.0
 Single Bowl,"Hardware, Tools & Electricals",1.0
-Food Strainers,Kitchen Tools,1.0
 Toilet Brushes & Holders,Bathroom,1.0
 Table Runners,Bath & Table Linen,1.0
 Bathroom Soap Dispensers,Bathroom,0.9971294697733708
@@ -177,7 +177,7 @@ Mug Sets,Tableware & Drinkware,1.0
 Sprayers,Garden Care,1.0
 Paint Sprayers,"Hardware, Tools & Electricals",1.0
 Espresso Machines,Cooking & Beverage Appliances,1.0
-Tableware,Tableware & Drinkware,0.9178673641041006
+Tableware,Tableware & Drinkware,0.9090305522079422
 Video Doorbells,"Hardware, Tools & Electricals",1.0
 Insulated Food Jars,"Bottles, Flasks & Lunch Boxes",1.0
 Cable Ties,"Hardware, Tools & Electricals",1.0
@@ -193,13 +193,13 @@ Rugs,"Curtains, Rugs & Covers",1.0
 Drill Sets,"Hardware, Tools & Electricals",1.0
 Kadhai & Woks,Cookware & Bakeware,1.0
 Tealight Candle Holders,Pooja,0.9177732896572657
+Oil Sprayers,Kitchen Tools,1.0
 Coffee Makers,Cooking & Beverage Appliances,1.0
 Wire Strippers,"Hardware, Tools & Electricals",1.0
-Oil Sprayers,Kitchen Tools,1.0
+Lunch Bags,Kitchen Storage,1.0
 Multi-Purpose,Garden Care,1.0
 Touch On Taps,Bathroom,1.0
 Kitchen Sink Aerators,"Hardware, Tools & Electricals",1.0
-Lunch Bags,Kitchen Storage,1.0
 Key Holders,Home Storage,1.0
 Comforter Sets,Bedding,1.0
 Reading Pillows,Bedding,1.0
@@ -248,6 +248,7 @@ Bath & Shower Systems,Bathroom,1.0
 Plant Bags,Plants & Planters,1.0
 Laser Levels,"Hardware, Tools & Electricals",1.0
 Food Bags & Sealer Rolls,Household Consumables & Waste,1.0
+Gas Stove Replacement Parts,Kitchen Tools,1.0
 Art Prints,Home Decor,1.0
 Plug Adapters,"Hardware, Tools & Electricals",1.0
 Laundry Organization,Laundry & Wardrobe,1.0
@@ -268,34 +269,33 @@ Tape Measures,"Hardware, Tools & Electricals",1.0
 Leg Positioner Pillows,Bedding,1.0
 Paring & Peeling Knives,Kitchen Tools,1.0
 Gardening Tools,Garden Care,1.0
-Food Storage,Kitchen Storage,0.9977772824744974
+Food Storage,Kitchen Storage,0.9977834736488975
 Stops,"Hardware, Tools & Electricals",1.0
 Heat Convectors,"Fans, Heating & Cooling",1.0
-Gas Stove Replacement Parts,Kitchen Tools,1.0
 Pulls,"Hardware, Tools & Electricals",1.0
 Pepper Mills,Kitchen Storage,1.0
 Hanging Planters,Plants & Planters,1.0
 Table Napkins,Household Consumables & Waste,0.8704438695266368
 Tool Boxes,"Hardware, Tools & Electricals",1.0
 Handheld Showers,Bathroom,1.0
+Container Sets,Kitchen Storage,1.0
 Baking Dishes,Cookware & Bakeware,0.9964555123051585
+Fruit Slicers,Kitchen Tools,1.0
 Juicers,Food Prep Appliances,1.0
 Bolsters,Bedding,1.0
-Container Sets,Kitchen Storage,1.0
 Insulators,"Bottles, Flasks & Lunch Boxes",1.0
 Drink Servers,Tableware & Drinkware,1.0
 Clothes Drying Racks,Laundry & Wardrobe,1.0
 Push Buttons,"Hardware, Tools & Electricals",1.0
 Fire Extinguishers,"Hardware, Tools & Electricals",1.0
-Latches & Bolts,"Hardware, Tools & Electricals",1.0
 Specialty Tools and Gadgets,Kitchen Tools,1.0
+Latches & Bolts,"Hardware, Tools & Electricals",1.0
 Throws,Bedding,0.9814002515815408
 Socket Wrench Sets,"Hardware, Tools & Electricals",1.0
-Utility Knives,"Hardware, Tools & Electricals",0.7549692241054441
+Utility Knives,"Hardware, Tools & Electricals",0.7491837921769321
 Floor Lamps,Lighting,1.0
 Desk Lights,Lighting,1.0
 Kitchen Storage and Organisation Sets,Kitchen Storage,1.0
-Fruit Slicers,Kitchen Tools,1.0
 Spray Paint,"Hardware, Tools & Electricals",1.0
 Shower & Bath Taps,Bathroom,1.0
 Washcloths,Bath & Table Linen,1.0
@@ -303,20 +303,21 @@ Multi-Purpose Hooks,Home Storage,0.9921051703341752
 Water Detectors,"Hardware, Tools & Electricals",1.0
 Shower Caddies,Bathroom,1.0
 Gardening Scissors,Garden Care,1.0
-Chocolate Moulds,Cookware & Bakeware,0.9711553164817507
+Chocolate Moulds,Cookware & Bakeware,0.9320017368374458
 Locks,"Hardware, Tools & Electricals",1.0
 Socket Wrenches,"Hardware, Tools & Electricals",1.0
 Hanging Shelves,Laundry & Wardrobe,1.0
 Upright Vacuums,Floor & Garment Care,1.0
 Freestanding Bathtubs,Bathroom,1.0
+Barware,Kitchen Tools,0.9827287726809749
 Ironing Accessories,Laundry & Wardrobe,1.0
-Barware,Kitchen Tools,0.9822374982903262
 Wall Timer Switches,"Hardware, Tools & Electricals",1.0
 Flowers,Plants & Planters,1.0
 Wall Spotlights,Lighting,1.0
 Home Fragrance Lamps,Pooja,0.8954918109858403
 Pants Hangers,Laundry & Wardrobe,1.0
 Salt & Pepper Shakers,Kitchen Storage,1.0
+Measuring Spoon Sets,Kitchen Tools,1.0
 Towel Sets,Bath & Table Linen,1.0
 Shelf Brackets & Supports,"Hardware, Tools & Electricals",1.0
 Replacement Mop Pads,Cleaning Tools,1.0
@@ -329,14 +330,14 @@ Red Wine Glasses,Tableware & Drinkware,1.0
 Hose Nozzles,Garden Care,1.0
 Hex Keys,"Hardware, Tools & Electricals",1.0
 Hand Tool Kits,"Hardware, Tools & Electricals",1.0
-Measuring Spoon Sets,Kitchen Tools,1.0
 Pliers,"Hardware, Tools & Electricals",1.0
 Desk & Shelf Clocks,Home Decor,1.0
 Tissue Holders,Bathroom,1.0
 Clip Photo Holders,"Festive, Party & Gifting",0.7458370091265026
 Tool Bags,"Hardware, Tools & Electricals",1.0
+Containers,Kitchen Storage,1.0
 Cable Straps,"Hardware, Tools & Electricals",0.9862665672855762
-Muffin & Cupcake Moulds,Cookware & Bakeware,1.0
+Muffin & Cupcake Moulds,Cookware & Bakeware,0.9972397774065623
 Serving Dish Covers,Tableware & Drinkware,1.0
 Soils,Garden Care,1.0
 Moisture Meters,"Hardware, Tools & Electricals",1.0
@@ -350,7 +351,6 @@ Cord Management,"Hardware, Tools & Electricals",0.9853780192609903
 Adjustable Wrenches,"Hardware, Tools & Electricals",1.0
 Shower Hoses,Bathroom,1.0
 Study & Home Office Furniture,"Hardware, Tools & Electricals",1.0
-Containers,Kitchen Storage,1.0
 Home Fragrance Accessories,Pooja,1.0
 Loaf Pans,Cookware & Bakeware,1.0
 Watering Cans,Garden Care,1.0
@@ -369,17 +369,18 @@ Vanity Suites,Bathroom,1.0
 Pillow Protectors,Bedding,1.0
 Combination Wrenches,"Hardware, Tools & Electricals",1.0
 Spanners & Wrenches,"Hardware, Tools & Electricals",1.0
+Mandolines,Kitchen Tools,1.0
 Under Mount,Bathroom,1.0
 Spark-free Tool Sets,"Hardware, Tools & Electricals",1.0
-Mandolines,Kitchen Tools,1.0
+Tool and Gadget Sets,Kitchen Tools,1.0
 Lock Cylinders,"Hardware, Tools & Electricals",1.0
 Drains & Strainers,"Hardware, Tools & Electricals",1.0
 Tea & Coffee Glasses,Tableware & Drinkware,1.0
 Juicer Mixer Grinders,Food Prep Appliances,1.0
 "Papers, Wraps & Bags",Household Consumables & Waste,1.0
 Wrench Sets,"Hardware, Tools & Electricals",1.0
-Tool and Gadget Sets,Kitchen Tools,1.0
 Surveillance Video Equipment,"Hardware, Tools & Electricals",1.0
+Pour Spouts,Kitchen Tools,0.9991551720897551
 Bathroom Sink & Bathtub Accessories,Bathroom,1.0
 Motion Detectors,"Hardware, Tools & Electricals",1.0
 Combination Padlocks,"Hardware, Tools & Electricals",1.0
@@ -387,8 +388,8 @@ Kitchen Sinks,"Hardware, Tools & Electricals",1.0
 Sets,Cookware & Bakeware,0.9142265588017624
 Bathroom Basins,Bathroom,1.0
 Vacuums,Floor & Garment Care,1.0
-Pour Spouts,Kitchen Tools,0.999131477773522
 Clothing & Wardrobe Storage,Home Storage,1.0
+Oil Filter Pots,Kitchen Tools,1.0
 Lidded Storage Bins,Home Storage,0.9957918459363754
 Indoor Plants,Plants & Planters,1.0
 Plaques & Wall Art,Plants & Planters,1.0
@@ -396,7 +397,6 @@ Bakeware,Cookware & Bakeware,1.0
 Ironing Board Covers,Laundry & Wardrobe,1.0
 Gardening Tool Sets,Garden Care,1.0
 Hinges,"Hardware, Tools & Electricals",1.0
-Oil Filter Pots,Kitchen Tools,1.0
 Bathroom Basin Taps,Bathroom,1.0
 Furniture Legs,"Hardware, Tools & Electricals",1.0
 Shower Arms,Bathroom,1.0
@@ -447,7 +447,7 @@ Drip Irrigation Kits,Garden Care,1.0
 Wallpaper Borders,Home Decor,1.0
 Toilets & Toilet Parts,Bathroom,1.0
 Garden Stakes,Plants & Planters,1.0
-Cake Making Supplies,Cookware & Bakeware,1.0
+Cake Making Supplies,Cookware & Bakeware,0.969044316119959
 Sprinklers,Garden Care,1.0
 Pocket Tissues,Household Consumables & Waste,1.0
 Bulbs,Garden Care,1.0
@@ -456,6 +456,7 @@ Waste Coupling,Bathroom,1.0
 Soldering Materials & Accessories,"Hardware, Tools & Electricals",1.0
 Cleaning Fluids,Cleaning Tools,1.0
 Decorations,"Festive, Party & Gifting",1.0
+Cooking Utensils,Kitchen Tools,1.0
 Decorative Boxes,"Festive, Party & Gifting",1.0
 Suit Hangers,Laundry & Wardrobe,1.0
 Polishing Pads,"Hardware, Tools & Electricals",1.0
@@ -468,25 +469,24 @@ Stencils,"Hardware, Tools & Electricals",1.0
 Water Heater Parts,"Fans, Heating & Cooling",1.0
 Laundry Bins,Laundry & Wardrobe,1.0
 Fabric,"Festive, Party & Gifting",1.0
+Meat Thermometers,Kitchen Tools,1.0
+Fruit & Vegetable Preparation Tools,Kitchen Tools,1.0
 Baby Room Décor,Lighting,1.0
+Fruit and Vegetable Knives,Kitchen Tools,1.0
 Germination Trays,Garden Care,1.0
 Cleaning Sets,Cleaning Tools,1.0
 Lazy Susans,Tableware & Drinkware,1.0
-Fruit and Vegetable Knives,Kitchen Tools,1.0
 Remote Control Racks,Home Storage,1.0
-Fruit & Vegetable Preparation Tools,Kitchen Tools,1.0
 Claw Hammers,"Hardware, Tools & Electricals",1.0
 Gardening Picks,Garden Care,1.0
-Cooking Utensils,Kitchen Tools,1.0
 Dustpan & Brush Sets,Cleaning Tools,1.0
 Round,Cookware & Bakeware,1.0
+Corers,Kitchen Tools,1.0
 "Peeling, Grating & Slicing Tools",Kitchen Tools,1.0
-Meat Thermometers,Kitchen Tools,1.0
 Drawer Slides,"Hardware, Tools & Electricals",1.0
 Bathroom Fixture Hardware Parts,Bathroom,1.0
 Hole Saws,"Hardware, Tools & Electricals",1.0
 Furniture Hardware,"Hardware, Tools & Electricals",1.0
-Corers,Kitchen Tools,1.0
 Irrigation Drippers,Garden Care,1.0
 Pruning Saws,"Hardware, Tools & Electricals",1.0
 Pipe Fittings & Accessories,Bathroom,1.0
@@ -512,12 +512,12 @@ Measuring & Layout Tools,"Hardware, Tools & Electricals",1.0
 Clay Rocks,Garden Care,1.0
 Magnetic Frames,Home Decor,1.0
 Folded Knives,"Hardware, Tools & Electricals",1.0
+Food Covers,Kitchen Storage,0.9967869728056551
 Water Heaters & Geysers,"Fans, Heating & Cooling",1.0
 Super-Automatic Espresso Machines,Cooking & Beverage Appliances,1.0
 Steel Wool,"Hardware, Tools & Electricals",1.0
 Square & Rectangle,Cookware & Bakeware,1.0
 Nutrients & Additives,Garden Care,1.0
-Food Covers,Kitchen Storage,0.996736748526656
 Tissue Paper Boxes,Bathroom,1.0
 Quilt Sets,Bedding,1.0
 Polishers,"Hardware, Tools & Electricals",1.0
@@ -537,8 +537,8 @@ Chef's Knives,Kitchen Tools,1.0
 Square Drive,"Hardware, Tools & Electricals",1.0
 Post Lights,Plants & Planters,1.0
 Socket Sets,"Hardware, Tools & Electricals",1.0
-Levels,"Hardware, Tools & Electricals",1.0
 Egg Cutters,Kitchen Tools,1.0
+Levels,"Hardware, Tools & Electricals",1.0
 Springforms,Cookware & Bakeware,1.0
 Open-End Wrenches,"Hardware, Tools & Electricals",1.0
 Wearable Blankets,Bedding,1.0
@@ -559,6 +559,7 @@ Champagne Flutes,Tableware & Drinkware,1.0
 Standard Outlets,"Hardware, Tools & Electricals",1.0
 Growing Kits & Systems,Garden Care,1.0
 Candles,Home Decor,1.0
+Toothpicks,Kitchen Tools,1.0
 Meat Cleavers,Kitchen Tools,1.0
 Pipe Cutters,"Hardware, Tools & Electricals",1.0
 Chip & Dip Sets,Tableware & Drinkware,1.0
@@ -572,10 +573,10 @@ Garden Faucets,Garden Care,1.0
 Bench Vises,"Hardware, Tools & Electricals",1.0
 Tumbler Holders,Bathroom,1.0
 Kitchen Sink Taps,"Hardware, Tools & Electricals",1.0
-Toothpicks,Kitchen Tools,1.0
 Manual Weeders,Garden Care,1.0
 Towel Racks,Bathroom,1.0
 Fertilizers & Plant Food,Garden Care,1.0
+Potato Chippers,Kitchen Tools,1.0
 Kitchen Fixtures,"Hardware, Tools & Electricals",1.0
 Clothes Hangers,Laundry & Wardrobe,1.0
 Magnetic Knife Strips,Kitchen Tools,1.0
@@ -608,7 +609,6 @@ Primer,"Hardware, Tools & Electricals",1.0
 Edge Treatment & Grooving Bits,"Hardware, Tools & Electricals",1.0
 Tool Organisers,"Hardware, Tools & Electricals",1.0
 Fire Safety,"Hardware, Tools & Electricals",1.0
-Potato Chippers,Kitchen Tools,1.0
 Fountain Accessories,Plants & Planters,1.0
 Carpentry Squares,"Hardware, Tools & Electricals",1.0
 "Soils, Mulches & Planting Media",Garden Care,1.0
@@ -626,6 +626,7 @@ Brooms & Brushes,"Hardware, Tools & Electricals",1.0
 Photographs,Home Decor,1.0
 Showers,Bathroom,1.0
 Infusion Mugs,Tableware & Drinkware,1.0
+Egg Separators,Kitchen Tools,1.0
 Air Purifiers,Air & Water Purification,1.0
 Outdoor Lighting Accessories,Lighting,1.0
 Gardening Twist Ties,Garden Care,1.0
@@ -633,7 +634,8 @@ Decorative Garlands,"Festive, Party & Gifting",1.0
 Pole Saws,Garden Care,1.0
 Ladders,"Hardware, Tools & Electricals",1.0
 Taps & Dies,"Hardware, Tools & Electricals",1.0
-Molds,Cookware & Bakeware,1.0
+Molds,Cookware & Bakeware,0.9918747177701661
+Food Containers,Kitchen Storage,1.0
 Circlip Pliers,"Hardware, Tools & Electricals",1.0
 Under-Bed Storage,Laundry & Wardrobe,1.0
 Bedroom Wardrobes,Laundry & Wardrobe,1.0
@@ -649,14 +651,12 @@ Grass,Garden Care,1.0
 Gravy Boats,Tableware & Drinkware,1.0
 Metal Paint,"Hardware, Tools & Electricals",1.0
 Replacement Parts,"Bottles, Flasks & Lunch Boxes",1.0
-Food Containers,Kitchen Storage,1.0
 Floor & Grandfather Clocks,Home Decor,1.0
 Sanding Paper,"Hardware, Tools & Electricals",1.0
 Medicinal Plants,Plants & Planters,1.0
 White Wine Glasses,Tableware & Drinkware,1.0
 Tomato Knives,Kitchen Tools,1.0
 Coat Hooks,Home Storage,1.0
-Egg Separators,Kitchen Tools,1.0
 Nonstandard-Shaped Candles,Home Decor,1.0
 Banners,"Festive, Party & Gifting",1.0
 Block Planes,"Hardware, Tools & Electricals",1.0
@@ -670,6 +670,7 @@ Artificial Fruits,Home Decor,1.0
 Honey Jars,Tableware & Drinkware,1.0
 Decorative Hand Fans,"Festive, Party & Gifting",1.0
 Bathtubs,Bathroom,1.0
+Oven Thermometers,Kitchen Tools,1.0
 Nozzles,Garden Care,0.806692514293072
 Combination Sets,Tableware & Drinkware,1.0
 Shears & Scissors,"Hardware, Tools & Electricals",1.0
@@ -677,7 +678,6 @@ Clamps,"Hardware, Tools & Electricals",1.0
 Sand,Garden Care,1.0
 Back & Seat Cushions,Bedding,1.0
 Hole Saws & Accessories,"Hardware, Tools & Electricals",1.0
-Oven Thermometers,Kitchen Tools,1.0
 Mattress Protectors & Encasements,Bedding,1.0
 Garden Showers,Garden Care,1.0
 Heating Elements,"Fans, Heating & Cooling",1.0
@@ -686,17 +686,18 @@ Hand Cultivators & Tillers,Garden Care,1.0
 Box-end Wrenches,"Hardware, Tools & Electricals",1.0
 Grow Your Own Kits,Garden Care,1.0
 Lawn Fertilizers,Garden Care,1.0
+Oil Preparation & Dispensers,Kitchen Tools,1.0
 Showerheads & Handheld Showers,Bathroom,1.0
 Ramekins & Soufflé Dishes,Cookware & Bakeware,1.0
 Towels,Bath & Table Linen,1.0
 Drive Sockets,"Hardware, Tools & Electricals",1.0
 Wind Chimes,Plants & Planters,0.8266536345493086
 Bonsai,Plants & Planters,1.0
-Oil Preparation & Dispensers,Kitchen Tools,1.0
 Hose Clamping Pliers,"Hardware, Tools & Electricals",1.0
 Marking Tools,"Hardware, Tools & Electricals",1.0
 In-Home Compost Bins,Household Consumables & Waste,1.0
 Vegetable Plant Fertilizers,Garden Care,1.0
+Food and Sandwich Bags,Kitchen Storage,0.9335567532153967
 Sharpening Stones,"Hardware, Tools & Electricals",1.0
 Automatic Irrigation Equipment,Lighting,0.932702381077728
 Hourglasses,Home Decor,1.0
@@ -705,10 +706,12 @@ Specialty Candles,Home Decor,1.0
 Screwdrivers & Nut Drivers,"Hardware, Tools & Electricals",1.0
 Garden Twine,Garden Care,1.0
 Corner Sinks,Bathroom,1.0
+Ice Pop Molds,Kitchen Tools,1.0
 Painting Supplies & Tools,"Hardware, Tools & Electricals",1.0
 Indian Toilets,Bathroom,1.0
 Fruit Plant Fertilizers,Garden Care,1.0
 Paint Roller Extension Poles,"Hardware, Tools & Electricals",1.0
+Coffee Containers,Kitchen Storage,1.0
 Under-Cabinet Lights,Lighting,1.0
 Industrial Tweezers,"Hardware, Tools & Electricals",1.0
 Document Frames,Home Decor,1.0
@@ -728,7 +731,6 @@ Knockers,"Hardware, Tools & Electricals",1.0
 Signs & Plaques,"Festive, Party & Gifting",1.0
 Decking & Patio Lighting,Lighting,0.5201332825062935
 Cord Switches,"Hardware, Tools & Electricals",1.0
-Ice Pop Molds,Kitchen Tools,1.0
 One Way Drive,"Hardware, Tools & Electricals",1.0
 Tubing,Garden Care,1.0
 Spoons,Tableware & Drinkware,1.0
@@ -739,8 +741,9 @@ Pan Sets,Cookware & Bakeware,1.0
 Wine & Champagne Glasses,Tableware & Drinkware,1.0
 Sofas,"Curtains, Rugs & Covers",1.0
 Padlocks,"Hardware, Tools & Electricals",1.0
-Moulds,"Festive, Party & Gifting",0.6647617344119751
+Moulds,"Festive, Party & Gifting",0.5738568508121434
 Rotary Tool Accessories,"Hardware, Tools & Electricals",1.0
+Kitchen Scales,Kitchen Tools,1.0
 Specialty Shaped & Novelty,Cookware & Bakeware,1.0
 Rose Fertilizers,Garden Care,1.0
 Dried Plants,"Festive, Party & Gifting",1.0
@@ -749,7 +752,7 @@ Bundt,Cookware & Bakeware,1.0
 Bench Clamps,"Hardware, Tools & Electricals",1.0
 Cake Tins,Cookware & Bakeware,0.7394395494746125
 Zesters,Kitchen Tools,1.0
-Food and Sandwich Bags,Kitchen Storage,0.9032543139980598
+Toothpick Holders,Kitchen Tools,1.0
 House Paint,"Hardware, Tools & Electricals",1.0
 Armrest Covers,"Curtains, Rugs & Covers",1.0
 Decorative Pebbles & Vase Fillers,Plants & Planters,0.8047462814647183
@@ -796,11 +799,13 @@ Fountains,Plants & Planters,1.0
 Trowels,"Hardware, Tools & Electricals",1.0
 Plant Bowls,Plants & Planters,1.0
 Continuous Output Lighting,Lighting,1.0
-Bread Proofing Baskets,Cookware & Bakeware,1.0
+Bread Proofing Baskets,Cookware & Bakeware,0.8055786534964691
 Island Lights,Lighting,1.0
 Ratchet Wrenches,"Hardware, Tools & Electricals",1.0
 Sun Catchers,Plants & Planters,1.0
+Cereal Containers,Kitchen Storage,1.0
 Post Hole Diggers,Garden Care,1.0
+Splatter Screens,Kitchen Tools,1.0
 Patio Sofa Covers,"Curtains, Rugs & Covers",1.0
 Adult Novelty,"Festive, Party & Gifting",1.0
 Garden Statues,Plants & Planters,1.0
@@ -815,14 +820,13 @@ Engineers' Hammers,"Hardware, Tools & Electricals",1.0
 Dream Catchers,"Festive, Party & Gifting",1.0
 Accessoy Sets,"Hardware, Tools & Electricals",1.0
 Knives,"Hardware, Tools & Electricals",1.0
-Toothpick Holders,Kitchen Tools,1.0
 Tripods,"Hardware, Tools & Electricals",1.0
 Lamp Bases,Lighting,1.0
 Bristle Brushes,"Hardware, Tools & Electricals",1.0
-Coffee Containers,Kitchen Storage,1.0
 Pedestal,Bathroom,1.0
 Tool Pouches,"Hardware, Tools & Electricals",1.0
 Lighting,Garden Care,0.8626003255457951
+Cream Chargers and Whippers,Kitchen Tools,1.0
 Carpenters' Pincers,"Hardware, Tools & Electricals",1.0
 Handsaw Blades,"Hardware, Tools & Electricals",1.0
 Cheese Slicers,Kitchen Tools,1.0
@@ -831,6 +835,7 @@ Video Transmission Systems,"Hardware, Tools & Electricals",1.0
 Headwear,"Festive, Party & Gifting",1.0
 Photo Frames,Home Decor,1.0
 Artificial Flora,Home Decor,1.0
+"Meat, Fish and Poultry Tools",Kitchen Tools,1.0
 Sweet Servers,Tableware & Drinkware,1.0
 Box Spanners,"Hardware, Tools & Electricals",1.0
 Colour Application,"Hardware, Tools & Electricals",1.0
@@ -840,11 +845,11 @@ Decorative Light Bulbs,"Festive, Party & Gifting",0.6698843123435871
 Pop-Up Laundry Hampers,Laundry & Wardrobe,1.0
 Foam,"Festive, Party & Gifting",1.0
 Electric Showerheads,Bathroom,1.0
-Cereal Containers,Kitchen Storage,1.0
 Masonry & Tiling Tools,"Hardware, Tools & Electricals",1.0
 Snips,"Hardware, Tools & Electricals",1.0
 Lace,"Curtains, Rugs & Covers",1.0
 Star Drive,"Hardware, Tools & Electricals",1.0
+Kitchen Thermometers,Kitchen Tools,1.0
 Washer Parts & Accessories,"Hardware, Tools & Electricals",1.0
 Growing Fibers,Garden Care,1.0
 Duvet Covers,Bedding,1.0
@@ -865,10 +870,10 @@ Tissue Pom Poms,"Festive, Party & Gifting",1.0
 Decorative Plates,"Festive, Party & Gifting",0.6681288009323176
 Aquatic Plants,Plants & Planters,1.0
 Party Games & Activities,"Festive, Party & Gifting",1.0
+Seafood Preparation Tools,Kitchen Tools,1.0
 Orchid Fertilizers,Garden Care,1.0
 Growing Light Bulbs,Garden Care,1.0
 Plant Caddies,Plants & Planters,1.0
-"Meat, Fish and Poultry Tools",Kitchen Tools,1.0
 Round Threading Dies,"Hardware, Tools & Electricals",1.0
 Bonsai Training Wire,Garden Care,1.0
 Tile Chisels,"Hardware, Tools & Electricals",1.0
@@ -884,6 +889,7 @@ Donut Molds,Cookware & Bakeware,1.0
 Construction Heavy Machinery & Accessories,"Hardware, Tools & Electricals",1.0
 Dinnerware & Serving Pieces,Kitchen Tools,1.0
 Bathtub Drains,Bathroom,1.0
+Ice Crushers,Kitchen Tools,1.0
 Ornamental & Shade Trees,Plants & Planters,1.0
 Japanese Teacups,Tableware & Drinkware,1.0
 Door Plates,"Hardware, Tools & Electricals",1.0
@@ -891,15 +897,16 @@ Hacksaw Frames,"Hardware, Tools & Electricals",1.0
 Color Panels,Home Decor,1.0
 Hooks,Bathroom,1.0
 Nut Drivers,"Hardware, Tools & Electricals",1.0
+Instant-Read Thermometers,Kitchen Tools,1.0
 Built-In Soap Dispensers,"Hardware, Tools & Electricals",1.0
 Gardening Trowels,Garden Care,1.0
 Cables,Lighting,1.0
+Disposable Containers,Kitchen Storage,1.0
 Oscillating Tools Accessories,"Hardware, Tools & Electricals",1.0
 Grass Shears,Garden Care,1.0
 Wallpaper Adhesives,Home Decor,1.0
 Lamp Shades,"Festive, Party & Gifting",1.0
 Kitchen Towel Hooks,Home Storage,1.0
-Splatter Screens,Kitchen Tools,1.0
 Rhinestones,"Festive, Party & Gifting",1.0
 Candle Holders,"Festive, Party & Gifting",1.0
 Router Accessories,"Hardware, Tools & Electricals",1.0
@@ -911,25 +918,26 @@ Food Dispensers,Kitchen Storage,1.0
 Hand Threading Taps,"Hardware, Tools & Electricals",1.0
 Photo Backgrounds,Lighting,0.8535641080455724
 Greenhouses & Plant Germination Equipment,Garden Care,1.0
+Skewers,Kitchen Tools,1.0
 ESD Tool Sets,"Hardware, Tools & Electricals",1.0
 Vines,Plants & Planters,1.0
-Instant-Read Thermometers,Kitchen Tools,1.0
 Kitchen & Dining,Bedding,1.0
 Buffing Pads,"Hardware, Tools & Electricals",1.0
 Prep Materials,"Hardware, Tools & Electricals",1.0
 Bowls,Tableware & Drinkware,1.0
 Coffee Tables,Tableware & Drinkware,1.0
+Batter Dispensers,Kitchen Tools,1.0
 Wall Shelves,"Festive, Party & Gifting",0.5134451041650898
 Collets,"Hardware, Tools & Electricals",1.0
 Clip Lights,"Festive, Party & Gifting",0.6630090278729478
+"Coffee, Tea & Espresso",Kitchen Tools,1.0
 Devotional Candles,Home Decor,1.0
 Paint Gloves,"Hardware, Tools & Electricals",1.0
-Seafood Preparation Tools,Kitchen Tools,1.0
 Paint Additives,"Hardware, Tools & Electricals",1.0
 Hole Cutters,"Hardware, Tools & Electricals",1.0
 Grow Tents,Garden Care,1.0
 Calipers,"Hardware, Tools & Electricals",1.0
-Kitchen Thermometers,Kitchen Tools,1.0
+Manual Meat Grinders,Kitchen Tools,1.0
 Cappuccino Cups,Tableware & Drinkware,1.0
 "Solder, Fluxes and Pastes","Hardware, Tools & Electricals",1.0
 Garden Twine & Twist Ties,Garden Care,1.0
@@ -972,15 +980,16 @@ Bento Boxes,Kitchen Storage,1.0
 Magazine & Newspaper Baskets,Home Storage,1.0
 Chasers,"Hardware, Tools & Electricals",1.0
 Dinnerware Sets,Tableware & Drinkware,1.0
+Cleaning Brushes,Kitchen Tools,1.0
 Scribers,"Hardware, Tools & Electricals",1.0
 Wrapping and Packaging,Cookware & Bakeware,1.0
 Frying Pans,Cookware & Bakeware,1.0
+Hanging Baskets,Kitchen Storage,1.0
 Crib Sheets,Bedding,1.0
 Round Brushes,"Hardware, Tools & Electricals",1.0
 Fish Bone Tweezers,Kitchen Tools,1.0
 Pipe Insulation,Bathroom,1.0
 Hex Threading Dies,"Hardware, Tools & Electricals",1.0
-"Coffee, Tea & Espresso",Kitchen Tools,1.0
 Water Cartridges,Air & Water Purification,1.0
 Pin,"Hardware, Tools & Electricals",1.0
 Jigsaws,"Hardware, Tools & Electricals",1.0
@@ -992,9 +1001,7 @@ Edging Trowels,"Hardware, Tools & Electricals",1.0
 Sculptural Frames & Holders,Home Decor,1.0
 First Aid Kits,Home Storage,1.0
 Decorative Garden Stools,Plants & Planters,1.0
-Kitchen Scales,Kitchen Tools,1.0
 Flat-nose Pliers,"Hardware, Tools & Electricals",1.0
-Disposable Containers,Kitchen Storage,1.0
 Thangka,Home Decor,1.0
 Aquatic Plant Food,Garden Care,1.0
 Vacuum & Dust Collector Accessories,"Hardware, Tools & Electricals",1.0
@@ -1003,6 +1010,7 @@ Compasses,Home Decor,1.0
 Electronic Levels,"Hardware, Tools & Electricals",1.0
 Salt Mills,Kitchen Storage,1.0
 "Tops, T-Shirts & Shirts",Pooja,1.0
+"Cutting Boards, Mats and Sets",Kitchen Tools,1.0
 Garden Sculptures & Statues,Plants & Planters,1.0
 Hand Planes & Accessories,"Hardware, Tools & Electricals",1.0
 Molding & Casting,Cookware & Bakeware,1.0
@@ -1023,13 +1031,14 @@ Paint Roller Sleeves,"Hardware, Tools & Electricals",1.0
 Heavy Equipment & Agricultural Supplies,"Hardware, Tools & Electricals",1.0
 Plumbing,"Hardware, Tools & Electricals",1.0
 Centerpiece Bowls,Tableware & Drinkware,1.0
+Kitchen Storage & Containers,Kitchen Tools,0.6703065308986424
 Cacti & Succulent Fertilizers,Garden Care,1.0
 Sink & Bathtub Drains,Bathroom,1.0
 Kitchen Linen,Kitchen Tools,1.0
 Cellophane Treat Bags,Cookware & Bakeware,1.0
 Kitchen Taps,"Hardware, Tools & Electricals",1.0
-Ice Crushers,Kitchen Tools,1.0
 Filters,"Hardware, Tools & Electricals",1.0
+Icing and Decorating Spatulas,Kitchen Tools,1.0
 Spice Graters,Kitchen Tools,1.0
 Garnishing Knives,Kitchen Tools,1.0
 Guest Hand Towels,Bath & Table Linen,1.0
@@ -1043,13 +1052,14 @@ Hoses,Bathroom,1.0
 Mandolines & Slicers,Kitchen Tools,1.0
 Toilet Lid Decals,Bathroom,1.0
 Drainboards,Home Storage,1.0
+Pasta Molds and Stamps,Kitchen Tools,1.0
+Pasta Tools,Kitchen Tools,1.0
 Bread & Loaf Tins,Cookware & Bakeware,1.0
 Scrapbooking,"Curtains, Rugs & Covers",1.0
 Bathroom Bins,Bathroom,1.0
 Compost Aerators,Garden Care,1.0
 Air Ionizers,Air & Water Purification,1.0
 Knife Sharpeners,Kitchen Tools,1.0
-Kitchen Storage & Containers,Home Storage,1.0
 Herb Fertilisers,Garden Care,1.0
 Ashtrays,Tableware & Drinkware,1.0
 Coasters,Tableware & Drinkware,1.0
@@ -1057,6 +1067,7 @@ Hydroponics,Garden Care,1.0
 Hasps,"Hardware, Tools & Electricals",1.0
 Trays,Tableware & Drinkware,1.0
 Household Supplies,Cleaning Tools,1.0
+Whetstones,Kitchen Tools,1.0
 Cream & Sugar,Tableware & Drinkware,1.0
 Mini Food Processors & Choppers,Kitchen Tools,1.0
 Speciality Paint,"Hardware, Tools & Electricals",1.0

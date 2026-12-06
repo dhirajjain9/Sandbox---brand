@@ -416,8 +416,7 @@ def load_amazon():
     w1["wave"] = 1
     cut = w1.sub_category == "Cutlery"
     w1 = w1[~cut | w1.Subcategory.isin(["Tableware", "Flatware Sets", "Spoons", "Sets", "Cutlery"])]
-    kt = w1.sub_category == "Kitchen Tools & Utensils"
-    w1 = w1[~kt | (num(w1["ASIN Sales"]).values >= 50)]
+    # Kitchen Tools & Utensils and Kitchen Storage Containers: 50+ a month at first, 20-49 band added by the 6 Dec gap-fill
     parts.append(w1)
     for f in sorted(glob.glob(os.path.join(W2_FINAL, "w2_cat_*.csv"))):
         label = os.path.basename(f)[len("w2_cat_"):-4]
@@ -849,7 +848,7 @@ def summary_md(model, sc, inputs, cov, leafmap, verify_lines, lo_line, mode_diff
           "- **Festive window.** Amazon covers the 30 days to 26 Nov (wave 1) / 2 Dec (waves 2-3), right after Diwali; quick commerce "
           "is the Sep-Oct 2026 monthly average. Size and growth carry festive lift, unevenly by sub-category (gifting, decor, lights).",
           "- **Sales floors differ.** Wave 1 exports keep listings selling 5+ a month (20+ for Bakeware, Mugs, Glasses, Bottles, Flasks, "
-          "Lunch Boxes, Spice; 50+ for Kitchen Tools, Storage Containers); waves 2-3 keep 20+. Brand counts (5f, 5a), price bands and "
+          "Lunch Boxes, Spice, Kitchen Tools, Storage Containers); waves 2-3 keep 20+. Brand counts (5f, 5a), price bands and "
           "medians are not fully like for like across waves; wave-1 sub-categories at floor 5 show more small brands and listings.",
           f"- **Quick-commerce mapping.** Rs {cov['qcom_sales_total'] / 1e7:,.0f} Cr a month of quick-commerce sales in the export; "
           f"{cov['qcom_sales_matched_leaf'] / cov['qcom_sales_total']:.0%} is matched to an Amazon leaf "

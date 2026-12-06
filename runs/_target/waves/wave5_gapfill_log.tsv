@@ -1,0 +1,27 @@
+seq	part	search	filters	rows	note
+G1	Bombay Greens	Title Keywords = "Bombay Greens"	ASIN Sales 1+, no brand	47	all rows brand "Bombay Greens ; Sow, grow, eat, repeat" (brand name has commas, exact search impossible)
+G2	Unsure U01	Snapple, PowerMax, stylehouse, Deli, Prakritii, SVISH, Fresh Ones, Shree, Sumukhi, IMECO	exact brand, ASIN 1+	134	
+G3	Unsure U02	RIVIKA, JaipurFabric®, Swayam Premium, Krishna Wood Decor, Jainsons, TERRA VIVA, Bloomingdale, KEEP IT FRESH, SMIVA, Janamaz	exact brand, ASIN 1+	88	
+G4	Unsure U03	Mr.Right, Roots, Pokal, Genius, Star, GAB, GREENLANDS, Millennium, KALAS, Zep	exact brand, ASIN 1+	268	
+G5	Unsure U04a	Senego, Swarajya India, Cycle	exact brand, ASIN 1+	314	U04 capped at 6
+G6	Unsure U04b	KLF Nirmal, RATNA'S, Minu Fashions	exact brand, ASIN 1+	489	
+G7	Kitchen Tools 20-49	H&K > K&D > Kitchen Tools (whole node)	ASIN Sales 20-49, price 99-149	260	<=99 not re-pulled (wave 1 file 122 was at 20+)
+G8	Kitchen Tools 20-49	same	149-189	374	
+G9	Kitchen Tools 20-49	same	189-219	374	same count as G8 - verify prices at merge
+G10	Kitchen Tools 20-49	same	219-259	342	
+G11	Kitchen Tools 20-49	same	259-289	279	
+G12	Kitchen Tools 20-49	same	289-339	344	
+G13	Kitchen Tools 20-49	same	339-419	354	
+G14	Kitchen Tools 20-49	same	419-529	333	
+G15	Kitchen Tools 20-49	same	529-699	237	
+G16	Kitchen Tools 20-49	same	699-1199	276	
+G17	Kitchen Tools 20-49	same	1199+	168	
+G18	Kitchen Storage 20-49	K&D > Kitchen Storage & Containers > Jars & Containers + Food Storage + Kitchen Storage and Organisation Sets	ASIN Sales 20-49, price 0-199	144	
+G19	Kitchen Storage 20-49	same	199-279	204	
+G20	Kitchen Storage 20-49	same	279-339	185	
+G21	Kitchen Storage 20-49	same	339-449	291	
+G22	Kitchen Storage 20-49	same	449-549	223	
+G23	Kitchen Storage 20-49	same	549-669	167	
+G24	Kitchen Storage 20-49	same	669-899	183	
+G25	Kitchen Storage 20-49	same	899-1299	200	
+G26	Kitchen Storage 20-49	same	1299+	161	

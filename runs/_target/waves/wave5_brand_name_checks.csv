@@ -7,3 +7,12 @@ Exotic India,"same company as Exotic India Art (books, apparel, art); aliased; m
 Rudra,mostly Rudra Kitchenworld steel containers; some unrelated books/industrial rows (~30%) kept
 Balaji,Balaji Chandan agarbatti (several sellers); aliased to Balaji Incense
 INSIGHT,Insight Cosmetics (cosmetics); aliased; non-home
+Snapple,"same company (seller Snapple; idli makers, cookware) = Snapple Appliances"
+Trendy Home -> Senego,same: 86 of 90 Senego listings titled Trendy Home (Rs 1.04 Cr); aliased
+Krishna Furniture -> Krishna Wood Decor,"likely same (sheesham furniture, own seller); aliased"
+"Fresh Ones, Keep It Fresh, GAB, Swarajya India, Ratna's, Greenlands, Genius, Bombay Greens",same companies; matched/aliased
+"Deli, Shree, Bloomingdale, KLF Nirmal, Minu Fashions, Jainsons","different companies (stationery/tools, groceries, raincoats, edible oils, sarees, mixed); not aliased"
+"Roots, Star, Zep",different companies; ASINs excluded in data_quality.json
+Karpure (Cycle),Cycle product line; Cycle is on the established list -> Karpure excluded
+Steelgrip (Pidilite),Pidilite tape line; listed-company owned -> excluded
+"PowerMax, stylehouse, Prakritii, SVISH, Sumukhi, IMECO, RIVIKA, JaipurFabric, Swayam Premium, TERRA VIVA, SMIVA, Janamaz, Mr.Right, Pokal, Millennium, KALAS",no listings in the exact pull

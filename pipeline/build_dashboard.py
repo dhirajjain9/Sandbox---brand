@@ -324,7 +324,7 @@ def tree_json(cats):
                      "unlinked": [{"p": x.platform, "a": x.aisle, "cr": n(x.un)} for x in unl.head(12).itertuples()]},
             "team": {"total": len(tm), "status": tm.status.value_counts().to_dict(),
                      "oos": oos.groupby("amazon_category").team_subcategory.apply(list).to_dict()},
-            "note": "Amazon: Helium 10 Black Box, our sub-category pulls (listings selling 5-50+ a month), 30 days to 26 Nov-2 Dec 2026. "
+            "note": "Amazon: Helium 10 Black Box, our sub-category pulls (listings selling 5+ or 20+ a month), 30 days to 26 Nov-2 Dec 2026. "
                     "Quick commerce: GobbleCube, Sep-Oct 2026 monthly average at selling price; each product matched to an Amazon "
                     "category by name, then to our sub-category (or only to a category when its Amazon category is outside our "
                     "sub-categories). Team sub-categories: CH dashboard, 'Sub Categories Updated' (281)."}
