@@ -1,6 +1,49 @@
 seq	batch	spellings	asin_min	rows	note
 P1	X01	Omichef, Navarasa, ERRAI	1	69	X01 capped at 10 and 5
-P2	X01	(labelled NELCON, ASIAN)	1	69	DUPLICATE of P1 - results had not refreshed; drop at merge
+P2	X01	(labelled NELCON, ASIAN)	1	69	logged as a duplicate, but no such file came in Archive 17 (nothing to drop)
 P3	X01	NELCON	1	10	
 P4	X01	Esspy, Esspy who understand excellence, VAYA TYFFYN, VAYA, ARISTO	1	203	
--	X01	ASIAN	20	500	not exported: capped even at ASIN min 20 - "ASIAN" is mainly a shoe brand; the plastics are pulled as "Asian Plastowares" (X09)
+-	X01	ASIAN	20	500	"not exported: capped even at ASIN min 20 - ""ASIAN"" is mainly a shoe brand; the plastics are pulled as ""Asian Plastowares"" (X09)"
+P5	X02	HAZEL	20	195	capped alone at min 1
+P6	X02	Jyoti	1	361	
+P7	X02	PADMINI	1	37	
+P8	X02	Fason, TEAKWOOD LEATHERS	1	266	
+P9	X02	Travel Additions	1	0	0 results - no file
+P10	X02	DailyObjects	20	371	capped alone at min 1
+P11	X02	Fancode	1	0	0 results - no file
+P12	X02	Omizoo, FACES CANADA	1	1	only Omizoo has a listing
+P13	X03	FACESCANADA	20	295	capped alone at min 1
+P14	X03	VINCENT CHASE EYEWEAR	1	142	
+P15	X03	DENZO	1	0	0 results - no file
+P16	X03	RATAN PLASTICWARE, Mr.Mop 360	1	107	
+P17	X03	Envome, Swachh touch, Clean Max, CleanMax, JK PackFresh	1	0	0 results - no file (re-checked)
+P18	X04	JK Pac, Bombay Greens ; Sow, Stash-Pro, Daak Vaak, Bab Louie & Co., RAD LVNG, Kuelox, Soi Flamecraft, SMART SHOPPEE, Bittoo	1	119	
+P19	X05	Floryn, Shri Ganesha, Doctor, Himeya, Harrelz, HomeHarmony®, BIOWEAVES, GAACHi HOME, sushiel, Chhavi	1	9	
+P20	X06	LAUTUS, TARA- Sparkling Homes, LORETO - A QUALITY LINEN	1	89	
+P21	X06	Florida	1	95	
+P22	X06	LINENWALAS	20	254	capped alone at min 1
+P23	X06	Bellagio, AURAVE, RESTOFIT, Purav, Exotic India	1	261	
+P24	X07	NEO CRAFT, Vola Global, VIBECRAFTS, Fabuliv, AESTHESY, NACIA, COMFYHOME, LIVING SHAPES, Nandini, BALAJI	1	190	
+P25	X08	INCENSE HUB, Shah Fragrances, Home Canvas, Stona, Stehlen, Umami Studio, Visalam, Trueware, Rudra, 80s COOKWARE	1	357	
+P26	X09	Home4U, PE Birds, Pebirds, ERRAI Homes, Asian Plastowares, Hm International, H M International, ro:sha, Rosha, Nostrae	1	9	
+P27	X10	Seetara, Smizzy, Vijayalakshmi, Panchami, DASHAKARMA, Anomeo, ANÓMEO, Hipkoo, Aptonia, ArrowMax	1	139	
+P28	X11	Silverage, 7Stars, Varkaus, SHINETOY, JoGenii	1	6	
+P29	X11	Sposito, Tinker Squad, Rangeela	1	2	
+P30	X11	Beauté Secrets	1	67	
+P31	X11	INSIGHT	1	441	
+P32	X12	Lovechild, Fablas, Ifazah, Plush, Chalk & Chuckles, Chalk and Chuckles, Charming Touch, CRAFTBAZAR, HAPPINZO, KEYROAD	1	430	
+P33	X13	Link Locks, MISREK, Uphar, KLAP, DSH, Giri, SSS, ENN, AVRO, AVRO FURNITURE	1	166	
+P34	X14	EDD, DIGISMART, PEESAFE, WBC WORLDBEAUTYCARE, Careforce - The Force Behind Your Health	1	302	
+P35	X14	IMVELO GREEN YOUR HYGIENE, Sparkmate by Crystal, Bella Vita Luxury, BELLAVITA, GROOVY DUDZ	1	355	
+P36	X15	Birch & Co.	1	194	
+P37	X15	KAVI	1	92	
+P38	X15	SIGNORA WARE	20	374	capped alone at min 1
+P39	X15	SOPL-OLIVEWARE	1	49	
+P40	X15	SpecialYou.in, 10 on TISSUES, U.P.C.	1	440	
+P41	X15	DOFT CANDLES, Gift Kya De	1	203	
+P42	X02r	Omizoo (re-check of Travel Additions, Fancode, Omizoo, FACES CANADA, DENZO)	1	1	DUPLICATE of the X02 Omizoo file - drop at merge
+P43	X15	Story@Home ₹0-499	1	133	capped at min 20 -> price bands; min 20 did not stick, bands complete at min 1
+P44	X15	Story@Home ₹500-699	1	231	
+P45	X15	Story@Home ₹700-999	1	416	
+P46	X15	Story@Home ₹1000-1499	1	329	
+P47	X15	Story@Home ₹1500+	1	488	exported twice (tool error on first try) - drop the duplicate if both arrive

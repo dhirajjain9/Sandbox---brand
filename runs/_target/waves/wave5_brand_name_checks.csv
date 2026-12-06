@@ -1,0 +1,9 @@
+brand,verdict
+Doctor,different company (D0CT0R baby laundry soap); target DoctorTowels not matched
+Nandini,"different companies (sweets, nightwear); target Nandini Agarbatti not matched"
+Plush / Giri / Enn / Sss,"different companies, as in waves 3-4; new ASINs added to data_quality.json"
+ARISTO,"same company as Aristoplast (Aristo plastic storage, sellers ETrade Online / RetailEZ); aliased"
+Exotic India,"same company as Exotic India Art (books, apparel, art); aliased; mostly non-home"
+Rudra,mostly Rudra Kitchenworld steel containers; some unrelated books/industrial rows (~30%) kept
+Balaji,Balaji Chandan agarbatti (several sellers); aliased to Balaji Incense
+INSIGHT,Insight Cosmetics (cosmetics); aliased; non-home
