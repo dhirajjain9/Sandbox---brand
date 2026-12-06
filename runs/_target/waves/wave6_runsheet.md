@@ -1,6 +1,7 @@
 # Wave 6: run sheet for Claude in Chrome (light Furniture, Mattresses, Air Coolers, Humidifiers, Microwaves)
 
-PARKED: run after wave 5 is complete (user, 3 Dec). Categories only, same method as wave 4 Part A.
+STARTED 6 Dec (wave 5 complete). Part A = categories (same method as wave 4 Part A); Part B = leftover extractions
+(optional nodes + one brand). Do Part A first; Part B only if the Black Box daily search limit allows, else next sitting.
 Why: the user's Subcategory Radar workbook scores Furniture and Heating & Cooling as in scope; our waves 1-4 had
 no Furniture and missed Air Coolers / Humidifiers. Kept out on purpose: ACs, fridges, washing machines, dishwashers
 (big-ticket, installation and service, MNC-led), beds, wardrobes, sofas, dining sets, TV units (heavy, slow), Craft
@@ -54,9 +55,28 @@ Log (`w6_partA_log.tsv`): `file_no, sub-category, category path used, price band
 | 13 | Humidifiers & Dehumidifiers | Heating, Cooling & Air Quality > Humidifiers + Dehumidifiers (+ Humidifier accessories if separate) |
 | 14 | Microwave Ovens | Large Appliances (or Kitchen & Home Appliances) > Microwave Ovens (solo, grill, convection; not OTGs, they are in wave 1) |
 
+## Part B: leftover extractions (after Part A)
+
+Same settings as Part A (Amazon India, ASIN Sales min 20, sort by ASIN Revenue, split by price at 500). Log to
+`w6_partB_log.tsv` with the same columns; file names `w6_B<NN>_<name>__<band>.csv`.
+
+| # | What | Category path / search | Why |
+|---|---|---|---|
+| B01 | Household Cleaners | Health & Personal Care > Household Supplies > Household Cleaners | Home care, never pulled (wave 3 offered) |
+| B02 | Dishwashing Supplies | Health & Personal Care > Household Supplies > Dishwashing | as above |
+| B03 | Laundry | Health & Personal Care > Household Supplies > Laundry (detergents, fabric care) | as above |
+| B04 | Air Fresheners | Health & Personal Care > Household Supplies > Air Fresheners | as above |
+| B05 | Indoor Insect & Pest Control | Health & Personal Care > Household Supplies > Indoor Insect & Pest Control | as above |
+| B06 | Outdoor Pest Control | Garden & Outdoors > Pest Control (outdoor) | not pulled in wave 4 |
+| B07 | Indoor Grow Lights | Garden & Outdoors > Gardening > Hydroponics / Grow Lights node | not pulled in wave 4 |
+| B08 | Bombay Greens (brand) | No category; Brand filter: type "Bombay Greens" and pick every spelling offered; **ASIN Sales min 1** | only benchmark brand with no rows; its Amazon name has commas ("Bombay Greens ; Sow, grow, eat, repeat") |
+
+B01-B05 are big consumables nodes (likely capped many times over); if a node needs more than 6 price bands, log it
+and move on rather than using up the day's searches.
+
 ## At the end of each sitting
 
-1. `w6_partA_log.tsv` and short resume notes (`resume_notes_wave6.md`): what is done, where to resume, node names
+1. `w6_partA_log.tsv` (+ `w6_partB_log.tsv`) and short resume notes (`resume_notes_wave6.md`): what is done, where to resume, node names
    found, anything odd.
 2. Upload the CSVs (a zip is fine), in download order.
 
