@@ -10,7 +10,9 @@ review samples, social, D2C); every brand gets the same set, so brands are compa
 
 Data:
 - Amazon: every Helium 10 Black Box export on disk (category pulls of waves 1-6, brand pulls of waves 1-6, benchmark
-  pulls), one row per ASIN (latest file), implausible estimates dropped (data_quality.json), MILTON split by seller,
+  pulls), one row per ASIN (latest file), plus brand-pull rows kept only as ASIN / units / revenue (26 Nov API pulls:
+  counted in size and concentration, not in the detail inputs, not filtered by category; only for brands whose CSV
+  exports hold under 80% of that pull's revenue and whose Amazon sales are mostly home (target list's home share 50%+)), implausible estimates dropped (data_quality.json), MILTON split by seller,
   brand names merged by pipeline/brand_aliases.json. Home listings only: Amazon top category Home & Kitchen, Home
   Improvement or Outdoor Living, or the listing sits in one of our sub-categories. A family = listings sharing the same
   parent-level sales and revenue (Black Box has no parent ASIN column).
@@ -75,6 +77,20 @@ def products():
         d["mtime"] = os.path.getmtime(f)
         parts.append(d)
     d = pd.concat(parts, ignore_index=True).sort_values("mtime").drop_duplicates("ASIN", keep="last")
+    # brand-pull rows whose raw export is not on disk (26 Nov API pulls kept only ASIN, brand, units, revenue, price):
+    # they count toward size and concentration; their product detail (rating, age, seller, ...) is unknown
+    # only for brands whose CSV exports do not already hold most of that pull (a later full CSV brand pull supersedes it)
+    al = aliases()
+    br = pd.read_csv("data/raw/helium10/qcom_brands/rows.csv.gz").drop_duplicates("asin")
+    br["k"] = br.brand.map(lambda b: al.get(slug(b), slug(b)))
+    seen = br.revenue_rs.where(br.asin.isin(d.ASIN), 0).groupby(br.k).sum()
+    cov = seen / br.revenue_rs.groupby(br.k).sum().replace(0, np.nan)
+    w = pd.read_csv("runs/_target/master_list_with_exclusions.csv")
+    home = dict(zip(w.brand.map(lambda b: al.get(slug(b), slug(b))), w.amazon_home_pct))  # % of the brand's Amazon sales in home
+    br = br[~br.asin.isin(d.ASIN) & br.k.map(cov).lt(0.8) & br.k.map(lambda k: not (home.get(k, 100) < 50))]
+    d = pd.concat([d, pd.DataFrame({"ASIN": br.asin, "Brand": br.brand, "ASIN Sales": br.units, "ASIN Revenue": br.revenue_rs,
+                                    "Price": br.price_rs, "detail": False})], ignore_index=True)
+    d["detail"] = d["detail"].fillna(True).astype(bool)
     for c in NUM:
         d[c] = num(d[c])
     dq = json.load(open("pipeline/data_quality.json"))["exclude_asins"]
@@ -87,11 +103,13 @@ def products():
     from pipeline.subcat_radar import load_amazon
     a = load_amazon()[["ASIN", "sub_category"]].drop_duplicates("ASIN")
     d = d.merge(a, on="ASIN", how="left")
-    d = d[d.Category.isin(HOME) | d.sub_category.notna()].copy()
+    d = d[d.Category.isin(HOME) | d.sub_category.notna() | ~d.detail].copy()
     d["rev"] = d["ASIN Revenue"].fillna(0)
     d["units"] = d["ASIN Sales"].fillna(0)
     d["kg"] = d.Weight * LB_TO_KG
-    d["family"] = d.key + "|" + d["Parent Level Sales"].astype(str) + "|" + d["Parent Level Revenue"].astype(str)
+    d["family"] = np.where(d["Parent Level Sales"].notna(),
+                           d.key + "|" + d["Parent Level Sales"].astype(str) + "|" + d["Parent Level Revenue"].astype(str),
+                           d.key + "|" + d.ASIN)
     return d.reset_index(drop=True)
 
 
