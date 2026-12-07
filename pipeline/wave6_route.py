@@ -13,6 +13,9 @@ Subcategory column then removes what the run sheet keeps out:
 - Bathroom Cabinets & Furniture: towel racks and corner shelves move to Bathroom Hardware (wave 3), duplicates dropped.
 - Balcony & Outdoor Furniture: decorative pillows, cushions, cushion covers, tablecloths - dropped (as the Chrome
   session's own summary did).
+Part B: of the household consumables (wave6_partB_log.tsv) only Outdoor Pest Control is in scope (user, 7 Dec: home;
+laundry, cleaners, dishwashing, indoor pest control kept out). Its 10 price-band files (B06 + B06c) form the
+"Outdoor Pest Control" sub-category (Garden Care on the tree).
 Products already counted in waves 1-4 are dropped (the earlier wave keeps them); within wave 6 each product counts once.
 """
 import glob
@@ -24,6 +27,8 @@ import pandas as pd
 from pipeline.wave4_route import earlier_asins as earlier_w123
 
 SRC, OUT = "data/raw/helium10/wave6/partA", "data/raw/helium10/wave6/partA_final"
+PARTB = {"Outdoor Pest Control": ["data/raw/helium10/wave6/partB/w6_B_*_Outdoor Pest Control.csv",
+                                  "data/raw/helium10/wave6/partB/w6_B_*_B06c_*.csv"]}
 DROP = {
     "Stools & Folding Chairs": {"Recliners", "Armchairs", "Rocking Chairs", "Tub Chairs"},
     "Kitchen Trolleys & Carts": {"Dining Room Sets", "Dining Chairs", "Dining Tables", "Benches"},
@@ -54,6 +59,11 @@ def main():
         sc = d.Subcategory.fillna("")
         d["sub"] = [MOVE.get((sub, s), None if s in DROP.get(sub, ()) else sub) for s in sc]
         rows.append(d)
+    for sub, pats in PARTB.items():
+        for f in sorted(f for p in pats for f in glob.glob(p)):
+            d = pd.read_csv(f, low_memory=False)
+            d["sub"] = sub
+            rows.append(d)
     d = pd.concat(rows, ignore_index=True)
     rev = lambda x: pd.to_numeric(x["ASIN Revenue"].astype(str).str.replace(",", ""), errors="coerce").sum() / 1e7
     n0 = d.ASIN.nunique()

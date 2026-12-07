@@ -77,7 +77,7 @@ TREE = {
         "Plants & Planters": ["Live Plants", "Flower Pots & Planters", "Hanging & Railing Planters", "Plant Stands",
                               "Plant Supports & Trellises", "Garden Decor & Solar Lights"],
         "Garden Care": ["Seeds & Bulbs", "Soil, Fertiliser & Plant Care", "Watering Equipment", "Gardening Tools",
-                        "Grow Kits & Grow Lights"],
+                        "Grow Kits & Grow Lights", "Outdoor Pest Control"],
     },
 }
 WAVE6 = set(json.load(open("runs/_target/waves/wave6_subcats.json")))
