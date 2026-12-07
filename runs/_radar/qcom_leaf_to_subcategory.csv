@@ -39,6 +39,7 @@ Home Furnishing,Sofa Covers,1.0
 Standing Dry Racks,Cloth Drying Stands,1.0
 Dry Irons,Irons,1.0
 Mattresses Protectors,Mattress Protectors,1.0
+Mosquito Nets,Outdoor Pest Control,1.0
 Solo Microwaves,Microwave Ovens,1.0
 Wall Lamps & Sconces,Wall Lamps,1.0
 Home & Décor,"Pooja Lamps, Diyas & Bells",0.4717509127095343
@@ -46,6 +47,7 @@ Electric Heaters,Room Heaters,1.0
 Wet-Dry Shop Vacuums,Power Tools,1.0
 Rice & Pasta Cookers,Rice Cookers,0.9769189970258593
 Blankets,Blankets & Dohars,0.9647538275011619
+Insect Control,Outdoor Pest Control,1.0
 Canister Vacuums,Vacuum Cleaners,0.9989363349975381
 Dustbin Bags,Garbage Bags,1.0
 Cold Press Juicers,Juicers,1.0
@@ -86,6 +88,7 @@ Baking Tools & Accessories,Bakeware,0.9792654771218346
 Glassware & Drinkware,Glasses,0.8659614456761052
 Tumblers,Flasks & Thermos,1.0
 Decorative Bowls,Decorative Trays & Bowls,1.0
+Bug Zappers,Outdoor Pest Control,1.0
 Pedestal Fans,Table & Pedestal Fans,1.0
 Gas Lighters,Kitchen Tools & Utensils,1.0
 Wet & Dry Mops,Mops & Mopping Supplies,1.0
@@ -121,6 +124,7 @@ Vases,Vases,1.0
 "Solar Lights, Heaters & Gadgets",Garden Decor & Solar Lights,0.8457863879439121
 Pop-up Toasters,Toasters,1.0
 Multi-Purpose Fertilizers,"Soil, Fertiliser & Plant Care",1.0
+Rodent Control,Outdoor Pest Control,1.0
 Jugs,Serveware,1.0
 Manual Espresso Machines,Coffee Makers,1.0
 Incense Sticks,Incense & Dhoop,1.0
@@ -148,6 +152,7 @@ Food Strainers,Kitchen Tools & Utensils,0.9989504510959164
 Mirror Cabinets,Bathroom Cabinets & Furniture,1.0
 Serveware,Serveware,0.9931082507714882
 Soap Holders & Dispensers,Bathroom Hardware,1.0
+Fly Swatters,Outdoor Pest Control,1.0
 Screwdriver Sets,Hand Tools & Tool Kits,1.0
 Brushes,"Scrubs, Sponges & Brushes",1.0
 Single Bowl,Kitchen Fixtures,1.0
@@ -170,6 +175,7 @@ Clothes Bags,Clothes Covers & Storage Bags,1.0
 Wall Sculptures,Wall Decor,1.0
 Bathroom Stools,Bathroom Cabinets & Furniture,1.0
 Keyed Padlocks,Door Hardware & Locks,1.0
+Traps,Outdoor Pest Control,1.0
 Utility Tables,Study Tables & Laptop Desks,1.0
 Maternity Pillows,Pillows,1.0
 Shower Curtain Rods,Shower Curtains & Rods,1.0
@@ -191,7 +197,7 @@ Hand Towels,Bath Towels,1.0
 Door Closers,Door Hardware & Locks,1.0
 Graters,Choppers & Graters,0.9975059708238667
 Mug Sets,Mugs,1.0
-Sprayers,"Soil, Fertiliser & Plant Care",1.0
+Sprayers,"Soil, Fertiliser & Plant Care",0.9985484893317882
 Paint Sprayers,Paint & Painting Tools,1.0
 Espresso Machines,Coffee Makers,1.0
 Tableware,Cutlery,0.9090305522079422
@@ -202,6 +208,7 @@ Microwaves with Grill,Microwave Ovens,1.0
 Drain Strainers,Bathroom Hardware,1.0
 Overhead Showers,Bathroom Fixtures,1.0
 Filled Bean Bags,Bean Bags & Poufs,1.0
+Bird Control,Outdoor Pest Control,1.0
 "Blankets, Throws & Quilts",Blankets & Dohars,0.9985570609187547
 Telescoping Ladders,Ladders,1.0
 Door Hardware & Locks,Door Hardware & Locks,1.0
@@ -213,6 +220,7 @@ Rugs,Carpets & Rugs,1.0
 Drill Sets,Power Tools,1.0
 Kadhai & Woks,Kadhais & Woks,1.0
 Tealight Candle Holders,"Pooja Lamps, Diyas & Bells",0.9177732896572657
+Sprays,Outdoor Pest Control,1.0
 Oil Sprayers,Kitchen Tools & Utensils,1.0
 Coffee Makers,Coffee Makers,1.0
 Wire Strippers,Hand Tools & Tool Kits,1.0
@@ -275,6 +283,7 @@ Hot Air Guns,Power Tools,1.0
 Bath Towel Hooks,Bathroom Hardware,1.0
 Close-to-Ceiling Lights,Ceiling Lights,1.0
 Iced Drink Dispensers,Serveware,1.0
+Spray Concentrates,Outdoor Pest Control,1.0
 Jar Candles,Candles,1.0
 Bath & Shower Systems,Bathroom Fixtures,1.0
 Plant Bags,Flower Pots & Planters,1.0
@@ -373,6 +382,7 @@ Wall Mount,Bathroom Fixtures,1.0
 Red Wine Glasses,Glasses,1.0
 Hose Nozzles,Watering Equipment,1.0
 Hex Keys,Hand Tools & Tool Kits,1.0
+Pest Control,Outdoor Pest Control,1.0
 Hand Tool Kits,Hand Tools & Tool Kits,1.0
 Pliers,Hand Tools & Tool Kits,1.0
 Desk & Shelf Clocks,Clocks,1.0
@@ -421,9 +431,11 @@ Under Mount,Bathroom Fixtures,1.0
 Spark-free Tool Sets,Hand Tools & Tool Kits,1.0
 Mandolines,Choppers & Graters,0.9870914398678321
 Tool and Gadget Sets,Kitchen Tools & Utensils,1.0
+Fungicides,Outdoor Pest Control,1.0
 Lock Cylinders,Door Hardware & Locks,1.0
 Drains & Strainers,Kitchen Fixtures,1.0
 Tea & Coffee Glasses,Glasses,1.0
+Mosquito Protection,Outdoor Pest Control,1.0
 Juicer Mixer Grinders,Mixer Grinders,1.0
 Desk Sets,Kids' Furniture,1.0
 "Papers, Wraps & Bags","Foil, Cling Wrap & Baking Paper",1.0
@@ -439,6 +451,7 @@ Bathroom Basins,Bathroom Fixtures,1.0
 Vacuums,Vacuum Cleaners,1.0
 Clothing & Wardrobe Storage,Storage Boxes & Baskets,1.0
 Oil Filter Pots,Kitchen Tools & Utensils,1.0
+Foggers,Outdoor Pest Control,1.0
 Lidded Storage Bins,Storage Boxes & Baskets,0.9957918459363754
 Indoor Plants,Live Plants,1.0
 Plaques & Wall Art,Garden Decor & Solar Lights,1.0
@@ -460,7 +473,7 @@ Multitools & Accessories,Hand Tools & Tool Kits,0.9902396623574675
 Bookcases,Kids' Furniture,1.0
 Cacti & Succulent Plants,Live Plants,1.0
 Planers,Power Tools,1.0
-Plant Netting,Plant Supports & Trellises,1.0
+Plant Netting,Plant Supports & Trellises,0.747934428841624
 Recliners,Balcony & Outdoor Furniture,1.0
 Facial Tissue,Tissues & Paper Towels,1.0
 Dome Cameras,Home Safety & Security,1.0
@@ -549,6 +562,7 @@ Hole Saws,Power Tools,1.0
 Furniture Hardware,Cabinet & Furniture Hardware,1.0
 Sunscreen Fabric,Balcony & Outdoor Furniture,1.0
 Patio Benches,Balcony & Outdoor Furniture,1.0
+Weed Killers,Outdoor Pest Control,1.0
 Irrigation Drippers,Watering Equipment,1.0
 Pruning Saws,Hand Tools & Tool Kits,1.0
 Pipe Fittings & Accessories,Bathroom Fixtures,1.0
@@ -565,6 +579,7 @@ Aerators,Kitchen Fixtures,1.0
 Bathroom Hardware,Bathroom Hardware,1.0
 Duvets,Comforters & Quilts,1.0
 Shovels,Brooms & Dustpans,0.7789115156647164
+Lures,Outdoor Pest Control,1.0
 Door Chimes & Bells,Electrical Accessories,1.0
 Pillows,Pillows,1.0
 Serving Bowls & Tureens,Serveware,1.0
@@ -625,6 +640,7 @@ Gloves,Gardening Tools,1.0
 Cabinet Hardware,Cabinet & Furniture Hardware,1.0
 Root Stimulators,"Soil, Fertiliser & Plant Care",1.0
 Champagne Flutes,Glasses,1.0
+Repellents,Outdoor Pest Control,1.0
 Gazebos,Balcony & Outdoor Furniture,1.0
 Standard Outlets,Electrical Accessories,1.0
 Growing Kits & Systems,Grow Kits & Grow Lights,1.0
@@ -657,6 +673,7 @@ Growing Lamps,Grow Kits & Grow Lights,1.0
 Air-Compressor Accessories,Power Tools,1.0
 Security Lighting,Garden Decor & Solar Lights,0.7144220517187554
 Jigs,Power Tools,1.0
+Gardening,Outdoor Pest Control,1.0
 Weighted Blankets,Blankets & Dohars,1.0
 Air Tool Accessories,Power Tools,1.0
 Tool Belts,Hand Tools & Tool Kits,1.0
@@ -724,6 +741,7 @@ Pot Sets,Cookware Sets,1.0
 Pasta Containers,Kitchen Storage Containers,1.0
 Bidets & Bidet Parts,Bathroom Fixtures,1.0
 Grass,Seeds & Bulbs,1.0
+Weed Barrier Fabric,Outdoor Pest Control,1.0
 Gravy Boats,Serveware,1.0
 Mini,Air Coolers,1.0
 Metal Paint,Paint & Painting Tools,1.0
@@ -734,9 +752,11 @@ Medicinal Plants,Live Plants,1.0
 White Wine Glasses,Glasses,1.0
 Tomato Knives,Kitchen Knives,1.0
 Coat Hooks,Wall Hooks & Key Holders,1.0
+Ultrasonic Repellers,Outdoor Pest Control,1.0
 Nonstandard-Shaped Candles,Candles,1.0
 Banners,Party Decorations,1.0
 Block Planes,Hand Tools & Tool Kits,1.0
+Plant Growth Regulators,Outdoor Pest Control,1.0
 Poster Frames,Photo Frames,1.0
 Blades,Hand Tools & Tool Kits,1.0
 Backlit Wall Art,Wall Decor,1.0
@@ -761,6 +781,7 @@ Heating Elements,Water Heaters / Geysers,1.0
 Cushions & Cushion Covers,Sofa Covers,0.5176401403151647
 Art & Craft Supplies,Party Decorations,0.8479148407635302
 Hand Cultivators & Tillers,Gardening Tools,1.0
+Indoor Insect & Pest Control,Outdoor Pest Control,1.0
 Box-end Wrenches,Hand Tools & Tool Kits,1.0
 Grow Your Own Kits,Grow Kits & Grow Lights,1.0
 Lawn Fertilizers,"Soil, Fertiliser & Plant Care",1.0
@@ -809,6 +830,7 @@ Jack Planes,Hand Tools & Tool Kits,1.0
 Key Lock Boxes,Home Safety & Security,1.0
 Patio Furniture Covers,Balcony & Outdoor Furniture,0.8765094721377099
 Square,Bakeware,1.0
+Plant Covers,Outdoor Pest Control,1.0
 Knockers,Door Hardware & Locks,1.0
 Signs & Plaques,Party Decorations,1.0
 Decking & Patio Lighting,String & Fairy Lights,0.5201332825062935
@@ -878,6 +900,7 @@ Outdoor Décor,Garden Decor & Solar Lights,1.0
 Pizza Pans,Bakeware,1.0
 Motion-Activated Wall Switches,Electrical Accessories,1.0
 Household Alarms,Home Safety & Security,1.0
+Plant Protection & Pest Control Accessories,Outdoor Pest Control,1.0
 Parchment Paper,"Foil, Cling Wrap & Baking Paper",1.0
 "Hammocks, Swing Chairs & Accessories",Balcony & Outdoor Furniture,1.0
 Wine Decanters,Serveware,1.0
@@ -1075,6 +1098,7 @@ Madeleine Pans,Bakeware,1.0
 Propagators,Grow Kits & Grow Lights,1.0
 Stirrer Accessories,Paint & Painting Tools,1.0
 Recycling Bins,Dustbins,1.0
+Weed Control,Outdoor Pest Control,1.0
 Beading Cords & Threads,String & Fairy Lights,1.0
 Shower Bases & Pans,Bathroom Fixtures,1.0
 Outdoor Plants,Live Plants,1.0
@@ -1102,6 +1126,7 @@ Pin,Hand Tools & Tool Kits,1.0
 Jigsaws,Hand Tools & Tool Kits,1.0
 Folding Saws,Hand Tools & Tool Kits,1.0
 Sheet Fasteners,Sofa Covers,1.0
+Ayurveda,Outdoor Pest Control,1.0
 Lawn,"Soil, Fertiliser & Plant Care",1.0
 Touchless Kitchen Sink Faucets,Kitchen Fixtures,1.0
 Edging Trowels,Hand Tools & Tool Kits,1.0

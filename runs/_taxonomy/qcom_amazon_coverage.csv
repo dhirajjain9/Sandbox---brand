@@ -1,73 +1,73 @@
 platform,platform_category,group,wave,products,matched_pct,out_of_scope_pct,awaiting_pct,unmatched_pct,matched_pct_sepoct_share,oos_pct_sepoct_share,top_leaf
-Blinkit,Appliances,Appliances,1,983,56.9,14.4,0.0,28.7,63.3,10.1,Ceiling Fans
-Blinkit,Bags,"Bags, Travel & Apparel",4,527,39.3,47.4,0.0,13.3,61.4,35.5,Suitcases & Trolley Bags
-Blinkit,Bathroom Essentials,Bath & Laundry,3,236,93.2,1.3,0.0,5.5,95.3,1.0,Bath Towels
+Blinkit,Appliances,Appliances,1,983,59.5,15.9,0.0,24.6,65.3,11.3,Ceiling Fans
+Blinkit,Bags,"Bags, Travel & Apparel",4,527,41.9,48.0,0.0,10.1,61.6,35.8,Suitcases & Trolley Bags
+Blinkit,Bathroom Essentials,Bath & Laundry,3,236,95.3,1.3,0.0,3.4,96.2,1.0,Bath Towels
 Blinkit,Cleaning Tools,Cleaning & Household,3,125,88.0,4.0,0.0,8.0,97.6,1.5,Bucket Mops
-Blinkit,"Clothing, Footwear & Accessories","Bags, Travel & Apparel",4,1027,0.2,98.8,0.0,1.0,0.0,99.7,Glassware & Drinkware
-Blinkit,Decorative Lights,Lighting & Electricals,2,722,76.2,0.0,0.0,23.8,64.2,0.0,Specialty Lighting
-Blinkit,Festive & Occasion Needs,Home Decor & Gifting,2,682,38.9,31.8,0.0,29.3,83.5,5.2,Party Packs
-Blinkit,Festive Gifting,Home Decor & Gifting,2,108,60.2,7.4,0.0,32.4,62.3,0.5,Wall & Tabletop Frames
-Blinkit,"Flowers, Plants & Gardening",Gardening,4,186,85.5,0.0,0.0,14.5,81.5,0.0,Artificial Flowers
+Blinkit,"Clothing, Footwear & Accessories","Bags, Travel & Apparel",4,1027,0.2,99.3,0.0,0.5,0.0,99.7,Glassware & Drinkware
+Blinkit,Decorative Lights,Lighting & Electricals,2,722,83.5,0.0,0.0,16.5,69.2,0.0,Specialty Lighting
+Blinkit,Festive & Occasion Needs,Home Decor & Gifting,2,682,42.5,32.3,0.0,25.2,85.4,5.2,Party Packs
+Blinkit,Festive Gifting,Home Decor & Gifting,2,108,63.9,8.3,0.0,27.8,64.7,15.0,Wall & Tabletop Frames
+Blinkit,"Flowers, Plants & Gardening",Gardening,4,186,89.2,0.5,0.0,10.2,89.7,0.0,Artificial Flowers
 Blinkit,Garbage Bags,Cleaning & Household,3,99,99.0,0.0,0.0,1.0,99.3,0.0,Dustbin Bags
-Blinkit,Home Decor,Home Decor & Gifting,2,564,73.0,1.2,0.0,25.7,82.0,0.5,Idols & Figurines
-Blinkit,Home Furnishing,Home Furnishing,2,2197,92.2,0.0,0.0,7.8,95.2,0.1,Flat Sheets
-Blinkit,Home Improvement,Home Improvement & Tools,3,83,79.5,1.2,0.0,19.3,87.2,2.2,Keyed Padlocks
-Blinkit,Kitchen & Dining Needs,Kitchen & Dining,1,1831,89.1,1.4,0.0,9.5,89.5,3.7,Jars & Containers
-Blinkit,Party Essentials,Home Decor & Gifting,2,107,76.6,3.7,0.0,19.6,89.2,7.5,Balloons
-Blinkit,Pooja Needs,Pooja,3,687,80.1,2.2,0.0,17.8,86.4,0.1,Pooja Supplies
-Blinkit,Sports & Fitness,Sports & Fitness,4,455,48.6,14.3,0.0,37.1,63.2,5.9,Swim Caps
-Blinkit,Stationery Needs,Stationery,4,451,0.0,98.0,0.0,2.0,0.0,99.2,
-Blinkit,Tissues & Disposables,Cleaning & Household,3,354,63.6,33.6,0.0,2.8,62.1,37.1,Tissue Holders
-Instamart,Bakeware & Bbq,Kitchen & Dining,1,178,72.5,0.6,0.0,27.0,68.8,0.0,Baking Tools & Accessories
-Instamart,Barware,Kitchen & Dining,1,411,80.5,0.0,0.0,19.5,88.6,0.0,Glassware & Drinkware
-Instamart,Bathware & Laundry,Bath & Laundry,3,700,85.0,0.9,0.0,14.1,93.0,0.2,Buckets & Bowls
-Instamart,Bottles Flasks Tiffins,Kitchen Storage & Bottles,1,1331,91.7,4.1,0.0,4.3,92.1,6.5,Water Bottles
-Instamart,Cleaning Tools,Cleaning & Household,3,442,91.0,2.7,0.0,6.3,95.1,1.2,Waste & Recycling
-Instamart,Cookware,Kitchen & Dining,1,402,91.5,0.0,0.0,8.5,95.8,0.0,Pressure Cookers
-Instamart,Cutlery & Ladles,Kitchen & Dining,1,176,86.4,0.0,0.0,13.6,99.5,0.0,Kitchen Tools
-Instamart,Gardening,Gardening,4,278,86.3,0.4,0.0,13.3,86.2,2.6,Flower Pots
-Instamart,Glasses Cups Mugs,Kitchen & Dining,1,811,86.9,1.6,0.0,11.5,95.4,0.0,"Teacups, Mugs & Saucers"
-Instamart,Home Appliances,Appliances,1,205,86.8,1.5,0.0,11.7,84.2,0.6,Table Fans
-Instamart,Home Decor,Home Decor & Gifting,2,2459,72.3,1.7,0.0,26.1,86.5,0.4,Idols & Figurines
-Instamart,Home Furnishing,Home Furnishing,2,2139,94.4,0.8,0.0,4.8,96.8,0.7,Flat Sheets
-Instamart,Jars Containers Holders,Kitchen Storage & Bottles,1,1085,94.0,0.4,0.0,5.6,98.8,0.0,Jars & Containers
-Instamart,Kitchen Appliances,Appliances,1,251,88.0,0.0,0.0,12.0,95.3,0.0,Mixer Grinders
-Instamart,Kitchen Cleaning,Cleaning & Household,3,96,78.1,4.2,0.0,17.7,79.7,1.3,Scrubbers
-Instamart,Kitchen Tools,Kitchen & Dining,1,280,78.2,1.8,0.0,20.0,78.8,10.2,Kitchen Tools
-Instamart,Lights & Bulbs,Lighting & Electricals,2,154,87.7,0.6,0.0,11.7,99.6,0.0,LED Bulbs
-Instamart,Linen And Furnishing,Home Furnishing,2,477,87.0,0.2,0.0,12.8,65.6,0.7,Flat Sheets
-Instamart,Personal Care Appliances,Appliances,1,177,11.9,8.5,0.0,79.7,12.3,19.1,Facial Trimmers
-Instamart,Plates Bowls Crockery,Kitchen & Dining,1,775,73.4,0.5,0.0,26.1,88.8,0.0,Dinner Sets
-Instamart,Pooja Needs,Pooja,3,916,67.0,3.3,0.0,29.7,78.2,0.1,Pooja Supplies
-Instamart,Powerbanks Chargers Cables,Lighting & Electricals,2,367,2.7,89.1,0.0,8.2,4.7,88.2,International Power Adapters
-Instamart,Serveware,Kitchen & Dining,1,168,82.1,1.8,0.0,16.1,89.5,0.2,Serving Bowls
-Instamart,Sports & Gym,Sports & Fitness,4,997,55.4,6.3,0.0,38.3,53.6,1.1,Resistance Bands
-Instamart,Storage & Organizers,Storage & Organisation,3,794,52.5,16.6,0.0,30.9,35.4,38.7,Umbrellas
-Instamart,Tissues & Disposables,Cleaning & Household,3,248,41.1,52.8,0.0,6.0,33.3,66.0,Aluminium Foil
-Instamart,Travel And Luggage,"Bags, Travel & Apparel",4,254,71.3,4.7,0.0,24.0,76.8,6.9,Suitcases & Trolley Bags
-Instamart,Utility & Tools,Storage & Organisation,3,1080,48.1,28.1,0.0,23.8,61.9,14.7,Screwdriver Sets
-Zepto,Bath & Laundry,Bath & Laundry,3,337,91.1,0.0,0.0,8.9,91.0,0.0,Shower Curtains
-Zepto,Bulbs & Lights,Lighting & Electricals,2,426,81.2,0.2,0.0,18.5,55.4,0.0,LED Bulbs
-Zepto,Cleaning Aids,Cleaning & Household,3,555,94.1,1.8,0.0,4.1,95.0,2.0,Dustbin Bags
-Zepto,Cookware,Kitchen & Dining,1,467,91.4,0.0,0.0,8.6,95.4,0.0,Tawas
-Zepto,Drinkware & Bar,Kitchen & Dining,1,456,81.8,0.7,0.0,17.5,84.5,0.4,Glassware & Drinkware
-Zepto,Extensions & Switches,Lighting & Electricals,2,79,57.0,15.2,0.0,27.8,42.0,26.4,Power Strips
-Zepto,Gardening,Gardening,4,525,85.1,0.6,0.0,14.3,91.2,1.3,Flower Pots
-Zepto,Gas Stove & Accessories,Kitchen & Dining,1,62,96.8,0.0,0.0,3.2,94.6,0.0,Gas Lighters
-Zepto,Hardware & Fittings,Home Improvement & Tools,3,193,87.0,1.0,0.0,11.9,94.0,0.6,Stops
-Zepto,Home Appliances,Appliances,1,475,90.5,2.7,0.0,6.7,91.3,3.3,Ceiling Fans
-Zepto,Home Decor,Home Decor & Gifting,2,1294,89.3,0.2,0.0,10.6,85.2,0.1,Posters
-Zepto,Home Furnishing,Home Furnishing,2,3105,91.9,0.8,0.0,7.2,89.5,1.7,Flat Sheets
-Zepto,Household Utility,Cleaning & Household,3,482,83.8,0.6,0.0,15.6,91.2,0.5,Umbrellas
-Zepto,Kitchen Aids,Kitchen & Dining,1,105,64.8,27.6,0.0,7.6,62.3,30.7,Scrubbers
-Zepto,Kitchen Appliances,Appliances,1,415,89.4,1.0,0.0,9.6,92.1,1.1,Mixer Grinders
+Blinkit,Home Decor,Home Decor & Gifting,2,564,79.4,1.4,0.0,19.1,90.6,0.5,Idols & Figurines
+Blinkit,Home Furnishing,Home Furnishing,2,2197,94.5,0.0,0.0,5.5,98.4,0.1,Flat Sheets
+Blinkit,Home Improvement,Home Improvement & Tools,3,83,84.3,1.2,0.0,14.5,91.1,2.2,Keyed Padlocks
+Blinkit,Kitchen & Dining Needs,Kitchen & Dining,1,1831,91.7,1.5,0.0,6.8,90.8,3.7,Jars & Containers
+Blinkit,Party Essentials,Home Decor & Gifting,2,107,77.6,4.7,0.0,17.8,89.3,7.6,Balloons
+Blinkit,Pooja Needs,Pooja,3,687,83.6,2.9,0.0,13.5,88.9,0.3,Pooja Supplies
+Blinkit,Sports & Fitness,Sports & Fitness,4,455,51.0,16.5,0.0,32.5,63.8,6.5,Swim Caps
+Blinkit,Stationery Needs,Stationery,4,451,0.0,98.2,0.0,1.8,0.0,99.2,
+Blinkit,Tissues & Disposables,Cleaning & Household,3,354,64.4,33.9,0.0,1.7,62.3,37.1,Tissue Holders
+Instamart,Bakeware & Bbq,Kitchen & Dining,1,178,77.5,1.1,0.0,21.3,72.4,0.0,Baking Tools & Accessories
+Instamart,Barware,Kitchen & Dining,1,411,84.9,0.0,0.0,15.1,89.6,0.0,Glassware & Drinkware
+Instamart,Bathware & Laundry,Bath & Laundry,3,700,87.9,1.0,0.0,11.1,94.9,0.3,Buckets & Bowls
+Instamart,Bottles Flasks Tiffins,Kitchen Storage & Bottles,1,1331,92.8,4.2,0.0,3.0,92.8,6.5,Water Bottles
+Instamart,Cleaning Tools,Cleaning & Household,3,442,92.3,2.7,0.0,5.0,97.3,1.2,Waste & Recycling
+Instamart,Cookware,Kitchen & Dining,1,402,94.5,0.0,0.0,5.5,97.4,0.0,Pressure Cookers
+Instamart,Cutlery & Ladles,Kitchen & Dining,1,176,90.3,0.0,0.0,9.7,99.6,0.0,Kitchen Tools
+Instamart,Gardening,Gardening,4,278,89.6,0.7,0.0,9.7,87.8,2.8,Flower Pots
+Instamart,Glasses Cups Mugs,Kitchen & Dining,1,811,89.5,1.7,0.0,8.8,98.6,0.0,"Teacups, Mugs & Saucers"
+Instamart,Home Appliances,Appliances,1,205,90.2,2.0,0.0,7.8,86.8,5.3,Table Fans
+Instamart,Home Decor,Home Decor & Gifting,2,2459,76.2,1.7,0.0,22.2,89.6,0.4,Idols & Figurines
+Instamart,Home Furnishing,Home Furnishing,2,2139,95.8,0.8,0.0,3.4,97.2,0.7,Flat Sheets
+Instamart,Jars Containers Holders,Kitchen Storage & Bottles,1,1085,95.9,0.4,0.0,3.7,99.4,0.0,Jars & Containers
+Instamart,Kitchen Appliances,Appliances,1,251,90.4,0.0,0.0,9.6,95.4,0.0,Mixer Grinders
+Instamart,Kitchen Cleaning,Cleaning & Household,3,96,81.2,5.2,0.0,13.5,80.4,1.3,Scrubbers
+Instamart,Kitchen Tools,Kitchen & Dining,1,280,85.0,1.8,0.0,13.2,86.0,10.2,Kitchen Tools
+Instamart,Lights & Bulbs,Lighting & Electricals,2,154,89.6,0.6,0.0,9.7,99.6,0.0,LED Bulbs
+Instamart,Linen And Furnishing,Home Furnishing,2,477,90.1,0.2,0.0,9.6,77.5,0.7,Flat Sheets
+Instamart,Personal Care Appliances,Appliances,1,177,19.2,9.6,0.0,71.2,20.5,20.3,Facial Trimmers
+Instamart,Plates Bowls Crockery,Kitchen & Dining,1,775,79.1,0.5,0.0,20.4,91.7,0.0,Dinner Sets
+Instamart,Pooja Needs,Pooja,3,916,71.1,3.4,0.0,25.5,87.6,0.1,Pooja Supplies
+Instamart,Powerbanks Chargers Cables,Lighting & Electricals,2,367,3.0,89.6,0.0,7.4,4.7,88.6,International Power Adapters
+Instamart,Serveware,Kitchen & Dining,1,168,83.3,3.0,0.0,13.7,89.2,0.6,Serving Bowls
+Instamart,Sports & Gym,Sports & Fitness,4,997,59.8,7.1,0.0,33.1,58.0,2.5,Resistance Bands
+Instamart,Storage & Organizers,Storage & Organisation,3,794,56.5,18.8,0.0,24.7,37.3,40.6,Umbrellas
+Instamart,Tissues & Disposables,Cleaning & Household,3,248,43.1,52.8,0.0,4.0,33.5,66.0,Aluminium Foil
+Instamart,Travel And Luggage,"Bags, Travel & Apparel",4,254,74.4,5.5,0.0,20.1,77.4,7.8,Suitcases & Trolley Bags
+Instamart,Utility & Tools,Storage & Organisation,3,1080,52.2,29.4,0.0,18.3,65.1,15.1,Kitchen Tools
+Zepto,Bath & Laundry,Bath & Laundry,3,337,93.8,0.0,0.0,6.2,99.7,0.0,Shower Curtains
+Zepto,Bulbs & Lights,Lighting & Electricals,2,426,85.2,0.5,0.0,14.3,55.5,0.0,LED Bulbs
+Zepto,Cleaning Aids,Cleaning & Household,3,555,95.1,1.8,0.0,3.1,96.7,2.0,Dustbin Bags
+Zepto,Cookware,Kitchen & Dining,1,467,93.8,0.0,0.0,6.2,96.9,0.0,Tawas
+Zepto,Drinkware & Bar,Kitchen & Dining,1,456,87.3,0.7,0.0,12.1,86.4,0.4,Glassware & Drinkware
+Zepto,Extensions & Switches,Lighting & Electricals,2,79,64.6,15.2,0.0,20.3,44.3,26.4,Power Strips
+Zepto,Gardening,Gardening,4,525,86.9,0.6,0.0,12.6,91.4,1.3,Flower Pots
+Zepto,Gas Stove & Accessories,Kitchen & Dining,1,62,95.2,0.0,0.0,4.8,94.4,0.0,Gas Lighters
+Zepto,Hardware & Fittings,Home Improvement & Tools,3,193,89.1,1.0,0.0,9.8,96.2,0.6,Stops
+Zepto,Home Appliances,Appliances,1,475,91.4,2.9,0.0,5.7,92.6,3.6,Ceiling Fans
+Zepto,Home Decor,Home Decor & Gifting,2,1294,91.3,0.2,0.0,8.4,87.1,0.1,Posters
+Zepto,Home Furnishing,Home Furnishing,2,3105,94.6,0.8,0.0,4.5,93.9,1.7,Flat Sheets
+Zepto,Household Utility,Cleaning & Household,3,482,86.7,0.6,0.0,12.7,93.4,0.5,Umbrellas
+Zepto,Kitchen Aids,Kitchen & Dining,1,105,65.7,27.6,0.0,6.7,62.3,30.7,Scrubbers
+Zepto,Kitchen Appliances,Appliances,1,415,91.8,1.0,0.0,7.2,92.7,1.1,Mixer Grinders
 Zepto,Kitchen Cleaning,Cleaning & Household,3,27,66.7,0.0,0.0,33.3,62.1,0.0,Kitchen Cleaners
-Zepto,Kitchen Storage,Kitchen Storage & Bottles,1,654,91.3,1.2,0.0,7.5,90.7,2.2,Jars & Containers
-Zepto,Kitchen Tools,Kitchen & Dining,1,759,86.7,0.5,0.0,12.8,84.9,0.5,Kitchen Tools
+Zepto,Kitchen Storage,Kitchen Storage & Bottles,1,654,92.2,1.2,0.0,6.6,92.3,2.2,Jars & Containers
+Zepto,Kitchen Tools,Kitchen & Dining,1,759,90.9,0.4,0.0,8.7,85.5,0.5,Kitchen Tools
 Zepto,Lunch Boxes,Kitchen Storage & Bottles,1,262,98.9,0.4,0.0,0.8,98.4,0.0,Lunch Boxes
-Zepto,Pooja & Worship Needs,Pooja,3,1545,77.5,4.8,0.0,17.7,66.7,19.0,Pooja Supplies
+Zepto,Pooja & Worship Needs,Pooja,3,1545,79.9,5.0,0.0,15.0,71.6,19.1,Pooja Supplies
 Zepto,Pressure Cooker,Kitchen & Dining,1,103,100.0,0.0,0.0,0.0,100.0,0.0,Pressure Cookers
-Zepto,Stationery & Crafts,Stationery,4,271,27.3,21.0,0.0,51.7,25.4,20.7,Paper Craft
-Zepto,Steel Utensils,Kitchen & Dining,1,238,79.4,0.4,0.0,20.2,86.7,1.0,Tableware
-Zepto,Tableware,Kitchen & Dining,1,350,77.7,0.9,0.0,21.4,79.9,0.1,Dinner Sets
-Zepto,Tissues & Disposables,Cleaning & Household,3,481,37.2,54.7,0.0,8.1,41.5,54.6,Aluminium Foil
+Zepto,Stationery & Crafts,Stationery,4,271,32.1,22.1,0.0,45.8,28.7,22.5,Paper Craft
+Zepto,Steel Utensils,Kitchen & Dining,1,238,83.6,0.4,0.0,16.0,89.6,1.0,Tableware
+Zepto,Tableware,Kitchen & Dining,1,350,81.7,0.9,0.0,17.4,81.3,0.1,Dinner Sets
+Zepto,Tissues & Disposables,Cleaning & Household,3,481,39.1,54.7,0.0,6.2,41.7,54.6,Aluminium Foil
