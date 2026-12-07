@@ -161,6 +161,13 @@ select.sort { appearance: none; -webkit-appearance: none; border: 1px solid var(
 @media (max-width: 900px) { .facts { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 760px) { .about2 { grid-template-columns: 1fr; } }
 .sfilters { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; align-items: center; }
+.scv { display: inline-block; min-width: 30px; text-align: center; border-radius: 6px; padding: 1px 5px; font-variant-numeric: tabular-nums; }
+.scv.ok { background: var(--good-soft); color: var(--good); font-weight: 600; }
+.scv.no { color: var(--ink-2); }
+.tagp { display: inline-block; border-radius: 980px; padding: 1px 9px; font-size: 12px; font-weight: 600; background: var(--bg-alt); color: var(--ink-2); white-space: nowrap; }
+.tagp.t-Target { background: #e8f0fe; color: var(--accent); }
+.tagp.t-Established, .tagp.t-Listed, .tagp.t-Roll-up { background: #fff4e0; color: #9a5b00; }
+th.sortable { cursor: pointer; }
 .sfilters select, .sfilters input { height: 40px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink); padding: 0 12px; font: inherit; font-size: 14px; }
 .sfilters label { font-size: 14px; display: flex; gap: 6px; align-items: center; }
 .flag { display: inline-block; font-size: 11px; font-weight: 600; color: var(--chg); background: var(--chg-soft); border-radius: 6px; padding: 1px 6px; margin-left: 6px; white-space: nowrap; }
@@ -555,6 +562,7 @@ function home() {
     <p class="sub">49 marketplace signals, distilled into six checks and one verdict: FIT or NO FIT.</p>
     <div class="stats">
       <div class="stat"><b>${SCORED.length}</b><span>brands screened</span></div>
+      <a class="stat" href="#/scores" style="color:inherit"><b>All</b><span>brands scored (bulk) ›</span></a>
       <a class="stat" href="#/categories" style="color:inherit"><b>${nCats}</b><span>categories ›</span></a>
       <div class="stat"><b>${tierN("FIT")}</b><span>FIT</span></div>
       <div class="stat"><b>${tierN("NO FIT")}</b><span>NO FIT</span></div>
@@ -1586,11 +1594,84 @@ async function overview() {
   </section>`;
 }
 
+/* All brands, scored: the bulk screen (screen.json, pipeline/brand_screen_bulk.py) */
+let SCJ = null;
+const scfil = { q: "", tag: "", sup: "", cat: "", verdict: "", sort: "size", n: 150 };
+const SCSHORT = ["SKU spikiness", "Durability", "Quick comm.", "Customer quality", "Pricing power", "Concentration"];
+async function scores() {
+  app.innerHTML = `<section class="hero wrap"><p class="eyebrow">Brand Fit Screen</p><h1 class="headline">Every brand, scored.</h1></section><div class="wrap"><p class="muted">Loading…</p></div>`;
+  if (!SCJ) { try { const j = await (await fetch("screen.json", { cache: "no-cache" })).json(); SCJ = j; SCJ.list = j.rows.map(r => Object.fromEntries(j.cols.map((c, i) => [c, r[i]]))); } catch (e) { SCJ = null; } }
+  if (!SCJ) { app.innerHTML = `<div class="empty wrap"><p class="h3">No bulk screen yet.</p></div>`; return; }
+  const all = SCJ.list, C = SCJ.checks;
+  const uniq = k => [...new Set(all.map(r => r[k]).filter(Boolean))].sort();
+  const lk = v => v == null || v === 0 ? '<span class="fine">—</span>' : v >= 100 ? "₹" + (v / 100).toFixed(v >= 1000 ? 0 : 1) + " Cr" : "₹" + v.toFixed(v < 10 ? 1 : 0) + " L";
+  const sv = v => v == null ? '<span class="fine">—</span>' : `<span class="scv ${v >= 60 ? "ok" : "no"}">${Math.round(v)}</span>`;
+  const tagp = t => `<span class="tagp t-${esc(String(t).replace(/ /g, "-"))}">${esc(t)}</span>`;
+  const vp = v => v === "FIT" ? '<span class="pill good verdict">FIT</span>' : v === "NO FIT" ? '<span class="pill bad verdict">NO FIT</span>' : `<span class="fine">${esc(v)}</span>`;
+  const T = SCJ.by_tag, V = SCJ.validation;
+  const ord = ["Target", "Established", "Listed", "Roll-up", "Not on our lists", "Amazon private label"];
+  T.sort((a, b) => ord.indexOf(a.tag) - ord.indexOf(b.tag));
+  app.innerHTML = `<section class="hero wrap" style="padding-bottom:8px"><p class="eyebrow"><a class="eyelink" href="#/brands">Brand Fit Screen</a></p><h1 class="headline">Every brand, scored.</h1>
+    <p class="sub">${all.length.toLocaleString("en-IN")} brands, target and established, through the same six checks and verdict rule as a full screen, so upcoming brands can be read against the established ones.</p></section>
+    <section class="section wrap" style="padding-top:8px">
+      <p class="eyebrow">How each group scores</p><h2 class="h2">Target vs established.</h2>
+      <div class="tbl-wrap"><table><thead><tr><th>Group</th><th class="num">Brands</th><th class="num">FIT</th><th class="num">NO FIT</th><th class="num">No Amazon data</th>${C.map((c, i) => `<th class="num">${SCSHORT[i]}</th>`).join("")}<th class="num">Average</th></tr></thead>
+      <tbody>${T.map(t => `<tr><td>${tagp(t.tag)}</td><td class="num">${t.n}</td><td class="num">${t.fit}</td><td class="num">${t.nofit}</td><td class="num">${t.nodata}</td>
+        ${t.med.map((m, i) => `<td class="num">${sv(m)}<span class="fine note">${t.met[i] == null ? "" : Math.round(t.met[i] * 100) + "% met"}</span></td>`).join("")}<td class="num">${sv(t.avg)}</td></tr>`).join("")}</tbody></table></div>
+      <p class="fine" style="margin-top:10px">Median check score of the group's brands that sell on Amazon, and the share of them meeting the check (60+). Established = excluded as established, listed-company owned or roll-up owned; Not on our lists = benchmark brands and every brand selling ₹1 Cr+ a month on Amazon that is on neither the Master File nor quick commerce.</p>
+    </section>
+    <section class="section wrap" style="padding-top:8px">
+      <p class="eyebrow">How far to trust it</p><h2 class="h2">A bulk screen, not a full one.</h2>
+      <p class="muted" style="max-width:760px">Each brand is scored on the 19 of 50 inputs our Amazon and quick-commerce pulls can give (about 40% of the model's weight): hero families, year-on-year growth vs category, family age, price index, rating vs category, Buy Box, sellers, listing concentration, quick-commerce platforms, availability, share and discount. Search, ads, social, D2C, reviews and copycats need a full screen. Against the ${V.brands} brands we screened in full, the verdicts match and ${Math.round((V.agree || 0) * 100)}% of checks land on the same side of 60; Demand Durability and Customer Quality are the weakest (one or two inputs each).</p>
+      <div class="tbl-wrap"><table><thead><tr><th>Brand</th>${C.map((c, i) => `<th class="num">${SCSHORT[i]}<br><span class="fine">full · bulk</span></th>`).join("")}</tr></thead>
+      <tbody>${[...new Set(V.rows.map(r => r.brand))].map(b => `<tr><td><a href="#/brand/${esc(b)}">${esc(b)}</a></td>${C.map(c => { const r = V.rows.find(x => x.brand === b && x.check === c); return `<td class="num small">${r ? `${sv(r.full_screen)} · ${sv(r.bulk)}` : "—"}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div>
+    </section>
+    <section class="section wrap" style="padding-top:8px">
+      <p class="eyebrow">By category</p><h2 class="h2">Where the scored brands sit.</h2>
+      <div class="tbl-wrap"><table><thead><tr><th>Category</th><th class="num">Brands</th><th class="num">Target</th><th class="num">Established</th><th class="num">FIT</th><th class="num">Target average</th><th class="num">Established average</th><th>Highest scores</th></tr></thead>
+      <tbody>${SCJ.by_cat.sort((a, b) => supOrd(a.super) - supOrd(b.super) || a.cat.localeCompare(b.cat)).map(c => `<tr><td><b>${esc(c.cat)}</b><span class="fine note">${esc(c.super)}</span></td><td class="num">${c.n}</td><td class="num">${c.target}</td><td class="num">${c.est}</td><td class="num">${c.fit}</td><td class="num">${sv(c.t_avg)}</td><td class="num">${sv(c.e_avg)}</td><td class="small">${c.best.map(esc).join(", ")}</td></tr>`).join("")}</tbody></table></div>
+      <p class="fine" style="margin-top:10px">Brands placed by the sub-category holding most of their Amazon sales in our pulls. Category and sub-category scores themselves are on the <a href="#/radar">Radar ›</a></p>
+    </section>
+    <section class="section wrap" style="padding-top:8px">
+      <p class="eyebrow">Every brand</p><h2 class="h2">Find a brand.</h2>
+      <div class="sfilters">
+        <input id="cq" placeholder="Find a brand" value="${esc(scfil.q)}" aria-label="Find a brand">
+        <select id="ctag" aria-label="Group"><option value="">All groups</option>${ord.filter(t => all.some(r => r.tag === t)).map(t => `<option ${t === scfil.tag ? "selected" : ""}>${esc(t)}</option>`).join("")}<option value="__est" ${scfil.tag === "__est" ? "selected" : ""}>Established + listed + roll-up</option></select>
+        <select id="csup" aria-label="Super-category"><option value="">All super-categories</option>${uniq("super_category").map(c => `<option ${c === scfil.sup ? "selected" : ""}>${esc(c)}</option>`).join("")}</select>
+        <select id="ccat" aria-label="Category"><option value="">All categories</option>${uniq("category").map(c => `<option ${c === scfil.cat ? "selected" : ""}>${esc(c)}</option>`).join("")}</select>
+        <select id="cver" aria-label="Verdict"><option value="">All verdicts</option>${["FIT", "NO FIT", "No Amazon data"].map(c => `<option ${c === scfil.verdict ? "selected" : ""}>${c}</option>`).join("")}</select>
+        <select id="csort" aria-label="Sort"><option value="size" ${scfil.sort === "size" ? "selected" : ""}>Sort: sales (Amazon + quick commerce)</option><option value="avg" ${scfil.sort === "avg" ? "selected" : ""}>Sort: average score</option><option value="met" ${scfil.sort === "met" ? "selected" : ""}>Sort: checks met</option><option value="name" ${scfil.sort === "name" ? "selected" : ""}>Sort: name</option></select>
+      </div>
+      <div id="ctbl"></div>
+      <p class="fine" style="margin-top:14px">Scores 0-100, a check is met at 60; gates are Customer Quality and Pricing Power; FIT = both gates and 4+ checks met. Sales: Amazon home listings, Helium 10, last 30 days; quick commerce: GobbleCube, Sep-Oct 2026 average, net. "No Amazon data": no Amazon home listings, so the Customer Quality gate cannot be scored. Coverage = share of the model's weight measured.</p>
+    </section>`;
+  const est = new Set(["Established", "Listed", "Roll-up"]);
+  const draw = () => {
+    const q = scfil.q.toLowerCase();
+    let L = all.filter(r => (!scfil.tag || (scfil.tag === "__est" ? est.has(r.tag) : r.tag === scfil.tag)) && (!scfil.sup || r.super_category === scfil.sup)
+      && (!scfil.cat || r.category === scfil.cat) && (!scfil.verdict || r.verdict === scfil.verdict) && (!q || String(r.brand).toLowerCase().includes(q)));
+    const tot = r => (r.amazon_lakh_month || 0) + (r.qcom_lakh_month || 0);
+    L.sort((a, b) => scfil.sort === "avg" ? (b.average_score ?? -1) - (a.average_score ?? -1) : scfil.sort === "met" ? b.checks_met - a.checks_met || (b.average_score ?? -1) - (a.average_score ?? -1)
+      : scfil.sort === "name" ? String(a.brand).localeCompare(String(b.brand)) : tot(b) - tot(a));
+    document.getElementById("ctbl").innerHTML = `<p class="small muted" style="margin:16px 0 0">${L.length.toLocaleString("en-IN")} brands · ${L.filter(r => r.verdict === "FIT").length} FIT</p>
+      <div class="tbl-wrap"><table><thead><tr><th>Brand</th><th>Category</th><th class="num">Amazon<br><span class="fine">a month</span></th><th class="num">Quick comm.<br><span class="fine">a month</span></th>${C.map((c, i) => `<th class="num">${SCSHORT[i]}${i === 3 || i === 4 ? '<br><span class="fine">gate</span>' : ""}</th>`).join("")}<th class="num">Met</th><th>Verdict</th><th class="num">Coverage</th></tr></thead>
+      <tbody>${L.slice(0, scfil.n).map(r => `<tr><td><b>${esc(r.brand)}</b> ${tagp(r.tag)}<span class="fine note">${esc(r.tag_detail || "")}</span></td>
+        <td class="small">${esc(r.category || "")}<span class="fine note">${esc(r.top_sub_category || "")}</span></td>
+        <td class="num small">${lk(r.amazon_lakh_month)}<span class="fine note">${r.listings ? r.listings + " listings" : ""}</span></td><td class="num small">${lk(r.qcom_lakh_month)}</td>
+        ${C.map(c => `<td class="num">${sv(r[c])}</td>`).join("")}<td class="num">${r.checks_met}/${r.checks_scored}</td><td>${vp(r.verdict)}</td><td class="num small">${r.coverage == null ? "—" : Math.round(r.coverage * 100) + "%"}</td></tr>`).join("")}</tbody></table></div>
+      ${L.length > scfil.n ? `<p style="margin-top:14px"><a href="#" id="cmore">Show all ${L.length.toLocaleString("en-IN")} ›</a></p>` : ""}`;
+    const m = document.getElementById("cmore"); if (m) m.onclick = e => { e.preventDefault(); scfil.n = 1e6; draw(); };
+  };
+  draw();
+  const on = (id, k, ev = "onchange") => document.getElementById(id)[ev] = e => { scfil[k] = e.target.value; scfil.n = 150; draw(); };
+  on("cq", "q", "oninput"); on("ctag", "tag"); on("csup", "sup"); on("ccat", "cat"); on("cver", "verdict"); on("csort", "sort");
+}
+
 /* Router */
 function route() {
   const h = location.hash.replace(/^#\/?/, "");
   const [page, arg] = h.split("/");
-  document.querySelectorAll("[data-nav]").forEach(a => a.setAttribute("aria-current", (a.dataset.nav === page || (a.dataset.nav === "brands" && page === "brand") || (a.dataset.nav === "categories" && (page === "category" || page === "cat"))) ? "page" : "false"));
+  document.querySelectorAll("[data-nav]").forEach(a => a.setAttribute("aria-current", (a.dataset.nav === page || (a.dataset.nav === "brands" && (page === "brand" || page === "scores")) || (a.dataset.nav === "categories" && (page === "category" || page === "cat"))) ? "page" : "false"));
   if (page === "brand") brand(arg);
   else if (page === "compare") compare(arg ? arg.split(",").filter(Boolean) : null);
   else if (page === "method") method();
@@ -1601,6 +1682,7 @@ function route() {
   else if (page === "radar") radar();
   else if (page === "qcom") (arg ? qcomCat(arg) : qcomIndex());
   else if (page === "brands") home();
+  else if (page === "scores") scores();
   else overview();
   syncTray();
   const cur = document.querySelector('.gnav nav a[aria-current="page"]');

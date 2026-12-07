@@ -131,6 +131,19 @@ then `python -m pipeline.build_dashboard` (dashboard Sourcing page). Target = "P
 The workbook's Amazon comes from bestseller lists and misses long tails (full pull median 9.6x); our figures and
 its quick commerce both cover the festive Sep-Oct/Nov period.
 
+## Bulk brand screen (every brand scored, user 7 Dec)
+
+`python -m pipeline.brand_screen_bulk` -> runs/_brand_screen/ (brand_scores.csv, leaf_references.csv,
+validation_vs_full_screens.csv); dashboard page #/scores ("Every brand, scored", linked from Brands; screen.json written by
+build_dashboard). Same model, floors/ceilings/weights and verdict rule as a full screen (rescore.CHECKS + the template),
+but only the 19 of 50 inputs our pulls give (~40% of weight): 2a, 2b, 3a, 3d, 4b, 4c, 7a, 7c, 7d, 7e, 8c, 9c, 10e, 11a,
+11b, 11c, 12a, 12b, 12c, 12e. Amazon = every Black Box export on disk, latest per ASIN, home listings only, families =
+same parent-level sales and revenue; quick commerce = GobbleCube Sep-Oct. 1,517 brands: Target 957, Established 168,
+Listed 53, Roll-up 5, Amazon private label 3, Not on our lists 331 (benchmark + Rs 1 Cr+/month on Amazon on no list).
+Verdict "No Amazon data" = no Amazon home listings (Customer Quality gate unscorable). Validation vs the 6 full screens:
+same verdicts (all NO FIT), 75% of checks on the same side of 60; Demand Durability and Customer Quality weakest.
+FIT: 39 brands (Target 5: Lukzer, Lifekrafts, Colorbot, Jaipur weaves, Sipologie; Established 3; 29 not on our lists).
+
 ## Other conventions
 
 - Brand verdict is FIT / NO FIT (never "pass"); checks are Met / Not met; the two must-clear checks are Gates; bar 60.

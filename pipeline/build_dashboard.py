@@ -365,6 +365,46 @@ def tree_place(data):
                   "placedBy": "sales" if mix else "screening group"})
 
 
+def screen_json():
+    """Bulk brand screen (pipeline/brand_screen_bulk.py): every target and established brand on the six checks."""
+    f = ROOT / "runs" / "_brand_screen" / "brand_scores.csv"
+    if not f.exists():
+        return None
+    import numpy as np
+    from pipeline.rescore import CHECKS
+    r = pd.read_csv(f)
+    names = [n for n, _, _ in CHECKS]
+    cols = ["key", "brand", "tag", "tag_detail", "super_category", "category", "top_sub_category", "amazon_lakh_month",
+            "qcom_lakh_month", "listings", "families"] + names + ["checks_met", "checks_scored", "gates_met", "verdict",
+            "average_score", "coverage"]
+    rows = [[None if (isinstance(v, float) and np.isnan(v)) else (round(v, 3) if isinstance(v, float) else v)
+             for v in rec] for rec in r[cols].itertuples(index=False)]
+    am = r[r.amazon_lakh_month > 0]
+    by_tag = []
+    for tag, g in r.groupby("tag"):
+        a = am[am.tag == tag]
+        by_tag.append({"tag": tag, "n": len(g), "fit": int((g.verdict == "FIT").sum()), "nofit": int((g.verdict == "NO FIT").sum()),
+                       "nodata": int((g.verdict == "No Amazon data").sum()),
+                       "med": [None if a.empty or pd.isna(a[n].median()) else round(float(a[n].median()), 1) for n in names],
+                       "met": [None if a.empty else round(float((a[n] >= 60).mean()), 3) for n in names],
+                       "avg": None if a.empty else round(float(a.average_score.median()), 1)})
+    est = {"Established", "Listed", "Roll-up"}
+    by_cat = []
+    for (sup, cat), g in am.groupby(["super_category", "category"]):
+        t, e = g[g.tag == "Target"], g[g.tag.isin(est)]
+        by_cat.append({"super": sup, "cat": cat, "n": len(g), "target": len(t), "est": len(e),
+                       "other": len(g) - len(t) - len(e), "fit": int((g.verdict == "FIT").sum()),
+                       "t_avg": None if t.empty else round(float(t.average_score.median()), 1),
+                       "e_avg": None if e.empty else round(float(e.average_score.median()), 1),
+                       "best": g.sort_values("average_score", ascending=False).head(3).brand.tolist()})
+    val = ROOT / "runs" / "_brand_screen" / "validation_vs_full_screens.csv"
+    v = pd.read_csv(val) if val.exists() else pd.DataFrame()
+    return {"cols": cols, "rows": rows, "checks": names, "by_tag": by_tag, "by_cat": by_cat,
+            "validation": {"brands": int(v.brand.nunique()) if len(v) else 0,
+                           "agree": round(float((v.full_met == v.bulk_met).mean()), 2) if len(v) else None,
+                           "rows": v.where(v.notna(), None).to_dict("records") if len(v) else []}}
+
+
 def main():
     data = [{**load(b), **customer_quality(b)} for b in BRANDS]
     changes = []
@@ -390,6 +430,10 @@ def main():
     if rj:
         (OUT / "radar.json").write_text(json.dumps(rj, ensure_ascii=False, separators=(",", ":")))
         print(f"wrote radar.json ({len(rj['rows'])} sub-categories, {len(rj['cats'])} categories)")
+    scj = screen_json()
+    if scj:
+        (OUT / "screen.json").write_text(json.dumps(scj, ensure_ascii=False, separators=(",", ":")))
+        print(f"wrote screen.json ({len(scj['rows']):,} brands scored)")
     tj = tree_json(cats)
     if tj:
         (OUT / "tree.json").write_text(json.dumps(tj, ensure_ascii=False, separators=(",", ":")))

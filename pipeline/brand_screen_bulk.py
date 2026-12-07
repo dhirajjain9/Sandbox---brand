@@ -1,0 +1,297 @@
+"""Bulk brand screen: the brand screening model run once over every target and established brand (user, 7 Dec).
+
+    python -m pipeline.brand_screen_bulk        # -> runs/_brand_screen/ (inputs, scores, summary, validation)
+
+Same model and method as a full screen (pipeline/rescore.py, pipeline/templates/screen_scoring_inputs.csv): each input
+scores 0-100 between its floor and ceiling, missing inputs are left out and the weights rescaled, a check is met at 60,
+FIT = both gates (Customer Quality, Pricing Power) met and 4+ of 6 checks met. Coverage = scored weight / total weight.
+Only the inputs our bulk data can give are filled, so coverage is lower than a full screen (which adds Keepa, Chrome,
+review samples, social, D2C); every brand gets the same set, so brands are comparable with each other.
+
+Data:
+- Amazon: every Helium 10 Black Box export on disk (category pulls of waves 1-6, brand pulls of waves 1-6, benchmark
+  pulls), one row per ASIN (latest file), implausible estimates dropped (data_quality.json), MILTON split by seller,
+  brand names merged by pipeline/brand_aliases.json. Home listings only: Amazon top category Home & Kitchen, Home
+  Improvement or Outdoor Living, or the listing sits in one of our sub-categories. A family = listings sharing the same
+  parent-level sales and revenue (Black Box has no parent ASIN column).
+- Category references: per Amazon sub-category leaf (10+ listings), over all home listings on disk.
+- Quick commerce: GobbleCube Sep-Oct 2026 (runs/_qcom/qcom_brand_sales.csv).
+
+Inputs filled (template ids):
+ 2a hero families (500+ ratings, 300+ units a month); 2b hero families growing 50%+ year on year; 3a median YoY growth of
+ the top-10 families minus their categories' growth; 3d share of the top-10 families under 12 months old; 4b median age
+ of the top-10 families; 4c brand YoY growth minus its categories' (revenue-weighted, implied-base method as the Radar);
+ 7a platforms (of 3); 7c in-stock rate (sales-weighted OSA); 7d products per platform; 7e share of units 3 kg or less;
+ 8c quick-commerce category share (sales-weighted); 9c rating vs category (stars); 10e quick-commerce discount vs MRP;
+ 11a price index vs sub-category ASP; 11b own Buy Box share (largest seller's share of revenue); 11c sellers per listing;
+ 12a / 12b top listing / top 3 share; 12c largest channel share (Amazon vs quick commerce); 12e families launched in the
+ last 90 days (listing age 3 months or less).
+Blank (need per-brand work): 3b, 3c, 4a, all of M5 and M6, 7b, 8a, 8b, 9a, 9b, 9d, 9e, 10a-10d, 10f, 11d, 12d, 13a.
+
+Brands: target list (957) + brands excluded as established / listed / roll-up + benchmark brands + every brand selling
+Rs 1 Cr+ a month on Amazon in home listings. Tag: Target, Established, Listed, Roll-up, Amazon private label, Not on our lists.
+Verdict "No Amazon data": no Amazon home listings, so the Customer Quality gate cannot be scored.
+"""
+import glob
+import json
+import os
+
+import numpy as np
+import pandas as pd
+
+from pipeline.amazon_brand_sales import aliases, slug
+from pipeline.rescore import CHECKS, score
+
+OUT = "runs/_brand_screen"
+TEMPLATE = "pipeline/templates/screen_scoring_inputs.csv"
+HOME = {"Home & Kitchen", "Home Improvement", "Outdoor Living"}
+LB_TO_KG = 0.45359237
+COLS = ["ASIN", "Title", "Brand", "Category", "Subcategory", "Price", "ASIN Sales", "ASIN Revenue", "Parent Level Sales",
+        "Parent Level Revenue", "Review Count", "Reviews Rating", "Seller", "Number of Active Sellers",
+        "Sales Year Over Year (%)", "Listing Age (Months)", "Weight"]
+NUM = ["Price", "ASIN Sales", "ASIN Revenue", "Parent Level Sales", "Parent Level Revenue", "Review Count",
+       "Reviews Rating", "Number of Active Sellers", "Sales Year Over Year (%)", "Listing Age (Months)", "Weight"]
+QC_MONTHS = ["2026-09", "2026-10"]
+FULL_SCREENS = {"auradecor": "runs/2026-11-24_auradecor", "cadlec": "runs/2026-11-25_cadlec",
+                "hokipo": "runs/2026-11-25_hokipo", "milton": "runs/2026-11-25_milton",
+                "desidiya": "runs/2026-11-26_desidiya", "tekavo": "runs/2026-11-26_tekavo"}
+
+
+def num(s):
+    return pd.to_numeric(s.astype(str).str.replace(r"[^0-9.\-]", "", regex=True), errors="coerce")
+
+
+def products():
+    """Every Black Box export on disk -> one row per ASIN (latest file)."""
+    parts = []
+    for f in glob.glob("data/raw/helium10/**/*.csv", recursive=True):
+        try:
+            h = pd.read_csv(f, nrows=0).columns
+        except Exception:
+            continue
+        if not {"ASIN", "Brand", "ASIN Revenue", "Parent Level Sales"} <= set(h):
+            continue
+        d = pd.read_csv(f, usecols=[c for c in COLS if c in h], low_memory=False)
+        d["mtime"] = os.path.getmtime(f)
+        parts.append(d)
+    d = pd.concat(parts, ignore_index=True).sort_values("mtime").drop_duplicates("ASIN", keep="last")
+    for c in NUM:
+        d[c] = num(d[c])
+    dq = json.load(open("pipeline/data_quality.json"))["exclude_asins"]
+    d = d[~d.ASIN.isin(dq) & d.Brand.notna()]
+    from pipeline.brand_split import relabel
+    d["Brand"] = relabel(d.Brand, d.ASIN, d.Seller)
+    al = aliases()
+    d["key"] = d.Brand.map(lambda b: al.get(slug(b), slug(b)))
+    # placement in our sub-categories (the Radar's own product rows)
+    from pipeline.subcat_radar import load_amazon
+    a = load_amazon()[["ASIN", "sub_category"]].drop_duplicates("ASIN")
+    d = d.merge(a, on="ASIN", how="left")
+    d = d[d.Category.isin(HOME) | d.sub_category.notna()].copy()
+    d["rev"] = d["ASIN Revenue"].fillna(0)
+    d["units"] = d["ASIN Sales"].fillna(0)
+    d["kg"] = d.Weight * LB_TO_KG
+    d["family"] = d.key + "|" + d["Parent Level Sales"].astype(str) + "|" + d["Parent Level Revenue"].astype(str)
+    return d.reset_index(drop=True)
+
+
+def growth(rev, yoy):
+    """Revenue now / implied base revenue - 1 over listings with a usable YoY (as the Radar's 2a)."""
+    ok = yoy.notna() & (yoy != 0) & (yoy > -100)
+    base = (rev[ok] / (1 + yoy[ok] / 100)).sum()
+    return rev[ok].sum() / base - 1 if base > 0 else np.nan
+
+
+def leaf_refs(d):
+    g = d.groupby("Subcategory")
+    r = pd.DataFrame({"n": g.size(), "rev": g.rev.sum(), "units": g.units.sum()})
+    r["asp"] = r.rev / r.units.replace(0, np.nan)
+    rt = d[d["Reviews Rating"].notna() & (d.rev > 0)]
+    r["rating"] = rt.groupby("Subcategory").apply(lambda x: np.average(x["Reviews Rating"], weights=x.rev))
+    r["growth"] = g.apply(lambda x: growth(x.rev, x["Sales Year Over Year (%)"]))
+    return r[r.n >= 10]
+
+
+def qcom():
+    q = pd.read_csv("runs/_qcom/qcom_brand_sales.csv")
+    q = q[q.month.isin(QC_MONTHS)].copy()
+    al = aliases()
+    q["key"] = q.brand.map(lambda b: al.get(slug(b), slug(b)))
+    q["sp"] = q.sales_sp_lakh.fillna(0)
+    out = {}
+    for k, g in q.groupby("key"):
+        live = g[(g.sp > 0) | (g.share_sp_pct.fillna(0) > 0)]
+        plat = live.groupby("platform")
+        w = g[g.sp > 0]
+        skus = live.groupby(["platform", "month"]).skus.sum().groupby("platform").mean()
+        out[k] = {"qc_platforms": live.platform.nunique(),
+                  "qc_lakh_month": g.sp.sum() / len(QC_MONTHS),
+                  "qc_osa": np.average(w.osa_pct, weights=w.sp) / 100 if len(w) and w.osa_pct.notna().all() else np.nan,
+                  "qc_skus_per_platform": skus.mean() if len(skus) else np.nan,
+                  "qc_share": np.average(w.share_sp_pct, weights=w.sp) / 100 if len(w) else np.nan,
+                  "qc_discount": np.average(w.discount_pct.fillna(w.discount_pct.mean()), weights=w.sp) / 100
+                  if len(w) and w.discount_pct.notna().any() else np.nan}
+    return pd.DataFrame.from_dict(out, orient="index")
+
+
+def brand_inputs(g, refs):
+    v = {}
+    R = g.rev.sum()
+    fam = g.groupby("family").agg(rev=("rev", "sum"), units=("units", "sum"), reviews=("Review Count", "max"),
+                                  age=("Listing Age (Months)", "max"))
+    fam["growth"] = g.groupby("family").apply(lambda x: growth(x.rev, x["Sales Year Over Year (%)"]))
+    fam = fam.sort_values("rev", ascending=False)
+    hero = fam[(fam.reviews >= 500) & (fam.units >= 300)]
+    top = fam.head(10)
+    v["2a"] = len(hero)
+    v["2b"] = int(((fam.units >= 300) & (fam.growth >= 0.5)).sum())
+    lr = g.groupby("Subcategory").rev.sum()
+    lr = lr[lr.index.isin(refs.index) & (lr > 0)]
+    cat_growth = np.average(refs.loc[lr.index, "growth"].fillna(refs.growth.median()), weights=lr) if len(lr) else np.nan
+    tg = top.growth.dropna()
+    v["3a"] = tg.median() - cat_growth if len(tg) and pd.notna(cat_growth) else np.nan
+    ta = top.age.dropna()
+    v["3d"] = (ta <= 12).mean() if len(ta) else np.nan
+    v["4b"] = ta.median() if len(ta) else np.nan
+    bg = growth(g.rev, g["Sales Year Over Year (%)"])
+    v["4c"] = bg - cat_growth if pd.notna(bg) and pd.notna(cat_growth) else np.nan
+    wk = g[g.kg.notna() & (g.kg > 0)]
+    v["7e"] = wk.units[wk.kg <= 3].sum() / wk.units.sum() if wk.units.sum() > 0 else np.nan
+    # 9c rating vs category, 11a price index: per leaf, weighted by the brand's revenue there
+    rows = []
+    for leaf, x in g[g.Subcategory.isin(refs.index)].groupby("Subcategory"):
+        rv, un = x.rev.sum(), x.units.sum()
+        if rv <= 0:
+            continue
+        xr = x[x["Reviews Rating"].notna() & (x.rev > 0)]
+        rows.append((rv, np.average(xr["Reviews Rating"], weights=xr.rev) - refs.at[leaf, "rating"] if len(xr) else np.nan,
+                     (rv / un) / refs.at[leaf, "asp"] if un > 0 and refs.at[leaf, "asp"] > 0 else np.nan))
+    if rows:
+        t = pd.DataFrame(rows, columns=["w", "dr", "pi"])
+        a = t.dropna(subset=["dr"])
+        v["9c"] = np.average(a.dr, weights=a.w) if len(a) else np.nan
+        b = t.dropna(subset=["pi"])
+        v["11a"] = np.average(b.pi, weights=b.w) if len(b) else np.nan
+    s = g.groupby(g.Seller.fillna("?")).rev.sum()
+    v["11b"] = s.max() / R if R > 0 else np.nan
+    ns = g[g["Number of Active Sellers"].notna() & (g.rev > 0)]
+    v["11c"] = np.average(ns["Number of Active Sellers"].clip(lower=1), weights=ns.rev) if len(ns) else np.nan
+    lst = g.rev.sort_values(ascending=False)
+    v["12a"] = lst.iloc[0] / R if R > 0 else np.nan
+    v["12b"] = lst.head(3).sum() / R if R > 0 else np.nan
+    v["12e"] = int((fam.age <= 3).sum())
+    return v
+
+
+def score_brand(v, tpl):
+    t = tpl.copy()
+    t["value"] = t.id.map(v)
+    t["score"] = [score(x, d, lo, hi) for x, d, lo, hi in zip(t.value, t.dir, t.floor, t.ceiling)]
+    mids = {}
+    for m, g in t.groupby("mid", sort=False):
+        a = g.dropna(subset=["score"])
+        mids[m] = (np.average(a.score, weights=a.weight) if len(a) else np.nan, a.weight.sum() / g.weight.sum())
+    out = {}
+    for name, w, mc in CHECKS:
+        av = {k: x for k, x in w.items() if not np.isnan(mids[k][0])}
+        out[name] = sum(mids[k][0] * x for k, x in av.items()) / sum(av.values()) if av else np.nan
+        out[name + " coverage"] = sum(mids[k][1] * x for k, x in w.items()) / sum(w.values())
+    met = {n: (out[n] >= 60) if pd.notna(out[n]) else np.nan for n, _, _ in CHECKS}
+    gates = [n for n, _, mc in CHECKS if mc == "Yes"]
+    scored = [n for n in met if pd.notna(met[n])]
+    out["checks_scored"] = len(scored)
+    out["checks_met"] = int(sum(bool(met[n]) for n in scored))
+    out["gates_met"] = all(met[n] is True or met[n] == True for n in gates)  # noqa: E712
+    out["verdict"] = ("FIT" if out["gates_met"] and out["checks_met"] >= 4 else "NO FIT") if all(pd.notna(met[n]) for n in gates) else "No Amazon data"
+    out["average_score"] = np.nanmean([out[n] for n, _, _ in CHECKS]) if scored else np.nan
+    out["coverage"] = t.weight[t.score.notna()].sum() / t.weight.sum()
+    return out
+
+
+def universe(d):
+    al = aliases()
+    k = lambda b: al.get(slug(b), slug(b))
+    w = pd.read_csv("runs/_target/master_list_with_exclusions.csv")
+    w["key"] = w.brand.map(k)
+    rows = {}
+    for r in w.itertuples():
+        why = str(r.exclude_reason) if pd.notna(r.exclude_reason) else ""
+        tag = ("Target" if not why else "Listed" if why.startswith("Listed") else "Roll-up" if why.startswith("Roll-up")
+               else "Established" if why.startswith("Established") else None)
+        if tag:
+            rows[r.key] = {"brand": r.brand, "tag": tag, "tag_detail": why or "Target list", "source": r.source}
+    bm = pd.read_csv("runs/_benchmark/benchmark_brands.csv")
+    for r in bm.itertuples():
+        kk = k(r.brand)
+        if kk not in rows:
+            why = str(r.why)
+            tag = ("Listed" if "Listed" in why else "Roll-up" if "Roll-up" in why else "Established" if "Established" in why
+                   else "Not on our lists")
+            rows[kk] = {"brand": r.brand, "tag": tag, "tag_detail": "Benchmark: " + why, "source": "Benchmark"}
+    tot = d.groupby("key").agg(rev=("rev", "sum"), name=("Brand", lambda s: s.mode().iat[0]))
+    for kk, r in tot[tot.rev >= 1e7].iterrows():
+        if kk not in rows:
+            rows[kk] = {"brand": r["name"], "tag": "Not on our lists", "tag_detail": "Rs 1 Cr+ a month on Amazon, on no list",
+                        "source": "Amazon pulls"}
+    u = pd.DataFrame.from_dict(rows, orient="index")
+    pl = u.index.str.startswith("amazonbrand") | u.index.isin(["amazonbasics", "solimo"])
+    u.loc[pl, "tag"], u.loc[pl, "tag_detail"] = "Amazon private label", "Amazon's own brand"
+    return u
+
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    tpl = pd.read_csv(TEMPLATE)
+    d = products()
+    refs = leaf_refs(d)
+    qc = qcom()
+    u = universe(d)
+    from pipeline.category_tree import TREE
+    sub2cat = {s: (c, sc) for sc, cats in TREE.items() for c, subs in cats.items() for s in subs}
+    recs = []
+    for key, meta in u.iterrows():
+        g = d[d.key == key]
+        v = brand_inputs(g, refs) if len(g) and g.rev.sum() > 0 else {}
+        q = qc.loc[key] if key in qc.index else None
+        amz = g.rev.sum() / 1e5 if len(g) else 0.0
+        qcl = float(q.qc_lakh_month) if q is not None else 0.0
+        if q is not None:
+            v.update({"7a": q.qc_platforms, "7c": q.qc_osa, "7d": q.qc_skus_per_platform, "8c": q.qc_share, "10e": q.qc_discount})
+        else:
+            v["7a"] = 0
+        if amz + qcl > 0:
+            v["12c"] = max(amz, qcl) / (amz + qcl)
+        s = score_brand(v, tpl)
+        sub = g.groupby("sub_category").rev.sum().sort_values(ascending=False) if len(g) else pd.Series(dtype=float)
+        top_sub = sub.index[0] if len(sub) else None
+        cat, sup = sub2cat.get(top_sub, (None, None))
+        recs.append({"key": key, **meta.to_dict(), "amazon_lakh_month": round(amz, 2), "qcom_lakh_month": round(qcl, 2),
+                     "listings": len(g), "families": g.family.nunique() if len(g) else 0, "top_sub_category": top_sub,
+                     "category": cat, "super_category": sup, **{f"in_{k}": x for k, x in v.items()}, **s})
+    r = pd.DataFrame(recs)
+    r["total_lakh_month"] = r.amazon_lakh_month + r.qcom_lakh_month
+    r = r.sort_values("total_lakh_month", ascending=False)
+    r.to_csv(f"{OUT}/brand_scores.csv", index=False)
+    refs.to_csv(f"{OUT}/leaf_references.csv")
+    # validation against the six full screens
+    val = []
+    for k, run in FULL_SCREENS.items():
+        f = f"{run}/screen_scoring_outputs.csv"
+        if not os.path.exists(f) or not (r.key == k).any():
+            continue
+        o = pd.read_csv(f).set_index("output")
+        b = r[r.key == k].iloc[0]
+        for n, _, _ in CHECKS:
+            val.append({"brand": k, "check": n, "full_screen": o.at[n, "score"], "bulk": round(b[n], 1) if pd.notna(b[n]) else np.nan,
+                        "full_met": o.at[n, "result"] == "Clear", "bulk_met": b[n] >= 60 if pd.notna(b[n]) else np.nan})
+    pd.DataFrame(val).to_csv(f"{OUT}/validation_vs_full_screens.csv", index=False)
+    print(f"{len(d):,} home listings, {d.key.nunique():,} brands on Amazon; {len(refs)} reference leaves")
+    print(f"{len(r)} brands scored:", r.tag.value_counts().to_dict())
+    print(pd.crosstab(r.tag, r.verdict).to_string())
+    names = [n for n, _, _ in CHECKS]
+    has = r[r.amazon_lakh_month > 0]
+    print("median check scores (brands on Amazon):\n", has.groupby("tag")[names + ["average_score", "coverage"]].median().round(1).to_string())
+
+
+if __name__ == "__main__":
+    main()
