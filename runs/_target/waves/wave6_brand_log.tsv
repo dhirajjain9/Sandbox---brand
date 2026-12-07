@@ -1,0 +1,49 @@
+file_no	batch	brands	asin_min	rows	note
+55	W01	Lukzer	20	206	capped alone at min 1
+56	W01	Callas	1	58	
+57	W01	Ergo throne	1	21	
+58	W01	CELLBELL, DROGO	1	245	
+59	W01	Da URBAN, KAM'S LIEU, GIGLICK	1	323	
+60	W01	Biggie Bean Bag	20	32	capped alone at min 1
+61	W01	Mollismoons	1	38	
+62	W02	The Attic, Woodilla	1	325	
+63	W02	FURNIFOX	1	179	
+64	W02	UHUD CRAFTS, Spacecrafts	1	94	
+65	W02	Streetup India, Maharaja, MPL MANGO	1	341	
+66	W02	Amazon Brand - Jam & Honey	20	286	capped alone at min 1
+67	W02	Sunderlook	1	76	
+68	W03	R for Rabbit	20	383	capped alone at min 1
+69	W03	ABOUT SPACE	1	130	
+70	W03	FROVA	1	12	
+71	W03	Happer	1	15	
+72	W03	HOUZA, TEX-RO, Rasvesh	1	473	
+73	W03	DECOWORLD, Privesh	1	52	
+74	W04	DEVOKO, Livzing	1	283	
+75	W04	SleepyCat	1	494	
+76	W04	Havai, COSTAR	1	150	
+77	W04	Rosekm, HINISO, raydrop, Beco, FORTUNE	1	302	
+78	W05	Odomos, DND, WRYER, Kensizer	1	100	
+79	W06	LG	1	276	
+80	W07	Bajaj	1	421	
+81	W08	IFB	1	127	
+82	W09	Symphony	1	56	
+83	W10	Kenstar	1	84	
+84	W11	Midea	1	34	
+85	W12	The Sleep Company	1	349	
+86	W13	Kurl-On	20	46	capped alone at min 1
+87	W14	Centuary Mattresses	1	200	
+88	W15	Harpic	1	90	
+89	W16	Surf Excel	1	55	
+90	W17	ARIEL	20	176	capped alone at min 1
+91	W18	Tide	1	63	
+92	W19	Comfort	1	55	
+93	W20	Finish	1	87	
+94	W21	Good Knight	1	38	
+95	W22	All Out	1	27	
+96	W23	HIT	1	23	
+97	W24	Mortein	1	18	
+98	W03	Plantex Rs 0-250	20	22	Plantex capped even at min 20 -> price bands
+99	W03	Plantex Rs 250-499	20	210	Plantex capped even at min 20 -> price bands
+100	W03	Plantex Rs 499-999	20	342	Plantex capped even at min 20 -> price bands
+101	W03	Plantex Rs 999-1999	20	192	Plantex capped even at min 20 -> price bands
+102	W03	Plantex Rs 1999+	20	142	Plantex capped even at min 20 -> price bands
