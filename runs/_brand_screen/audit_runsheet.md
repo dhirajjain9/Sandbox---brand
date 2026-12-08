@@ -9,7 +9,7 @@ brand's full screen; this run fills what only a browser can: star splits and rev
 Meta ads (5d), Instagram (6d-6f), the brand's website (9e, 10c, 10d, 12d), Cerebro (3c, 5a) and branded search (6a).
 
 Order: A01-A10 first (Philips, Wakefit, Sujata = FIT in the bulk screen; Prestige, Havells, MILTON, atomberg,
-Nilkamal, La Opala, DesiDiya = NO FIT): enough for a first read of the model. Then A11-A33. About 45 minutes a brand.
+Nilkamal, La Opala, DesiDiya = NO FIT): enough for a first read of the model. Then A11-A33. About 90 minutes a brand (10 heroes), as in a full screen.
 
 ---
 
@@ -19,9 +19,9 @@ account or Helium 10 settings; do not add anything to Helium 10 trackers or list
 is not shown, write "not shown". If a site needs a login you do not have, payment or an upgrade, or Helium 10 shows
 a usage limit, skip that part and say so. Marketplace: **Amazon India (.in)**.
 
-For each row of `audit_shortlist.csv`, in order (columns: no, brand, hero_asins = up to 3 ASINs, keyword):
+For each row of `audit_shortlist.csv`, in order (columns: no, brand, hero_asins = up to 10 hero ASINs, the full screen's count, covering every category with 10%+ of the brand's sales, keyword):
 
-## Part 1: Amazon.in star splits and reviews (about 15 minutes)
+## Part 1: Amazon.in star splits and reviews (about 50 minutes)
 
 For each ASIN in `hero_asins`, open `https://www.amazon.in/dp/<ASIN>`:
 1. **Star split:** total ratings, average rating, % for 5, 4, 3, 2, 1 star. If several products share one rating pool,

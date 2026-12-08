@@ -371,6 +371,7 @@ def main():
     sub2cat = {s: (c, sc) for sc, cats in TREE.items() for c, subs in cats.items() for s in subs}
     recs = []
     for key, meta in u.iterrows():
+        spread = {}
         g = d[d.key == key]
         v = brand_inputs(g, refs) if len(g) and g.rev.sum() > 0 else {}
         if len(g):
@@ -379,7 +380,7 @@ def main():
             v["qc_amazon_price_gap"] = qx.at[key, "11d"]
         if key in qx.index:
             v.update({k: x for k, x in qx.loc[key].items() if pd.notna(x) and k in ("5c",)})  # 11d kept as a column only: pack sizes differ, too noisy to score
-        if key in hk.index:
+        if key in hk.index and hk.at[key, "hero_rev_coverage"] >= 0.9:  # only once (nearly) all its heroes are fetched
             v.update({k: hk.at[key, k] for k in ("3b", "4a", "10a", "10b", "10f") if k in hk and pd.notna(hk.at[key, k])})
         q = qc.loc[key] if key in qc.index else None
         amz = g.rev.sum() / 1e5 if len(g) else 0.0
@@ -394,9 +395,17 @@ def main():
         sub = g.groupby("sub_category").rev.sum().sort_values(ascending=False) if len(g) else pd.Series(dtype=float)
         top_sub = sub.index[0] if len(sub) else None
         cat, sup = sub2cat.get(top_sub, (None, None))
+        # the score covers the whole brand (every home listing, every category); show where its sales sit
+        cmix = sub.groupby(sub.index.map(lambda x: sub2cat.get(x, (None,))[0])).sum().sort_values(ascending=False) if len(sub) else sub
+        cmix = cmix / cmix.sum() if len(cmix) and cmix.sum() > 0 else cmix
+        smix = sub / sub.sum() if len(sub) and sub.sum() > 0 else sub
+        spread = {"categories_10pct": int((cmix >= 0.10).sum()), "sub_categories_10pct": int((smix >= 0.10).sum()),
+                  "super_categories": int(len({sub2cat.get(x, (None, None))[1] for x in sub.index} - {None})),
+                  "categories_list": "|".join(c for c, x in cmix.items() if x >= 0.10 and c),
+                  "category_mix": "; ".join(f"{c} {x:.0%}" for c, x in cmix.head(4).items() if x >= 0.02)}
         recs.append({"key": key, **meta.to_dict(), "amazon_lakh_month": round(amz, 2), "qcom_lakh_month": round(qcl, 2),
                      "listings": len(g), "families": g.family.nunique() if len(g) else 0, "top_sub_category": top_sub,
-                     "category": cat, "super_category": sup, **{f"in_{k}": x for k, x in v.items()}, **s})
+                     "category": cat, "super_category": sup, **spread, **{f"in_{k}": x for k, x in v.items()}, **s})
     r = pd.DataFrame(recs)
     r["total_lakh_month"] = r.amazon_lakh_month + r.qcom_lakh_month
     r = r.sort_values("total_lakh_month", ascending=False)

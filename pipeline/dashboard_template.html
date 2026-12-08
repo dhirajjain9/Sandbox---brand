@@ -1654,15 +1654,16 @@ async function scores() {
   const est = new Set(["Established", "Listed", "Roll-up"]);
   const draw = () => {
     const q = scfil.q.toLowerCase();
-    let L = all.filter(r => (!scfil.tag || (scfil.tag === "__est" ? est.has(r.tag) : r.tag === scfil.tag)) && (!scfil.sup || r.super_category === scfil.sup)
-      && (!scfil.cat || r.category === scfil.cat) && (!scfil.verdict || r.verdict === scfil.verdict) && (!q || String(r.brand).toLowerCase().includes(q)));
+    const C2S = Object.fromEntries(all.filter(r => r.category).map(r => [r.category, r.super_category]));  // a brand counts in every category with 10%+ of its sales
+    let L = all.filter(r => (!scfil.tag || (scfil.tag === "__est" ? est.has(r.tag) : r.tag === scfil.tag)) && (!scfil.sup || r.super_category === scfil.sup || String(r.categories_list || "").split("|").some(c => C2S[c] === scfil.sup))
+      && (!scfil.cat || r.category === scfil.cat || String(r.categories_list || "").split("|").includes(scfil.cat)) && (!scfil.verdict || r.verdict === scfil.verdict) && (!q || String(r.brand).toLowerCase().includes(q)));
     const tot = r => (r.amazon_lakh_month || 0) + (r.qcom_lakh_month || 0);
     L.sort((a, b) => scfil.sort === "avg" ? (b.average_score ?? -1) - (a.average_score ?? -1) : scfil.sort === "met" ? b.checks_met - a.checks_met || (b.average_score ?? -1) - (a.average_score ?? -1)
       : scfil.sort === "name" ? String(a.brand).localeCompare(String(b.brand)) : tot(b) - tot(a));
     document.getElementById("ctbl").innerHTML = `<p class="small muted" style="margin:16px 0 0">${L.length.toLocaleString("en-IN")} brands · ${L.filter(r => r.verdict === "FIT").length} FIT</p>
       <div class="tbl-wrap"><table><thead><tr><th>Brand</th><th>Category</th><th class="num">Amazon<br><span class="fine">a month</span></th><th class="num">Quick comm.<br><span class="fine">a month</span></th>${C.map((c, i) => `<th class="num">${SCSHORT[i]}${i === 3 || i === 4 ? '<br><span class="fine">gate</span>' : ""}</th>`).join("")}<th class="num">Met</th><th>Verdict</th><th class="num">Coverage</th></tr></thead>
       <tbody>${L.slice(0, scfil.n).map(r => `<tr><td><b>${esc(r.brand)}</b> ${tagp(r.tag)}<span class="fine note">${esc(r.tag_detail || "")}</span></td>
-        <td class="small">${esc(r.category || "")}<span class="fine note">${esc(r.top_sub_category || "")}</span></td>
+        <td class="small">${r.categories_10pct > 1 ? `<b>${r.categories_10pct} categories</b><span class="fine note">${esc(r.category_mix || "")}</span>` : `${esc(r.category || "")}<span class="fine note">${esc(r.top_sub_category || "")}</span>`}</td>
         <td class="num small">${lk(r.amazon_lakh_month)}<span class="fine note">${r.listings ? r.listings + " listings" : ""}</span></td><td class="num small">${lk(r.qcom_lakh_month)}</td>
         ${C.map(c => `<td class="num">${sv(r[c])}</td>`).join("")}<td class="num">${r.checks_met}/${r.checks_scored}</td><td>${vp(r.verdict)}</td><td class="num small">${r.coverage == null ? "—" : Math.round(r.coverage * 100) + "%"}</td></tr>`).join("")}</tbody></table></div>
       ${L.length > scfil.n ? `<p style="margin-top:14px"><a href="#" id="cmore">Show all ${L.length.toLocaleString("en-IN")} ›</a></p>` : ""}`;

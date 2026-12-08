@@ -6,8 +6,8 @@
     python -m pipeline.keepa_hero harvest         # copy raw Keepa responses from agent transcripts into DIR
     python -m pipeline.keepa_hero metrics         # -> runs/_keepa/hero_metrics.csv (per ASIN) + hero_brand_metrics.csv
 
-Queue: every brand in runs/_brand_screen/brand_scores.csv with Amazon home listings; its top 3 families by revenue,
-each family's biggest ASIN. Ordered round-robin (every brand's hero #1, then #2, then #3) and within a round by
+Queue: every brand in runs/_brand_screen/brand_scores.csv with Amazon home listings; up to 10 hero families (the full
+screen's count) covering every category with 10%+ of its home revenue (see build_queue), each family's biggest ASIN. Ordered round-robin (every brand's hero #1, then #2, then #3) and within a round by
 tag (Target, Established, Listed, Roll-up, Amazon private label, Not on our lists), then by revenue, so stopping
 early still leaves each brand's top hero.
 Fetch: Keepa get_price_history, domain in, days 400, dataTypes SALES, CATEGORY_SALES_RANKS, NEW, LISTPRICE,
@@ -20,7 +20,7 @@ Metric definitions are the full screen's hero-history rules (pipeline/h10_histor
   10a = 1 - median price (NEW) / list price, last 90 days
   10b = days a month with price at or below 90% of the 12-month median price
   10f = median rank on non-deal days / median rank on deal days (5+ deal days, else blank)
-Brand value = revenue-weighted mean over its fetched heroes (4a, 10b: plain mean; 3b, 10f: median).
+Brand value = over its fetched heroes, weighted by family revenue (3b, 10f: weighted median; others weighted mean).
 """
 import glob
 import json
@@ -86,21 +86,55 @@ def done():
     return {os.path.basename(f)[:-5] for f in glob.glob(f"{DIR}/*.json")}
 
 
+MATERIAL = 0.10   # a category holding 10%+ of the brand's home revenue gets its own hero
+MAX_HEROES = 10
+
+
 def build_queue():
+    """Heroes cover the whole brand (user, 8 Dec: score a brand overall, not within one sub-category): the biggest family
+    of every tree category with 10%+ of the brand's home revenue, then the biggest remaining families, up to 10 (the full screen's hero count).
+    Hero #1 = the brand's biggest family. Audit brands (runs/_brand_screen/audit_shortlist.csv) are queued first."""
     from pipeline.brand_screen_bulk import products
+    from pipeline.category_tree import TREE
+    sub2cat = {s: c for sc, cats in TREE.items() for c, subs in cats.items() for s in subs}
     r = pd.read_csv("runs/_brand_screen/brand_scores.csv")
     r = r[r.amazon_lakh_month > 0][["key", "brand", "tag", "amazon_lakh_month"]]
     d = products()
-    d = d[d.key.isin(r.key) & (d.rev > 0)]
-    fam = d.groupby(["key", "family"]).rev.sum().rename("fam_rev").reset_index()
-    fam["hero"] = fam.groupby("key").fam_rev.rank(ascending=False, method="first").astype(int)
-    fam = fam[fam.hero <= 3]
+    d = d[d.key.isin(r.key) & (d.rev > 0)].copy()
+    d["cat"] = d.sub_category.map(sub2cat)
+    fam = d.groupby(["key", "family"]).agg(fam_rev=("rev", "sum")).reset_index()
+    fcat = d.groupby(["key", "family", "cat"]).rev.sum().reset_index().sort_values("rev").drop_duplicates(["key", "family"], keep="last")
+    fam = fam.merge(fcat[["key", "family", "cat"]], on=["key", "family"], how="left")
+    picks = []
+    for k, f in fam.sort_values("fam_rev", ascending=False).groupby("key", sort=False):
+        cs = f.dropna(subset=["cat"]).groupby("cat").fam_rev.sum()
+        cs = cs / cs.sum() if cs.sum() > 0 else cs
+        sel = [f.index[0]]
+        for c in cs[cs >= MATERIAL].sort_values(ascending=False).index:
+            top = f[f.cat == c].index[0]
+            if top not in sel:
+                sel.append(top)
+        n = MAX_HEROES
+        for ix in f.index:
+            if len(sel) >= n:
+                break
+            if ix not in sel:
+                sel.append(ix)
+        sel = sel[:n]
+        fk = f.loc[sel].copy()
+        fk["hero"] = range(1, len(fk) + 1)
+        fk["cat_share"] = fk.cat.map(cs)
+        picks.append(fk)
+    fam = pd.concat(picks)
     best = d.sort_values(["detail", "rev"], ascending=False).drop_duplicates("family")[["family", "ASIN", "Title", "Price", "rev",
                                                                                        "Subcategory", "sub_category"]]
     q = fam.merge(best, on="family").merge(r, on="key")
     q["tag_order"] = q.tag.map({t: i for i, t in enumerate(TAGS)}).fillna(len(TAGS))
-    q = q.sort_values(["hero", "tag_order", "amazon_lakh_month"], ascending=[True, True, False]).drop_duplicates("ASIN")
-    q = q[["key", "brand", "tag", "hero", "ASIN", "Title", "Price", "rev", "fam_rev", "Subcategory", "sub_category", "amazon_lakh_month"]]
+    au = pd.read_csv("runs/_brand_screen/audit_shortlist.csv").key if os.path.exists("runs/_brand_screen/audit_shortlist.csv") else []
+    q["audit"] = (~q.key.isin(au)).astype(int)
+    q = q.sort_values(["audit", "hero", "tag_order", "amazon_lakh_month"], ascending=[True, True, True, False]).drop_duplicates("ASIN")
+    q = q[["key", "brand", "tag", "hero", "ASIN", "Title", "Price", "rev", "fam_rev", "cat", "cat_share", "Subcategory", "sub_category",
+           "amazon_lakh_month"]]
     q.to_csv(QUEUE, index=False)
     print(f"{len(q)} hero ASINs for {q.key.nunique()} brands:", q.groupby("hero").size().to_dict())
 
@@ -187,22 +221,30 @@ def metrics():
     m = q.merge(pd.DataFrame(rows), on="ASIN")
     m.to_csv("runs/_keepa/hero_metrics.csv", index=False)
 
+    def wmed(x, w):
+        o = np.argsort(x.values)
+        x, w = x.values[o], w.values[o]
+        return x[np.searchsorted(np.cumsum(w), w.sum() / 2)]
+
     def agg(g):
-        w = g.fam_rev
+        """brand value over all its heroes, each weighted by its family's revenue (heroes span the brand's categories)"""
         o = {}
-        for k in ("10a",):
-            x = g[k].notna()
-            o[k] = np.average(g[k][x], weights=w[x]) if x.any() and w[x].sum() > 0 else np.nan
-        for k in ("4a", "10b"):
-            o[k] = g[k].mean()
-        for k in ("3b", "10f"):
-            o[k] = g[k].median()
+        for k in ("3b", "4a", "10a", "10b", "10f"):
+            x = g[k].notna() & (g.fam_rev > 0)
+            if not x.any():
+                o[k] = np.nan
+            elif k in ("3b", "10f"):  # ratios with long tails: weighted median
+                o[k] = wmed(g[k][x], g.fam_rev[x])
+            else:
+                o[k] = np.average(g[k][x], weights=g.fam_rev[x])
         o["heroes"] = len(g)
         return pd.Series(o)
     cols = [c for c in ("3b", "4a", "10a", "10b", "10f") if c not in m]
     for c in cols:
         m[c] = np.nan
     b = m.groupby("key").apply(agg)
+    # share of the brand's hero revenue fetched: the bulk screen uses a brand's Keepa inputs only once all heroes are in
+    b["hero_rev_coverage"] = (m.groupby("key").fam_rev.sum() / q.groupby("key").fam_rev.sum()).reindex(b.index)
     b.to_csv("runs/_keepa/hero_brand_metrics.csv")
     print(f"{len(m)} heroes, {len(b)} brands;", b.notna().sum().to_dict())
 

@@ -376,7 +376,7 @@ def screen_json():
     names = [n for n, _, _ in CHECKS]
     cols = ["key", "brand", "tag", "tag_detail", "super_category", "category", "top_sub_category", "amazon_lakh_month",
             "qcom_lakh_month", "listings", "families"] + names + ["checks_met", "checks_scored", "gates_met", "verdict",
-            "average_score", "coverage"]
+            "average_score", "coverage", "categories_10pct", "categories_list", "category_mix"]
     rows = [[None if (isinstance(v, float) and np.isnan(v)) else (round(v, 3) if isinstance(v, float) else v)
              for v in rec] for rec in r[cols].itertuples(index=False)]
     am = r[r.amazon_lakh_month > 0]

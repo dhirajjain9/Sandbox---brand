@@ -165,6 +165,26 @@ runs/_brand_screen/cerebro_runsheet.md + cerebro_list.csv (one single-ASIN Cereb
 monthly allowance, stop at 5 left) and branded_search_runsheet.md + branded_keywords.csv (brand-name monthly search volume
 Dec 2024-Nov 2026 -> 6a = Sep-Nov 2026 / Sep-Nov 2025 - 1). Post-processing for C and D not written yet.
 
+## Brand scored as a whole + full evaluation in bulk (user, 8 Dec)
+
+- 'If a brand is present across different sub-categories, categories or super categories, give the brand an overall score':
+  the bulk screen already uses every home listing of a brand (category-relative inputs per leaf, weighted by the
+  brand's sales there). Added: hero families cover the whole brand (pipeline/keepa_hero.build_queue: the biggest family of
+  every tree category with 10%+ of the brand's home revenue, then the biggest others); Keepa hero inputs weighted by family
+  revenue (3b, 10f weighted median); brand_scores columns categories_10pct, categories_list, category_mix; the #/scores page
+  shows "N categories" with the mix and lists a brand under every category (and super-category) holding 10%+ of its sales.
+- 'Don't restrict to top 3 products, full evaluation even for bulk': heroes = up to 10 families per brand, the full
+  screen's count (runs/_keepa/hero_queue.csv: 9,380 ASINs for 1,081 brands; ~55 an hour on the Keepa API = ~7 days; the
+  33 audit brands first, then round-robin by hero rank). brand_screen_bulk uses a brand's Keepa inputs only once 90%+ of its
+  hero revenue is fetched (hero_rev_coverage), so brands are not scored on a partial set. Keepa via Chrome for speed:
+  runs/_keepa/viewer/keepa_viewer_runsheet.md (Product Viewer export, V001-V010 = heroes, V011-V038 = other listings to 95%
+  of revenue) -> 10a over every listing; Step 0 checks whether the website exports history (would replace the API job).
+- MODEL AUDIT (user, 8 Dec: vet the model on the biggest brands, tweak it if wrong): runs/_brand_screen/audit_shortlist.csv =
+  33 brands (top 10 by home sales + biggest brand in each of the 27 categories, established or not, + Lifelong, BERGNER,
+  Nestasia, EDT added by the user); Chrome run sheet audit_runsheet.md (reviews 9a/9b on 10 heroes, seller 9d, Meta 5d,
+  Instagram 6d-6f, website, Cerebro 3c/5a, branded search 6a; ~90 min a brand, A01-A10 first). First read (bulk): 3 of 29
+  leaders FIT; Demand Durability met by 21%, Pricing Power 28%, Qcomm 31%.
+
 ## Other conventions
 
 - Brand verdict is FIT / NO FIT (never "pass"); checks are Met / Not met; the two must-clear checks are Gates; bar 60.
