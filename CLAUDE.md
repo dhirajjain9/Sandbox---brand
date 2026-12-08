@@ -153,7 +153,7 @@ Craft; Established 3 incl. Kohler; Listed 1 Contigo; 42 not on our lists incl. W
 bulk FIT but full-screen NO FIT: Customer Quality 91 vs 44 (9a/9b) and Demand Durability 93 vs 56 (bulk has only 4b/4c).
 B RUNNING (8 Dec): Keepa hero history, `python -m pipeline.keepa_hero queue|next|status|metrics` (runs/_keepa/hero_queue.csv:
 3,115 ASINs = top 3 families' biggest ASIN for the 1,081 brands with Amazon, round-robin hero #1 first, Target first; raw
-data/raw/keepa/hero_history/, gitignored; 1 token each, ~55 an hour, hero #1 round ~20 hours, all ~57 hours; hourly
+data/raw/keepa/hero_history/, gitignored, written by `keepa_hero harvest` from the fetching agents' transcripts - agents never write the files, they retyped JSON and invented a point; 1 token each, ~55 an hour, hero #1 round ~20 hours, all ~57 hours; hourly
 scheduled task 'Keepa hero history batch' launches background agents and deletes itself when done) -> 3b, 4a, 10a,
 10b, 10f per brand (runs/_keepa/hero_brand_metrics.csv, read by brand_screen_bulk when present). 9d (seller feedback)
 needs Buy Box seller IDs: later. C and D are Chrome run sheets (lists from `python -m pipeline.bulk_gap_lists`):
