@@ -14,7 +14,7 @@ maxPointsPerSeries 100 (1 token), saved verbatim as data/raw/keepa/hero_history/
 Keepa refills 1 token a minute: about 55 an hour.
 
 Metric definitions are the full screen's hero-history rules (pipeline/h10_history_metrics.py), on Keepa series:
-  3b  = 1 - median main-category rank, last 30 days / median, same 30 days a year earlier
+  3b  = 1 - median rank, last 30 days / median, same 30 days a year earlier (one category with both windows, main first)
   4a  = months of the last 12 whose median sub-category rank (deepest category with a series) is 100 or better
   10a = 1 - median price (NEW) / list price, last 90 days
   10b = days a month with price at or below 90% of the 12-month median price
@@ -74,40 +74,50 @@ def daily(s, end):
     return s.reindex(s.index.union(idx)).ffill().reindex(idx)
 
 
-def asin_metrics(js):
-    end = pd.Timestamp("now", tz="UTC")
-    out = {}
-    rank = daily(series(js, "SALES"), end)
-    price = daily(series(js, "NEW"), end)
-    lp = daily(series(js, "LISTPRICE"), end)
-    if len(rank.dropna()):
-        now = rank[rank.index > end - pd.Timedelta(days=30)].median()
-        ya = rank[(rank.index > end - pd.Timedelta(days=395)) & (rank.index <= end - pd.Timedelta(days=365))].median()
-        if pd.notna(now) and pd.notna(ya) and ya > 0:
-            out["3b"] = 1 - now / ya
-    # sub-category rank: deepest non-main category with the longest series
-    cats = (js.get("series", {}).get("CATEGORY_SALES_RANKS") or {}).get("categories", [])
-    best = None
-    for c in cats:
-        if c.get("main"):
-            continue
+def cat_series(js, end):
+    """daily rank series per category (CATEGORY_SALES_RANKS), main first"""
+    out = []
+    for c in (js.get("series", {}).get("CATEGORY_SALES_RANKS") or {}).get("categories", []):
         p = pd.DataFrame(c.get("points", []))
         if p.empty or p.value.notna().sum() < 3:
             continue
-        if best is None or p.value.notna().sum() > best.value.notna().sum():
-            best = p
-    if best is not None:
-        sr = daily(pd.Series(best.value.values, index=pd.to_datetime(best.date)).astype(float), end)
-        sr = sr[sr.index > end - pd.Timedelta(days=365)]
-        m = sr.groupby(sr.index.to_period("M")).median().dropna()
-        out["4a"] = int((m <= 100).sum())
+        out.append((bool(c.get("main")), daily(pd.Series(p.value.values, index=pd.to_datetime(p.date)).astype(float), end)))
+    return sorted(out, key=lambda x: not x[0])
+
+
+def asin_metrics(js):
+    """Keepa's SALES series falls back to another category's rank when the main rank is missing, so ranks are read
+    per category: 3b and 10f from one category that has data in both windows (main first, else the most complete)."""
+    end = pd.Timestamp("now", tz="UTC")
+    out = {}
+    price = daily(series(js, "NEW"), end)
+    lp = daily(series(js, "LISTPRICE"), end)
+    cats = cat_series(js, end)
+    now_w = lambda r: r[r.index > end - pd.Timedelta(days=30)]
+    ya_w = lambda r: r[(r.index > end - pd.Timedelta(days=395)) & (r.index <= end - pd.Timedelta(days=365))]
+    both = [(m, r) for m, r in cats if now_w(r).notna().sum() >= 5 and ya_w(r).notna().sum() >= 5]
+    if both:
+        main = [r for m, r in both if m]
+        r = main[0] if main else max((r for _, r in both), key=lambda r: r.notna().sum())
+        out["3b"] = 1 - now_w(r).median() / ya_w(r).median()
+        out["3b_cat"] = "main" if main else "sub"
+    # 4a: the sub-category (non-main) series with the most points; months = last 12 complete calendar months
+    subs = [r for m, r in cats if not m]
+    if subs:
+        sr = max(subs, key=lambda r: r.notna().sum())
+        mon = sr.groupby(sr.index.tz_localize(None).to_period("M")).median()
+        last = pd.Period(end.tz_localize(None), "M") - 1
+        mon = mon[(mon.index > last - 12) & (mon.index <= last)].dropna()
+        if len(mon) >= 3:
+            out["4a"] = int((mon <= 100).sum())
     yr = price[price.index > end - pd.Timedelta(days=365)].dropna()
     if len(yr) >= 60:
         med = yr.median()
         deal = yr <= 0.9 * med
         out["10b"] = deal.sum() / 12
-        rk = rank.reindex(yr.index)
-        if deal.sum() >= 5 and rk[deal].notna().any() and rk[~deal].notna().any():
+        # rank for 10f: the category series with the most points over the year
+        rk = max((r.reindex(yr.index) for _, r in cats), key=lambda r: r.notna().sum(), default=None)
+        if rk is not None and deal.sum() >= 5 and rk[deal].notna().any() and rk[~deal].notna().any():
             out["10f"] = rk[~deal].median() / rk[deal].median()
     p90 = price[price.index > end - pd.Timedelta(days=90)].dropna()
     l90 = lp[lp.index > end - pd.Timedelta(days=90)].dropna()
