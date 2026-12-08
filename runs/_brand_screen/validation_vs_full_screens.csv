@@ -1,9 +1,9 @@
 brand,check,full_screen,bulk,full_met,bulk_met
-auradecor,SKU Spikiness,55.3,24.6,False,False
-auradecor,Demand Durability,75.0,56.5,True,False
+auradecor,SKU Spikiness,55.3,23.6,False,False
+auradecor,Demand Durability,75.0,63.7,True,True
 auradecor,Qcomm Traction,82.7,77.9,True,True
 auradecor,Customer Quality Signal,33.3,64.8,False,True
-auradecor,Pricing Power,41.2,40.0,False,False
+auradecor,Pricing Power,41.2,53.4,False,False
 auradecor,Concentration Risk,73.5,76.3,True,True
 cadlec,SKU Spikiness,65.8,62.1,True,True
 cadlec,Demand Durability,60.0,14.3,True,False
@@ -17,17 +17,17 @@ hokipo,Qcomm Traction,6.7,33.3,False,False
 hokipo,Customer Quality Signal,69.4,87.4,True,True
 hokipo,Pricing Power,89.1,84.0,True,True
 hokipo,Concentration Risk,71.3,73.6,True,True
-milton,SKU Spikiness,94.8,40.0,True,False
-milton,Demand Durability,69.7,52.6,True,False
+milton,SKU Spikiness,94.8,42.1,True,False
+milton,Demand Durability,69.7,67.2,True,True
 milton,Qcomm Traction,47.7,49.8,False,False
 milton,Customer Quality Signal,38.1,45.0,False,False
-milton,Pricing Power,55.2,57.6,False,False
+milton,Pricing Power,55.2,68.6,False,True
 milton,Concentration Risk,50.3,72.0,False,True
-desidiya,SKU Spikiness,87.8,91.8,True,True
-desidiya,Demand Durability,24.1,85.8,False,True
+desidiya,SKU Spikiness,87.8,94.4,True,True
+desidiya,Demand Durability,24.1,77.9,False,True
 desidiya,Qcomm Traction,82.1,82.1,True,True
 desidiya,Customer Quality Signal,47.4,29.8,False,False
-desidiya,Pricing Power,34.4,16.8,False,False
+desidiya,Pricing Power,34.4,24.9,False,False
 desidiya,Concentration Risk,95.8,95.1,True,True
 tekavo,SKU Spikiness,44.8,52.2,False,False
 tekavo,Demand Durability,55.6,93.3,False,True
