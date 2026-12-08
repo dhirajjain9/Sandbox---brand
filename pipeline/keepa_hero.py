@@ -3,6 +3,7 @@
     python -m pipeline.keepa_hero queue           # build runs/_keepa/hero_queue.csv from the bulk screen's product rows
     python -m pipeline.keepa_hero next [N]        # next N queued ASINs not yet saved (default 55)
     python -m pipeline.keepa_hero status
+    python -m pipeline.keepa_hero harvest         # copy raw Keepa responses from agent transcripts into DIR
     python -m pipeline.keepa_hero metrics         # -> runs/_keepa/hero_metrics.csv (per ASIN) + hero_brand_metrics.csv
 
 Queue: every brand in runs/_brand_screen/brand_scores.csv with Amazon home listings; its top 3 families by revenue,
@@ -32,6 +33,53 @@ import pandas as pd
 QUEUE = "runs/_keepa/hero_queue.csv"
 DIR = "data/raw/keepa/hero_history"
 TAGS = ["Target", "Established", "Listed", "Roll-up", "Amazon private label", "Not on our lists"]
+
+
+TRANSCRIPTS = os.path.expanduser("~/.claude/projects/*/*/subagents/*.jsonl")
+
+
+def harvest():
+    """Fetching agents only call get_price_history; their transcripts keep each tool result verbatim, so files are
+    written here from those results (agents retyping JSON added a point that Keepa never returned, 8 Dec).
+    Hero fetches are told apart from the earlier history job by the CATEGORY_SALES_RANKS series."""
+    os.makedirs(DIR, exist_ok=True)
+    got, changed = {}, 0
+    for f in sorted(glob.glob(TRANSCRIPTS), key=os.path.getmtime):
+        for line in open(f, errors="ignore"):
+            if '"apiTokens' not in line or "CATEGORY_SALES_RANKS" not in line:
+                continue
+            try:
+                e = json.loads(line)
+            except Exception:
+                continue
+            for b in (e.get("message") or {}).get("content") or []:
+                if not isinstance(b, dict) or b.get("type") != "tool_result":
+                    continue
+                c = b.get("content")
+                t = c if isinstance(c, str) else "".join(x.get("text", "") for x in c or [] if isinstance(x, dict))
+                try:
+                    js = json.loads(t)
+                except Exception:
+                    continue
+                if isinstance(js, dict) and js.get("asin") and js.get("rangeDays") == 400 and "CATEGORY_SALES_RANKS" in js.get("series", {}):
+                    got[js["asin"]] = t
+    strip = lambda js: {k: v for k, v in js.items() if k != "apiTokens"}
+    for a, t in got.items():
+        f = f"{DIR}/{a}.json"
+        if os.path.exists(f):
+            try:
+                same = strip(json.load(open(f))) == strip(json.loads(t))
+            except Exception:
+                same = False
+            changed += not same
+        open(f, "w").write(t)
+    print(f"{len(got)} hero responses found in transcripts; {changed} saved files differed and were replaced")
+    stub = lambda f: '"error"' in open(f).read(200)  # error stubs for ASINs Keepa has no data on are kept
+    bad = [os.path.basename(f)[:-5] for f in glob.glob(f"{DIR}/*.json") if os.path.basename(f)[:-5] not in got and not stub(f)]
+    for a in bad:
+        os.remove(f"{DIR}/{a}.json")
+    if bad:
+        print(f"{len(bad)} saved files had no transcript response and were removed (re-queued):", " ".join(bad))
 
 
 def done():
@@ -163,6 +211,8 @@ def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
     if cmd == "queue":
         return build_queue()
+    if cmd == "harvest":
+        return harvest()
     if cmd == "metrics":
         return metrics()
     q = pd.read_csv(QUEUE)
