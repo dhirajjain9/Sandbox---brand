@@ -405,6 +405,30 @@ def screen_json():
                            "rows": v.where(v.notna(), None).to_dict("records") if len(v) else []}}
 
 
+def screen_detail_json():
+    """Per-brand inputs + template + plain-language text for the #/scores "why" panel (loaded on first expand)."""
+    f = ROOT / "runs" / "_brand_screen" / "brand_scores.csv"
+    if not f.exists():
+        return None
+    import numpy as np
+    from pipeline.rescore import CHECKS
+    from pipeline import screen_explain as X
+    r = pd.read_csv(f)
+    t = pd.read_csv(ROOT / "pipeline" / "templates" / "screen_scoring_inputs.csv")
+    tpl = [{"id": x.id, "mid": x.mid, "dir": x.dir, "lo": x.floor, "hi": x.ceiling, "w": x.weight,
+            "label": X.INPUTS[x.id][0], "explain": X.INPUTS[x.id][1], "fmt": X.INPUTS[x.id][2],
+            "src": X.INPUTS[x.id][3], "tech": x.input} for x in t.itertuples()]
+    ids = [x["id"] for x in tpl if "in_" + x["id"] in r.columns]
+    brands = {}
+    for rec in r.itertuples(index=False):
+        d = rec._asdict()
+        vals = [None if pd.isna(d["in_" + i]) else round(float(d["in_" + i]), 6) for i in ids]
+        brands[d["key"]] = {"v": vals, "basis": None if pd.isna(d.get("in_growth_basis")) else d["in_growth_basis"]}
+    return {"ids": ids, "tpl": tpl, "modules": X.MODULES, "columns": X.COLUMNS,
+            "checks": [{"name": n, "w": w, "gate": mc == "Yes", "explain": X.CHECKS[n]} for n, w, mc in CHECKS],
+            "brands": brands}
+
+
 def main():
     data = [{**load(b), **customer_quality(b)} for b in BRANDS]
     changes = []
@@ -434,6 +458,8 @@ def main():
     if scj:
         (OUT / "screen.json").write_text(json.dumps(scj, ensure_ascii=False, separators=(",", ":")))
         print(f"wrote screen.json ({len(scj['rows']):,} brands scored)")
+        sd = screen_detail_json()
+        (OUT / "screen_detail.json").write_text(json.dumps(sd, ensure_ascii=False, separators=(",", ":")))
     tj = tree_json(cats)
     if tj:
         (OUT / "tree.json").write_text(json.dumps(tj, ensure_ascii=False, separators=(",", ":")))

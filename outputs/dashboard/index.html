@@ -471,6 +471,38 @@ footer { border-top: 1px solid var(--hair); margin-top: 72px; padding: 22px 0 90
   .stable td.c6 { grid-area: scr; text-align: right !important; }
 }
 .rtip.tap { pointer-events: auto; }
+/* #/scores: expandable "why" panel and header help */
+th[data-help] { cursor: help; text-decoration: underline dotted var(--ink-3); text-underline-offset: 3px; }
+tr.brow { cursor: pointer; } tr.brow:hover td { background: var(--tile); }
+tr.brow td:first-child b::before { content: "▸"; display: inline-block; width: 14px; color: var(--ink-3); transition: transform .15s; }
+tr.brow.open td:first-child b::before { transform: rotate(90deg); }
+tr.brow.open td { background: var(--tile); }
+tr.bdet > td, .freeze tbody tr.bdet > td:first-child { position: static; background: var(--bg-alt); box-shadow: none; padding: 18px 18px 22px !important; white-space: normal; }
+.bd-wrap { position: sticky; left: 18px; }
+.bd-why { font-size: 15px; line-height: 1.45; margin: 0 0 14px; max-width: 900px; }
+.bd-why b.ok { color: var(--good); } .bd-why b.no { color: var(--bad); }
+.bd-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.bd-card { background: var(--card); border: 1px solid var(--hair); border-radius: 14px; padding: 12px 14px; }
+.bd-card.fail { border-color: var(--bad); } .bd-card.pass { border-color: var(--good); }
+.bd-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.bd-head .nm { font-weight: 600; font-size: 15px; } .bd-head .sc { font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.bd-head .sc.ok { color: var(--good); } .bd-head .sc.no { color: var(--bad); }
+.bd-ex { color: var(--ink-2); font-size: 12.5px; line-height: 1.35; margin: 4px 0 8px; }
+.bd-bar { position: relative; height: 8px; background: var(--hair); border-radius: 4px; margin: 6px 0 10px; }
+.bd-bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 4px; background: var(--bad); }
+.bd-bar i.ok { background: var(--good); }
+.bd-bar u { position: absolute; left: 60%; top: -3px; bottom: -3px; width: 2px; background: var(--ink); text-decoration: none; }
+.bd-in { display: grid; grid-template-columns: 1fr auto 64px; gap: 3px 10px; align-items: center; font-size: 12.5px; padding: 4px 0; border-top: 1px solid var(--hair); }
+.bd-in .lb { cursor: help; } .bd-in .vl { font-variant-numeric: tabular-nums; text-align: right; color: var(--ink); }
+.bd-in .mb { height: 6px; background: var(--hair); border-radius: 3px; position: relative; }
+.bd-in .mb i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; background: var(--bad); } .bd-in .mb i.ok { background: var(--good); }
+.bd-miss { order: 9; color: var(--ink-3); font-size: 12px; line-height: 1.4; padding: 4px 0; border-top: 1px solid var(--hair); } .bd-miss .lb { cursor: help; text-decoration: underline dotted var(--ink-3); text-underline-offset: 2px; }
+.bd-in.miss { color: var(--ink-3); } .bd-in.miss .vl { color: var(--ink-3); font-size: 11.5px; }
+.bd-mod { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--ink-3); margin: 8px 0 2px; }
+.bd-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-top: 12px; }
+.bd-list { margin: 4px 0 0; padding-left: 18px; font-size: 13px; line-height: 1.45; } .bd-list li { margin: 2px 0; }
+.bd-mix { display: grid; grid-template-columns: 150px 1fr 40px; gap: 4px 8px; align-items: center; font-size: 12.5px; }
+.bd-mix span.b { height: 8px; border-radius: 4px; background: var(--accent); }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 </head>
@@ -1429,7 +1461,7 @@ function rtipShow(el, txt) {
 }
 const rtipHide = () => { if (rtip) { rtip.hidden = true; rtip.dataset.for = ""; } };
 const TOUCH = () => matchMedia("(hover: none)").matches;
-document.addEventListener("click", e => { if (TOUCH() && rtip && !rtip.hidden && !e.target.closest("[data-why]")) rtipHide(); });
+document.addEventListener("click", e => { if (TOUCH() && rtip && !rtip.hidden && !e.target.closest("[data-why],[data-help],[data-ex]")) rtipHide(); });
 addEventListener("hashchange", rtipHide);
 async function radar() {
   app.innerHTML = `<section class="hero wrap"><p class="eyebrow">Radar</p><h1 class="headline">Where to hunt.</h1></section><div class="wrap"><p class="muted">Loading…</p></div>`;
@@ -1604,6 +1636,83 @@ async function overview() {
 let SCJ = null;
 const scfil = { q: "", tag: "", sup: "", cat: "", verdict: "", sort: "size", n: 150 };
 const SCSHORT = ["SKU spikiness", "Durability", "Quick comm.", "Customer quality", "Pricing power", "Concentration"];
+let SCD = null; const scOpen = new Set();
+async function scLoad() {
+  if (!SCD) { try { SCD = await (await fetch("screen_detail.json", { cache: "no-cache" })).json(); } catch (e) { SCD = { tpl: [], ids: [], brands: {}, checks: [], modules: {}, columns: {} }; } }
+  return SCD;
+}
+function scFmt(v, f) {
+  if (v == null) return "—";
+  const sg = x => (x > 0 ? "+" : x < 0 ? "−" : "") + Math.abs(x);
+  switch (f) {
+    case "pct": return Math.round(v * 100) + "%";
+    case "pp": return sg(Math.round(v * 100)) + " pts";
+    case "mo": return Math.round(v) + " months";
+    case "x": return v.toFixed(2) + "×";
+    case "st": return sg(+v.toFixed(2)) + " ★";
+    case "rank": return "#" + Math.round(v);
+    case "k": return Math.round(v).toLocaleString("en-IN");
+    case "rs": return "₹" + Math.round(v);
+    default: return Number.isInteger(v) ? String(v) : v.toFixed(1);
+  }
+}
+async function scDetail(tr, r, C) {
+  const D = await scLoad();
+  const old = tr.nextElementSibling; if (old && old.classList.contains("bdet")) old.remove();
+  tr.classList.add("open");
+  const b = D.brands[r.key] || { v: [] }, val = Object.fromEntries(D.ids.map((id, i) => [id, b.v[i]]));
+  const sc = t => { const v = val[t.id]; if (v == null) return null; const x = t.dir === "H" ? (v - t.lo) / (t.hi - t.lo) : (t.hi - v) / (t.hi - t.lo); return Math.max(0, Math.min(100, x * 100)); };
+  const T = D.tpl.map(t => ({ ...t, v: val[t.id], s: sc(t) }));
+  const mod = m => { const a = T.filter(t => t.mid === m && t.s != null), w = a.reduce((x, t) => x + t.w, 0); return w ? a.reduce((x, t) => x + t.s * t.w, 0) / w : null; };
+  // each input's pull on each check: its share of the check's weight among what was measured
+  const pulls = [];
+  const cards = D.checks.map(ck => {
+    const ms = Object.keys(ck.w), avail = ms.filter(m => mod(m) != null), cw = avail.reduce((x, m) => x + ck.w[m], 0);
+    const s = r[ck.name];
+    for (const m of avail) { const a = T.filter(t => t.mid === m && t.s != null), w = a.reduce((x, t) => x + t.w, 0); a.forEach(t => pulls.push({ ck: ck.name, t, eff: ck.w[m] / cw * t.w / w })); }
+    const rows = ms.map(m => `<div class="bd-mod">${esc(D.modules[m] || m)}${mod(m) == null ? "" : " · " + Math.round(mod(m))}</div>` + T.filter(t => t.mid === m && t.s != null).map(t => `<div class="bd-in"><span class="lb" data-ex="${esc(t.label + "\n" + t.explain + "\nScores 0 at " + scFmt(t.dir === "H" ? t.lo : t.hi, t.fmt) + ", 100 at " + scFmt(t.dir === "H" ? t.hi : t.lo, t.fmt) + ". This brand: " + scFmt(t.v, t.fmt) + " → " + Math.round(t.s) + ".")}">${esc(t.label)}</span><span class="vl">${scFmt(t.v, t.fmt)}</span><span class="mb" title="${Math.round(t.s)}"><i class="${t.s >= 60 ? "ok" : ""}" style="width:${Math.max(3, t.s)}%"></i></span></div>`).join("") + (() => { const miss = T.filter(t => t.mid === m && t.s == null); return miss.length ? `<div class="bd-miss">Not yet measured: ${miss.map(t => `<span class="lb" data-ex="${esc(t.label + "\n" + t.explain + "\nComes from: " + (t.src || "a full screen") + ".")}">${esc(t.label)}</span>`).join(", ")}</div>` : ""; })()).join("");
+    return `<div class="bd-card ${s == null ? "" : s >= 60 ? "pass" : "fail"}"><div class="bd-head"><span class="nm">${esc(ck.name)}${ck.gate ? ' <span class="fine">· gate</span>' : ""}</span><span class="sc ${s >= 60 ? "ok" : "no"}">${s == null ? "—" : Math.round(s)}</span></div>
+      <div class="bd-bar"><i class="${s >= 60 ? "ok" : ""}" style="width:${s == null ? 0 : Math.max(2, s)}%"></i><u title="60 = met"></u></div>
+      <p class="bd-ex">${esc(ck.explain)}</p>${rows}</div>`;
+  }).join("");
+  // the plain verdict
+  const gates = D.checks.filter(c => c.gate), failG = gates.filter(c => r[c.name] != null && r[c.name] < 60), noG = gates.filter(c => r[c.name] == null);
+  const met = D.checks.filter(c => r[c.name] >= 60);
+  let why;
+  if (r.verdict === "FIT") why = `<b class="ok">FIT.</b> Clears both gates (${gates.map(c => `${esc(c.name)} ${Math.round(r[c.name])}`).join(", ")}) and meets ${met.length} of 6 checks (needs 4): ${met.map(c => esc(c.name)).join(", ")}.`;
+  else if (r.verdict === "No Amazon data") why = `<b class="no">Not scored.</b> No Amazon home listings, so the ${noG.map(c => esc(c.name)).join(" and ")} gate cannot be measured.`;
+  else {
+    const p = [];
+    if (failG.length) p.push(`fails the ${failG.map(c => `<b>${esc(c.name)}</b> gate (${Math.round(r[c.name])}, needs 60)`).join(" and the ")}`);
+    if (met.length < 4) p.push(`meets only ${met.length} of 6 checks (needs 4)`);
+    why = `<b class="no">NO FIT</b> because it ${p.join(" and ")}.` + (met.length ? ` Strong on ${met.map(c => esc(c.name)).join(", ")}.` : "");
+  }
+  // what would move it: the measured inputs dragging failed checks furthest below 60, and the strongest ones
+  const failed = new Set(D.checks.filter(c => r[c.name] != null && r[c.name] < 60).map(c => c.name));
+  const seen = new Set();
+  const drag = pulls.filter(p => failed.has(p.ck) && p.t.s < 60).map(p => ({ ...p, d: p.eff * (60 - p.t.s) })).sort((a, b) => b.d - a.d).filter(p => !seen.has(p.t.id) && seen.add(p.t.id)).slice(0, 5);
+  const seen2 = new Set();
+  const lift = pulls.filter(p => p.t.s >= 60).map(p => ({ ...p, d: p.eff * p.t.s })).sort((a, b) => b.d - a.d).filter(p => !seen2.has(p.t.id) && seen2.add(p.t.id)).slice(0, 5);
+  const li = p => `<li><b>${esc(p.t.label)}</b>: ${scFmt(p.t.v, p.t.fmt)} <span class="fine">(score ${Math.round(p.t.s)}, ${esc(p.ck)})</span> — ${esc(p.t.explain)}</li>`;
+  const missW = T.filter(t => t.s == null).reduce((x, t) => x + t.w, 0), totW = T.reduce((x, t) => x + t.w, 0);
+  const mix = String(r.category_mix || "").split("; ").filter(Boolean).map(x => { const m = x.match(/^(.*) (\d+)%$/); return m ? [m[1], +m[2]] : null; }).filter(Boolean);
+  const det = document.createElement("tr"); det.className = "bdet";
+  det.innerHTML = `<td colspan="${tr.children.length}"><div class="bd-wrap" style="width:${Math.max(300, tr.closest(".tbl-wrap").clientWidth - 40)}px">
+    <p class="bd-why">${why}</p>
+    <div class="bd-grid">${cards}</div>
+    <div class="bd-cols">
+      <div class="bd-card"><div class="nm"><b>What holds it back</b></div>${drag.length ? `<ul class="bd-list">${drag.map(li).join("")}</ul>` : '<p class="bd-ex">Nothing: every scored check is met.</p>'}</div>
+      <div class="bd-card"><div class="nm"><b>What works for it</b></div>${lift.length ? `<ul class="bd-list">${lift.map(li).join("")}</ul>` : '<p class="bd-ex">No measured input scores 60 or more.</p>'}</div>
+      <div class="bd-card"><div class="nm"><b>Where it sells</b></div>${mix.length ? `<div class="bd-mix" style="margin-top:8px">${mix.map(([c, x]) => `<span>${esc(c)}</span><span class="b" style="width:${x}%"></span><span class="fine">${x}%</span>`).join("")}</div>` : `<p class="bd-ex">${esc(r.category || "No Amazon home sales in our pulls")}</p>`}
+        <p class="bd-ex" style="margin-top:10px">Scored as one brand across all its categories. Growth read ${b.basis === "90-day proxy" ? "from the 90-day sales trend (too little year-on-year history)" : "year on year"}. Coverage ${Math.round((r.coverage || 0) * 100)}%: ${Math.round(missW / totW * 100)}% of the model's weight is not yet measured for it (grey rows), so a full screen can still move the verdict.</p></div>
+    </div></div></td>`;
+  tr.after(det);
+  det.querySelectorAll("[data-ex]").forEach(el => {
+    el.onmouseenter = () => { if (!TOUCH()) rtipShow(el, el.dataset.ex); };
+    el.onmouseleave = () => { if (!TOUCH()) rtipHide(); };
+    el.onclick = e => { e.stopPropagation(); if (TOUCH()) rtipShow(el, el.dataset.ex); };
+  });
+}
 async function scores() {
   app.innerHTML = `<section class="hero wrap"><p class="eyebrow">Brand Fit Screen</p><h1 class="headline">Every brand, scored.</h1></section><div class="wrap"><p class="muted">Loading…</p></div>`;
   if (!SCJ) { try { const j = await (await fetch("screen.json", { cache: "no-cache" })).json(); SCJ = j; SCJ.list = j.rows.map(r => Object.fromEntries(j.cols.map((c, i) => [c, r[i]]))); } catch (e) { SCJ = null; } }
@@ -1661,14 +1770,32 @@ async function scores() {
     L.sort((a, b) => scfil.sort === "avg" ? (b.average_score ?? -1) - (a.average_score ?? -1) : scfil.sort === "met" ? b.checks_met - a.checks_met || (b.average_score ?? -1) - (a.average_score ?? -1)
       : scfil.sort === "name" ? String(a.brand).localeCompare(String(b.brand)) : tot(b) - tot(a));
     document.getElementById("ctbl").innerHTML = `<p class="small muted" style="margin:16px 0 0">${L.length.toLocaleString("en-IN")} brands · ${L.filter(r => r.verdict === "FIT").length} FIT</p>
-      <div class="tbl-wrap"><table><thead><tr><th>Brand</th><th>Category</th><th class="num">Amazon<br><span class="fine">a month</span></th><th class="num">Quick comm.<br><span class="fine">a month</span></th>${C.map((c, i) => `<th class="num">${SCSHORT[i]}${i === 3 || i === 4 ? '<br><span class="fine">gate</span>' : ""}</th>`).join("")}<th class="num">Met</th><th>Verdict</th><th class="num">Coverage</th></tr></thead>
-      <tbody>${L.slice(0, scfil.n).map(r => `<tr><td><b>${esc(r.brand)}</b> ${tagp(r.tag)}<span class="fine note">${esc(r.tag_detail || "")}</span></td>
+      <div class="tbl-wrap"><table id="cfind"><thead><tr><th data-help="Brand">Brand</th><th data-help="Category">Category</th><th class="num" data-help="Amazon">Amazon<br><span class="fine">a month</span></th><th class="num" data-help="Quick comm.">Quick comm.<br><span class="fine">a month</span></th>${C.map((c, i) => `<th class="num" data-help="${esc(c)}">${SCSHORT[i]}${i === 3 || i === 4 ? '<br><span class="fine">gate</span>' : ""}</th>`).join("")}<th class="num" data-help="Met">Met</th><th data-help="Verdict">Verdict</th><th class="num" data-help="Coverage">Coverage</th></tr></thead>
+      <tbody>${L.slice(0, scfil.n).map(r => `<tr class="brow" data-key="${esc(r.key)}" title="Click for why"><td><b>${esc(r.brand)}</b> ${tagp(r.tag)}<span class="fine note">${esc(r.tag_detail || "")}</span></td>
         <td class="small">${r.categories_10pct > 1 ? `<b>${r.categories_10pct} categories</b><span class="fine note">${esc(r.category_mix || "")}</span>` : `${esc(r.category || "")}<span class="fine note">${esc(r.top_sub_category || "")}</span>`}</td>
         <td class="num small">${lk(r.amazon_lakh_month)}<span class="fine note">${r.listings ? r.listings + " listings" : ""}</span></td><td class="num small">${lk(r.qcom_lakh_month)}</td>
         ${C.map(c => `<td class="num">${sv(r[c])}</td>`).join("")}<td class="num">${r.checks_met}/${r.checks_scored}</td><td>${vp(r.verdict)}</td><td class="num small">${r.coverage == null ? "—" : Math.round(r.coverage * 100) + "%"}</td></tr>`).join("")}</tbody></table></div>
       ${L.length > scfil.n ? `<p style="margin-top:14px"><a href="#" id="cmore">Show all ${L.length.toLocaleString("en-IN")} ›</a></p>` : ""}`;
     const m = document.getElementById("cmore"); if (m) m.onclick = e => { e.preventDefault(); scfil.n = 1e6; draw(); };
+    const tb = document.getElementById("cfind");
+    tb.onclick = async e => {
+      const tr = e.target.closest("tr.brow"); if (!tr) return;
+      const nx = tr.nextElementSibling;
+      if (nx && nx.classList.contains("bdet")) { nx.remove(); tr.classList.remove("open"); scOpen.delete(tr.dataset.key); return; }
+      scOpen.add(tr.dataset.key); await scDetail(tr, all.find(r => r.key === tr.dataset.key), C);
+    };
+    tb.querySelectorAll("tr.brow").forEach(tr => { if (scOpen.has(tr.dataset.key)) scDetail(tr, all.find(r => r.key === tr.dataset.key), C); });
   };
+  // column help: hover (tap on touch) explains each header in plain words
+  const helpText = k => {
+    const D = SCD || {}, ck = (D.checks || []).find(x => x.name === k);
+    if (ck) return `${k}${ck.gate ? " (must-clear gate)" : ""}\n${ck.explain}\nScore 0-100; met at 60.`;
+    return k + "\n" + ((D.columns || {})[k] || "");
+  };
+  const ct = document.getElementById("ctbl");
+  ct.addEventListener("mouseover", async e => { const th = e.target.closest("[data-help]"); if (!th || TOUCH()) return; await scLoad(); rtipShow(th, helpText(th.dataset.help)); });
+  ct.addEventListener("mouseout", e => { if (e.target.closest("[data-help]") && !TOUCH()) rtipHide(); });
+  ct.addEventListener("click", async e => { const th = e.target.closest("th[data-help]"); if (!th || !TOUCH()) return; await scLoad(); rtipShow(th, helpText(th.dataset.help)); });
   // category options follow the chosen super-category
   const catOpts = () => {
     const cats = [...new Set(all.filter(r => !scfil.sup || r.super_category === scfil.sup).map(r => r.category).filter(Boolean))].sort();

@@ -185,6 +185,13 @@ Dec 2024-Nov 2026 -> 6a = Sep-Nov 2026 / Sep-Nov 2025 - 1). Post-processing for 
   Instagram 6d-6f, website, Cerebro 3c/5a, branded search 6a; ~90 min a brand, A01-A10 first). First read (bulk): 3 of 29
   leaders FIT; Demand Durability met by 21%, Pricing Power 28%, Qcomm 31%.
 
+## #/scores brand detail (user, 8 Dec)
+Click a row on "Find a brand" to open a "why" panel: plain verdict reason, six check cards (score bar at 60, each measured
+input with value and score, unmeasured inputs listed with where they will come from), what holds it back / what works
+(inputs ranked by pull on failed checks), category mix. Column headers and input names have plain-language hover help.
+Text in `pipeline/screen_explain.py`; data in outputs/dashboard/screen_detail.json (build_dashboard.screen_detail_json);
+the panel recomputes every check score from the inputs and matches brand_scores.csv exactly.
+
 ## Other conventions
 
 - Brand verdict is FIT / NO FIT (never "pass"); checks are Met / Not met; the two must-clear checks are Gates; bar 60.
