@@ -399,7 +399,18 @@ def screen_json():
                        "best": g.sort_values("average_score", ascending=False).head(3).brand.tolist()})
     val = ROOT / "runs" / "_brand_screen" / "validation_vs_full_screens.csv"
     v = pd.read_csv(val) if val.exists() else pd.DataFrame()
-    return {"cols": cols, "rows": rows, "checks": names, "by_tag": by_tag, "by_cat": by_cat,
+    t = pd.read_csv(ROOT / "pipeline" / "templates" / "screen_scoring_inputs.csv")
+    ids = [i for i in t.id if "in_" + i in r.columns and r["in_" + i].notna().any()]
+    keepa = [i for i in ("3b", "4a", "10a", "10b", "10f") if "in_" + i in r.columns]
+    bv = r.set_index("key").verdict
+    vb = sorted(v.brand.unique()) if len(v) else []
+    mism = [b for b in vb if b in bv.index and bv[b] != "NO FIT"]  # the full screens are all NO FIT
+    cover = {"inputs": len(ids), "total": len(t), "weight": round(float(t[t.id.isin(ids)].weight.sum() / t.weight.sum()), 3),
+             "median_coverage": round(float(am.coverage.median()), 3),
+             "keepa_brands": int(r[["in_" + i for i in keepa]].notna().any(axis=1).sum()) if keepa else 0,
+             "verdict_match": len(vb) - len(mism), "mismatch": [r.loc[r.key == b, "brand"].iloc[0] for b in mism],
+             "by_check": {c: round(float((g.full_met == g.bulk_met).mean()), 2) for c, g in v.groupby("check")} if len(v) else {}}
+    return {"cols": cols, "rows": rows, "checks": names, "by_tag": by_tag, "by_cat": by_cat, "cover": cover,
             "validation": {"brands": int(v.brand.nunique()) if len(v) else 0,
                            "agree": round(float((v.full_met == v.bulk_met).mean()), 2) if len(v) else None,
                            "rows": v.where(v.notna(), None).to_dict("records") if len(v) else []}}
