@@ -1,7 +1,7 @@
 # Model audit: Claude in Chrome run sheet for the 29 biggest home brands + 4 added by the user
 
 Set 8 Dec 2026. Give Claude in Chrome this file and `audit_shortlist.csv` (33 brands, A01-A33; A30-A33 = Lifelong, BERGNER, Nestasia, EDT, added by the user) with Amazon.in and
-Helium 10 open and signed in. Helium 10 is needed only for seller feedback if you use it; no Cerebro runs.
+Helium 10 open and signed in. No Cerebro or branded-search runs needed (Parts 6-7 done).
 
 Why: the user wants to vet the brand-fit model on the biggest home brands (top 10 by home sales overall + the
 biggest brand in every one of the 27 categories, established or not). Our own data and Keepa fill the rest of each
