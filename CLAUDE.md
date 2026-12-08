@@ -192,6 +192,18 @@ input with value and score, unmeasured inputs listed with where they will come f
 Text in `pipeline/screen_explain.py`; data in outputs/dashboard/screen_detail.json (build_dashboard.screen_detail_json);
 the panel recomputes every check score from the inputs and matches brand_scores.csv exactly. Each card has a "Working / Not working" line and a trust dot from the check's coverage (70%+ high, 40-70% medium, under 40% low); the table shows "N% measured" under each check score.
 
+## Seller feedback 9d - PRINCIPAL RULE (user, 8 Dec)
+'ensure we use it across for all the brands, even change it for the fully screened ones and lets keep this as a principal rule':
+- The seller is the BRAND-TAGGED seller (Keepa seller_finder filtered on the brand, primaryBrand; the brand's own company,
+  store or authorised seller), never the Buy Box reseller (RetailEZ etc.: seller feedback is per seller, identical for
+  every brand it sells, so it says nothing about the brand). Brands sold only by resellers: 9d blank ('reseller-held').
+- Measure = 100 - Keepa positive % over 90 days (= 1-3 star share; Keepa gives no neutral/negative split, so neutral
+  counts as negative), for the brand seller AND the category peers alike; 9d = brand seller / category peer median
+  (full-screen scale 0.5x-2x). Label: '1-3 star share (Keepa, neutral included)'.
+- Applies to the bulk screen and every full screen (replaces the Chrome negative % in customer_quality.json).
+- Code: pipeline/keepa_brand_seller.py (harvest from saved get_seller results, build -> runs/_brand_screen/brand_tagged_sellers.csv);
+  raw data/raw/keepa/sellers/ (gitignored). Round 1 (8 Dec): 33 audit brands, 100 sellers; 25 brand-tagged, 8 to find.
+
 ## Other conventions
 
 - Brand verdict is FIT / NO FIT (never "pass"); checks are Met / Not met; the two must-clear checks are Gates; bar 60.
