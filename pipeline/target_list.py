@@ -44,10 +44,26 @@ def main(path):
     mf = m[~m.mf_status.isin(SKIP)].assign(source="Master File")
     qo = qn[~qn.index.isin(m.key)].reset_index().rename(columns={"brand_key": "key"}).assign(source="Quick commerce only")
     t = pd.concat([mf, qo], ignore_index=True)
+    # user, 8 Dec: brands from the bulk screen's 'Not on our lists' review added as targets (pipeline/target_additions.json),
+    # except those that have raised outside investment (held back there)
+    ad = json.load(open("pipeline/target_additions.json"))
+    add = [b for b in ad["added"] if slug(b) not in set(t.key)]
+    if add:
+        mm = m.set_index("key")
+        rows = [{"brand": b, "key": slug(b), "source": "Added 8 Dec (screen review)",
+                 **({c: mm.at[slug(b), c] for c in ["mf_status", "mf_category", "mf_subcategory", "owner"]} if slug(b) in mm.index else {})}
+                for b in add]
+        t = pd.concat([t, pd.DataFrame(rows)], ignore_index=True)
     a = pd.read_csv("runs/_qcom/amazon_brand_sales_30d.csv").set_index("brand_key")
     t["amazon_status"] = t.key.map(a.amazon_status.to_dict()).fillna("not queried")
     t["amazon_30d_lakh"] = t.key.map(a.amazon_revenue_30d_lakh.to_dict())
     t["amazon_12m_cr"] = t.key.map(a.amazon_revenue_12m_cr.to_dict()) if "amazon_revenue_12m_cr" in a else None
+    bs = "runs/_brand_screen/brand_scores.csv"
+    if os.path.exists(bs):
+        b = pd.read_csv(bs).set_index("key").amazon_lakh_month
+        f = (t.source == "Added 8 Dec (screen review)") & (t.amazon_status == "not queried") & t.key.isin(b.index)
+        t.loc[f, "amazon_status"] = "found (Black Box pulls)"
+        t.loc[f, "amazon_30d_lakh"] = t.loc[f, "key"].map(b)
     for c in ["amazon_home_pct", "amazon_category_known_pct", "amazon_main_category"]:
         t[c] = t.key.map(a[c].to_dict()) if c in a else None
     s = q[q.month.isin(["2026-09", "2026-10"])]

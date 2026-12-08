@@ -351,6 +351,12 @@ def universe(d):
     u = pd.DataFrame.from_dict(rows, orient="index")
     pl = u.index.str.startswith("amazonbrand") | u.index.isin(["amazonbasics", "solimo"])
     u.loc[pl, "tag"], u.loc[pl, "tag_detail"] = "Amazon private label", "Amazon's own brand"
+    # user, 8 Dec: Master File 'Skipped (Established)' brands that are on no list go to the Established bucket
+    f = "runs/_sourcing/universe.csv"
+    if os.path.exists(f):
+        mf = pd.read_csv(f).drop_duplicates("key").set_index("key").mf_status
+        se = (u.tag == "Not on our lists") & u.index.map(lambda x: mf.get(x) == "Skipped (Established)")
+        u.loc[se, "tag"], u.loc[se, "tag_detail"] = "Established", "Established (Master File: Skipped (Established))"
     return u
 
 
