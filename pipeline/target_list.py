@@ -46,7 +46,7 @@ def main(path):
     t = pd.concat([mf, qo], ignore_index=True)
     # user, 8 Dec: brands from the bulk screen's 'Not on our lists' review added as targets (pipeline/target_additions.json),
     # except those that have raised outside investment (held back there)
-    ad = json.load(open("pipeline/target_additions.json"))
+    ad = json.load(open("pipeline/target_additions.json", encoding="utf-8"))
     add = [b for b in ad["added"] if slug(b) not in set(t.key)]
     if add:
         mm = m.set_index("key")
@@ -84,6 +84,8 @@ def main(path):
     nf = {slug(b) for b in NO_FIT}
     t["exclude_reason"] = t.key.map(lambda x: ro.get(x) or li.get(x) or ("Established (workbook)" if x in wb_est else
                                     ("Established (well-known)" if x in es else "")))
+    # brands the user added on 8 Dec are targets even if the workbook's status says Established (a sourcing tag)
+    t.loc[(t.source == "Added 8 Dec (screen review)") & (t.exclude_reason == "Established (workbook)"), "exclude_reason"] = ""
     t.loc[(t.exclude_reason == "") & t.key.isin(nf) & (t.source == "Quick commerce only"), "exclude_reason"] = "No product fit (electronics/gaming)"
     # user rule (27 Nov): less than half of Amazon sales in home categories -> flagged, out of the target count,
     # reviewed once after wave 4. Applied only where at least half of the brand's Amazon sales have a known category.
