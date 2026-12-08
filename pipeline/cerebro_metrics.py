@@ -14,8 +14,8 @@ Rules are the full screens' (runs/2026-11-26_tekavo/keyword_paid_dependence.csv,
   counted; fewer than 10 ranked = blank);
 - 5a = search volume of keywords where the ASIN has a sponsored rank / search volume of keywords where it has an
   organic or sponsored rank (non-branded);
-- 6a = Sep-Nov 2026 / Sep-Nov 2025 - 1, each month its last weekly point (run sheet D's rule, so the 33 API brands and
-  the Chrome brands match; blank if any Sep-Nov 2025 month is missing or under 100). 6a_monthly_mean = the full
+- 6a = median of the 3 monthly readings Sep-Nov 2026 / median Sep-Nov 2025 - 1 (user, 8 Dec: robust to one spike week),
+  each month its last weekly point (run sheet D's reading, so the 33 API brands and the Chrome brands match; blank if any Sep-Nov 2025 month is missing or under 100). 6a_monthly_mean = the full
   screens' monthly-mean reading, kept for reference. Single-week spikes (5x+ the
   window's median) are flagged in spike_note, not removed (the full screens did not remove them either).
 
@@ -84,7 +84,8 @@ def branded_search(points):
     if None in a or None in b or sum(a) <= 0:
         return out
     if min(a) >= 100:  # run sheet D: any Sep-Nov 2025 month under 100 = too small to read
-        out["6a"] = sum(b) / sum(a) - 1
+        out["6a"] = float(pd.Series(b).median() / pd.Series(a).median() - 1)  # median of the 3 monthly readings (user, 8 Dec)
+        out["6a_sum_rule"] = sum(b) / sum(a) - 1  # run sheet D's sum, for reference
     am = [mean.get(f"2025-{x}") for x in ("09", "10", "11")]
     bm = [mean.get(f"2026-{x}") for x in ("09", "10", "11")]
     if None not in am + bm and sum(am) > 0:
@@ -114,13 +115,14 @@ def chrome_branded():
     t = t.merge(lst, on="no", how="left").merge(sc, on="brand", how="left")
     a, b = t[MONTHS_25].sum(axis=1, min_count=3), t[MONTHS_26].sum(axis=1, min_count=3)
     ok = a.notna() & b.notna() & (t[MONTHS_25].min(axis=1) >= 100)  # run sheet D: every Sep-Nov 2025 month 100+
-    t["6a"] = (b / a - 1).where(ok)
+    t["6a"] = (t[MONTHS_26].median(axis=1) / t[MONTHS_25].median(axis=1) - 1).where(ok)  # median rule (user, 8 Dec)
+    t["6a_sum_rule"] = (b / a - 1).where(ok)
     t["sv_status"] = t.note.fillna("").map(lambda n: "no chart (re-read pending)" if n.startswith("no chart")
                                            else "no data" if n.startswith(("no data", "not in")) else "ok")
     t.loc[(t.sv_status == "ok") & t["6a"].isna(), "sv_status"] = "too short or under 100 a month"
     t["source"] = "Chrome run sheet D (" + os.path.basename(fs[-1]) + ")"
     return t.rename(columns={m: f"sv_{m}" for m in MONTHS_25 + MONTHS_26})[
-        ["key", "brand", "keyword", "6a", "sv_status", "source"] + [f"sv_{m}" for m in MONTHS_25 + MONTHS_26]]
+        ["key", "brand", "keyword", "6a", "6a_sum_rule", "sv_status", "source"] + [f"sv_{m}" for m in MONTHS_25 + MONTHS_26]]
 
 
 def main():
