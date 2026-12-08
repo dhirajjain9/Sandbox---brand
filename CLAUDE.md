@@ -123,6 +123,10 @@ crosswalk and each aisle's split. QC_NAME_RULES also got Tissues & Paper Towels 
 put face-tissue boxes in Bathroom Accessories, wrapping paper in Bakeware). No Radar tier changed at either level.
 
 ## Sourcing universe (the team's brand list)
+SOURCING TAGS ARE FOR THE OUTREACH TEAM ONLY (user, 8 Dec: 'not use sourcing tag as of now'): do not use the workbook's
+status / outreach / owner tags in the bulk screen, its labels or filters, or to change the target list; keep them on the
+Sourcing page only. Two uses predate this and were left as they are: the target list drops Master File 'Skipped' /
+'Skipped (Established)' brands (the 26 Nov definition) and 103 brands as 'Established (workbook)'.
 
 `runs/_sourcing/universe.csv`, from the team's CH dashboard workbook (`data/raw/sourcing/`, gitignored):
 1,562 brands above Rs 1 Cr ARR with status, outreach status and owner, joined to our full Amazon pull,
