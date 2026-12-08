@@ -14,7 +14,8 @@ customer_quality.json (raw figures; the script fills the derived block):
   "one_two_star": 0.098,                           # 9a, rating-weighted share of 1-2 star ratings
   "sample_problem_share": 0.539,                   # share of reviews read citing damage/defect/missing/wrong item
   "sample_design": "recent+critical",              # or "recent" (no correction needed)
-  "seller_negative_90d": 0.35                      # revenue-weighted across the brand's sellers
+  "seller_negative_90d": 0.35,                     # old Chrome reading, kept for reference
+  "seller_nonpositive_90d": 0.41                   # 9d principal rule: 1 - Keepa positive % (90 days), brand-tagged seller
 }
 
 Inputs it sets:
@@ -38,10 +39,11 @@ ROWS = {
 
 
 def bench():
-    f = sorted(glob.glob("runs/_benchmarks/seller_feedback_peers_*.csv"))[-1]
-    d = pd.read_csv(f)
+    # 9d principal rule (user, 8 Dec): peers measured as 1 - Keepa positive % over 90 days, like the brand seller
+    f = "runs/_benchmarks/seller_feedback_peers_keepa.csv"
+    d = pd.read_csv(f).dropna(subset=["nonpositive_90d"])
     d = d[d.note.fillna("") != "screened brand"]
-    return f, d.groupby("category_group").negative_90d.agg(["median", "count"])
+    return f, d.groupby("category_group").nonpositive_90d.agg(["median", "count"])
 
 
 def main():
@@ -52,7 +54,11 @@ def main():
     per_buyer = p if cfg["sample_design"] == "recent" else p * s / ((10 + 20 * s) / 30)
     gap = cfg["rating"] - cfg["category_rating"]
     med, n = b.loc[cfg["category_group"], "median"], int(b.loc[cfg["category_group"], "count"])
-    ratio = cfg["seller_negative_90d"] / med
+    # brand-tagged seller(s), 1 - Keepa positive % over 90 days; set by keepa_brand_seller (principal rule, 8 Dec)
+    mine = cfg.get("seller_nonpositive_90d")
+    if mine is None:
+        sys.exit("customer_quality.json needs seller_nonpositive_90d (Keepa, brand-tagged seller) - 9d principal rule")
+    ratio = mine / med
     cfg["derived"] = {"9b": round(per_buyer, 4), "9c": round(gap, 3), "9d": round(ratio, 3),
                       "category_seller_median": round(float(med), 3), "peer_sellers": n, "benchmark": src}
     json.dump(cfg, open(f"{run}/customer_quality.json", "w"), indent=1)

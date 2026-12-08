@@ -136,5 +136,32 @@ def build(brands=None):
     print(out[[c for c in cols if c in out]].to_string(index=False, max_colwidth=28))
 
 
+def keepa_record(sid):
+    f = f"{DIR}/{sid}.json"
+    return json.load(open(f)) if os.path.exists(f) else None
+
+
+def nonpositive_90d(rec, min_ratings=5):
+    """9d measure (principal rule, user 8 Dec): 1 - Keepa positive % over 90 days (1-3 star share)."""
+    if not rec:
+        return None
+    n = (rec.get("ratingCounts") or {}).get("last90Days") or 0
+    pos = (rec.get("positiveRatingPercent") or {}).get("last90Days")
+    return None if n < min_ratings or pos is None else round(1 - pos / 100, 3)
+
+
+def peers():
+    """Full-screen peer benchmark re-measured on Keepa: runs/_benchmarks/seller_feedback_peers_keepa.csv."""
+    src = sorted(glob.glob("runs/_benchmarks/seller_feedback_peers_2*.csv"))[-1]
+    d = pd.read_csv(src)
+    recs = {r: keepa_record(r) for r in d.seller_id}
+    d["nonpositive_90d"] = [nonpositive_90d(recs[r]) for r in d.seller_id]
+    d["ratings_90d_keepa"] = [((recs[r] or {}).get("ratingCounts") or {}).get("last90Days") for r in d.seller_id]
+    d["source"] = "Keepa get_seller, 100 - positive % (90 days)"
+    d.to_csv("runs/_benchmarks/seller_feedback_peers_keepa.csv", index=False)
+    print(d[["category_group", "seller", "negative_90d", "nonpositive_90d", "ratings_90d_keepa", "note"]].to_string(index=False))
+    print("missing:", d.nonpositive_90d.isna().sum())
+
+
 if __name__ == "__main__":
-    {"harvest": harvest, "build": build}[sys.argv[1]]()
+    {"harvest": harvest, "build": build, "peers": peers}[sys.argv[1]]()
