@@ -334,6 +334,12 @@ details.qais { margin-top: 14px; } details.qais summary { cursor: pointer; font-
 /* Tables */
 .tbl-wrap { overflow-x: auto; margin-top: 18px; border-radius: 18px; background: var(--card); box-shadow: var(--shadow); }
 .section:not(.alt) .tbl-wrap { background: var(--tile); box-shadow: none; }
+.tbl-wrap.freeze { --fz: var(--card); max-height: 78vh; overflow: auto; }
+.section:not(.alt) .tbl-wrap.freeze { --fz: var(--tile); }
+.freeze thead th { position: sticky; top: 0; z-index: 2; background: var(--fz); box-shadow: inset 0 -1px 0 var(--hair); }
+.freeze tbody td:first-child, .freeze thead th:first-child { position: sticky; left: 0; z-index: 1; background: var(--fz); box-shadow: inset -1px 0 0 var(--hair); }
+.freeze thead th:first-child { z-index: 3; }
+@media (max-width: 760px) { .freeze table.cards td:first-child { position: static; box-shadow: none; } .tbl-wrap.freeze:has(table.cards) { max-height: none; } }
 table { border-collapse: collapse; width: 100%; font-size: 14px; }
 th, td { padding: 12px 16px; text-align: left; border-bottom: 1px solid var(--hair); vertical-align: middle; }
 th { color: var(--ink-2); font-weight: 600; font-size: 12px; }
@@ -1675,6 +1681,14 @@ async function scores() {
   on("cq", "q", "oninput"); on("ctag", "tag"); on("ccat", "cat");
   document.getElementById("csup").onchange = e => { scfil.sup = e.target.value; scfil.n = 150; catOpts(); draw(); }; on("cver", "verdict"); on("csort", "sort");
 }
+
+/* Freeze panes: any table with more than 15 rows scrolls inside its box with the header row and first column fixed */
+const FREEZE_ROWS = 15;
+const freezeTables = () => document.querySelectorAll(".tbl-wrap").forEach(w => {
+  const t = w.querySelector("table"); if (!t) return;
+  w.classList.toggle("freeze", t.querySelectorAll("tbody tr").length > FREEZE_ROWS);
+});
+new MutationObserver(() => freezeTables()).observe(document.body, { childList: true, subtree: true });
 
 /* Router */
 function route() {
