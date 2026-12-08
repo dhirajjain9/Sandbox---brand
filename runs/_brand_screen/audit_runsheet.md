@@ -1,12 +1,13 @@
 # Model audit: Claude in Chrome run sheet for the 29 biggest home brands + 4 added by the user
 
 Set 8 Dec 2026. Give Claude in Chrome this file and `audit_shortlist.csv` (33 brands, A01-A33; A30-A33 = Lifelong, BERGNER, Nestasia, EDT, added by the user) with Amazon.in and
-Helium 10 open and signed in. Not at the same time as another Helium 10 job.
+Helium 10 open and signed in. Helium 10 is needed only for seller feedback if you use it; no Cerebro runs.
 
 Why: the user wants to vet the brand-fit model on the biggest home brands (top 10 by home sales overall + the
 biggest brand in every one of the 27 categories, established or not). Our own data and Keepa fill the rest of each
 brand's full screen; this run fills what only a browser can: star splits and reviews (9a, 9b), seller feedback (9d),
-Meta ads (5d), Instagram (6d-6f), the brand's website (9e, 10c, 10d, 12d), Cerebro (3c, 5a) and branded search (6a).
+Meta ads (5d), Instagram (6d-6f), the brand's website (9e, 10c, 10d, 12d).
+**Cerebro (3c, 5a) and branded search (6a) are already done for all 33 by Helium 10 API (8 Dec): skip Parts 6 and 7.**
 
 Order: A01-A10 first (Philips, Wakefit, Sujata = FIT in the bulk screen; Prestige, Havells, MILTON, atomberg,
 Nilkamal, La Opala, DesiDiya = NO FIT): enough for a first read of the model. Then A11-A33. About 90 minutes a brand (10 heroes), as in a full screen.
@@ -53,14 +54,14 @@ Its own website for India. If it sells online: number of products (Shopify: `<si
 on the first two pages, sale banner and typical discount %, checkout terms (COD, COD fee, free-shipping threshold)
 **without placing an order**; empty the cart afterwards. Owner company from the footer or policy pages.
 
-## Part 6: Cerebro on the first hero (5 minutes, Helium 10)
+## Part 6: Cerebro on the first hero - SKIP (done by API, 8 Dec)
 
 Helium 10 > Cerebro, amazon.in, enter **only the first ASIN** of `hero_asins`, Get Keywords, no filters,
 **Export > CSV** (must include Keyword Phrase, Search Volume, Organic Rank, Sponsored Rank). Name it `A01_<ASIN>.csv`
 if the browser can rename; otherwise log the download name. Before the first brand, note the Cerebro searches left
 this month; stop this part when 5 are left.
 
-## Part 7: Branded search volume (3 minutes, Helium 10)
+## Part 7: Branded search volume - SKIP (done by API and run sheet D, 8 Dec)
 
 Cerebro (Plus Magnet): search the `keyword`, open the "Search Volume" chart, set 3 Years, and record the **last
 weekly point of each month from Sep 2025 to Nov 2025 and from Sep 2026 to Nov 2026** (6 values) and the current
@@ -77,6 +78,6 @@ search volume. If the chart offers a CSV download, use it instead.
    creator_collabs_90d, creator_handles`
 5. `no, site, owner_company, products, sold_out_first_2_pages, sale_banner, typical_discount_pct, cod_available,
    cod_fee, free_shipping_threshold`
-6. Cerebro CSVs (zip) + `no, asin, file, keywords, searches_left_after`
-7. `no, keyword, current_sv, 2025-09, 2025-10, 2025-11, 2026-09, 2026-10, 2026-11, note`
+6. (skip - done) Cerebro CSVs (zip) + `no, asin, file, keywords, searches_left_after`
+7. (skip - done) `no, keyword, current_sv, 2025-09, 2025-10, 2025-11, 2026-09, 2026-10, 2026-11, note`
 8. `audit_resume_notes.md`: where you stopped, anything you could not do and why.
