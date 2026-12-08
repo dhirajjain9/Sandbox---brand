@@ -1638,7 +1638,7 @@ async function scores() {
         <input id="cq" placeholder="Find a brand" value="${esc(scfil.q)}" aria-label="Find a brand">
         <select id="ctag" aria-label="Group"><option value="">All groups</option>${ord.filter(t => all.some(r => r.tag === t)).map(t => `<option ${t === scfil.tag ? "selected" : ""}>${esc(t)}</option>`).join("")}<option value="__est" ${scfil.tag === "__est" ? "selected" : ""}>Established + listed + roll-up</option></select>
         <select id="csup" aria-label="Super-category"><option value="">All super-categories</option>${uniq("super_category").map(c => `<option ${c === scfil.sup ? "selected" : ""}>${esc(c)}</option>`).join("")}</select>
-        <select id="ccat" aria-label="Category"><option value="">All categories</option>${uniq("category").map(c => `<option ${c === scfil.cat ? "selected" : ""}>${esc(c)}</option>`).join("")}</select>
+        <select id="ccat" aria-label="Category"></select>
         <select id="cver" aria-label="Verdict"><option value="">All verdicts</option>${["FIT", "NO FIT", "No Amazon data"].map(c => `<option ${c === scfil.verdict ? "selected" : ""}>${c}</option>`).join("")}</select>
         <select id="csort" aria-label="Sort"><option value="size" ${scfil.sort === "size" ? "selected" : ""}>Sort: sales (Amazon + quick commerce)</option><option value="avg" ${scfil.sort === "avg" ? "selected" : ""}>Sort: average score</option><option value="met" ${scfil.sort === "met" ? "selected" : ""}>Sort: checks met</option><option value="name" ${scfil.sort === "name" ? "selected" : ""}>Sort: name</option></select>
       </div>
@@ -1662,9 +1662,18 @@ async function scores() {
       ${L.length > scfil.n ? `<p style="margin-top:14px"><a href="#" id="cmore">Show all ${L.length.toLocaleString("en-IN")} ›</a></p>` : ""}`;
     const m = document.getElementById("cmore"); if (m) m.onclick = e => { e.preventDefault(); scfil.n = 1e6; draw(); };
   };
+  // category options follow the chosen super-category
+  const catOpts = () => {
+    const cats = [...new Set(all.filter(r => !scfil.sup || r.super_category === scfil.sup).map(r => r.category).filter(Boolean))].sort();
+    if (scfil.cat && !cats.includes(scfil.cat)) scfil.cat = "";
+    document.getElementById("ccat").innerHTML = `<option value="">${scfil.sup ? "All categories in " + esc(scfil.sup) : "All categories"}</option>` +
+      cats.map(c => `<option ${c === scfil.cat ? "selected" : ""}>${esc(c)}</option>`).join("");
+  };
+  catOpts();
   draw();
   const on = (id, k, ev = "onchange") => document.getElementById(id)[ev] = e => { scfil[k] = e.target.value; scfil.n = 150; draw(); };
-  on("cq", "q", "oninput"); on("ctag", "tag"); on("csup", "sup"); on("ccat", "cat"); on("cver", "verdict"); on("csort", "sort");
+  on("cq", "q", "oninput"); on("ctag", "tag"); on("ccat", "cat");
+  document.getElementById("csup").onchange = e => { scfil.sup = e.target.value; scfil.n = 150; catOpts(); draw(); }; on("cver", "verdict"); on("csort", "sort");
 }
 
 /* Router */
