@@ -50,9 +50,9 @@ HOME = {"Home & Kitchen", "Home Improvement", "Outdoor Living"}
 LB_TO_KG = 0.45359237
 COLS = ["ASIN", "Title", "Brand", "Category", "Subcategory", "Price", "ASIN Sales", "ASIN Revenue", "Parent Level Sales",
         "Parent Level Revenue", "Review Count", "Reviews Rating", "Seller", "Number of Active Sellers",
-        "Sales Year Over Year (%)", "Listing Age (Months)", "Weight"]
+        "Sales Year Over Year (%)", "Sales Trend (90 days) (%)", "Listing Age (Months)", "Weight"]
 NUM = ["Price", "ASIN Sales", "ASIN Revenue", "Parent Level Sales", "Parent Level Revenue", "Review Count",
-       "Reviews Rating", "Number of Active Sellers", "Sales Year Over Year (%)", "Listing Age (Months)", "Weight"]
+       "Reviews Rating", "Number of Active Sellers", "Sales Year Over Year (%)", "Sales Trend (90 days) (%)", "Listing Age (Months)", "Weight"]
 QC_MONTHS = ["2026-09", "2026-10"]
 FULL_SCREENS = {"auradecor": "runs/2026-11-24_auradecor", "cadlec": "runs/2026-11-25_cadlec",
                 "hokipo": "runs/2026-11-25_hokipo", "milton": "runs/2026-11-25_milton",
@@ -120,6 +120,33 @@ def growth(rev, yoy):
     return rev[ok].sum() / base - 1 if base > 0 else np.nan
 
 
+T90 = "Sales Trend (90 days) (%)"
+
+
+def t90_ok(x):
+    return x[T90].notna() & (x[T90] > -100)
+
+
+def proxy_90d(g, fam, refs):
+    """2b / 3a from 90-day sales trends, as pipeline/new_brand_growth.py does for a full screen: each family's 90-day
+    growth relative to its sub-category's (other brands only, same window, so the season cancels out)."""
+    t = g[t90_ok(g) & g.Subcategory.isin(refs.index)].copy()
+    if t.empty:
+        return np.nan, np.nan
+    t["base"] = t.rev / (1 + t[T90] / 100)
+    own = t.groupby("Subcategory")[["rev", "base"]].sum()
+    lr, lb = refs.r90.reindex(own.index) - own.rev, refs.b90.reindex(own.index) - own.base
+    k = (lr / lb.where(lb > 0) - 1).rename("k")
+    h = t.groupby(["family", "Subcategory"]).agg(units=("units", "sum"), rev=("rev", "sum"), base=("base", "sum")).reset_index()
+    h = h.join(k, on="Subcategory").dropna(subset=["k"])
+    h = h[h.base > 0]
+    if h.empty:
+        return np.nan, np.nan
+    h["rel"] = (h.rev / h.base) / (1 + h.k) - 1
+    h = h.sort_values("rev", ascending=False)
+    return int(((h.units >= 300) & (h.rel >= 0.5)).sum()), float(h.head(10).rel.median())
+
+
 def leaf_refs(d):
     g = d.groupby("Subcategory")
     r = pd.DataFrame({"n": g.size(), "rev": g.rev.sum(), "units": g.units.sum()})
@@ -127,6 +154,10 @@ def leaf_refs(d):
     rt = d[d["Reviews Rating"].notna() & (d.rev > 0)]
     r["rating"] = rt.groupby("Subcategory").apply(lambda x: np.average(x["Reviews Rating"], weights=x.rev))
     r["growth"] = g.apply(lambda x: growth(x.rev, x["Sales Year Over Year (%)"]))
+    # 90-day trend totals per leaf (revenue and implied base 90 days ago), so a brand's own rows can be taken out
+    t = d[t90_ok(d)]
+    r["r90"] = t.groupby("Subcategory").rev.sum()
+    r["b90"] = (t.rev / (1 + t[T90] / 100)).groupby(t.Subcategory).sum()
     return r[r.n >= 10]
 
 
@@ -168,6 +199,14 @@ def brand_inputs(g, refs):
     cat_growth = np.average(refs.loc[lr.index, "growth"].fillna(refs.growth.median()), weights=lr) if len(lr) else np.nan
     tg = top.growth.dropna()
     v["3a"] = tg.median() - cat_growth if len(tg) and pd.notna(cat_growth) else np.nan
+    # young brands (under half the revenue with a year-ago figure): 2b and 3a from the 90-day proxy, as in a full screen
+    y = g["Sales Year Over Year (%)"]
+    v["yoy_coverage"] = g.rev[y.notna() & (y != 0) & (y > -100)].sum() / R if R > 0 else np.nan
+    v["growth_basis"] = "YoY"
+    if v["yoy_coverage"] < 0.5:
+        p2b, p3a = proxy_90d(g, fam, refs)
+        if pd.notna(p3a):
+            v["2b"], v["3a"], v["growth_basis"] = p2b, p3a, "90-day proxy"
     ta = top.age.dropna()
     v["3d"] = (ta <= 12).mean() if len(ta) else np.nan
     v["4b"] = ta.median() if len(ta) else np.nan
