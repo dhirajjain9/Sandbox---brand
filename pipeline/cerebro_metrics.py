@@ -14,9 +14,12 @@ Rules are the full screens' (runs/2026-11-26_tekavo/keyword_paid_dependence.csv,
   counted; fewer than 10 ranked = blank);
 - 5a = search volume of keywords where the ASIN has a sponsored rank / search volume of keywords where it has an
   organic or sponsored rank (non-branded);
-- 6a = Sep-Nov 2026 / Sep-Nov 2025 - 1, each month the mean of its weekly points. Single-week spikes (5x+ the
+- 6a = Sep-Nov 2026 / Sep-Nov 2025 - 1, each month its last weekly point (run sheet D's rule, so the 33 API brands and
+  the Chrome brands match; blank if Sep-Nov 2025 is missing or under 100 a month). 6a_monthly_mean = the full
+  screens' monthly-mean reading, kept for reference. Single-week spikes (5x+ the
   window's median) are flagged in spike_note, not removed (the full screens did not remove them either).
 
+Chrome run sheet D (all 1,081 brands): data/raw/helium10/branded_search/branded_sv*.tsv, latest file; API rows win.
 Output: runs/_brand_screen/h10_api_brand_metrics.csv (read by brand_screen_bulk when present).
 Run: python -m pipeline.cerebro_metrics
 """
@@ -72,14 +75,20 @@ def branded_search(points):
     if s.empty:
         return {}
     s["month"] = s.date.str[:7]
-    m = s.groupby("month").search_volume.mean()
+    mean = s.groupby("month").search_volume.mean()
+    m = s.sort_values("date").groupby("month").search_volume.last()  # run sheet D: last weekly point of each month
     a = [m.get(f"2025-{x}") for x in ("09", "10", "11")]
     b = [m.get(f"2026-{x}") for x in ("09", "10", "11")]
     out = {f"sv_{y}": round(v, 1) if v is not None else None for y, v in zip(
         ["2025-09", "2025-10", "2025-11", "2026-09", "2026-10", "2026-11"], a + b)}
     if None in a or None in b or sum(a) <= 0:
         return out
-    out["6a"] = sum(b) / sum(a) - 1
+    if sum(a) / 3 >= 100:  # run sheet D: under 100 a month = too small to read
+        out["6a"] = sum(b) / sum(a) - 1
+    am = [mean.get(f"2025-{x}") for x in ("09", "10", "11")]
+    bm = [mean.get(f"2026-{x}") for x in ("09", "10", "11")]
+    if None not in am + bm and sum(am) > 0:
+        out["6a_monthly_mean"] = sum(bm) / sum(am) - 1  # the full screens' reading, for reference
     notes = []
     for y0, y1 in (("2025-09", "2025-11"), ("2026-09", "2026-11")):
         w = s[(s.month >= y0) & (s.month <= y1)].search_volume
@@ -88,6 +97,30 @@ def branded_search(points):
             notes.append(f"{y0[:4]}: {len(big)} week(s) at {int(big.max()):,} vs median {int(w.median()):,}")
     out["spike_note"] = "; ".join(notes)
     return out
+
+
+CHROME_SV = "data/raw/helium10/branded_search"  # run sheet D output (branded_sv*.tsv, latest file wins)
+MONTHS_25, MONTHS_26 = ["2025-09", "2025-10", "2025-11"], ["2026-09", "2026-10", "2026-11"]
+
+
+def chrome_branded():
+    fs = sorted(glob.glob(f"{CHROME_SV}/branded_sv*.tsv"), key=os.path.getmtime)
+    if not fs:
+        return pd.DataFrame()
+    t = pd.read_csv(fs[-1], sep="\t")
+    lst = pd.read_csv("runs/_brand_screen/cerebro_list.csv")[["no", "brand"]]
+    lst["no"] = lst["no"].str.replace("C", "B")
+    sc = pd.read_csv("runs/_brand_screen/brand_scores.csv", usecols=["key", "brand"]).drop_duplicates("brand")
+    t = t.merge(lst, on="no", how="left").merge(sc, on="brand", how="left")
+    a, b = t[MONTHS_25].sum(axis=1, min_count=3), t[MONTHS_26].sum(axis=1, min_count=3)
+    ok = a.notna() & b.notna() & (a / 3 >= 100)
+    t["6a"] = (b / a - 1).where(ok)
+    t["sv_status"] = t.note.fillna("").map(lambda n: "no chart (re-read pending)" if n.startswith("no chart")
+                                           else "no data" if n.startswith(("no data", "not in")) else "ok")
+    t.loc[(t.sv_status == "ok") & t["6a"].isna(), "sv_status"] = "too short or under 100 a month"
+    t["source"] = "Chrome run sheet D (" + os.path.basename(fs[-1]) + ")"
+    return t.rename(columns={m: f"sv_{m}" for m in MONTHS_25 + MONTHS_26})[
+        ["key", "brand", "keyword", "6a", "sv_status", "source"] + [f"sv_{m}" for m in MONTHS_25 + MONTHS_26]]
 
 
 def main():
@@ -104,9 +137,14 @@ def main():
         rec["source"] = "Helium 10 API 8 Dec 2026 (1 hero ASIN)"
         recs.append(rec)
     out = pd.DataFrame(recs)
+    ch = chrome_branded()
+    if len(ch):
+        ch = ch[ch.key.notna() & ~ch.key.isin(out.key)]
+        out = pd.concat([out, ch], ignore_index=True)
+        print("Chrome branded search:", ch.sv_status.value_counts().to_dict())
     out.to_csv(OUT, index=False)
     print(f"{len(out)} brands: 3c {out['3c'].notna().sum()}, 5a {out['5a'].notna().sum()}, 6a {out['6a'].notna().sum()}")
-    print(out[["no", "brand", "3c", "5a", "6a", "branded_keywords", "top25_ranked", "spike_note"]].round(3).to_string(index=False))
+    print(out[out.no.notna()][["no", "brand", "3c", "5a", "6a", "6a_monthly_mean", "spike_note"]].round(3).to_string(index=False))
 
 
 if __name__ == "__main__":
