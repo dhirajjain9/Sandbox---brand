@@ -206,6 +206,9 @@ the panel recomputes every check score from the inputs and matches brand_scores.
 - ORDER (user, 8 Dec): one Keepa token bucket, so jobs run one at a time. Round 2 (20:39 UTC, ~90 tokens: 8 audit
   brands + full-screen brands + 28 peers) then the hourly hero job resumes; seller lookups for the other ~950 bulk
   brands (~5,000-7,000 tokens) wait until the hero queue is done.
+  SUPERSEDED (user, 8 Dec): the other bulk brands go to Claude in Chrome instead (no Keepa API): run sheet
+  runs/_brand_screen/seller_lookup_runsheet.md + seller_lookup_list.csv (937 brands, Target first; Step 0 tests the Keepa
+  website Seller Finder export, else Amazon.in product + seller pages; output seller_lookup_output.csv).
 
 ## Other conventions
 
