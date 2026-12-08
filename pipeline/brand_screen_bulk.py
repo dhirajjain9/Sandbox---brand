@@ -183,6 +183,64 @@ def qcom():
     return pd.DataFrame.from_dict(out, orient="index")
 
 
+STOP = set("for with and the of in to a an set pack pcs pc piece pieces x by from on 1 2 3 4 5 6 home kitchen ml l ltr litre cm mm inch".split())
+
+
+def toks(t):
+    import re
+    return frozenset(w for w in re.findall(r"[a-z]+", str(t).lower()) if len(w) > 2 and w not in STOP)
+
+
+def lookalikes(g, d, leaf_tokens):
+    """13a: other-brand listings per hero (top 3 families, their biggest listing) in the same Amazon subcategory,
+    priced within +/-25% and with a near-identical title (word overlap >= 0.4 after dropping brand words; 0.4 matched
+    the six full screens best, mean score gap 10 points).
+    The full screen does the same on Helium 10 competitor searches with hand-picked phrases."""
+    if g.empty or "Title" not in g:
+        return np.nan
+    bw = toks(" ".join(g.Brand.dropna().astype(str).unique()))
+    heroes = g[g.detail & g.Title.notna() & g.Subcategory.notna() & (g.Price > 0)].sort_values("rev", ascending=False)
+    heroes = heroes.drop_duplicates("family").head(3)
+    out = []
+    for h in heroes.itertuples():
+        if h.Subcategory not in leaf_tokens:
+            continue
+        L = leaf_tokens[h.Subcategory]
+        ht = toks(h.Title) - bw
+        if len(ht) < 3:
+            continue
+        c = L[(L.key != h.key) & L.Price.between(0.75 * h.Price, 1.25 * h.Price)]
+        j = c.tk.map(lambda t: len(ht & t) / len(ht | t) if t else 0)
+        out.append(int((j >= 0.4).sum()))
+    return float(np.mean(out)) if out else np.nan
+
+
+def qcom_extra(d):
+    """5c quick-commerce ad share of voice (ad / (ad + organic) SOV over the brand's products, Sep-Oct) and 11d
+    quick-commerce vs Amazon price gap (same brand, same Amazon subcategory: |median quick-commerce selling price /
+    median Amazon price - 1|, weighted by quick-commerce sales)."""
+    r = pd.read_csv("data/raw/gobblecube/rca_JulOct.csv.gz", low_memory=False)
+    r = r[r.Date.astype(str).str[:7].isin(QC_MONTHS)].copy()
+    al = aliases()
+    r["key"] = r.Brand.map(lambda b: al.get(slug(b), slug(b)))
+    sov = r.groupby("key")[["Ad SOV", "Organic SOV"]].sum()
+    out = pd.DataFrame({"5c": sov["Ad SOV"] / (sov["Ad SOV"] + sov["Organic SOV"]).replace(0, np.nan)})
+    q = pd.read_csv("runs/_category_tree/qcom_products.csv.gz")[["Platform", "Product ID", "amazon_leaf"]]
+    r["Product ID"] = r["Product ID"].astype(str)
+    q["Product ID"] = q["Product ID"].astype(str)
+    r = r.merge(q, on=["Platform", "Product ID"], how="left")
+    r = r[r.amazon_leaf.notna() & (r.SP > 0) & (r.SP < 2e5)]
+    qp = r.groupby(["key", "amazon_leaf"]).agg(qsp=("SP", "median"), w=("Est. Category Share SP", "sum"))
+    ap = d[d.Price > 0].groupby(["key", "Subcategory"]).Price.median().rename("asp")
+    ap.index.names = ["key", "amazon_leaf"]
+    m = qp.join(ap, how="inner")
+    m = m[m.asp > 0]
+    m["gap"] = (m.qsp / m.asp - 1).abs()
+    m["w"] = m.w.fillna(0) + 1e-9
+    out["11d"] = m.groupby(level=0).apply(lambda x: np.average(x.gap, weights=x.w))
+    return out
+
+
 def brand_inputs(g, refs):
     v = {}
     R = g.rev.sum()
@@ -303,12 +361,26 @@ def main():
     refs = leaf_refs(d)
     qc = qcom()
     u = universe(d)
+    qx = qcom_extra(d)
+    hk = pd.read_csv("runs/_keepa/hero_brand_metrics.csv", index_col=0) if os.path.exists("runs/_keepa/hero_brand_metrics.csv") \
+        else pd.DataFrame()  # step B: Keepa hero history (pipeline/keepa_hero.py)
+    lt = d[d.detail & d.Title.notna() & d.Subcategory.notna() & (d.Price > 0)][["key", "Subcategory", "Price", "Title"]].copy()
+    lt["tk"] = lt.Title.map(toks)
+    leaf_tokens = {k: x for k, x in lt.groupby("Subcategory")}
     from pipeline.category_tree import TREE
     sub2cat = {s: (c, sc) for sc, cats in TREE.items() for c, subs in cats.items() for s in subs}
     recs = []
     for key, meta in u.iterrows():
         g = d[d.key == key]
         v = brand_inputs(g, refs) if len(g) and g.rev.sum() > 0 else {}
+        if len(g):
+            v["13a"] = lookalikes(g, d, leaf_tokens)
+        if key in qx.index and pd.notna(qx.at[key, "11d"]):
+            v["qc_amazon_price_gap"] = qx.at[key, "11d"]
+        if key in qx.index:
+            v.update({k: x for k, x in qx.loc[key].items() if pd.notna(x) and k in ("5c",)})  # 11d kept as a column only: pack sizes differ, too noisy to score
+        if key in hk.index:
+            v.update({k: hk.at[key, k] for k in ("3b", "4a", "10a", "10b", "10f") if k in hk and pd.notna(hk.at[key, k])})
         q = qc.loc[key] if key in qc.index else None
         amz = g.rev.sum() / 1e5 if len(g) else 0.0
         qcl = float(q.qc_lakh_month) if q is not None else 0.0

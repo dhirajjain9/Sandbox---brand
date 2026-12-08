@@ -1,37 +1,37 @@
 brand,check,full_screen,bulk,full_met,bulk_met
 auradecor,SKU Spikiness,55.3,24.6,False,False
-auradecor,Demand Durability,75.0,63.0,True,True
+auradecor,Demand Durability,75.0,56.5,True,False
 auradecor,Qcomm Traction,82.7,77.9,True,True
 auradecor,Customer Quality Signal,33.3,64.8,False,True
 auradecor,Pricing Power,41.2,40.0,False,False
-auradecor,Concentration Risk,73.5,66.2,True,True
+auradecor,Concentration Risk,73.5,76.3,True,True
 cadlec,SKU Spikiness,65.8,62.1,True,True
 cadlec,Demand Durability,60.0,14.3,True,False
 cadlec,Qcomm Traction,33.6,21.8,False,False
 cadlec,Customer Quality Signal,41.1,23.0,False,False
 cadlec,Pricing Power,54.1,49.3,False,False
-cadlec,Concentration Risk,62.6,72.5,True,True
+cadlec,Concentration Risk,62.6,63.8,True,True
 hokipo,SKU Spikiness,28.6,46.5,False,False
 hokipo,Demand Durability,41.3,17.6,False,False
 hokipo,Qcomm Traction,6.7,33.3,False,False
 hokipo,Customer Quality Signal,69.4,87.4,True,True
 hokipo,Pricing Power,89.1,84.0,True,True
-hokipo,Concentration Risk,71.3,83.2,True,True
+hokipo,Concentration Risk,71.3,73.6,True,True
 milton,SKU Spikiness,94.8,40.0,True,False
-milton,Demand Durability,69.7,49.0,True,False
+milton,Demand Durability,69.7,52.6,True,False
 milton,Qcomm Traction,47.7,49.8,False,False
 milton,Customer Quality Signal,38.1,45.0,False,False
 milton,Pricing Power,55.2,57.6,False,False
-milton,Concentration Risk,50.3,82.9,False,True
+milton,Concentration Risk,50.3,72.0,False,True
 desidiya,SKU Spikiness,87.8,91.8,True,True
-desidiya,Demand Durability,24.1,100.0,False,True
+desidiya,Demand Durability,24.1,85.8,False,True
 desidiya,Qcomm Traction,82.1,82.1,True,True
 desidiya,Customer Quality Signal,47.4,29.8,False,False
 desidiya,Pricing Power,34.4,16.8,False,False
-desidiya,Concentration Risk,95.8,93.5,True,True
+desidiya,Concentration Risk,95.8,95.1,True,True
 tekavo,SKU Spikiness,44.8,52.2,False,False
 tekavo,Demand Durability,55.6,93.3,False,True
 tekavo,Qcomm Traction,0.0,0.0,False,False
 tekavo,Customer Quality Signal,43.8,91.2,False,True
 tekavo,Pricing Power,77.4,99.9,True,True
-tekavo,Concentration Risk,70.0,51.5,True,False
+tekavo,Concentration Risk,70.0,65.0,True,True

@@ -143,6 +143,23 @@ Listed 53, Roll-up 5, Amazon private label 3, Not on our lists 369 (benchmark + 
 Verdict "No Amazon data" = no Amazon home listings (Customer Quality gate unscorable). Validation vs the 6 full screens:
 same verdicts (all NO FIT), 75% of checks on the same side of 60; Demand Durability and Customer Quality weakest.
 Amazon also takes API brand-pull rows (data/raw/helium10/qcom_brands/rows.csv.gz, no product detail) for brands whose CSV rows hold under 80% of that pull's revenue and that are mostly home; listings with no parent figures are their own family (7 Dec fix: NUUK Rs 4.4 -> 6.2 Cr a month; Stanley, TRAMONTINA, The Purple Tree, KOLORR, ELTON, Sipologie FIT -> NO FIT). 90-DAY PROXY (user, 8 Dec: 'we are using 90 day proxy'): brands with under 50% of revenue carrying a year-on-year figure get 2b and 3a from Black Box 'Sales Trend (90 days)', the full screen's rule (pipeline/new_brand_growth.py): each family's 90-day growth relative to its Amazon subcategory's (other brands only); 2b = families with 300+ units beating it by 50%+, 3a = median over the top 10 families; 4c is NOT replaced (per that method). 438 brands on the proxy (column in_growth_basis). NUUK SKU Spikiness 12.7 -> 16.0 (its vacuums, fans, juicer lag their categories). FIT: 39 brands (Target 5: Lukzer, Lifekrafts, Colorbot, Jaipur weaves, Allo innoware; Established 2; Amazon private label 1; 31 not on our lists). Product-detail gap: brand-pull rows with no detail (no ratings, age, YoY, 90-day trend); Chrome run sheet runs/_target/waves/detail_backfill_runsheet.md (165 brands: Target brands with 20%+ of revenue in such rows + NUUK; 16,826 listings, Rs 122 Cr a month, 61 batches). NUUK explainer page (artifact): https://claude.ai/artifact/PEa2FaDwhn3bQBRfcwNzFU.
+BULK/FULL GAP PLAN (user, 8 Dec: 'Start with A and B quickly, give me chrome run sheets for C and D'; only 9a/9b negative
+ratings stay full-screen-only). A DONE (8 Dec): 13a look-alikes (other-brand listings in the same Amazon subcategory,
+price within 25%, title word overlap 0.4+ after brand words, top 3 heroes; 0.4 matched the 6 full screens best) and 5c
+quick-commerce ad share (GobbleCube Ad SOV / (Ad + Organic), Sep-Oct) now scored; 11d qcom vs Amazon price gap is a column
+only (in_qc_amazon_price_gap, pack sizes differ); 7b dark stores and 8b qcom keyword rank are not in the bulk GobbleCube
+exports. Median coverage 35% -> 44%. FIT 39 -> 57 (Target 10: + Tekavo, Elan, Krishna Furniture, Tombow, Bhalaria Metal
+Craft; Established 3 incl. Kohler; Listed 1 Contigo; 42 not on our lists incl. Wakefit, Racold, Home Centre). Tekavo is
+bulk FIT but full-screen NO FIT: Customer Quality 91 vs 44 (9a/9b) and Demand Durability 93 vs 56 (bulk has only 4b/4c).
+B RUNNING (8 Dec): Keepa hero history, `python -m pipeline.keepa_hero queue|next|status|metrics` (runs/_keepa/hero_queue.csv:
+3,115 ASINs = top 3 families' biggest ASIN for the 1,081 brands with Amazon, round-robin hero #1 first, Target first; raw
+data/raw/keepa/hero_history/, gitignored; 1 token each, ~55 an hour, hero #1 round ~20 hours, all ~57 hours; hourly
+scheduled task 'Keepa hero history batch' launches background agents and deletes itself when done) -> 3b, 4a, 10a,
+10b, 10f per brand (runs/_keepa/hero_brand_metrics.csv, read by brand_screen_bulk when present). 9d (seller feedback)
+needs Buy Box seller IDs: later. C and D are Chrome run sheets (lists from `python -m pipeline.bulk_gap_lists`):
+runs/_brand_screen/cerebro_runsheet.md + cerebro_list.csv (one single-ASIN Cerebro per brand -> 3c, 5a; Cerebro has a
+monthly allowance, stop at 5 left) and branded_search_runsheet.md + branded_keywords.csv (brand-name monthly search volume
+Dec 2024-Nov 2026 -> 6a = Sep-Nov 2026 / Sep-Nov 2025 - 1). Post-processing for C and D not written yet.
 
 ## Other conventions
 
