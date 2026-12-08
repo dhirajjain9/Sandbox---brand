@@ -2,7 +2,7 @@ brand,check,full_screen,bulk,full_met,bulk_met
 auradecor,SKU Spikiness,55.3,23.1,False,False
 auradecor,Demand Durability,75.0,65.9,True,True
 auradecor,Qcomm Traction,82.7,77.9,True,True
-auradecor,Customer Quality Signal,33.3,64.8,False,True
+auradecor,Customer Quality Signal,33.3,37.0,False,False
 auradecor,Pricing Power,41.2,53.4,False,False
 auradecor,Concentration Risk,73.5,76.3,True,True
 cadlec,SKU Spikiness,65.8,62.1,True,True
@@ -20,7 +20,7 @@ hokipo,Concentration Risk,71.3,73.6,True,True
 milton,SKU Spikiness,94.8,44.1,True,False
 milton,Demand Durability,69.7,55.5,True,False
 milton,Qcomm Traction,47.7,49.8,False,False
-milton,Customer Quality Signal,38.1,45.0,False,False
+milton,Customer Quality Signal,39.6,58.4,False,False
 milton,Pricing Power,55.2,68.6,False,True
 milton,Concentration Risk,50.3,72.0,False,True
 desidiya,SKU Spikiness,87.8,83.5,True,True

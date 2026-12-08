@@ -1,7 +1,7 @@
 no,key,brand,status,candidates,other_sellers,seller_id,seller,brand_products,brand_share,top_brand,name_match,buybox_new_pct,ratings_last30Days,ratings_last90Days,ratings_last365Days,ratings_lifetime,positive_last30Days,positive_last90Days,positive_last365Days,positive_lifetime
 A01,philips,Philips,brand-tagged,31.0,Archillect (1602); LIGHTS HUB (1581); Complete Production (545),A289GALUKBQXGY,Atinak Lighting Pvt ltd(Philips Authorised Distr.),56.0,0.98,True,True,56.0,0.0,0.0,24.0,57.0,0.0,0.0,100.0,68.0
 A02,wakefit,Wakefit,brand-tagged,1.0,,A1LJE4YE17OE1D,Wakefit Innovations Ltd,5664.0,1.0,True,True,100.0,466.0,1332.0,3309.0,32830.0,37.0,34.0,28.0,62.0
-A03,sujata,Sujata,brand-tagged,3.0,Trust Retail (7); V-K-Internationals (2),A2QR0FWQ41TFN5,SUJATA APPLIANCES,110.0,1.0,True,True,90.0,16.0,62.0,165.0,262.0,38.0,58.0,64.0,72.0
+A03,sujata,Sujata,brand-tagged,4.0,Trust Retail (7); ALBERTO INFOTECH (6); V-K-Internationals (2),A2QR0FWQ41TFN5,SUJATA APPLIANCES,110.0,1.0,True,True,90.0,16.0,62.0,165.0,262.0,38.0,58.0,64.0,72.0
 A04,prestige,Prestige,brand-tagged,5.0,"SATHIYAS (118); ""SHOP 24"" (74); Hardik Medi-Tech (38)",A3E3T6TNOPWVZH,TTK Prestige Ltd.,647.0,0.85,True,True,71.0,22.0,56.0,155.0,1455.0,59.0,48.0,75.0,91.0
 A05,havells,Havells,brand-tagged,18.0,Good Life18 (309); GOODLIFE SUTRA PRIVATE LIMITED (307); ElectronicsRetailIndia (265),A2EXL6MA8IE9DU,Unit99,378.0,0.71,True,False,34.0,11.0,35.0,94.0,978.0,64.0,86.0,91.0,87.0
 A06,milton,MILTON,brand-tagged,14.0,Relanta homes (846); MK & COMPANY (632); E-commerce Retail Net (576),A3UVJB0FRWYAMC,Hamilton Housewares,1231.0,0.72,True,True,41.0,15.0,50.0,252.0,8707.0,87.0,88.0,89.0,94.0
@@ -16,19 +16,19 @@ A14,crompton,Crompton,only resellers,22.0,GOODLIFE SUTRA PRIVATE LIMITED (160); 
 A15,faber,Faber,brand-tagged,6.0,Convex Gadgets (24); LOWPRICE DEALZ (19); Circuitech (13),A3PGRQ4ZN2DSFS,Oflame store,245.0,0.99,True,False,66.0,9.0,25.0,94.0,496.0,67.0,80.0,89.0,82.0
 A16,origami,Origami,brand-tagged,1.0,,A1HIXF7WLP0VDZ,origami So soft,38.0,0.95,True,True,57.0,0.0,0.0,1.0,2408.0,0.0,0.0,100.0,85.0
 A17,gala,Gala,no brand-tagged seller in the lookup,,,,,,,,,,,,,,,,,
-A18,amazonbrandsolimo,Amazon Brand - Solimo,brand-tagged,3.0,"Badruddoja and Sons (2); ETrade Online, Shamshabad (1)",A1N1X4CCQEWLD9,The Creative Tree,42.0,1.0,True,False,100.0,5.0,16.0,50.0,57.0,80.0,75.0,64.0,67.0
+A18,amazonbrandsolimo,Amazon Brand - Solimo,brand-tagged,4.0,"JD FRESH® (24); Badruddoja and Sons (2); ETrade Online, Shamshabad (1)",A1N1X4CCQEWLD9,The Creative Tree,42.0,1.0,True,False,100.0,5.0,16.0,50.0,57.0,80.0,75.0,64.0,67.0
 A19,plantex,Plantex,brand-tagged,1.0,,A2K4UVV7PEP9L5,Plantex India,5859.0,1.0,True,True,99.0,88.0,294.0,868.0,10180.0,99.0,100.0,99.0,99.0
 A20,greensoul,Green Soul,brand-tagged,1.0,,AGQM1FGDTU6LE,Green Soul Ergonomics Private Limited,104.0,1.0,True,True,35.0,6.0,22.0,107.0,3261.0,33.0,41.0,50.0,91.0
 A21,mangaldeep,Mangaldeep,brand-tagged,1.0,,A1M0R7U0HDBMJ8,MORE SM KANCHRAPARA,1.0,1.0,True,False,0.0,4.0,19.0,59.0,172.0,75.0,74.0,64.0,74.0
 A22,homestrap,Homestrap,brand-tagged,1.0,,A26ROWD4VYB0ZL,HomeStrap,768.0,0.99,True,True,99.0,41.0,116.0,403.0,6522.0,76.0,81.0,85.0,95.0
-A23,storyhome,Story @ Home,no brand-tagged seller in the lookup,,,,,,,,,,,,,,,,,
+A23,storyhome,Story @ Home,brand-tagged,1.0,,A18ON5LA2D7LJX,Story @ Home,2303.0,0.98,True,True,99.0,54.0,182.0,409.0,7047.0,57.0,62.0,82.0,95.0
 A24,partypropz,Party Propz,brand-tagged,1.0,,A2QB1KCAB9ZPY2,BRACHEIUM BRAND TECHNOLOGIES PRIVATE LIMITED,1571.0,1.0,True,False,98.0,36.0,103.0,358.0,6000.0,36.0,48.0,41.0,70.0
 A25,ugaoo,UGAOO,brand-tagged,1.0,,A3LZFDR8BWYGCA,UGAOO,13.0,1.0,True,True,77.0,0.0,0.0,24.0,2159.0,0.0,0.0,63.0,92.0
 A26,robustt,Robustt,brand-tagged,1.0,,A3L1F4QIXVRDF3,AVA INTERNATIONAL PRIVATE LIMITED,742.0,0.52,True,False,51.0,8.0,19.0,183.0,3599.0,13.0,26.0,57.0,71.0
 A27,clazkit,Clazkit,no brand-tagged seller in the lookup,,,,,,,,,,,,,,,,,
-A28,auradecor,Aura Decor,no brand-tagged seller in the lookup,,,,,,,,,,,,,,,,,
+A28,auradecor,Aura Decor,brand-tagged,1.0,,A2EQB9HPLBJAPN,Auradecor,526.0,1.0,True,True,97.0,11.0,25.0,66.0,421.0,27.0,28.0,62.0,80.0
 A29,welspun,Welspun,no brand-tagged seller in the lookup,,,,,,,,,,,,,,,,,
 A30,lifelong,Lifelong,brand-tagged,1.0,,A3V0WO1Q07WO8Q,Lifelong India,172.0,1.0,True,True,66.0,23.0,67.0,505.0,2333.0,83.0,79.0,87.0,76.0
-A31,bergner,BERGNER,brand-tagged,1.0,,A311HNQ5HN4NZ9,Bergner India,859.0,0.98,True,True,60.0,14.0,41.0,81.0,437.0,57.0,54.0,65.0,76.0
+A31,bergner,BERGNER,brand-tagged,2.0,CloudNine India (106),A311HNQ5HN4NZ9,Bergner India,859.0,0.98,True,True,60.0,14.0,41.0,81.0,437.0,57.0,54.0,65.0,76.0
 A32,nestasia,Nestasia,brand-tagged,1.0,,A14BFA7MH1M9DR,Nestasia Home Decor,851.0,1.0,True,True,100.0,30.0,98.0,348.0,952.0,77.0,84.0,66.0,61.0
 A33,edt,EDT,no brand-tagged seller in the lookup,,,,,,,,,,,,,,,,,

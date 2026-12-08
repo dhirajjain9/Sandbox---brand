@@ -163,5 +163,56 @@ def peers():
     print("missing:", d.nonpositive_90d.isna().sum())
 
 
+# Which matched sellers count as the brand's own (principal rule: brand-owned, never a reseller).
+# name_match = seller name carries the brand; these are owners whose company name differs (checked by hand, 8 Dec).
+BRAND_OWNED = {"aquaguard": "Eureka Forbes (owner)", "partypropz": "Bracheium Brand Technologies (owner)"}
+# Matched by topBrands but not clearly the brand's own: left blank until the user decides (8 Dec).
+HELD = {"havells": "Unit99 - reseller or distributor?", "nilkamal": "Goodservices - reseller?",
+        "desidiya": "ELAAR Store - owner?", "agaro": "'AUTHORISED SELLER' - distributor",
+        "faber": "Oflame store - distributor?", "robustt": "AVA International - 52% of its listings",
+        "mangaldeep": "MORE SM Kanchrapara - wrong match", "amazonbrandsolimo": "The Creative Tree - wrong match"}
+
+
+def peer_group(super_category, category):
+    """Tree placement -> the 4 seller-peer groups of runs/_benchmarks/seller_feedback_peers_keepa.csv."""
+    if category == "Furniture":
+        return "Furniture"
+    return {"Home Appliances": "Kitchen & home appliances", "Kitchen & Dining": "Kitchen & home appliances",
+            "Furnishings": "Home furnishings"}.get(super_category, "Home decor & candles")
+
+
+def nined():
+    """9d per audit brand -> runs/_brand_screen/brand_seller_9d.csv (read by brand_screen_bulk)."""
+    d = pd.read_csv(OUT)
+    a = pd.read_csv("runs/_brand_screen/audit_shortlist.csv")[["no", "super_category", "category"]]
+    d = d.merge(a, on="no", how="left")
+    pk = pd.read_csv("runs/_benchmarks/seller_feedback_peers_keepa.csv").dropna(subset=["nonpositive_90d"])
+    med = pk[pk.note.fillna("") != "screened brand"].groupby("category_group").nonpositive_90d.median()
+    rows = []
+    for _, r in d.iterrows():
+        grp = peer_group(r.super_category, r.category)
+        n90 = r.get("ratings_last90Days")
+        own = r.status == "brand-tagged" and r.key not in HELD and (r.name_match is True or r.name_match == "True"
+                                                                   or r.key in BRAND_OWNED)
+        if r.status != "brand-tagged":
+            why, v = r.status, None
+        elif r.key in HELD:
+            why, v = "held: " + HELD[r.key], None
+        elif not own:
+            why, v = "not clearly brand-owned", None
+        elif pd.isna(n90) or n90 < 5:
+            why, v = "under 5 ratings in 90 days", None
+        else:
+            why, v = "brand-owned seller", round(1 - r.positive_last90Days / 100, 3)
+        rows.append({"key": r.key, "brand": r.brand, "seller": r.seller, "seller_id": r.seller_id, "ratings_90d": n90,
+                     "nonpositive_90d": v, "peer_group": grp, "peer_median": round(float(med[grp]), 3),
+                     "9d": None if v is None else round(v / med[grp], 3), "status_9d": why,
+                     "measure": "1-3 star share (Keepa, neutral included)"})
+    o = pd.DataFrame(rows)
+    o.to_csv("runs/_brand_screen/brand_seller_9d.csv", index=False)
+    print(o[["key", "seller", "nonpositive_90d", "peer_group", "peer_median", "9d", "status_9d"]].to_string(index=False))
+    print("9d set:", o["9d"].notna().sum(), "of", len(o))
+
+
 if __name__ == "__main__":
-    {"harvest": harvest, "build": build, "peers": peers}[sys.argv[1]]()
+    {"harvest": harvest, "build": build, "peers": peers, "nined": nined}[sys.argv[1]]()

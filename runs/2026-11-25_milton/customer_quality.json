@@ -10,14 +10,22 @@
  "derived": {
   "9b": 0.151,
   "9c": 0.008,
-  "9d": 1.0,
-  "category_seller_median": 0.18,
+  "9d": 0.857,
+  "category_seller_median": 0.14,
   "peer_sellers": 11,
-  "benchmark": "runs/_benchmarks/seller_feedback_peers_2026-11-26.csv"
+  "benchmark": "runs/_benchmarks/seller_feedback_peers_keepa.csv"
  },
  "read": {
   "product": "Rated in line with its appliance sub-categories (4.03 vs 4.02), but 15% of recent reviews report a defect, damage or a wrong item.",
   "fulfilment": "18% negative seller feedback, exactly the appliance median of 18%. Previously this scored 0; it now scores 67.",
   "verdict": "Not met at 38.1. Fulfilment is normal for appliances; product defects hold it back."
+ },
+ "seller_nonpositive_90d": 0.12,
+ "seller_keepa": {
+  "seller_id": "A3UVJB0FRWYAMC",
+  "name": "Hamilton Housewares",
+  "positive_90d": 88,
+  "ratings_90d": 50,
+  "measure": "1-3 star share (Keepa, neutral included)"
  }
 }

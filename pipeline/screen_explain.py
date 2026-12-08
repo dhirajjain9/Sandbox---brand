@@ -60,7 +60,7 @@ INPUTS = {
     "9a": ("1-2 star ratings", "Share of ratings that are 1 or 2 stars. Lower = happier buyers.", "pct", "Chrome (Amazon star splits)"),
     "9b": ("Product problems", "Share of buyers reporting damage, defects, missing parts or wrong items.", "pct", "Chrome (Amazon reviews)"),
     "9c": ("Rating vs category", "Its average star rating minus its categories' average (0.1 = a tenth of a star better).", "st", ""),
-    "9d": ("Seller complaints", "Seller negative feedback vs the category's typical seller (1 = typical).", "x", "Chrome (seller page)"),
+    "9d": ("Seller complaints", "1-3 star share of the brand's own seller (Keepa, 90 days, neutral included) vs the category's typical seller (1 = typical).", "x", "Keepa (brand-owned seller)"),
     "9e": ("COD fee", "Cash-on-delivery fee on its own website.", "rs", "Chrome (website)"),
     "10a": ("Discount vs list price", "Average discount off the list price on Amazon. Lower = less price-cutting.", "pct", "Keepa (Chrome / API)"),
     "10b": ("Deal days a month", "Days a month the hero products sell at 10%+ below their usual price.", "n", "Keepa history (running)"),

@@ -209,6 +209,13 @@ the panel recomputes every check score from the inputs and matches brand_scores.
   SUPERSEDED (user, 8 Dec): the other bulk brands go to Claude in Chrome instead (no Keepa API): run sheet
   runs/_brand_screen/seller_lookup_runsheet.md + seller_lookup_list.csv (937 brands, Target first; Step 0 tests the Keepa
   website Seller Finder export, else Amazon.in product + seller pages; output seller_lookup_output.csv).
+- DONE (8 Dec, round 2): peers re-measured on Keepa (runs/_benchmarks/seller_feedback_peers_keepa.csv; medians Furniture 0.09,
+  Decor 0.10, Furnishings 0.17, Appliances 0.14). Full screens re-scored with the brand seller: Auradecor (Auradecor 0.72), Hokipo
+  (HOKIPO 0.04), Milton (Hamilton Housewares 0.12), Tekavo (EVERS 0.47); verdicts unchanged (all NO FIT). Cadlec: no brand
+  seller found on Keepa, still on the old Chrome reading until found. Bulk: `python -m pipeline.keepa_brand_seller nined` ->
+  runs/_brand_screen/brand_seller_9d.csv, read by brand_screen_bulk; 9d for 15 of 33 audit brands (brand-owned seller, 5+
+  ratings in 90 days; peer group from tree super-category). HELD (blank until the user decides): Havells/Unit99,
+  Nilkamal/Goodservices, DesiDiya/ELAAR, AGARO/'AUTHORISED SELLER', Faber/Oflame, Robustt/AVA; wrong matches Mangaldeep, Solimo.
 
 ## Other conventions
 

@@ -10,14 +10,22 @@
  "derived": {
   "9b": 0.0763,
   "9c": -0.008,
-  "9d": 0.444,
-  "category_seller_median": 0.09,
+  "9d": 0.235,
+  "category_seller_median": 0.17,
   "peer_sellers": 7,
-  "benchmark": "runs/_benchmarks/seller_feedback_peers_2026-11-26.csv"
+  "benchmark": "runs/_benchmarks/seller_feedback_peers_keepa.csv"
  },
  "read": {
   "product": "Rated in line with its sub-category (3.85 vs 3.86; one sub-category compared). About 8% of buyers report a problem, mainly colour variance and fit.",
   "fulfilment": "4% negative seller feedback, under half the home-furnishings median of 9%.",
   "verdict": "Met at 69.4: the only brand through this gate. It is still a NO FIT, with 3 of 6 checks met; the shortfall is growth and quick commerce, not quality."
+ },
+ "seller_nonpositive_90d": 0.04,
+ "seller_keepa": {
+  "seller_id": "A28FNR9KRE6CMO",
+  "name": "HOKIPO",
+  "positive_90d": 96,
+  "ratings_90d": 128,
+  "measure": "1-3 star share (Keepa, neutral included)"
  }
 }
