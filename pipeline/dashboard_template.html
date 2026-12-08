@@ -487,6 +487,11 @@ tr.bdet > td, .freeze tbody tr.bdet > td:first-child { position: static; backgro
 .bd-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
 .bd-head .nm { font-weight: 600; font-size: 15px; } .bd-head .sc { font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .bd-head .sc.ok { color: var(--good); } .bd-head .sc.no { color: var(--bad); }
+.bd-line { font-size: 13px; line-height: 1.4; margin: 0 0 6px; } .bd-line b.ok { color: var(--good); } .bd-line b.no { color: var(--bad); }
+.bd-trust { font-size: 12px; margin: 0 0 6px; color: var(--ink-2); cursor: help; display: inline-flex; align-items: center; gap: 6px; }
+.bd-trust .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ink-3); }
+.bd-trust.hi .dot { background: var(--good); } .bd-trust.md .dot { background: #b7791f; } .bd-trust.lo .dot { background: var(--bad); }
+.cov { font-size: 11px; } .cov.lo { color: var(--bad); }
 .bd-ex { color: var(--ink-2); font-size: 12.5px; line-height: 1.35; margin: 4px 0 8px; }
 .bd-bar { position: relative; height: 8px; background: var(--hair); border-radius: 4px; margin: 6px 0 10px; }
 .bd-bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 4px; background: var(--bad); }
@@ -1641,6 +1646,7 @@ async function scLoad() {
   if (!SCD) { try { SCD = await (await fetch("screen_detail.json", { cache: "no-cache" })).json(); } catch (e) { SCD = { tpl: [], ids: [], brands: {}, checks: [], modules: {}, columns: {} }; } }
   return SCD;
 }
+function scTrust(c) { c = c || 0; return c >= 0.7 ? ["hi", "Trust: high"] : c >= 0.4 ? ["md", "Trust: medium"] : ["lo", "Trust: low"]; }
 function scFmt(v, f) {
   if (v == null) return "—";
   const sg = x => (x > 0 ? "+" : x < 0 ? "−" : "") + Math.abs(x);
@@ -1671,8 +1677,17 @@ async function scDetail(tr, r, C) {
     const s = r[ck.name];
     for (const m of avail) { const a = T.filter(t => t.mid === m && t.s != null), w = a.reduce((x, t) => x + t.w, 0); a.forEach(t => pulls.push({ ck: ck.name, t, eff: ck.w[m] / cw * t.w / w })); }
     const rows = ms.map(m => `<div class="bd-mod">${esc(D.modules[m] || m)}${mod(m) == null ? "" : " · " + Math.round(mod(m))}</div>` + T.filter(t => t.mid === m && t.s != null).map(t => `<div class="bd-in"><span class="lb" data-ex="${esc(t.label + "\n" + t.explain + "\nScores 0 at " + scFmt(t.dir === "H" ? t.lo : t.hi, t.fmt) + ", 100 at " + scFmt(t.dir === "H" ? t.hi : t.lo, t.fmt) + ". This brand: " + scFmt(t.v, t.fmt) + " → " + Math.round(t.s) + ".")}">${esc(t.label)}</span><span class="vl">${scFmt(t.v, t.fmt)}</span><span class="mb" title="${Math.round(t.s)}"><i class="${t.s >= 60 ? "ok" : ""}" style="width:${Math.max(3, t.s)}%"></i></span></div>`).join("") + (() => { const miss = T.filter(t => t.mid === m && t.s == null); return miss.length ? `<div class="bd-miss">Not yet measured: ${miss.map(t => `<span class="lb" data-ex="${esc(t.label + "\n" + t.explain + "\nComes from: " + (t.src || "a full screen") + ".")}">${esc(t.label)}</span>`).join(", ")}</div>` : ""; })()).join("");
+    const cov = r[ck.name + " coverage"] || 0, [tc, tl] = scTrust(cov);
+    const mine = pulls.filter(p => p.ck === ck.name).sort((a, b) => b.eff - a.eff);
+    const nm = p => `${esc(p.t.label.toLowerCase())} (${scFmt(p.t.v, p.t.fmt)})`;
+    const good = mine.filter(p => p.t.s >= 60).slice(0, 2), bad = mine.filter(p => p.t.s < 60).slice(0, 2);
+    const line = s == null ? "Nothing measured for this check yet."
+      : (good.length ? `<b class="ok">Working:</b> ${good.map(nm).join(", ")}. ` : `<b class="ok">Working:</b> none of what we measured scores 60+. `)
+        + (bad.length ? `<b class="no">Not working:</b> ${bad.map(nm).join(", ")}.` : `<b class="no">Not working:</b> none of what we measured.`);
     return `<div class="bd-card ${s == null ? "" : s >= 60 ? "pass" : "fail"}"><div class="bd-head"><span class="nm">${esc(ck.name)}${ck.gate ? ' <span class="fine">· gate</span>' : ""}</span><span class="sc ${s >= 60 ? "ok" : "no"}">${s == null ? "—" : Math.round(s)}</span></div>
       <div class="bd-bar"><i class="${s >= 60 ? "ok" : ""}" style="width:${s == null ? 0 : Math.max(2, s)}%"></i><u title="60 = met"></u></div>
+      <p class="bd-line">${line}</p>
+      <p class="bd-trust ${tc}" data-ex="${esc("How far to trust this score\nWe measured " + Math.round(cov * 100) + "% of this check's inputs (by weight) for this brand. " + (tc === "hi" ? "Most of the check is measured: the score is reliable." : tc === "md" ? "About half is measured: read the score as indicative; a full screen can move it." : "Little is measured: the score rests on one or two inputs; treat it as a rough signal."))}"><span class="dot"></span>${tl} · ${Math.round(cov * 100)}% of this check measured</p>
       <p class="bd-ex">${esc(ck.explain)}</p>${rows}</div>`;
   }).join("");
   // the plain verdict
@@ -1777,7 +1792,7 @@ async function scores() {
       <tbody>${L.slice(0, scfil.n).map(r => `<tr class="brow" data-key="${esc(r.key)}" title="Click for why"><td><b>${esc(r.brand)}</b> ${tagp(r.tag)}<span class="fine note">${esc(r.tag_detail || "")}</span></td>
         <td class="small">${r.categories_10pct > 1 ? `<b>${r.categories_10pct} categories</b><span class="fine note">${esc(r.category_mix || "")}</span>` : `${esc(r.category || "")}<span class="fine note">${esc(r.top_sub_category || "")}</span>`}</td>
         <td class="num small">${lk(r.amazon_lakh_month)}<span class="fine note">${r.listings ? r.listings + " listings" : ""}</span></td><td class="num small">${lk(r.qcom_lakh_month)}</td>
-        ${C.map(c => `<td class="num">${sv(r[c])}</td>`).join("")}<td class="num">${r.checks_met}/${r.checks_scored}</td><td>${vp(r.verdict)}</td><td class="num small">${r.coverage == null ? "—" : Math.round(r.coverage * 100) + "%"}</td></tr>`).join("")}</tbody></table></div>
+        ${C.map(c => `<td class="num">${sv(r[c])}${r[c] == null ? "" : `<span class="fine note cov ${scTrust(r[c + " coverage"])[0]}" title="Share of this check's inputs measured for this brand">${Math.round((r[c + " coverage"] || 0) * 100)}% measured</span>`}</td>`).join("")}<td class="num">${r.checks_met}/${r.checks_scored}</td><td>${vp(r.verdict)}</td><td class="num small">${r.coverage == null ? "—" : Math.round(r.coverage * 100) + "%"}</td></tr>`).join("")}</tbody></table></div>
       ${L.length > scfil.n ? `<p style="margin-top:14px"><a href="#" id="cmore">Show all ${L.length.toLocaleString("en-IN")} ›</a></p>` : ""}`;
     const m = document.getElementById("cmore"); if (m) m.onclick = e => { e.preventDefault(); scfil.n = 1e6; draw(); };
     const tb = document.getElementById("cfind");
@@ -1792,7 +1807,7 @@ async function scores() {
   // column help: hover (tap on touch) explains each header in plain words
   const helpText = k => {
     const D = SCD || {}, ck = (D.checks || []).find(x => x.name === k);
-    if (ck) return `${k}${ck.gate ? " (must-clear gate)" : ""}\n${ck.explain}\nScore 0-100; met at 60.`;
+    if (ck) return `${k}${ck.gate ? " (must-clear gate)" : ""}\n${ck.explain}\nScore 0-100; met at 60.\n${(D.columns || {})["Check coverage"] || ""}`;
     return k + "\n" + ((D.columns || {})[k] || "");
   };
   const ct = document.getElementById("ctbl");

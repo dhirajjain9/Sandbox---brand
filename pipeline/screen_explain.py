@@ -90,6 +90,7 @@ COLUMNS = {
     "Met": "How many of the six checks score 60 or more. FIT needs 4+ and both gates.",
     "Verdict": "FIT = both gates (Customer quality, Pricing power) at 60+ and at least 4 of the 6 checks at 60+. "
                "Click a row to see why.",
+    "Check coverage": "Under each check score: the share of that check's inputs (by weight) we measured for the brand. 70%+ = trust it; 40-70% = indicative; under 40% (red) = rough signal.",
     "Coverage": "Share of the model's inputs (by weight) we could measure for this brand. The rest need a full screen "
                 "or are still being pulled; low coverage = treat the verdict as provisional.",
 }

@@ -190,7 +190,7 @@ Click a row on "Find a brand" to open a "why" panel: plain verdict reason, six c
 input with value and score, unmeasured inputs listed with where they will come from), what holds it back / what works
 (inputs ranked by pull on failed checks), category mix. Column headers and input names have plain-language hover help.
 Text in `pipeline/screen_explain.py`; data in outputs/dashboard/screen_detail.json (build_dashboard.screen_detail_json);
-the panel recomputes every check score from the inputs and matches brand_scores.csv exactly.
+the panel recomputes every check score from the inputs and matches brand_scores.csv exactly. Each card has a "Working / Not working" line and a trust dot from the check's coverage (70%+ high, 40-70% medium, under 40% low); the table shows "N% measured" under each check score.
 
 ## Other conventions
 
