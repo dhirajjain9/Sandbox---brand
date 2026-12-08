@@ -1736,12 +1736,6 @@ async function scores() {
       <p class="fine" style="margin-top:10px">Median check score of the group's brands that sell on Amazon, and the share of them meeting the check (60+). Established = excluded as established, listed-company owned or roll-up owned; Not on our lists = benchmark brands and every brand selling ₹1 Cr+ a month on Amazon that is on neither the Master File nor quick commerce.</p>
     </section>
     <section class="section wrap wide" style="padding-top:8px">
-      <p class="eyebrow">How far to trust it</p><h2 class="h2">A bulk screen, not a full one.</h2>
-      <p class="muted" style="max-width:760px">Each brand is scored on the 19 of 50 inputs our Amazon and quick-commerce pulls can give (about 40% of the model's weight): hero families, year-on-year growth vs category, family age, price index, rating vs category, Buy Box, sellers, listing concentration, quick-commerce platforms, availability, share and discount. Search, ads, social, D2C, reviews and copycats need a full screen. Against the ${V.brands} brands we screened in full, the verdicts match and ${Math.round((V.agree || 0) * 100)}% of checks land on the same side of 60; Demand Durability and Customer Quality are the weakest (one or two inputs each).</p>
-      <div class="tbl-wrap"><table><thead><tr><th>Brand</th>${C.map((c, i) => `<th class="num">${SCSHORT[i]}<br><span class="fine">full · bulk</span></th>`).join("")}</tr></thead>
-      <tbody>${[...new Set(V.rows.map(r => r.brand))].map(b => `<tr><td><a href="#/brand/${esc(b)}">${esc(b)}</a></td>${C.map(c => { const r = V.rows.find(x => x.brand === b && x.check === c); return `<td class="num small">${r ? `${sv(r.full_screen)} · ${sv(r.bulk)}` : "—"}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div>
-    </section>
-    <section class="section wrap wide" style="padding-top:8px">
       <p class="eyebrow">By category</p><h2 class="h2">Where the scored brands sit.</h2>
       <div class="tbl-wrap"><table><thead><tr><th>Category</th><th class="num">Brands</th><th class="num">Target</th><th class="num">Established</th><th class="num">FIT</th><th class="num">Target average</th><th class="num">Established average</th><th>Highest scores</th></tr></thead>
       <tbody>${SCJ.by_cat.sort((a, b) => supOrd(a.super) - supOrd(b.super) || a.cat.localeCompare(b.cat)).map(c => `<tr><td><b>${esc(c.cat)}</b><span class="fine note">${esc(c.super)}</span></td><td class="num">${c.n}</td><td class="num">${c.target}</td><td class="num">${c.est}</td><td class="num">${c.fit}</td><td class="num">${sv(c.t_avg)}</td><td class="num">${sv(c.e_avg)}</td><td class="small">${c.best.map(esc).join(", ")}</td></tr>`).join("")}</tbody></table></div>
@@ -1759,6 +1753,12 @@ async function scores() {
       </div>
       <div id="ctbl"></div>
       <p class="fine" style="margin-top:14px">Scores 0-100, a check is met at 60; gates are Customer Quality and Pricing Power; FIT = both gates and 4+ checks met. Sales: Amazon home listings, Helium 10, last 30 days; quick commerce: GobbleCube, Sep-Oct 2026 average, net. "No Amazon data": no Amazon home listings, so the Customer Quality gate cannot be scored. Coverage = share of the model's weight measured.</p>
+    </section>
+    <section class="section wrap wide" style="padding-top:8px">
+      <p class="eyebrow">How far to trust it</p><h2 class="h2">A bulk screen, not a full one.</h2>
+      <p class="muted" style="max-width:760px">Each brand is scored on the 19 of 50 inputs our Amazon and quick-commerce pulls can give (about 40% of the model's weight): hero families, year-on-year growth vs category, family age, price index, rating vs category, Buy Box, sellers, listing concentration, quick-commerce platforms, availability, share and discount. Search, ads, social, D2C, reviews and copycats need a full screen. Against the ${V.brands} brands we screened in full, the verdicts match and ${Math.round((V.agree || 0) * 100)}% of checks land on the same side of 60; Demand Durability and Customer Quality are the weakest (one or two inputs each).</p>
+      <div class="tbl-wrap"><table><thead><tr><th>Brand</th>${C.map((c, i) => `<th class="num">${SCSHORT[i]}<br><span class="fine">full · bulk</span></th>`).join("")}</tr></thead>
+      <tbody>${[...new Set(V.rows.map(r => r.brand))].map(b => `<tr><td><a href="#/brand/${esc(b)}">${esc(b)}</a></td>${C.map(c => { const r = V.rows.find(x => x.brand === b && x.check === c); return `<td class="num small">${r ? `${sv(r.full_screen)} · ${sv(r.bulk)}` : "—"}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div>
     </section>`;
   const est = new Set(["Established", "Listed", "Roll-up"]);
   const draw = () => {
