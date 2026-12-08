@@ -1,6 +1,6 @@
-# Model audit: Claude in Chrome run sheet for the 29 biggest home brands
+# Model audit: Claude in Chrome run sheet for the 29 biggest home brands + 4 added by the user
 
-Set 8 Dec 2026. Give Claude in Chrome this file and `audit_shortlist.csv` (29 brands, A01-A29) with Amazon.in and
+Set 8 Dec 2026. Give Claude in Chrome this file and `audit_shortlist.csv` (33 brands, A01-A33; A30-A33 = Lifelong, BERGNER, Nestasia, EDT, added by the user) with Amazon.in and
 Helium 10 open and signed in. Not at the same time as another Helium 10 job.
 
 Why: the user wants to vet the brand-fit model on the biggest home brands (top 10 by home sales overall + the
@@ -9,7 +9,7 @@ brand's full screen; this run fills what only a browser can: star splits and rev
 Meta ads (5d), Instagram (6d-6f), the brand's website (9e, 10c, 10d, 12d), Cerebro (3c, 5a) and branded search (6a).
 
 Order: A01-A10 first (Philips, Wakefit, Sujata = FIT in the bulk screen; Prestige, Havells, MILTON, atomberg,
-Nilkamal, La Opala, DesiDiya = NO FIT): enough for a first read of the model. Then A11-A29. About 45 minutes a brand.
+Nilkamal, La Opala, DesiDiya = NO FIT): enough for a first read of the model. Then A11-A33. About 45 minutes a brand.
 
 ---
 
