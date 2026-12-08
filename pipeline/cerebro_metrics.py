@@ -15,7 +15,7 @@ Rules are the full screens' (runs/2026-11-26_tekavo/keyword_paid_dependence.csv,
 - 5a = search volume of keywords where the ASIN has a sponsored rank / search volume of keywords where it has an
   organic or sponsored rank (non-branded);
 - 6a = Sep-Nov 2026 / Sep-Nov 2025 - 1, each month its last weekly point (run sheet D's rule, so the 33 API brands and
-  the Chrome brands match; blank if Sep-Nov 2025 is missing or under 100 a month). 6a_monthly_mean = the full
+  the Chrome brands match; blank if any Sep-Nov 2025 month is missing or under 100). 6a_monthly_mean = the full
   screens' monthly-mean reading, kept for reference. Single-week spikes (5x+ the
   window's median) are flagged in spike_note, not removed (the full screens did not remove them either).
 
@@ -83,7 +83,7 @@ def branded_search(points):
         ["2025-09", "2025-10", "2025-11", "2026-09", "2026-10", "2026-11"], a + b)}
     if None in a or None in b or sum(a) <= 0:
         return out
-    if sum(a) / 3 >= 100:  # run sheet D: under 100 a month = too small to read
+    if min(a) >= 100:  # run sheet D: any Sep-Nov 2025 month under 100 = too small to read
         out["6a"] = sum(b) / sum(a) - 1
     am = [mean.get(f"2025-{x}") for x in ("09", "10", "11")]
     bm = [mean.get(f"2026-{x}") for x in ("09", "10", "11")]
@@ -113,7 +113,7 @@ def chrome_branded():
     sc = pd.read_csv("runs/_brand_screen/brand_scores.csv", usecols=["key", "brand"]).drop_duplicates("brand")
     t = t.merge(lst, on="no", how="left").merge(sc, on="brand", how="left")
     a, b = t[MONTHS_25].sum(axis=1, min_count=3), t[MONTHS_26].sum(axis=1, min_count=3)
-    ok = a.notna() & b.notna() & (a / 3 >= 100)
+    ok = a.notna() & b.notna() & (t[MONTHS_25].min(axis=1) >= 100)  # run sheet D: every Sep-Nov 2025 month 100+
     t["6a"] = (b / a - 1).where(ok)
     t["sv_status"] = t.note.fillna("").map(lambda n: "no chart (re-read pending)" if n.startswith("no chart")
                                            else "no data" if n.startswith(("no data", "not in")) else "ok")
