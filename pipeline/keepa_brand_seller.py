@@ -63,9 +63,21 @@ def _sellers(res):
     return [x for x in s if isinstance(x, dict)] if isinstance(s, list) else []
 
 
+SAVED = os.path.expanduser("~/.claude/projects/*/*/tool-results/mcp-Keepa-get_seller-*.txt")  # large results
+
+
 def harvest():
     os.makedirs(DIR, exist_ok=True)
     n = 0
+    for f in sorted(glob.glob(SAVED), key=os.path.getmtime):  # domain not recorded in the file: India-only job
+        try:
+            res = json.load(open(f))
+        except Exception:
+            continue
+        for s in _sellers(res):
+            if s.get("sellerId"):
+                json.dump(s, open(f"{DIR}/{s['sellerId']}.json", "w"))
+                n += 1
     for pat in TRANSCRIPTS:
         for f in sorted(glob.glob(pat), key=os.path.getmtime):
             for inp, res in _results(f):
@@ -87,35 +99,41 @@ def build(brands=None):
     if brands is None:
         brands = pd.read_csv("runs/_brand_screen/audit_shortlist.csv")[["no", "key", "brand"]]
     recs = [json.load(open(f)) for f in glob.glob(DIR + "/*.json")]
-    if recs:
-        print("fields:", sorted(recs[0].keys()))
     rows = []
     for b in brands.itertuples():
         nb = _norm(b.brand)
         cands = []
         for s in recs:
-            top = s.get("topBrands") or s.get("brands") or []
-            shares = {}
-            for t in top:
-                if isinstance(t, dict):
-                    shares[_norm(t.get("brand") or t.get("name"))] = t.get("share") or t.get("percent") or t.get("count")
-            if nb not in shares and _norm(s.get("primaryBrand", "")) != nb:
+            top = [t for t in s.get("topBrands") or [] if isinstance(t, dict)]
+            tot = sum(t.get("productCount") or 0 for t in top) or None
+            hit = [t for t in top if _norm(t.get("brand")) == nb]
+            if not hit or not tot:
                 continue
-            name = f"{s.get('sellerName', '')} {s.get('businessName', '')}"
-            cands.append({"seller_id": s.get("sellerId"), "seller": s.get("sellerName"),
-                          "business": s.get("businessName"), "brand_share": shares.get(nb),
-                          "name_match": nb[:5] in _norm(name), "ratings_lifetime": s.get("ratingCountLifetime")
-                          or s.get("currentRatingCount"), **{k: s.get(k) for k in s if "ating" in k and not isinstance(s.get(k), (list, dict))}})
+            rc, pp = s.get("ratingCounts") or {}, s.get("positiveRatingPercent") or {}
+            cands.append({"seller_id": s["sellerId"], "seller": s.get("name"),
+                          "brand_products": hit[0].get("productCount"),
+                          "brand_share": round(hit[0].get("productCount", 0) / tot, 2),
+                          "top_brand": _norm(top[0].get("brand")) == nb,
+                          "name_match": nb[:5] in _norm(s.get("name")),
+                          "buybox_new_pct": s.get("buyBoxNewOwnershipRatePercent"),
+                          **{f"ratings_{k}": rc.get(k) for k in ("last30Days", "last90Days", "last365Days", "lifetime")},
+                          **{f"positive_{k}": pp.get(k) for k in ("last30Days", "last90Days", "last365Days", "lifetime")}})
         if not cands:
-            rows.append({"no": b.no, "key": b.key, "brand": b.brand, "status": "no brand-tagged seller found"})
+            rows.append({"no": b.no, "key": b.key, "brand": b.brand, "status": "no brand-tagged seller in the lookup"})
             continue
-        c = pd.DataFrame(cands).sort_values(["name_match", "brand_share", "ratings_lifetime"], ascending=False,
-                                            na_position="last")
-        rows.append({"no": b.no, "key": b.key, "brand": b.brand, "status": "ok", "candidates": len(c),
-                     **c.iloc[0].to_dict()})
+        c = pd.DataFrame(cands).sort_values(["name_match", "brand_products", "ratings_lifetime"], ascending=False)
+        top = c.iloc[0].to_dict()
+        # usable 9d reading: the seller must be tied to the brand (name match or the brand is its top brand)
+        tied = bool(top["name_match"] or top["top_brand"])
+        rows.append({"no": b.no, "key": b.key, "brand": b.brand,
+                     "status": "brand-tagged" if tied else "only resellers", "candidates": len(c),
+                     "other_sellers": "; ".join(f"{r.seller} ({r.brand_products})" for r in c.iloc[1:4].itertuples()),
+                     **top})
     out = pd.DataFrame(rows)
     out.to_csv(OUT, index=False)
-    print(out.to_string(index=False, max_colwidth=30))
+    cols = ["no", "brand", "status", "seller", "brand_products", "brand_share", "ratings_last90Days",
+            "positive_last90Days", "positive_last365Days", "candidates"]
+    print(out[[c for c in cols if c in out]].to_string(index=False, max_colwidth=28))
 
 
 if __name__ == "__main__":
