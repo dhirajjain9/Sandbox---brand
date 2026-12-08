@@ -163,7 +163,7 @@ scheduled task 'Keepa hero history batch' launches background agents and deletes
 needs Buy Box seller IDs: later. C and D are Chrome run sheets (lists from `python -m pipeline.bulk_gap_lists`):
 runs/_brand_screen/cerebro_runsheet.md + cerebro_list.csv (one single-ASIN Cerebro per brand -> 3c, 5a; Cerebro has a
 monthly allowance, stop at 5 left) and branded_search_runsheet.md + branded_keywords.csv (brand-name monthly search volume
-Dec 2024-Nov 2026 -> 6a = Sep-Nov 2026 / Sep-Nov 2025 - 1). Post-processing for C and D not written yet.
+Dec 2024-Nov 2026 -> 6a = Sep-Nov 2026 / Sep-Nov 2025 - 1). Post-processing for C and D: `python -m pipeline.cerebro_metrics` -> runs/_brand_screen/h10_api_brand_metrics.csv (3c, 5a, 6a; full-screen rules, 1 hero ASIN), read by brand_screen_bulk. Done for the 33 audit brands by Helium 10 API (user, 8 Dec: 'use the API for the 33'; 66 calls + 2 second pages; raw data/raw/helium10/cerebro_audit/, saved from the tool results by a harvest script, not retyped). 6a uses monthly means as the full screens do; one-off spike weeks swing Prestige, Havells, Solimo, Milton, Homestrap - mean vs median is open with the user. Ambiguous names: edt, milton, gala, welspun.
 
 ## Brand scored as a whole + full evaluation in bulk (user, 8 Dec)
 

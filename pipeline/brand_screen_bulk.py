@@ -370,6 +370,8 @@ def main():
     qx = qcom_extra(d)
     hk = pd.read_csv("runs/_keepa/hero_brand_metrics.csv", index_col=0) if os.path.exists("runs/_keepa/hero_brand_metrics.csv") \
         else pd.DataFrame()  # step B: Keepa hero history (pipeline/keepa_hero.py)
+    f = "runs/_brand_screen/h10_api_brand_metrics.csv"
+    hc = pd.read_csv(f).drop_duplicates("key").set_index("key") if os.path.exists(f) else pd.DataFrame()
     lt = d[d.detail & d.Title.notna() & d.Subcategory.notna() & (d.Price > 0)][["key", "Subcategory", "Price", "Title"]].copy()
     lt["tk"] = lt.Title.map(toks)
     leaf_tokens = {k: x for k, x in lt.groupby("Subcategory")}
@@ -388,6 +390,8 @@ def main():
             v.update({k: x for k, x in qx.loc[key].items() if pd.notna(x) and k in ("5c",)})  # 11d kept as a column only: pack sizes differ, too noisy to score
         if key in hk.index and hk.at[key, "hero_rev_coverage"] >= 0.9:  # only once (nearly) all its heroes are fetched
             v.update({k: hk.at[key, k] for k in ("3b", "4a", "10a", "10b", "10f") if k in hk and pd.notna(hk.at[key, k])})
+        if key in hc.index:  # Cerebro 3c/5a + branded search 6a (pipeline/cerebro_metrics.py; 1 hero ASIN)
+            v.update({k: hc.at[key, k] for k in ("3c", "5a", "6a") if k in hc and pd.notna(hc.at[key, k])})
         q = qc.loc[key] if key in qc.index else None
         amz = g.rev.sum() / 1e5 if len(g) else 0.0
         qcl = float(q.qc_lakh_month) if q is not None else 0.0
