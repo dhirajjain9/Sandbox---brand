@@ -182,7 +182,7 @@ Dec 2024-Nov 2026 -> 6a = Sep-Nov 2026 / Sep-Nov 2025 - 1). Post-processing for 
 - MODEL AUDIT (user, 8 Dec: vet the model on the biggest brands, tweak it if wrong): runs/_brand_screen/audit_shortlist.csv =
   33 brands (top 10 by home sales + biggest brand in each of the 27 categories, established or not, + Lifelong, BERGNER,
   Nestasia, EDT added by the user); Chrome run sheet audit_runsheet.md (reviews 9a/9b on 10 heroes, seller 9d, Meta 5d,
-  Instagram 6d-6f, website, Cerebro 3c/5a, branded search 6a; ~90 min a brand, A01-A10 first). First read (bulk): 3 of 29
+  Instagram 6d-6f, website, Cerebro 3c/5a, branded search 6a; ~90 min a brand, A01-A10 first). Connector pass (8 Dec, browser blocked): data/raw/audit/connector_pass_dec08/ (5 run-sheet tables, source/status columns; blanks = not collected): seller feedback A01-A15 only (Keepa: positive % only, no neutral/negative), A16-A33 pending; star splits, review reads, Meta, Instagram, websites all 'browser needed'. RetailEZ holds the Buy Box for 10 of 15 brands, so 9d mostly measures RetailEZ, not the brand - raised with the user. First read (bulk): 3 of 29
   leaders FIT; Demand Durability met by 21%, Pricing Power 28%, Qcomm 31%.
 
 ## #/scores brand detail (user, 8 Dec)
