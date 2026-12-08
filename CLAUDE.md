@@ -203,6 +203,9 @@ the panel recomputes every check score from the inputs and matches brand_scores.
 - Applies to the bulk screen and every full screen (replaces the Chrome negative % in customer_quality.json).
 - Code: pipeline/keepa_brand_seller.py (harvest from saved get_seller results, build -> runs/_brand_screen/brand_tagged_sellers.csv);
   raw data/raw/keepa/sellers/ (gitignored). Round 1 (8 Dec): 33 audit brands, 100 sellers; 25 brand-tagged, 8 to find.
+- ORDER (user, 8 Dec): one Keepa token bucket, so jobs run one at a time. Round 2 (20:39 UTC, ~90 tokens: 8 audit
+  brands + full-screen brands + 28 peers) then the hourly hero job resumes; seller lookups for the other ~950 bulk
+  brands (~5,000-7,000 tokens) wait until the hero queue is done.
 
 ## Other conventions
 
