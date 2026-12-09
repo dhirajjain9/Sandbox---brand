@@ -178,7 +178,9 @@ Dec 2024-Nov 2026 -> 6a = Sep-Nov 2026 / Sep-Nov 2025 - 1). Post-processing for 
   33 audit brands first, then round-robin by hero rank). brand_screen_bulk uses a brand's Keepa inputs only once 90%+ of its
   hero revenue is fetched (hero_rev_coverage), so brands are not scored on a partial set. HOME-ONLY FIX (9 Dec): families with no tree category
   (API brand-pull rows, no detail) were heroes for 333 brands (Samsung phone, iPhone, HP laptop, luggage, whey); now used only
-  for brands with no placed family (101 brands, e.g. Apple). Queue 9,380 -> 7,828; hero #1 saved 691 -> 549 (new #1s). Keepa via Chrome for speed:
+  for brands with no placed family (101 brands, e.g. Apple). Queue 9,380 -> 7,828; hero #1 saved 691 -> 549 (new #1s). HERO #1 ROUND DONE (9 Dec 11:00 UTC): 1,081 of 1,081;
+  metrics computed (fix: empty LISTPRICE series crashed metrics); only 169 brands at 90%+ hero revenue get Keepa inputs (median
+  coverage 43%); FIT 52 -> 51 (Hoblie FIT; katbite, Bhalaria Metal Craft NO FIT). Remaining ~6,400 heroes, ~5 days. Keepa via Chrome for speed:
   runs/_keepa/viewer/keepa_viewer_runsheet.md (Product Viewer export, V001-V010 = heroes, V011-V038 = other listings to 95%
   of revenue) -> 10a over every listing; Step 0 checks whether the website exports history (would replace the API job).
 - MODEL AUDIT (user, 8 Dec: vet the model on the biggest brands, tweak it if wrong): runs/_brand_screen/audit_shortlist.csv =

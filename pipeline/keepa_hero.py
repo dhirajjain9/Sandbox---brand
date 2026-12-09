@@ -146,8 +146,8 @@ def build_queue():
 def series(js, name):
     s = js.get("series", {}).get(name) or {}
     p = pd.DataFrame(s.get("points", []))
-    if p.empty:
-        return pd.Series(dtype=float)
+    if p.empty:  # empty but time-indexed, so date filters work (a listing with no LISTPRICE history broke metrics, 9 Dec)
+        return pd.Series(dtype=float, index=pd.DatetimeIndex([], tz="UTC"))
     return pd.Series(p.value.values, index=pd.to_datetime(p.date)).astype(float)
 
 
