@@ -107,6 +107,10 @@ def build_queue():
     fam = fam.merge(fcat[["key", "family", "cat"]], on=["key", "family"], how="left")
     picks = []
     for k, f in fam.sort_values("fam_rev", ascending=False).groupby("key", sort=False):
+        # Home only (9 Dec fix): a family with no tree category is an API brand-pull row with no product detail and may be a
+        # phone, laptop or bag (Samsung, Apple, HP heroes were). Use such families only for a brand with no placed family.
+        if f.cat.notna().any():
+            f = f[f.cat.notna()]
         cs = f.dropna(subset=["cat"]).groupby("cat").fam_rev.sum()
         cs = cs / cs.sum() if cs.sum() > 0 else cs
         sel = [f.index[0]]

@@ -176,7 +176,9 @@ Dec 2024-Nov 2026 -> 6a = Sep-Nov 2026 / Sep-Nov 2025 - 1). Post-processing for 
 - 'Don't restrict to top 3 products, full evaluation even for bulk': heroes = up to 10 families per brand, the full
   screen's count (runs/_keepa/hero_queue.csv: 9,380 ASINs for 1,081 brands; ~55 an hour on the Keepa API = ~7 days; the
   33 audit brands first, then round-robin by hero rank). brand_screen_bulk uses a brand's Keepa inputs only once 90%+ of its
-  hero revenue is fetched (hero_rev_coverage), so brands are not scored on a partial set. Keepa via Chrome for speed:
+  hero revenue is fetched (hero_rev_coverage), so brands are not scored on a partial set. HOME-ONLY FIX (9 Dec): families with no tree category
+  (API brand-pull rows, no detail) were heroes for 333 brands (Samsung phone, iPhone, HP laptop, luggage, whey); now used only
+  for brands with no placed family (101 brands, e.g. Apple). Queue 9,380 -> 7,828; hero #1 saved 691 -> 549 (new #1s). Keepa via Chrome for speed:
   runs/_keepa/viewer/keepa_viewer_runsheet.md (Product Viewer export, V001-V010 = heroes, V011-V038 = other listings to 95%
   of revenue) -> 10a over every listing; Step 0 checks whether the website exports history (would replace the API job).
 - MODEL AUDIT (user, 8 Dec: vet the model on the biggest brands, tweak it if wrong): runs/_brand_screen/audit_shortlist.csv =
