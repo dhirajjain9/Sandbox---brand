@@ -23,6 +23,7 @@ UNCONFIRMED_META = {"A26": "Robustt: page is equipment/car supplies, match uncer
 UNCONFIRMED_IG = {"A26": "Robustt: industrial equipment account, dormant since Jan 2026"}
 OUT = "runs/_brand_screen/audit_sprint_metrics.csv"
 ALL_STARS = "data/raw/audit/stars_all/stars_all.csv"
+VERIFY = "data/raw/audit/stars_all/verify_stars.csv"
 
 
 def num(s):
@@ -84,9 +85,18 @@ def main():
     # All-brand star splits (user, 14 Dec): Helium 10 Review Insights for every bulk brand's heroes, keyed by brand key.
     # runs/_brand_screen/stars_all/stars_all_runsheet.md -> data/raw/audit/stars_all/stars_all.csv (append-only, batches).
     # The audit sprint's own stars win for its 33 brands; other brands get 9a from this file (same rule, 3+ heroes).
-    fa = ALL_STARS
-    if os.path.exists(fa):
-        d = pd.read_csv(fa)
+    # Verification run for brands whose verdict flipped on the rating estimate (user's local script, 14 Dec):
+    # runs/_brand_screen/stars_all/verify_flipped_list.csv (no V01-V25 -> key) -> data/raw/audit/stars_all/verify_stars.csv
+    frames = []
+    if os.path.exists(ALL_STARS):
+        frames.append(pd.read_csv(ALL_STARS))
+    if os.path.exists(VERIFY):
+        vl = pd.read_csv("runs/_brand_screen/stars_all/verify_flipped_list.csv").drop_duplicates("no").set_index("no").key
+        vd = pd.read_csv(VERIFY)
+        vd["key"] = vd["no"].map(vl)
+        frames.append(vd)
+    if frames:
+        d = pd.concat(frames, ignore_index=True)
         d = d[d.page_status.astype(str).str.lower().isin(["h10", "ok", "unavailable"])]
         al = stars(d.drop_duplicates(["key", "asin"], keep="last"), by="key")
         have = set(m.key[m["9a"].notna()]) if "9a" in m else set()

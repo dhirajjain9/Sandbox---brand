@@ -44,6 +44,11 @@ import pandas as pd
 from pipeline.amazon_brand_sales import aliases as _aliases, slug
 
 COMPANIES = json.load(open("pipeline/brand_companies.json"))
+from pipeline.stars_calibration import estimate as estimate12, load_fit as _load_fit12
+AB12 = _load_fit12()
+# Off (14 Dec): the estimate matches measured 9a within 0.5-2.2 points per brand, but scoring it put the Customer Quality
+# gate on the same side as the full screens for 3 of 6 brands (5 of 6 without) and flipped 25 verdicts; user to decide.
+SCORE_9A_ESTIMATE = False
 
 
 def aliases():
@@ -298,6 +303,17 @@ def brand_inputs(g, refs):
         v["9c"] = np.average(a.dr, weights=a.w) if len(a) else np.nan
         b = t.dropna(subset=["pi"])
         v["11a"] = np.average(b.pi, weights=b.w) if len(b) else np.nan
+    # 9a estimated from average rating where no star split is measured (pipeline/stars_calibration.py, user 14 Dec):
+    # top 10 families, each family's rating pool = its listing with the most ratings; 3+ pools needed
+    if AB12 is not None:
+        rr = g[g["Reviews Rating"].notna() & (g["Review Count"] > 0)]
+        pool = rr.sort_values("Review Count").groupby("family").tail(1).set_index("family")
+        pool = pool[pool.index.isin(top.index)]
+        if len(pool) >= 3:
+            est = estimate12(pool["Reviews Rating"], pool["Review Count"], AB12)
+            v["9a_est"] = est  # reference column (in_9a_est)
+            if SCORE_9A_ESTIMATE:
+                v["9a"], v["9a_basis"] = est, "estimated from rating"
     s = g.groupby(g.Seller.fillna("?")).rev.sum()
     v["11b"] = s.max() / R if R > 0 else np.nan
     ns = g[g["Number of Active Sellers"].notna() & (g.rev > 0)]
@@ -442,6 +458,8 @@ def main():
             v["9d"] = float(s9.at[key, "9d"])
         if key in sp.index:  # audit sprint (Chrome): 9a star splits, 5d Meta ads, 6d-6f Instagram (pipeline/audit_sprint.py)
             v.update({k: float(sp.at[key, k]) for k in ("9a", "5d", "6d", "6e", "6f") if k in sp and pd.notna(sp.at[key, k])})
+            if "9a" in sp and pd.notna(sp.at[key, "9a"]):
+                v["9a_basis"] = "measured star split"
         q = qc.loc[key] if key in qc.index else None
         amz = g.rev.sum() / 1e5 if len(g) else 0.0
         qcl = float(q.qc_lakh_month) if q is not None else 0.0
