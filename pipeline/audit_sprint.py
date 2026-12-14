@@ -1,0 +1,78 @@
+"""Audit sprint (user, 14 Dec): star splits, Meta ads and Instagram for the 33 audit brands, collected in Claude in Chrome
+from runs/_brand_screen/audit_sprint_runsheet.md -> inputs 9a, 5d, 6d, 6e, 6f per brand (full-screen rules).
+
+    python -m pipeline.audit_sprint        # data/raw/audit/sprint/*.csv -> runs/_brand_screen/audit_sprint_metrics.csv
+
+brand_screen_bulk reads the output when present. Rules:
+  9a = rating-weighted share of 1-2 star ratings over the heroes; listings sharing one rating pool (same total and split)
+       counted once; needs 3+ heroes with a split.
+  5d = active Meta ads (Ad Library, India, the brand's own page).
+  6d = Instagram followers.  6e = (median likes + median comments over the 12 own posts) / followers.
+  6f = creator collaborations in the last 90 days.
+"""
+import os
+
+import numpy as np
+import pandas as pd
+
+RAW = "data/raw/audit/sprint"
+OUT = "runs/_brand_screen/audit_sprint_metrics.csv"
+
+
+def num(s):
+    return pd.to_numeric(s.astype(str).str.replace(r"[^0-9.\-]", "", regex=True), errors="coerce")
+
+
+def stars(f):
+    d = pd.read_csv(f)
+    for c in ("total_ratings", "pct_1", "pct_2", "pct_3", "pct_4", "pct_5"):
+        d[c] = num(d[c])
+    d = d[d.total_ratings > 0].dropna(subset=["pct_1", "pct_2"])
+    d = d.drop_duplicates(["no", "total_ratings", "pct_5", "pct_4", "pct_3", "pct_2", "pct_1"])  # shared pool once
+    g = d.groupby("no")
+    out = pd.DataFrame({"9a": g.apply(lambda x: (x.total_ratings * (x.pct_1 + x.pct_2) / 100).sum() / x.total_ratings.sum()),
+                        "9a_heroes": g.size(), "9a_ratings": g.total_ratings.sum()})
+    return out[out["9a_heroes"] >= 3]
+
+
+def meta(f):
+    d = pd.read_csv(f)
+    return pd.DataFrame({"5d": num(d.active_ads).values}, index=d.no)
+
+
+def insta(f):
+    d = pd.read_csv(f)
+    fol = num(d.followers)
+
+    def med(s):
+        p = [x.split("/") for x in str(s).split(";") if "/" in x and "hidden" not in x]
+        if len(p) < 3:
+            return np.nan
+        likes = np.median([float(a or 0) for a, _ in p])
+        comm = np.median([float(b or 0) for _, b in p])
+        return likes + comm
+
+    eng = d.posts_12.map(med) / fol.replace(0, np.nan)
+    return pd.DataFrame({"6d": fol.values, "6e": eng.values, "6f": num(d.creator_collabs_90d).values}, index=d.no)
+
+
+def main():
+    a = pd.read_csv("runs/_brand_screen/audit_shortlist.csv")[["no", "key", "brand"]].set_index("no")
+    parts = []
+    for name, fn in (("sprint_stars.csv", stars), ("sprint_meta.csv", meta), ("sprint_instagram.csv", insta)):
+        f = f"{RAW}/{name}"
+        if os.path.exists(f):
+            parts.append(fn(f))
+        else:
+            print(f"missing {f}")
+    if not parts:
+        return
+    m = a.join(pd.concat(parts, axis=1), how="inner")
+    m = m.dropna(how="all", subset=[c for c in ("9a", "5d", "6d", "6e", "6f") if c in m])
+    m.reset_index().to_csv(OUT, index=False)
+    print(f"{len(m)} brands -> {OUT}")
+    print(m.round(3).to_string())
+
+
+if __name__ == "__main__":
+    main()

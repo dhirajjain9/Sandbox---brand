@@ -188,6 +188,11 @@ Dec 2024-Nov 2026 -> 6a = Sep-Nov 2026 / Sep-Nov 2025 - 1). Post-processing for 
   Nestasia, EDT added by the user); Chrome run sheet audit_runsheet.md (reviews 9a/9b on 10 heroes, seller 9d, Meta 5d,
   Instagram 6d-6f, website, Cerebro 3c/5a, branded search 6a; ~90 min a brand, A01-A10 first). Connector pass (8 Dec, browser blocked): data/raw/audit/connector_pass_dec08/ (5 run-sheet tables, source/status columns; blanks = not collected): seller feedback A01-A15 only (Keepa: positive % only, no neutral/negative), A16-A33 pending; star splits, review reads, Meta, Instagram, websites all 'browser needed'. RetailEZ holds the Buy Box for 10 of 15 brands, so 9d mostly measures RetailEZ, not the brand - raised with the user. First read (bulk): 3 of 29
   leaders FIT; Demand Durability met by 21%, Pricing Power 28%, Qcomm 31%.
+  AUDIT SPRINT (user, 14 Dec, 'yes'): Customer Quality (20-35% measured) and Demand Durability (61%) are the audit's gaps;
+  short Chrome run sheet runs/_brand_screen/audit_sprint_runsheet.md + audit_sprint_list.csv (325 heroes from hero_queue):
+  star splits (9a), Meta ads (5d), Instagram (6d-6f), ~18 min a brand, ~10 h; outputs data/raw/audit/sprint/sprint_{stars,meta,instagram}.csv
+  -> `python -m pipeline.audit_sprint` -> runs/_brand_screen/audit_sprint_metrics.csv, read by brand_screen_bulk. Expected coverage:
+  Customer Quality 50-65%, Demand Durability ~80%. Review reads (9b) later, optional; web-traffic inputs (5b, 5e, 6b, 6c) unreachable.
 
 ## #/scores brand detail (user, 8 Dec)
 Click a row on "Find a brand" to open a "why" panel: plain verdict reason, six check cards (score bar at 60, each measured
