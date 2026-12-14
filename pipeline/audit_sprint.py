@@ -17,9 +17,9 @@ import pandas as pd
 
 RAW = "data/raw/audit/sprint"
 # Accounts not confirmed as the brand's own (Chrome notes, 14 Dec): blank, not 0 (0 ads would score as best).
-# 'not shown' page / handle (Solimo, Story@Home, Aura Decor Instagram) is blank by itself.
-UNCONFIRMED_META = {"A26": "Robustt: page is equipment/car supplies, match uncertain",
-                    "A28": "Aura Decor: 151-follower page, match uncertain"}
+# 'not shown' page / handle (Solimo) is blank by itself.
+UNCONFIRMED_META = {"A26": "Robustt: page is equipment/car supplies, match uncertain"}
+# v2 files (14 Dec): Story@Home (@storyathomeindia) and Aura Decor (@auradecorliving) found from handles the user supplied.
 UNCONFIRMED_IG = {"A26": "Robustt: industrial equipment account, dormant since Jan 2026"}
 OUT = "runs/_brand_screen/audit_sprint_metrics.csv"
 

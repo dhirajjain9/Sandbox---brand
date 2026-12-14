@@ -194,8 +194,8 @@ Dec 2024-Nov 2026 -> 6a = Sep-Nov 2026 / Sep-Nov 2025 - 1). Post-processing for 
   -> `python -m pipeline.audit_sprint` -> runs/_brand_screen/audit_sprint_metrics.csv, read by brand_screen_bulk. Expected coverage:
   Customer Quality 50-65%, Demand Durability ~80%. Review reads (9b) later, optional; web-traffic inputs (5b, 5e, 6b, 6c) unreachable.
   SPRINT PARTS 2-3 IN (14 Dec): Meta + Instagram for all 33 (raw data/raw/audit/sprint/sprint_meta.csv, sprint_instagram.csv, copied from
-  the user's uploads); unconfirmed accounts blank, not 0 (UNCONFIRMED_META Robustt, Aura Decor; UNCONFIRMED_IG Robustt; 'not shown' Solimo,
-  Story@Home, Aura Decor IG). Demand Durability coverage 61% -> 80% for 28 brands; no verdict changed (Party Propz, Welspun DD fell below 60).
+  the user's uploads); v2 files: Story@Home (@storyathomeindia) and Aura Decor (@auradecorliving) found from user-supplied handles;
+  unconfirmed accounts blank, not 0 (Robustt Meta + Instagram; Solimo has none). Demand Durability coverage 61% -> 80% for 30 brands; no verdict changed (Party Propz, Welspun DD fell below 60).
   Observations for the audit: 6e engagement under the 0.5% floor for almost every big brand (score 0); 5d scores many ads as worse.
   Star splits (9a) still missing: Claude in Chrome refuses Amazon pages since ~5 Dec 2026 (Anthropic-side, no setting); run sheet has a
   Helium 10 Review Insights route B (pooled='counts' converted).
