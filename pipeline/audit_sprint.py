@@ -22,14 +22,15 @@ UNCONFIRMED_META = {"A26": "Robustt: page is equipment/car supplies, match uncer
 # v2 files (14 Dec): Story@Home (@storyathomeindia) and Aura Decor (@auradecorliving) found from handles the user supplied.
 UNCONFIRMED_IG = {"A26": "Robustt: industrial equipment account, dormant since Jan 2026"}
 OUT = "runs/_brand_screen/audit_sprint_metrics.csv"
+ALL_STARS = "data/raw/audit/stars_all/stars_all.csv"
 
 
 def num(s):
     return pd.to_numeric(s.astype(str).str.replace(r"[^0-9.\-]", "", regex=True), errors="coerce")
 
 
-def stars(f):
-    d = pd.read_csv(f)
+def stars(f, by="no"):
+    d = f if isinstance(f, pd.DataFrame) else pd.read_csv(f)
     pc = ["pct_5", "pct_4", "pct_3", "pct_2", "pct_1"]
     for c in ["total_ratings"] + pc:
         d[c] = num(d[c])
@@ -39,8 +40,8 @@ def stars(f):
     d.loc[cnt, pc] = d.loc[cnt, pc].div(tot.replace(0, np.nan), axis=0) * 100
     d.loc[cnt, "total_ratings"] = d.loc[cnt, "total_ratings"].fillna(tot)
     d = d[d.total_ratings > 0].dropna(subset=["pct_1", "pct_2"])
-    d = d.drop_duplicates(["no", "total_ratings", "pct_5", "pct_4", "pct_3", "pct_2", "pct_1"])  # shared pool once
-    g = d.groupby("no")
+    d = d.drop_duplicates([by, "total_ratings", "pct_5", "pct_4", "pct_3", "pct_2", "pct_1"])  # shared pool once
+    g = d.groupby(by)
     out = pd.DataFrame({"9a": g.apply(lambda x: (x.total_ratings * (x.pct_1 + x.pct_2) / 100).sum() / x.total_ratings.sum()),
                         "9a_heroes": g.size(), "9a_ratings": g.total_ratings.sum()})
     return out[out["9a_heroes"] >= 3]
@@ -78,11 +79,21 @@ def main():
             parts.append(fn(f))
         else:
             print(f"missing {f}")
-    if not parts:
-        return
-    m = a.join(pd.concat(parts, axis=1), how="inner")
-    m = m.dropna(how="all", subset=[c for c in ("9a", "5d", "6d", "6e", "6f") if c in m])
-    m.reset_index().to_csv(OUT, index=False)
+    m = a.join(pd.concat(parts, axis=1), how="inner") if parts else a.iloc[:0]
+    m = m.dropna(how="all", subset=[c for c in ("9a", "5d", "6d", "6e", "6f") if c in m]).reset_index()
+    # All-brand star splits (user, 14 Dec): Helium 10 Review Insights for every bulk brand's heroes, keyed by brand key.
+    # runs/_brand_screen/stars_all/stars_all_runsheet.md -> data/raw/audit/stars_all/stars_all.csv (append-only, batches).
+    # The audit sprint's own stars win for its 33 brands; other brands get 9a from this file (same rule, 3+ heroes).
+    fa = ALL_STARS
+    if os.path.exists(fa):
+        d = pd.read_csv(fa)
+        d = d[d.page_status.astype(str).str.lower().isin(["h10", "ok", "unavailable"])]
+        al = stars(d.drop_duplicates(["key", "asin"], keep="last"), by="key")
+        have = set(m.key[m["9a"].notna()]) if "9a" in m else set()
+        al = al[~al.index.isin(have)]
+        m = m.set_index("key").combine_first(al).reset_index() if len(m) else al.rename_axis("key").reset_index()
+        print(f"all-brand stars: 9a for {len(al)} more brands")
+    m.to_csv(OUT, index=False)
     print(f"{len(m)} brands -> {OUT}")
     print(m.round(3).to_string())
 

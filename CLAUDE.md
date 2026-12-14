@@ -199,6 +199,12 @@ Dec 2024-Nov 2026 -> 6a = Sep-Nov 2026 / Sep-Nov 2025 - 1). Post-processing for 
   Observations for the audit: 6e engagement under the 0.5% floor for almost every big brand (score 0); 5d scores many ads as worse.
   Star splits (9a) still missing: Claude in Chrome refuses Amazon pages since ~5 Dec 2026 (Anthropic-side, no setting); run sheet has a
   Helium 10 Review Insights route B (pooled='counts' converted).
+  ALL-BRAND STAR SPLITS (user, 14 Dec: 'Helium 10 review insights for all brands and products'): Helium 10 connector has no
+  review tool (and needs re-sign-in), so Chrome on helium10.com: runs/_brand_screen/stars_all/stars_all_runsheet.md +
+  stars_all_list.csv (7,082 heroes, 1,000 brands, 119 batches of 60; pass 0 = 33 audit brands, pass 1 = heroes 1-5 Target
+  first, pass 2 = heroes 6-10; Step 0 tests amazon.in, star split vs reviews-only, credits, bulk, export). Output
+  data/raw/audit/stars_all/stars_all.csv (keyed by brand key) -> audit_sprint gives 9a to every brand with 3+ heroes
+  (sprint_stars.csv wins for the 33). This puts 9a in the bulk screen for all brands (was full-screen-only on 8 Dec).
 
 COMPANY GROUPS (user, 14 Dec: 'Spaces is the brand by Welspun' -> 'option 3', score them together): pipeline/brand_companies.json
 (groups key -> company key, display names), applied in brand_screen_bulk.aliases() after brand aliases (bulk screen only; the
