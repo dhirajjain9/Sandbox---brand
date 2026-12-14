@@ -360,6 +360,34 @@ def universe(d):
     return u
 
 
+def non_home_brands(r):
+    """Brands with Amazon sales but no home listing (verdict 'No Amazon data'; their rows are API brand-pull rows with no
+    category). Their Keepa hero products carry Amazon's main category: a brand goes when under half its hero revenue is in
+    Home & Kitchen, Home Improvement or Outdoor Living (Crosscut Furniture, Honey Touch, Microtek stay; Apple, boAt go)."""
+    x = r[(r.verdict == "No Amazon data") & (r.amazon_lakh_month > 0)][["key", "brand", "tag", "amazon_lakh_month", "qcom_lakh_month"]]
+    f = "runs/_keepa/hero_queue.csv"
+    if x.empty or not os.path.exists(f):
+        return x.iloc[0:0]
+    q = pd.read_csv(f)
+    q = q[q.key.isin(x.key)]
+    rows = []
+    for _, h in q.iterrows():
+        p = f"data/raw/keepa/hero_history/{h.ASIN}.json"
+        if not os.path.exists(p):
+            continue
+        js = json.load(open(p))
+        cats = (js.get("series", {}).get("CATEGORY_SALES_RANKS") or {}).get("categories", [])
+        main = next((c.get("name") for c in cats if c.get("main")), None)
+        rows.append({"key": h.key, "rev": h.rev, "main": main, "home": main in HOME})
+    if not rows:
+        return x.iloc[0:0]
+    h = pd.DataFrame(rows)
+    share = h.groupby("key").apply(lambda g: (g.rev * g.home).sum() / g.rev.sum() if g.rev.sum() > 0 else g.home.mean())
+    cats = h.groupby("key").main.agg(lambda m: "; ".join(m.dropna().value_counts().index[:3]))
+    x = x.assign(hero_home_share=x.key.map(share).fillna(0).round(2), hero_categories=x.key.map(cats))
+    return x[x.hero_home_share < 0.5]
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     tpl = pd.read_csv(TEMPLATE)
@@ -423,6 +451,11 @@ def main():
     r = pd.DataFrame(recs)
     r["total_lakh_month"] = r.amazon_lakh_month + r.qcom_lakh_month
     r = r.sort_values("total_lakh_month", ascending=False)
+    # user, 14 Dec: 'remove from bulk screen - the ones which dont have home products'
+    gone = non_home_brands(r)
+    gone.to_csv(f"{OUT}/removed_non_home.csv", index=False)
+    r = r[~r.key.isin(gone.key)]
+    print(f"{len(gone)} brands with no home products removed (runs/_brand_screen/removed_non_home.csv)")
     r.to_csv(f"{OUT}/brand_scores.csv", index=False)
     refs.to_csv(f"{OUT}/leaf_references.csv")
     # validation against the six full screens
