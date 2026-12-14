@@ -41,7 +41,18 @@ import os
 import numpy as np
 import pandas as pd
 
-from pipeline.amazon_brand_sales import aliases, slug
+from pipeline.amazon_brand_sales import aliases as _aliases, slug
+
+COMPANIES = json.load(open("pipeline/brand_companies.json"))
+
+
+def aliases():
+    """Brand-name aliases, then company groups (pipeline/brand_companies.json: brands scored together as one company,
+    e.g. Spaces -> Welspun; user, 14 Dec). Bulk screen only."""
+    al, grp = _aliases(), COMPANIES["groups"]
+    out = {k: grp.get(v, v) for k, v in al.items()}
+    out.update({k: v for k, v in grp.items()})
+    return out
 from pipeline.rescore import CHECKS, score
 
 OUT = "runs/_brand_screen"
@@ -80,7 +91,7 @@ def products():
     # brand-pull rows whose raw export is not on disk (26 Nov API pulls kept only ASIN, brand, units, revenue, price):
     # they count toward size and concentration; their product detail (rating, age, seller, ...) is unknown
     # only for brands whose CSV exports do not already hold most of that pull (a later full CSV brand pull supersedes it)
-    al = aliases()
+    al = _aliases()  # per brand, before company groups: the 80% coverage test is about each brand's own pull
     br = pd.read_csv("data/raw/helium10/qcom_brands/rows.csv.gz").drop_duplicates("asin")
     br["k"] = br.brand.map(lambda b: al.get(slug(b), slug(b)))
     seen = br.revenue_rs.where(br.asin.isin(d.ASIN), 0).groupby(br.k).sum()
@@ -349,6 +360,9 @@ def universe(d):
             rows[kk] = {"brand": r["name"], "tag": "Not on our lists", "tag_detail": "Rs 1 Cr+ a month on Amazon, on no list",
                         "source": "Amazon pulls"}
     u = pd.DataFrame.from_dict(rows, orient="index")
+    for kk, nm in COMPANIES["names"].items():  # company groups shown under the company name
+        if kk in u.index:
+            u.loc[kk, "brand"] = nm
     pl = u.index.str.startswith("amazonbrand") | u.index.isin(["amazonbasics", "solimo"])
     u.loc[pl, "tag"], u.loc[pl, "tag_detail"] = "Amazon private label", "Amazon's own brand"
     # user, 8 Dec: Master File 'Skipped (Established)' brands that are on no list go to the Established bucket

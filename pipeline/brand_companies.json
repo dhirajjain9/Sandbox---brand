@@ -1,0 +1,5 @@
+{
+  "_note": "Bulk screen only: brands scored together as one company (user, 14 Dec: Spaces is Welspun's brand, 'option 3'). key -> company key; display name in 'names'.",
+  "groups": {"spaces": "welspun"},
+  "names": {"welspun": "Welspun (incl. Spaces)"}
+}

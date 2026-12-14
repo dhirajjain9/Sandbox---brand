@@ -200,6 +200,13 @@ Dec 2024-Nov 2026 -> 6a = Sep-Nov 2026 / Sep-Nov 2025 - 1). Post-processing for 
   Star splits (9a) still missing: Claude in Chrome refuses Amazon pages since ~5 Dec 2026 (Anthropic-side, no setting); run sheet has a
   Helium 10 Review Insights route B (pooled='counts' converted).
 
+COMPANY GROUPS (user, 14 Dec: 'Spaces is the brand by Welspun' -> 'option 3', score them together): pipeline/brand_companies.json
+(groups key -> company key, display names), applied in brand_screen_bulk.aliases() after brand aliases (bulk screen only; the
+API-row 80% coverage test stays per brand). Welspun + Spaces -> 'Welspun (incl. Spaces)': Amazon Rs 83.8 lakh/month (67.4 + 16.4),
+quick commerce 392.9, 270 listings; still NO FIT (1 check met; Customer Quality 10). Keepa hero queue rebuilt (7,082 heroes, 1,000
+brands after the non-home removal; all already fetched). Spaces' own Meta/Instagram not checked (sprint used My Welspun Home).
+Other multi-brand owners (e.g. Eureka Forbes/Aquaguard) only if the user adds them.
+
 ## #/scores brand detail (user, 8 Dec)
 Click a row on "Find a brand" to open a "why" panel: plain verdict reason, six check cards (score bar at 60, each measured
 input with value and score, unmeasured inputs listed with where they will come from), what holds it back / what works
