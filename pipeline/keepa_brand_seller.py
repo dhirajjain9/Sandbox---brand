@@ -165,12 +165,12 @@ def peers():
 
 # Which matched sellers count as the brand's own (principal rule: brand-owned, never a reseller).
 # name_match = seller name carries the brand; these are owners whose company name differs (checked by hand, 8 Dec).
-BRAND_OWNED = {"aquaguard": "Eureka Forbes (owner)", "partypropz": "Bracheium Brand Technologies (owner)"}
-# Matched by topBrands but not clearly the brand's own: left blank until the user decides (8 Dec).
-HELD = {"havells": "Unit99 - reseller or distributor?", "nilkamal": "Goodservices - reseller?",
-        "desidiya": "ELAAR Store - owner?", "agaro": "'AUTHORISED SELLER' - distributor",
-        "faber": "Oflame store - distributor?", "robustt": "AVA International - 52% of its listings",
-        "mangaldeep": "MORE SM Kanchrapara - wrong match", "amazonbrandsolimo": "The Creative Tree - wrong match"}
+BRAND_OWNED = {"aquaguard": "Eureka Forbes (owner)", "partypropz": "Bracheium Brand Technologies (owner)",
+               # user, 14 Dec: the 6 held sellers count as the brand's own ('Yes')
+               "havells": "Unit99", "nilkamal": "Goodservices", "desidiya": "ELAAR Store", "agaro": "'AUTHORISED SELLER'",
+               "faber": "Oflame store", "robustt": "AVA International"}
+# Wrong matches: blank until the brand's own seller is found.
+HELD = {"mangaldeep": "MORE SM Kanchrapara - wrong match", "amazonbrandsolimo": "The Creative Tree - wrong match"}
 
 
 def peer_group(super_category, category):

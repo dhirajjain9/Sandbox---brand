@@ -223,8 +223,8 @@ the panel recomputes every check score from the inputs and matches brand_scores.
   (HOKIPO 0.04), Milton (Hamilton Housewares 0.12), Tekavo (EVERS 0.47); verdicts unchanged (all NO FIT). Cadlec: no brand
   seller found on Keepa, still on the old Chrome reading until found. Bulk: `python -m pipeline.keepa_brand_seller nined` ->
   runs/_brand_screen/brand_seller_9d.csv, read by brand_screen_bulk; 9d for 15 of 33 audit brands (brand-owned seller, 5+
-  ratings in 90 days; peer group from tree super-category). HELD (blank until the user decides): Havells/Unit99,
-  Nilkamal/Goodservices, DesiDiya/ELAAR, AGARO/'AUTHORISED SELLER', Faber/Oflame, Robustt/AVA; wrong matches Mangaldeep, Solimo.
+  ratings in 90 days; peer group from tree super-category). The 6 once HELD (Havells/Unit99,
+  Nilkamal/Goodservices, DesiDiya/ELAAR, AGARO/'AUTHORISED SELLER', Faber/Oflame, Robustt/AVA) count as brand-owned (user, 14 Dec: 'Yes'; BRAND_OWNED) -> 9d for 21 of 33; no verdict changed (Havells CQ 57 -> 61; Nilkamal, DesiDiya, AGARO, Faber, Robustt down). Still blank: wrong matches Mangaldeep, Solimo.
 
 ## Other conventions
 
