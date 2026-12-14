@@ -46,9 +46,10 @@ from pipeline.amazon_brand_sales import aliases as _aliases, slug
 COMPANIES = json.load(open("pipeline/brand_companies.json"))
 from pipeline.stars_calibration import estimate as estimate12, load_fit as _load_fit12
 AB12 = _load_fit12()
-# Off (14 Dec): the estimate matches measured 9a within 0.5-2.2 points per brand, but scoring it put the Customer Quality
-# gate on the same side as the full screens for 3 of 6 brands (5 of 6 without) and flipped 25 verdicts; user to decide.
-SCORE_9A_ESTIMATE = False
+# On (user, 14 Dec: 'ingest it', 'we will play with weights later'): the estimate matches measured 9a within 0.5-2.2
+# points per brand; it flips 25 verdicts and the CQ gate matches the full screens 3 of 6 (5 of 6 without) - weights later.
+# A measured star split (audit sprint / all-brand / verify file) replaces it.
+SCORE_9A_ESTIMATE = True
 
 
 def aliases():

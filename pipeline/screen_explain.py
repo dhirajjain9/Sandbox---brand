@@ -57,7 +57,7 @@ INPUTS = {
     "8a": ("Restocks", "How often its slots are restocked each week.", "x", "full screen only"),
     "8b": ("Quick-commerce search rank", "Where it shows up in quick-commerce search.", "rank", "full screen only"),
     "8c": ("Quick-commerce category share", "Its share of sales in the quick-commerce aisles it sells in.", "pct", ""),
-    "9a": ("1-2 star ratings", "Share of ratings that are 1 or 2 stars. Lower = happier buyers.", "pct", "Amazon star splits (Chrome / local script)"),
+    "9a": ("1-2 star ratings", "Share of ratings that are 1 or 2 stars. Lower = happier buyers. Where no star split was read, estimated from the average rating of the top 10 products (fitted on 39 Amazon star splits from the full screens; about 1-2 points off per brand).", "pct", "Amazon star splits; else estimated from rating"),
     "9b": ("Product problems", "Share of buyers reporting damage, defects, missing parts or wrong items.", "pct", "Chrome (Amazon reviews)"),
     "9c": ("Rating vs category", "Its average star rating minus its categories' average (0.1 = a tenth of a star better).", "st", ""),
     "9d": ("Seller complaints", "1-3 star share of the brand's own seller (Keepa, 90 days, neutral included) vs the category's typical seller (1 = typical).", "x", "Keepa (brand-owned seller)"),

@@ -210,7 +210,9 @@ Dec 2024-Nov 2026 -> 6a = Sep-Nov 2026 / Sep-Nov 2025 - 1). Post-processing for 
   B0BTD2QYGK 679 / 3.8). 9a FROM RATING: pipeline/stars_calibration.py fits share_1_2 = 1.303 - 0.286 x rating on the 39
   full-screen Amazon star splits (corr -0.95, 1.4 pts per product; leave-one-brand-out 0.5-2.2 pts per brand). Scored as a
   test it flipped 25 verdicts (FIT 64 -> 79) and the CQ gate matched the full screens 3 of 6 (5 of 6 without), so
-  SCORE_9A_ESTIMATE = False: column in_9a_est only (837 brands), user to decide. Verification list for the 25 flips:
+  first kept as a column only; then SCORED (user, 14 Dec: 'ingest it', 'we will play with weights later'):
+  SCORE_9A_ESTIMATE = True, 9a for 837 brands (in_9a_basis 'estimated from rating'; a measured split replaces it), FIT
+  64 -> 79 (Target 29 -> 37), 25 verdicts flipped; weights to be revisited by the user. Verification list for the 25 flips:
   runs/_brand_screen/stars_all/verify_flipped_list.csv (V01-V25, 241 heroes, for tools/fetch_star_splits.py) ->
   data/raw/audit/stars_all/verify_stars.csv, read by audit_sprint.
 
