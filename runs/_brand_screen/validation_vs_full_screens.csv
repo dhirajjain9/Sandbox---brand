@@ -1,18 +1,18 @@
 brand,check,full_screen,bulk,full_met,bulk_met
-auradecor,SKU Spikiness,55.3,23.1,False,False
+auradecor,SKU Spikiness,55.3,33.9,False,False
 auradecor,Demand Durability,75.0,65.3,True,True
 auradecor,Qcomm Traction,82.7,77.9,True,True
 auradecor,Customer Quality Signal,33.3,37.0,False,False
-auradecor,Pricing Power,41.2,53.3,False,False
+auradecor,Pricing Power,41.2,56.3,False,False
 auradecor,Concentration Risk,73.5,76.3,True,True
-cadlec,SKU Spikiness,65.8,62.1,True,True
-cadlec,Demand Durability,60.0,51.0,True,False
+cadlec,SKU Spikiness,65.8,72.9,True,True
+cadlec,Demand Durability,60.0,74.2,True,True
 cadlec,Qcomm Traction,33.6,21.8,False,False
 cadlec,Customer Quality Signal,41.1,23.0,False,False
-cadlec,Pricing Power,54.1,49.3,False,False
+cadlec,Pricing Power,54.1,51.1,False,False
 cadlec,Concentration Risk,62.6,63.8,True,True
-hokipo,SKU Spikiness,28.6,46.5,False,False
-hokipo,Demand Durability,41.3,45.5,False,False
+hokipo,SKU Spikiness,28.6,44.5,False,False
+hokipo,Demand Durability,41.3,40.4,False,False
 hokipo,Qcomm Traction,6.7,33.3,False,False
 hokipo,Customer Quality Signal,69.4,87.4,True,True
 hokipo,Pricing Power,89.1,84.0,True,True
@@ -27,11 +27,11 @@ desidiya,SKU Spikiness,87.8,83.5,True,True
 desidiya,Demand Durability,24.1,62.7,False,True
 desidiya,Qcomm Traction,82.1,82.1,True,True
 desidiya,Customer Quality Signal,47.4,29.8,False,False
-desidiya,Pricing Power,34.4,25.0,False,False
+desidiya,Pricing Power,34.4,25.3,False,False
 desidiya,Concentration Risk,95.8,95.1,True,True
-tekavo,SKU Spikiness,44.8,52.2,False,False
-tekavo,Demand Durability,55.6,53.3,False,False
+tekavo,SKU Spikiness,44.8,56.3,False,False
+tekavo,Demand Durability,55.6,51.1,False,False
 tekavo,Qcomm Traction,0.0,0.0,False,False
 tekavo,Customer Quality Signal,43.8,91.2,False,True
-tekavo,Pricing Power,77.4,99.9,True,True
+tekavo,Pricing Power,77.4,77.2,True,True
 tekavo,Concentration Risk,70.0,65.0,True,True
