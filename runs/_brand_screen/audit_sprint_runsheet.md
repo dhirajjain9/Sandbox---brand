@@ -10,6 +10,9 @@ What it fills: **9a** share of 1-2 star ratings (Part 1), **5d** active Meta ads
 followers, engagement and creator collaborations (Part 3).
 Not in this sprint: review reads (9b), seller pages (9d is done by Keepa), websites, Cerebro, branded search.
 
+**Amazon pages are blocked for Claude in Chrome (since ~5 Dec 2026): run Parts 2 and 3 for all brands first,
+then try Part 1 route B (Helium 10 Review Insights).** If Amazon opens again, Part 1 as written works.
+
 Order: A01-A10 first, then A11-A33. Save the three output files after every brand (append rows), so a sitting can stop anywhere.
 
 ---
@@ -30,6 +33,27 @@ For each of the brand's rows, open the `url`. Scroll to the customer reviews box
 - `page_status` = `ok`, `unavailable` (page says currently unavailable but ratings show), or `missing` (page not found / no ratings).
 
 Do **not** read reviews in this sprint.
+
+### Part 1, route B: Helium 10 Review Insights (use this while Claude in Chrome cannot open Amazon pages)
+
+Since about 5 Dec 2026 Claude in Chrome refuses every Amazon page, so do Parts 2 and 3 first, then try this.
+Helium 10 opens normally.
+
+1. **Test on one product first:** in Helium 10 open **Review Insights**, marketplace **Amazon India (.in)**,
+   enter `B0D14BB5XY` (Philips air fryer), run it. Check, and report back before going further:
+   - does it accept amazon.in?
+   - does it show the **star split** (% or counts for 5, 4, 3, 2, 1 star) and the total ratings?
+   - does it cost a usage credit per ASIN, and how many are left this month?
+   If any answer is no, or credits are too few for 325 products, stop route B and say so.
+2. If the test works, do every row of `audit_sprint_list.csv` the same way and fill `sprint_stars.csv` as in
+   Part 1, with `sold_by` = `not shown` (Review Insights does not show it) and `page_status` = `h10`.
+   If it shows counts instead of percentages, write the counts in the pct columns and set `pooled` = `counts`;
+   I will convert them.
+3. If Review Insights also groups review complaints (damage, defect, missing parts, wrong item), note the top
+   3 per product in a `note` column at the end of the row. That helps 9b later; it is optional.
+4. Stop when Helium 10 shows a usage limit; note the last row done.
+
+Do not change any Helium 10 settings, trackers or lists.
 
 ## Part 2: Meta Ad Library (about 4 minutes a brand)
 

@@ -25,8 +25,14 @@ def num(s):
 
 def stars(f):
     d = pd.read_csv(f)
-    for c in ("total_ratings", "pct_1", "pct_2", "pct_3", "pct_4", "pct_5"):
+    pc = ["pct_5", "pct_4", "pct_3", "pct_2", "pct_1"]
+    for c in ["total_ratings"] + pc:
         d[c] = num(d[c])
+    # Helium 10 route B may give star counts instead of %: pooled == 'counts' -> convert
+    cnt = d.pooled.astype(str).str.lower().eq("counts")
+    tot = d.loc[cnt, pc].sum(axis=1)
+    d.loc[cnt, pc] = d.loc[cnt, pc].div(tot.replace(0, np.nan), axis=0) * 100
+    d.loc[cnt, "total_ratings"] = d.loc[cnt, "total_ratings"].fillna(tot)
     d = d[d.total_ratings > 0].dropna(subset=["pct_1", "pct_2"])
     d = d.drop_duplicates(["no", "total_ratings", "pct_5", "pct_4", "pct_3", "pct_2", "pct_1"])  # shared pool once
     g = d.groupby("no")
