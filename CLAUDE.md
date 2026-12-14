@@ -204,7 +204,7 @@ COMPANY GROUPS (user, 14 Dec: 'Spaces is the brand by Welspun' -> 'option 3', sc
 (groups key -> company key, display names), applied in brand_screen_bulk.aliases() after brand aliases (bulk screen only; the
 API-row 80% coverage test stays per brand). Welspun + Spaces -> 'Welspun (incl. Spaces)': Amazon Rs 83.8 lakh/month (67.4 + 16.4),
 quick commerce 392.9, 270 listings; still NO FIT (1 check met; Customer Quality 10). Keepa hero queue rebuilt (7,082 heroes, 1,000
-brands after the non-home removal; all already fetched). Spaces' own Meta/Instagram not checked (sprint used My Welspun Home).
+brands after the non-home removal; all already fetched). Sprint A29 now measures SPACES (v3 files, 14 Dec: @SpacesInd 11 active ads, @spaces_india 181,846 followers, engagement 0.02%, 0 creator collabs; My Welspun Home had 0 ads, 24.5k followers); Demand Durability 54.3 -> 54.6, still NO FIT. A29 hero ASINs are Welspun-branded, not SPACES.
 Other multi-brand owners (e.g. Eureka Forbes/Aquaguard) only if the user adds them.
 
 ## #/scores brand detail (user, 8 Dec)
