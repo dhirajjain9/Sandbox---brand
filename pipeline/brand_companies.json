@@ -1,5 +1,5 @@
 {
- "_note": "Bulk screen only: brands scored together as one company (user, 14 Dec: Spaces is Welspun's brand, 'option 3'). key -> company key; display name in 'names'. 15 Dec (user: 'group Pidilite and Karpure'): Fevicol, Fevibond, Steelgrip, Fevistik, Fevicryl, Rangeela -> Pidilite; Karpure -> Cycle.",
+ "_note": "Bulk screen only: brands scored together as one company (user, 14 Dec: Spaces is Welspun's brand, 'option 3'). key -> company key; display name in 'names'. 15 Dec (user: 'group Pidilite and Karpure'): Fevicol, Fevibond, Steelgrip, Fevistik, Fevicryl, Rangeela -> Pidilite; Karpure -> Cycle. 15 Dec (user: 'group Om Shanthi with Cycle'): Om Shanthi (incl. Om Shanthi POOJA MADE PURE) -> Cycle.",
  "groups": {
   "spaces": "welspun",
   "fevicol": "pidilite",
@@ -8,11 +8,12 @@
   "fevistik": "pidilite",
   "fevicryl": "pidilite",
   "rangeela": "pidilite",
-  "karpure": "cycle"
+  "karpure": "cycle",
+  "omshanthi": "cycle"
  },
  "names": {
   "welspun": "Welspun (incl. Spaces)",
   "pidilite": "Pidilite (incl. Fevicol, Fevicryl, Rangeela)",
-  "cycle": "Cycle (incl. Karpure)"
+  "cycle": "Cycle (incl. Karpure, Om Shanthi)"
  }
 }

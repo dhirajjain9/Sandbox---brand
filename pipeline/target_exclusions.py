@@ -85,4 +85,6 @@ NO_FIT = ["Cosmic Byte", "Kreo", "Evofox", "Ant Esports", "Onelap", "Sounce", "A
 OTHER = {
     "Not a brand (Amazon's label for unbranded products)": ["Generic"],
     "Licence (Disney), like Star Wars / Harry Potter": ["Disney"],
+    # user, 15 Dec: 'remove Curaa and Artment' - same companies as CÜRAA / The Artment, held back on 8 Dec as funded
+    "Raised outside investment (held back, user 8 / 15 Dec)": ["Curaa", "The Artment Your Artistic Apa"],
 }
