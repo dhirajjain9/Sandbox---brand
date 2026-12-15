@@ -431,12 +431,19 @@ def main():
     qx = qcom_extra(d)
     hk = pd.read_csv("runs/_keepa/hero_brand_metrics.csv", index_col=0) if os.path.exists("runs/_keepa/hero_brand_metrics.csv") \
         else pd.DataFrame()  # step B: Keepa hero history (pipeline/keepa_hero.py)
+    al = aliases()
+
+    def rekey(x):
+        """Per-brand files keyed before a merge (15 Dec): old keys follow the aliases / company groups; where both the
+        surviving key and a merged key have a row, the surviving key's own row wins."""
+        x = x.assign(_own=x.key.map(lambda k: k not in al), key=x.key.map(lambda k: al.get(k, k)))
+        return x.sort_values("_own", ascending=False).drop_duplicates("key").drop(columns="_own").set_index("key")
     f = "runs/_brand_screen/h10_api_brand_metrics.csv"
-    hc = pd.read_csv(f).drop_duplicates("key").set_index("key") if os.path.exists(f) else pd.DataFrame()
+    hc = rekey(pd.read_csv(f).dropna(subset=["3c", "5a", "6a"], how="all")) if os.path.exists(f) else pd.DataFrame()
     f = "runs/_brand_screen/brand_seller_9d.csv"  # 9d principal rule: brand-owned seller, Keepa (pipeline/keepa_brand_seller.py nined)
-    s9 = pd.read_csv(f).dropna(subset=["9d"]).drop_duplicates("key").set_index("key") if os.path.exists(f) else pd.DataFrame()
+    s9 = rekey(pd.read_csv(f).dropna(subset=["9d"])) if os.path.exists(f) else pd.DataFrame()
     f = "runs/_brand_screen/audit_sprint_metrics.csv"
-    sp = pd.read_csv(f).drop_duplicates("key").set_index("key") if os.path.exists(f) else pd.DataFrame()
+    sp = rekey(pd.read_csv(f)) if os.path.exists(f) else pd.DataFrame()
     lt = d[d.detail & d.Title.notna() & d.Subcategory.notna() & (d.Price > 0)][["key", "Subcategory", "Price", "Title"]].copy()
     lt["tk"] = lt.Title.map(toks)
     leaf_tokens = {k: x for k, x in lt.groupby("Subcategory")}
