@@ -357,11 +357,13 @@ def universe(d):
     w = pd.read_csv("runs/_target/master_list_with_exclusions.csv")
     w["key"] = w.brand.map(k)
     rows = {}
+    RANK = {"Target": 1, "Established": 2, "Roll-up": 3, "Listed": 4}
     for r in w.itertuples():
         why = str(r.exclude_reason) if pd.notna(r.exclude_reason) else ""
         tag = ("Target" if not why else "Listed" if why.startswith("Listed") else "Roll-up" if why.startswith("Roll-up")
                else "Established" if why.startswith("Established") else None)
-        if tag:
+        # two list names merged by alias / company group (15 Dec): the excluding tag wins over Target, whatever the row order
+        if tag and RANK[tag] >= RANK.get(rows.get(r.key, {}).get("tag"), 0):
             rows[r.key] = {"brand": r.brand, "tag": tag, "tag_detail": why or "Target list", "source": r.source}
     bm = pd.read_csv("runs/_benchmark/benchmark_brands.csv")
     for r in bm.itertuples():

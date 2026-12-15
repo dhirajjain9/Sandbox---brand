@@ -40,7 +40,8 @@
       "Birch & Co."
     ],
     "Digismart": [
-      "DIGISMART"
+      "DIGISMART",
+      "Digismart Electricals"
     ],
     "Stac Pro": [
       "StacPro"
@@ -205,6 +206,55 @@
     ],
     "Ratnas": [
       "RATNA'S"
+    ],
+    "Larah": [
+      "Larah by BOROSIL"
+    ],
+    "Om Shanthi": [
+      "Om Shanthi POOJA MADE PURE"
+    ],
+    "Kuber": [
+      "Kuber Industries"
+    ],
+    "Godrej Locks": [
+      "Godrej Locking Solutions and Systems"
+    ],
+    "Godrej Cartini": [
+      "Cartini"
+    ],
+    "Habere India-All the Cultures Fabricating India": [
+      "Habere India",
+      "Habere India - All the Cultures"
+    ],
+    "Curaa": [
+      "CÜRAA"
+    ],
+    "Hazel Kitchenware": [
+      "HAZEL"
+    ],
+    "LORETO - A QUALITY LINEN BRAND": [
+      "Loreto - A Quality Linen"
+    ],
+    "kotart": [
+      "Kotart/ Ranbo Art"
+    ],
+    "Floryn Decor": [
+      "Floryn"
+    ],
+    "The Artment Your Artistic Apa": [
+      "The Artment your artistic apartment"
+    ],
+    "Jaipur Fabric": [
+      "Jaipur Fabrics"
+    ],
+    "Swayam": [
+      "Swayam India"
+    ],
+    "Purav Lights": [
+      "Purav Light"
+    ],
+    "Filliska": [
+      "Filiska"
     ]
   },
   "verify": {
@@ -220,5 +270,6 @@
     "Rudra Kitchen World Pvt Ltd": [
       "Rudra"
     ]
-  }
+  },
+  "_note_15dec": "15 Dec (user: 'apply the merges'): 18 merges from runs/_target/alias_review_noamazon_15dec.csv, incl. our-name variants (Habere India, Kotart/ Ranbo Art, Digismart Electricals...) mapped to the surviving name."
 }
