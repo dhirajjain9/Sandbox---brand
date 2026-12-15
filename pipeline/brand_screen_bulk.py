@@ -52,7 +52,7 @@ AB12 = _load_fit12()
 SCORE_9A_ESTIMATE = True
 # 7b dark-store listing and 8b quick-commerce search rank from the GobbleCube Chrome pull (pipeline/qcom_cic.py, 15 Dec):
 # columns only (in_7b_cic, in_8b_cic) until the user confirms how they are combined across platforms / keywords.
-SCORE_QC_CIC = False
+SCORE_QC_CIC = True  # user, 15 Dec: score 7b/8b as proposed
 
 
 def aliases():
