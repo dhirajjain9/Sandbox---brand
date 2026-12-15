@@ -1,0 +1,64 @@
+qc_brand,qc_tag,qcom_lakh,how,amazon_brand,amazon_tag,amazon_lakh,amazon_verdict,amazon_qcom_lakh,proposal
+Glimma,Target,0.0,in titles,IKEA,Established,149.8,NO FIT,22.3,"IKEA product line name, not a brand: drop or fold into IKEA"
+Aspekt,Target,0.0,in titles,IKEA,Established,149.8,NO FIT,22.3,"IKEA product line name, not a brand: drop or fold into IKEA"
+Kalas,Target,0.0,in titles,IKEA,Established,149.8,NO FIT,22.3,"IKEA product line name, not a brand: drop or fold into IKEA"
+Swastika,Target,5.5,fuzzy,svastika,Target,11.9,NO FIT,0.0,check
+AMERICAN,Target,0.0,contains,American Micronic,Target,195.8,NO FIT,0.0,check
+Liberty Agarbathi,Target,0.0,contains,Liberty,Established,0.3,NO FIT,62.3,check
+Native,Established,0.7,contains,Native by UC,Not on our lists,3270.9,NO FIT,0.0,check: Native water purifiers are Urban Company's
+Karpure,Established,19.3,in titles,Cycle,Established,103.4,NO FIT,271.8,company group? Karpure = Cycle's camphor line
+Fevicol,Listed,21.1,in titles,Pidilite,Established,45.9,NO FIT,0.0,company group? Pidilite brand
+Fevibond,Listed,3.9,in titles,Pidilite,Established,45.9,NO FIT,0.0,company group? Pidilite brand
+Steelgrip,Listed,2.8,in titles,Pidilite,Established,45.9,NO FIT,0.0,company group? Pidilite brand
+Fevistik,Listed,0.8,in titles,Pidilite,Established,45.9,NO FIT,0.0,company group? Pidilite brand
+Fevicryl,Established,0.5,in titles,Pidilite,Established,45.9,NO FIT,0.0,company group? Pidilite brand
+Rangeela,Target,0.1,in titles,Pidilite,Established,45.9,NO FIT,0.0,company group? Pidilite brand
+Purav Lights,Target,0.0,contains,Purav Light,Not on our lists,30.3,NO FIT,0.0,merge: empty duplicate
+Swayam India,Target,0.0,contains,Swayam,Target,4.7,NO FIT,3.1,merge: empty duplicate
+Jaipur Fabrics,Target,0.0,contains,Jaipur Fabric,Target,1.5,NO FIT,0.2,merge: empty duplicate
+Loreto - A Quality Linen,Target,0.0,contains,LORETO - A QUALITY LINEN BRAND,Target,115.1,NO FIT,0.0,merge: empty duplicate
+The Artment Your Artistic Apa,Target,0.0,contains,The Artment your artistic apartment,Not on our lists,333.4,NO FIT,0.0,merge: empty duplicate
+Kotart/ Ranbo Art,Target,0.0,contains,kotart,Target,82.5,NO FIT,0.0,merge: empty duplicate
+Digismart Electricals,Target,0.0,contains,Digismart,Target,44.2,NO FIT,37.9,merge: empty duplicate
+Floryn,Target,0.0,contains,Floryn Decor,Target,72.0,NO FIT,0.4,merge: empty duplicate
+Habere India - All the Cultures,Target,0.0,wave5 found spelling,Habere India-All the Cultures Fabricating India,Target,58.0,NO FIT,0.0,merge: empty duplicate
+Filiska,Target,0.0,fuzzy,Filliska,Target,72.3,NO FIT,0.0,merge: empty duplicate (likely)
+Hazel Kitchenware,Target,0.0,wave5 found spelling,HAZEL,Established,143.8,NO FIT,200.1,merge: empty duplicate (wave 5 found it)
+Larah,Established,241.5,contains,Larah by BOROSIL,Established,249.2,FIT,0.0,merge: same brand (split)
+Om Shanthi,Established,183.5,contains,Om Shanthi POOJA MADE PURE,Target,134.3,NO FIT,0.0,merge: same brand (split)
+Godrej Cartini,Established,36.5,in titles,Cartini,Not on our lists,17.4,NO FIT,0.0,merge: same brand (split)
+Godrej Locks,Established,21.0,in titles,Godrej Locking Solutions and Systems,Not on our lists,526.8,FIT,0.0,merge: same brand (split)
+Habere India,Target,15.7,wave5 found spelling,Habere India-All the Cultures Fabricating India,Target,58.0,NO FIT,0.0,merge: same brand (split; wave 5 found it)
+Curaa,Target,3.3,wave5 found spelling,CÜRAA,Not on our lists,343.8,FIT,0.0,merge: same brand (split; wave 5 found it)
+Kuber,Target,70.5,wave5 found spelling,Kuber Industries,Established,675.7,NO FIT,0.0,"merge: same brand (split; wave 5 found it, alias never added)"
+Bianca,Target,86.4,in titles,Havells,Established,5477.8,NO FIT,294.0,no: coincidental name or title word
+Godrej Cartini,Established,36.5,contains,Godrej,Established,785.3,NO FIT,0.0,no: coincidental name or title word
+Godrej Locks,Established,21.0,contains,Godrej,Established,785.3,NO FIT,0.0,no: coincidental name or title word
+Amazon,Listed,11.1,contains,amazon basics,Amazon private label,2537.2,NO FIT,0.0,no: coincidental name or title word
+Amazon,Listed,11.1,contains,Amazon Brand – Presto!,Amazon private label,920.5,NO FIT,0.0,no: coincidental name or title word
+Amazon,Listed,11.1,contains,Amazon Brand - Solimo,Amazon private label,2401.0,NO FIT,0.0,no: coincidental name or title word
+Tyohaar,Target,10.8,in titles,Oye Happy,Target,14.9,NO FIT,20.2,no: coincidental name or title word
+Perfly,Established,7.6,fuzzy,Perfy,Target,1.7,NO FIT,1.0,no: coincidental name or title word
+Dazzle,Target,6.6,in titles,LG,Established,14097.5,NO FIT,0.0,no: coincidental name or title word
+Home Light,Target,5.6,in titles,SUN King,Target,15.0,NO FIT,0.0,no: coincidental name or title word
+Swastika,Target,5.5,in titles,Two Moustaches,Target,97.1,NO FIT,0.1,no: coincidental name or title word
+Nirmal,Target,4.1,contains,Nirmalaya,Established,37.5,FIT,48.5,no: coincidental name or title word
+Johnson Bathware,Listed,1.8,contains,Johnson,Target,4.5,NO FIT,0.0,no: coincidental name or title word
+Nescafe,Listed,1.8,in titles,Nespresso,Not on our lists,118.5,NO FIT,0.0,no: coincidental name or title word
+Walton,Listed,1.0,fuzzy,ALTON,Target,137.9,NO FIT,0.0,no: coincidental name or title word
+Pankh,Target,0.6,contains,Pankhudiyan,Target,1.0,NO FIT,0.2,no: coincidental name or title word
+Century,Target,0.4,in titles,FURLAY,Target,107.0,NO FIT,0.0,no: coincidental name or title word
+Fumato,Target,0.0,in titles,The Better Home,Roll-up,269.6,NO FIT,72.7,no: coincidental name or title word
+Star,Target,0.0,fuzzy,STARQ,Target,260.1,NO FIT,0.0,no: coincidental name or title word
+Star,Target,0.0,fuzzy,iSTAR,Target,84.1,NO FIT,0.0,no: coincidental name or title word
+Sterling,Target,0.0,in titles,KENT,Established,1997.8,NO FIT,302.4,no: coincidental name or title word
+Nostrae,Target,0.0,in titles,Ekhasa,Target,164.2,NO FIT,2.2,no: coincidental name or title word
+Cruise,Target,0.0,in titles,Pigeon,Established,3243.0,NO FIT,809.2,no: coincidental name or title word
+Rooted,Target,0.0,in titles,Generic,Not on our lists,1755.8,NO FIT,0.0,no: coincidental name or title word
+ProCook,Target,0.0,in titles,MILTON Pro cook,Not on our lists,460.5,NO FIT,0.0,no: coincidental name or title word
+Orange tree,Target,0.0,contains,Orange,Target,17.1,NO FIT,0.0,no: coincidental name or title word
+Powermax,Target,0.0,in titles,Godrej,Established,785.3,NO FIT,0.0,no: coincidental name or title word
+Plush,Target,0.0,in titles,Centuary Mattresses,Established,572.0,NO FIT,0.0,no: coincidental name or title word
+Cleanmax,Target,0.0,in titles,Joyo,Target,10.4,NO FIT,638.0,no: coincidental name or title word
+I-Care,Target,0.0,fuzzy,Hicare,Not on our lists,110.1,NO FIT,0.0,no: coincidental name or title word
+Shri Samridhdhi,Target,1.3,contains,Shri & Sam,Target,116.6,NO FIT,0.1,no: different names
