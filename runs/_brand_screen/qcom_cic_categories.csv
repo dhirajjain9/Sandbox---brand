@@ -1,0 +1,64 @@
+no,platform,category,brands,sales_sp_lakh_sep_oct,keywords
+Q01,Blinkit,Appliances,154,16540,mixer grinder; electric kettle; iron; induction cooktop; air fryer
+Q02,Blinkit,Kitchen & Dining Needs,222,9120,water bottle; lunch box; container; kadai; tawa
+Q03,Blinkit,Tissues & Disposables,62,8450,tissue; paper napkins; aluminium foil; paper plates; cling wrap
+Q04,Blinkit,Pooja Needs,76,6700,agarbatti; diya; dhoop; camphor; pooja thali
+Q05,Blinkit,Home Furnishing,197,6560,bedsheet; pillow; towel; curtains; cushion cover
+Q06,Blinkit,Cleaning Tools,34,3270,mop; broom; scrub; cleaning cloth; dustbin
+Q07,Blinkit,Decorative Lights,94,3090,fairy lights; string lights; led lights; diwali lights; night lamp
+Q08,Blinkit,Bathroom Essentials,55,2580,bathroom mat; bucket; mug; shower head; toilet brush
+Q09,Blinkit,"Flowers, Plants & Gardening",30,2200,plants; pots; artificial flowers; plant pot; garden tools
+Q10,Blinkit,Garbage Bags,12,1910,garbage bags; dustbin bags; biodegradable garbage bags
+Q11,Blinkit,Home Decor,81,1520,candles; scented candles; photo frame; vase; artificial flowers
+Q12,Blinkit,Festive & Occasion Needs,82,1120,diya; rangoli; toran; diwali decoration; lights
+Q13,Blinkit,Home Improvement,34,1120,tape; hooks; adhesive; tool kit; door stopper
+Q14,Blinkit,Party Essentials,20,810,balloons; birthday decoration; candles; party poppers; banner
+Q15,Blinkit,Festive Gifting,33,450,gift hamper; gift set; diwali gift; candle gift set
+Q16,Instamart,Pooja Needs,57,2280,agarbatti; diya; dhoop; camphor; pooja thali
+Q17,Instamart,Kitchen Appliances,25,2050,mixer grinder; electric kettle; induction cooktop; air fryer; sandwich maker
+Q18,Instamart,Cleaning Tools,58,2020,mop; broom; scrub; cleaning cloth; dustbin
+Q19,Instamart,Tissues & Disposables,26,2000,tissue; paper napkins; aluminium foil; paper plates; cling wrap
+Q20,Instamart,Home Furnishing,131,1950,bedsheet; pillow; towel; curtains; cushion cover
+Q21,Instamart,Bottles Flasks Tiffins,95,1860,water bottle; flask; lunch box; steel bottle
+Q22,Instamart,Storage & Organizers,95,1610,storage box; organiser; container; shoe rack
+Q23,Instamart,Home Decor,109,1600,candles; scented candles; photo frame; vase; artificial flowers
+Q24,Instamart,Cookware,31,1480,kadai; tawa; frying pan; non stick cookware; cooker
+Q25,Instamart,Bathware & Laundry,83,1460,bucket; laundry basket; cloth clips; bathroom mat; hanger
+Q26,Instamart,Utility & Tools,169,1350,tape; hooks; batteries; tool kit; torch
+Q27,Instamart,Home Appliances,31,1160,iron; fan; room heater; vacuum cleaner; water heater
+Q28,Instamart,Jars Containers Holders,80,1070,container; jar; airtight container; spice box
+Q29,Instamart,Plates Bowls Crockery,75,710,plates; bowls; dinner set; crockery
+Q30,Instamart,Kitchen Tools,57,690,knife; chopper; peeler; grater; spatula
+Q31,Instamart,Kitchen Cleaning,19,620,scrub; sponge; dish brush; steel wool
+Q32,Instamart,Glasses Cups Mugs,87,610,glass; mug; coffee mug; cups
+Q33,Instamart,Lights & Bulbs,21,300,led bulb; fairy lights; emergency light; tube light; night lamp
+Q34,Instamart,Bakeware & Bbq,46,230,baking tray; cake mould; bbq; silicone mould
+Q35,Instamart,Linen And Furnishing,48,190,bedsheet; pillow; towel; curtains; cushion cover
+Q36,Instamart,Gardening,21,174,plants; pots; soil; seeds; garden tools
+Q37,Instamart,Serveware,47,151,serving tray; serving bowl; casserole
+Q38,Instamart,Barware,57,136,glass; wine glass; bar set; ice tray
+Q39,Instamart,Cutlery & Ladles,27,39,spoon; ladle; cutlery set; fork
+Q40,Zepto,Pooja & Worship Needs,91,4140,agarbatti; diya; dhoop; camphor; pooja thali
+Q41,Zepto,Cleaning Aids,55,3360,mop; broom; scrub; cleaning cloth; dustbin
+Q42,Zepto,Home Furnishing,120,2710,bedsheet; pillow; towel; curtains; cushion cover
+Q43,Zepto,Tissues & Disposables,40,2490,tissue; paper napkins; aluminium foil; paper plates; cling wrap
+Q44,Zepto,Kitchen Appliances,56,2120,mixer grinder; electric kettle; induction cooktop; air fryer; sandwich maker
+Q45,Zepto,Home Appliances,63,1530,iron; fan; room heater; vacuum cleaner; water heater
+Q46,Zepto,Household Utility,56,1530,hooks; hanger; batteries; torch; tape
+Q47,Zepto,Bulbs & Lights,30,1110,led bulb; fairy lights; emergency light; tube light; night lamp
+Q48,Zepto,Kitchen Tools,65,890,knife; chopper; peeler; grater; spatula
+Q49,Zepto,Kitchen Storage,75,750,container; jar; airtight container; spice box
+Q50,Zepto,Cookware,43,740,kadai; tawa; frying pan; non stick cookware; cooker
+Q51,Zepto,Home Decor,65,690,candles; scented candles; photo frame; vase; artificial flowers
+Q52,Zepto,Kitchen Aids,27,660,chopper; knife; peeler; grater; strainer
+Q53,Zepto,Extensions & Switches,16,540,extension board; switch; plug; adapter
+Q54,Zepto,Lunch Boxes,47,400,lunch box; tiffin; insulated lunch box
+Q55,Zepto,Drinkware & Bar,58,390,glass; mug; coffee mug; cups; bottle
+Q56,Zepto,Bath & Laundry,30,350,bucket; laundry basket; cloth clips; bathroom mat; hanger
+Q57,Zepto,Pressure Cooker,14,340,pressure cooker; cooker
+Q58,Zepto,Gas Stove & Accessories,27,240,gas stove; lighter; gas stove burner
+Q59,Zepto,Steel Utensils,27,230,steel plate; steel glass; steel bowl; steel container
+Q60,Zepto,Gardening,30,209,plants; pots; soil; seeds; garden tools
+Q61,Zepto,Hardware & Fittings,20,186,tape; hooks; adhesive; tool kit; screwdriver
+Q62,Zepto,Tableware,53,176,plates; bowls; dinner set; crockery
+Q63,Zepto,Kitchen Cleaning,12,134,scrub; sponge; dish brush; steel wool

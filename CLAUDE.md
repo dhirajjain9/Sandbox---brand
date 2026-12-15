@@ -216,6 +216,7 @@ Dec 2024-Nov 2026 -> 6a = Sep-Nov 2026 / Sep-Nov 2025 - 1). Post-processing for 
   runs/_brand_screen/stars_all/verify_flipped_list.csv (V01-V25, 241 heroes, for tools/fetch_star_splits.py) ->
   data/raw/audit/stars_all/verify_stars.csv, read by audit_sprint.
 
+QCOM 7b/8b VIA CHROME (user, 15 Dec: 'I will give access to claude in chrome ... remind me'): run sheet runs/_brand_screen/qcom_cic_runsheet.md + qcom_cic_categories.csv (63 GobbleCube categories Q01-Q63, out-of-scope aisles dropped; Part A Competition view DS Listing % Sep-Nov 2026 -> 7b; Part B keyword view top-20 organic positions on 3-5 keywords per category -> 8b; Step 0 test on Blinkit Home Decor, Aura ~62/71/73% and #2 on 'candle'). REMIND THE USER until the files arrive. Aggregation across platforms / keywords is a proposal, needs the user's OK before scoring. Meta + Instagram sensitivity (15 Dec, the 31 audit brands with readings): Demand Durability moved a median 4.5 points (mean -0.2), crossed 60 for 4 brands, changed 1 verdict (MILTON FIT only with them); 39 bulk brands are 'swing' brands where Demand Durability within 10 points of 60 decides the verdict.
 COMPANY GROUPS (user, 14 Dec: 'Spaces is the brand by Welspun' -> 'option 3', score them together): pipeline/brand_companies.json
 (groups key -> company key, display names), applied in brand_screen_bulk.aliases() after brand aliases (bulk screen only; the
 API-row 80% coverage test stays per brand). Welspun + Spaces -> 'Welspun (incl. Spaces)': Amazon Rs 83.8 lakh/month (67.4 + 16.4),
