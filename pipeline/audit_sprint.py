@@ -24,6 +24,8 @@ UNCONFIRMED_IG = {"A26": "Robustt: industrial equipment account, dormant since J
 OUT = "runs/_brand_screen/audit_sprint_metrics.csv"
 ALL_STARS = "data/raw/audit/stars_all/stars_all.csv"
 VERIFY = "data/raw/audit/stars_all/verify_stars.csv"
+SWING = "data/raw/audit/swing"
+SWING_LIST = "runs/_brand_screen/swing_social_list.csv"
 
 
 def num(s):
@@ -82,6 +84,21 @@ def main():
             print(f"missing {f}")
     m = a.join(pd.concat(parts, axis=1), how="inner") if parts else a.iloc[:0]
     m = m.dropna(how="all", subset=[c for c in ("9a", "5d", "6d", "6e", "6f") if c in m]).reset_index()
+    # Swing brands (user, 15 Dec): Meta + Instagram for the bulk brands whose verdict turns on Demand Durability
+    # (within 10 points of 60). runs/_brand_screen/swing_social_runsheet.md + swing_social_list.csv (S01-S37 -> key)
+    # -> data/raw/audit/swing/swing_meta.csv, swing_instagram.csv (same columns and rules as Parts 2-3 above).
+    sw = []
+    for name, fn in (("swing_meta.csv", meta), ("swing_instagram.csv", insta)):
+        f = f"{SWING}/{name}"
+        if os.path.exists(f):
+            sw.append(fn(f))
+    if sw:
+        sl = pd.read_csv(SWING_LIST).set_index("no")[["key", "brand"]]
+        sm = sl.join(pd.concat(sw, axis=1), how="inner").dropna(how="all", subset=[c for c in ("5d", "6d", "6e", "6f") if c in pd.concat(sw, axis=1)])
+        sm = sm.reset_index().set_index("key")
+        sm = sm[~sm.index.isin(set(m.key))] if len(m) else sm
+        m = pd.concat([m, sm.reset_index()], ignore_index=True)
+        print(f"swing brands: Meta/Instagram for {len(sm)} brands")
     # All-brand star splits (user, 14 Dec): Helium 10 Review Insights for every bulk brand's heroes, keyed by brand key.
     # runs/_brand_screen/stars_all/stars_all_runsheet.md -> data/raw/audit/stars_all/stars_all.csv (append-only, batches).
     # The audit sprint's own stars win for its 33 brands; other brands get 9a from this file (same rule, 3+ heroes).
