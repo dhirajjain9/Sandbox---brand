@@ -65,7 +65,7 @@ Uttam,To contact,Kitchenware & Cookware,Cookware,,uttam,Master File,Household Ut
 VarEesha,To contact,Kitchenware & Cookware,Kitchen & Bakeware,,vareesha,Master File,,found,2.38,,99.0,100.0,Home & Kitchen,,,,,,,True
 The Earth Store,CH rejected,Home Improvement,Home Decor,AN,theearthstore,Master File,Kitchen & Dining Needs,found,139.0,,100.0,53.0,Home & Kitchen,15.35,14.8,,30.15,,,True
 KILIG,Promoter rejected,Appliances,Kitchen Appliances,AN,kilig,Master File,Appliances,found,107.97,9.29,100.0,22.0,Home & Kitchen,1.16,,8.2,9.36,,,True
-The Artment Your Artistic Apa,CH rejected,Home Improvement,Home Decor,,theartmentyourartisticapa,Master File,,no selling listing,,,,,,,,,,,,True
+The Artment Your Artistic Apa,CH rejected,Home Improvement,Home Decor,,theartmentyourartisticapa,Master File,,no selling listing,,,,,,,,,,,"Raised outside investment (held back, user 8 / 15 Dec)",False
 La Verne,Promoter rejected,Home Furnishings,Bedding & Mattresses,ST,laverne,Master File,,found,36.36,2.41,100.0,34.0,Home & Kitchen,,,,,,,True
 Glasafe,CH rejected,Home Improvement,Kitchen Storage & Organization,AN,glasafe,Master File,Kitchen & Dining Needs,found,3.25,,100.0,100.0,Home & Kitchen,2.54,1.48,1.76,5.779999999999999,,,True
 Furnofy,Currently interacting,Home Furnishings,Bedding & Mattresses,DJ,furnofy,Master File,Home Furnishing,found,15.32,,100.0,91.0,Home & Kitchen,,337.34,3.12,340.46,,,True
@@ -577,7 +577,7 @@ Cristal D'Arques,,,,,cristaldarques,Quick commerce only,Barware,found,1.12,,100.
 Crompton,,,,,crompton,Quick commerce only,Home Appliances,found,4237.09,,100.0,91.0,Home & Kitchen,98.45,58.92,27.0,184.37,,Established (workbook),False
 crownsy,,,,,crownsy,Quick commerce only,Bathware & Laundry,no selling listing,,,,,,,0.6,,0.6,,,True
 Cult,,,,,cult,Quick commerce only,Home Furnishing,found,890.68,,2.0,70.0,"Sports, Fitness & Outdoors",1.82,25.8,,27.62,,Established (workbook),False
-Curaa,,,,,curaa,Quick commerce only,Home Furnishing,no selling listing,,,,,,,0.03,3.22,3.25,,,True
+Curaa,,,,,curaa,Quick commerce only,Home Furnishing,no selling listing,,,,,,,0.03,3.22,3.25,,"Raised outside investment (held back, user 8 / 15 Dec)",False
 Cureskin,,,,,cureskin,Quick commerce only,Utility & Tools,found,68.23,,0.0,100.0,Beauty,,0.74,,0.74,,Mostly non-home on Amazon: Beauty (review after wave 4),False
 CutTales,,,,,cuttales,Quick commerce only,Kitchen & Dining Needs,found,0.04,,,0.0,,33.02,,,33.02,,,True
 Cycle,,,,,cycle,Quick commerce only,Pooja Needs,found,141.19,,64.0,98.0,Home & Kitchen,81.49,43.81,146.45,271.75,,Established (workbook),False
