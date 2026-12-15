@@ -50,6 +50,9 @@ AB12 = _load_fit12()
 # points per brand; it flips 25 verdicts and the CQ gate matches the full screens 3 of 6 (5 of 6 without) - weights later.
 # A measured star split (audit sprint / all-brand / verify file) replaces it.
 SCORE_9A_ESTIMATE = True
+# 7b dark-store listing and 8b quick-commerce search rank from the GobbleCube Chrome pull (pipeline/qcom_cic.py, 15 Dec):
+# columns only (in_7b_cic, in_8b_cic) until the user confirms how they are combined across platforms / keywords.
+SCORE_QC_CIC = False
 
 
 def aliases():
@@ -444,6 +447,8 @@ def main():
     s9 = rekey(pd.read_csv(f).dropna(subset=["9d"])) if os.path.exists(f) else pd.DataFrame()
     f = "runs/_brand_screen/audit_sprint_metrics.csv"
     sp = rekey(pd.read_csv(f)) if os.path.exists(f) else pd.DataFrame()
+    f = "runs/_brand_screen/qcom_cic/brand_metrics.csv"
+    cic = rekey(pd.read_csv(f)) if os.path.exists(f) else pd.DataFrame()
     lt = d[d.detail & d.Title.notna() & d.Subcategory.notna() & (d.Price > 0)][["key", "Subcategory", "Price", "Title"]].copy()
     lt["tk"] = lt.Title.map(toks)
     leaf_tokens = {k: x for k, x in lt.groupby("Subcategory")}
@@ -466,6 +471,12 @@ def main():
             v.update({k: hc.at[key, k] for k in ("3c", "5a", "6a") if k in hc and pd.notna(hc.at[key, k])})
         if key in s9.index:
             v["9d"] = float(s9.at[key, "9d"])
+        if key in cic.index:  # GobbleCube dark-store listing 7b / search rank 8b (pipeline/qcom_cic.py)
+            for m in ("7b", "8b"):
+                if m in cic and pd.notna(cic.at[key, m]):
+                    v[m + "_cic"] = float(cic.at[key, m])
+                    if SCORE_QC_CIC:
+                        v[m] = float(cic.at[key, m])
         if key in sp.index:  # audit sprint (Chrome): 9a star splits, 5d Meta ads, 6d-6f Instagram (pipeline/audit_sprint.py)
             v.update({k: float(sp.at[key, k]) for k in ("9a", "5d", "6d", "6e", "6f") if k in sp and pd.notna(sp.at[key, k])})
             if "9a" in sp and pd.notna(sp.at[key, "9a"]):
