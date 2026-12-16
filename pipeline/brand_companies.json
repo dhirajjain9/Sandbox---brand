@@ -1,5 +1,5 @@
 {
- "_note": "Bulk screen only: brands scored together as one company (user, 14 Dec: Spaces is Welspun's brand, 'option 3'). key -> company key; display name in 'names'. 15 Dec (user: 'group Pidilite and Karpure'): Fevicol, Fevibond, Steelgrip, Fevistik, Fevicryl, Rangeela -> Pidilite; Karpure -> Cycle. 15 Dec (user: 'group Om Shanthi with Cycle'): Om Shanthi (incl. Om Shanthi POOJA MADE PURE) -> Cycle.",
+ "_note": "Bulk screen only: brands scored together as one company (user, 14 Dec: Spaces is Welspun's brand, 'option 3'). key -> company key; display name in 'names'. 15 Dec (user: 'group Pidilite and Karpure'): Fevicol, Fevibond, Steelgrip, Fevistik, Fevicryl, Rangeela -> Pidilite; Karpure -> Cycle. 15 Dec (user: 'group Om Shanthi with Cycle'): Om Shanthi (incl. Om Shanthi POOJA MADE PURE) -> Cycle. 16 Dec (user: 'For Appliances - club all frootle brands and call it frootle'): appliance brands Frootle India Pvt Ltd sells on Amazon (90%+ of their listings sold by Frootle): Ecovacs, Coway, Instant Pot/Instant, Nutricook, Kuvings, Tineco, Levoit, Cosori, Hoover -> Frootle; Thermos (flasks, also via Frootle) left out as not an appliance.",
  "groups": {
   "spaces": "welspun",
   "fevicol": "pidilite",
@@ -9,11 +9,22 @@
   "fevicryl": "pidilite",
   "rangeela": "pidilite",
   "karpure": "cycle",
-  "omshanthi": "cycle"
+  "omshanthi": "cycle",
+  "ecovacs": "frootle",
+  "coway": "frootle",
+  "instantpot": "frootle",
+  "instant": "frootle",
+  "nutricook": "frootle",
+  "kuvings": "frootle",
+  "tineco": "frootle",
+  "levoit": "frootle",
+  "cosori": "frootle",
+  "hoover": "frootle"
  },
  "names": {
   "welspun": "Welspun (incl. Spaces)",
   "pidilite": "Pidilite (incl. Fevicol, Fevicryl, Rangeela)",
-  "cycle": "Cycle (incl. Karpure, Om Shanthi)"
+  "cycle": "Cycle (incl. Karpure, Om Shanthi)",
+  "frootle": "Frootle (Ecovacs, Coway, Instant Pot, Nutricook, Kuvings, Tineco, Levoit, Cosori, Hoover)"
  }
 }
