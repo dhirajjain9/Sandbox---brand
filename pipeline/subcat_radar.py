@@ -411,6 +411,10 @@ def _slug(s):
     return re.sub(r"[^a-z0-9]", "", s.lower())
 
 
+VACUUM_TITLE = r"vacuum\s*cleaner|wet\s*(?:&|and|n|/)?\s*dry\s*vac|vacuum\s*blower|shop\s*vac"
+VACUUM_ACCESSORY = r"mop\s*pad|replacement|compatible|filter|dust\s*bag|accessor"
+
+
 def load_amazon():
     dq = json.load(open("pipeline/data_quality.json"))["exclude_asins"]
     gm = group_map()
@@ -452,6 +456,12 @@ def load_amazon():
     a = a[a.snapshot.astype(str) != "nov27_only"]
     a = a.drop_duplicates(["sub_category", "ASIN"])
     a = a[~a.ASIN.isin(dq)]
+    # Vacuum cleaners are appliances, not hardware (user, 16 Dec): Amazon files wet & dry vacuums under Power Tools
+    # (AGARO Ace Rs 5.1 Cr a month, Karcher, Bissell, Black+Decker) and a car vacuum under Glasses. Accessories stay.
+    vac = (a.sub_category != "Vacuum Cleaners") & a.Title.astype(str).str.contains(VACUUM_TITLE, case=False) \
+        & ~a.Title.astype(str).str.contains(VACUUM_ACCESSORY, case=False)
+    a.loc[vac, "sub_category"] = "Vacuum Cleaners"
+    a = a.drop_duplicates(["sub_category", "ASIN"])
     for c in ["Price", "ASIN Sales", "ASIN Revenue", "Sales Year Over Year (%)", "Last Year Sales", "Sales Trend (90 days) (%)",
               "Price Trend (90 days) (%)", "Listing Age (Months)", "Weight", "Review Count", "Reviews Rating"]:
         a[c] = num(a[c]).values
