@@ -873,7 +873,7 @@ Jlt Basics,,,,,jltbasics,Quick commerce only,Utility & Tools,no selling listing,
 Jockey,,,,,jockey,Quick commerce only,Home Furnishing,found,1454.57,,100.0,0.0,Home & Kitchen,47.81,17.8,7.0,72.61,,Established (workbook),False
 Joff,,,,,joff,Quick commerce only,Kitchen Cleaning,found,13.89,,0.0,100.0,Health & Personal Care,,,0.26,0.26,,Mostly non-home on Amazon: Health & Personal Care (review after wave 4),False
 JoGenii,,,,,jogenii,Quick commerce only,Stationery & Crafts,found,0.16,,30.0,100.0,Toys & Games,,,0.28,0.28,,Mostly non-home on Amazon: Toys & Games (review after wave 4),False
-Johnson,,,,,johnson,Quick commerce only,Bathroom Essentials,found,3.67,,95.0,100.0,Home Improvement,,,,,,,True
+Johnson,,,,,johnson,Quick commerce only,Bathroom Essentials,found,3.67,,95.0,100.0,Home Improvement,,,,,,Listed: Prism Johnson,False
 Johnson Bathware,,,,,johnsonbathware,Quick commerce only,Bathroom Essentials,not queried,,,,,,0.0,,1.79,1.79,,Listed: Prism Johnson,False
 Joseph Joseph,,,,,josephjoseph,Quick commerce only,Bathroom Essentials,found,3.7,,99.0,100.0,Home & Kitchen,0.02,0.01,,0.03,,,True
 JSB,,,,,jsb,Quick commerce only,Home Furnishing,found,18.77,,1.0,100.0,Health & Personal Care,0.34,,,0.34,,Mostly non-home on Amazon: Health & Personal Care (review after wave 4),False
@@ -1196,7 +1196,7 @@ RITUALISTIC,,,,,ritualistic,Quick commerce only,Home Decor,found,20.84,1.85,47.0
 RiverSoft,,,,,riversoft,Quick commerce only,Bathroom Essentials,found,155.84,,100.0,75.0,Home Improvement,9.32,,2.66,11.98,,,True
 rivika,,,,,rivika,Quick commerce only,Home Furnishing,no selling listing,,,,,,0.0,,,0.0,,,True
 RKV,,,,,rkv,Quick commerce only,Festive & Occasion Needs,found,0.02,,0.0,100.0,Beauty,0.16,,,0.16,,Mostly non-home on Amazon: Beauty (review after wave 4),False
-Robustt,,,,,robustt,Quick commerce only,Appliances,found,1247.86,,66.0,67.0,Home & Kitchen,0.0,44.56,8.41,52.97,,,True
+Robustt,,,,,robustt,Quick commerce only,Appliances,found,1247.86,,66.0,67.0,Home & Kitchen,0.0,44.56,8.41,52.97,,"Not home: mostly commercial / industrial (user, 16 Dec)",False
 Rockrider,,,,,rockrider,Quick commerce only,Sports & Gym,no selling listing,,,,,,,0.29,,0.29,,,True
 Rockstar Games,,,,,rockstargames,Quick commerce only,Appliances,not queried,,,,,,0.48,,,0.48,,Listed: Take-Two Interactive,False
 Roma Puf,,,,,romapuf,Quick commerce only,Home Furnishing,found,4.08,,90.0,100.0,Home & Kitchen,1.17,0.02,,1.19,,,True
