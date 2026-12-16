@@ -8,7 +8,7 @@ auradecor,Concentration Risk,73.5,76.3,True,True
 cadlec,SKU Spikiness,65.8,72.9,True,True
 cadlec,Demand Durability,60.0,74.2,True,True
 cadlec,Qcomm Traction,33.6,21.8,False,False
-cadlec,Customer Quality Signal,41.1,18.6,False,False
+cadlec,Customer Quality Signal,30.1,18.6,False,False
 cadlec,Pricing Power,54.1,51.0,False,False
 cadlec,Concentration Risk,62.6,63.8,True,True
 hokipo,SKU Spikiness,28.6,44.5,False,False
