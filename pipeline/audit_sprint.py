@@ -55,9 +55,19 @@ def stars(f, by="no"):
     return out[out["9a_heroes"] >= 3]
 
 
+# User, 16 Dec: 'treat zero ads as neutral and blank dormant engagement'.
+# 5d: a page with 0 active ads is blank (neutral: the input drops out of Demand Durability instead of scoring as best).
+# 6e: blank when the brand's own feed has no post in the 90 days before the pull (likes on old posts say nothing now).
+PULL_DATE = pd.Timestamp("2026-12-16")
+DORMANT_DAYS = 90
+# Latest own post for audit rows whose notes give a date but no 'span' (posts_last_30d = 0 rows; others are active).
+LAST_POST = {"A04": "2026-10-15", "A10": "2026-10-27", "A13": "2025-09-26", "A28": "2026-10-07"}
+
+
 def meta(f):
     d = pd.read_csv(f)
     ads = num(d.active_ads).where(d.page_name.astype(str).str.strip().ne("not shown") & ~d.no.isin(UNCONFIRMED_META))
+    ads = ads.where(ads != 0)  # zero ads = neutral (blank)
     return pd.DataFrame({"5d": ads.values}, index=d.no)
 
 
@@ -78,6 +88,10 @@ def insta(f):
         return likes + comm
 
     eng = d.posts_12.map(med) / fol.replace(0, np.nan)
+    last = pd.to_datetime(d.note.astype(str).str.extract(r"\d{4}-\d\d-\d\d\.\.(\d{4}-\d\d-\d\d)")[0], errors="coerce")
+    last = last.fillna(pd.to_datetime(d.no.map(LAST_POST)))
+    active = num(d.posts_last_30d).gt(0) | last.ge(PULL_DATE - pd.Timedelta(days=DORMANT_DAYS))
+    eng = eng.where(active.values)  # dormant feed = blank engagement
     return pd.DataFrame({"6d": fol.values, "6e": eng.values, "6f": num(d.creator_collabs_90d).values}, index=d.no)
 
 
