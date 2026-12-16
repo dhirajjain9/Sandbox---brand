@@ -19,7 +19,7 @@ price); months without a category size keep the share and leave sales blank.
 `runs/_qcom/amazon_brand_sales_30d.csv` (brand totals) and `runs/_qcom/qcom_amazon_by_category.csv`
 (quick-commerce category x brand, Sep/Oct 2026, with Amazon alongside); shown on the dashboard's Quick
 commerce page (`outputs/dashboard/qcom.json`). Helium 10 pull of 26 Nov 2026: 580 brands queried (96% of
-quick-commerce sales); 1,189 small brands have amazon_status "not queried". To extend: run search_products
+quick-commerce sales); 1,189 small brands have amazon_status "not queried". PROPER NUMBERS (user, 16 Dec: 'rebuilt with proper numbers'): build now counts every listing seen in any pull once (26 Nov brand-search rows first, then the latest Black Box export per ASIN, amazon_brand_sales.blackbox_rows; column source on the rows) - the brand searches missed listings (Shreeji Creations Rs 7.8 -> 104.6 lakh, HOOBRO 33.6 -> 129.8, Solimo 1,733 -> 2,682). Total Rs 6,136 -> 6,520 Cr a month; of 1,640 brands found before, 1,183 unchanged, 325 up 1-20%, 121 up 20%+, none down; 346 more brands found (not queried 666 -> 336). Target list 1,093 -> 1,094: A-WELL, Ayodhya Bhakti, Pan Aromas now mostly home (in); Imeco and Kleenest now mostly non-home (Health & Personal Care) (out). To extend: run search_products
 batches with context starting "Amazon 30-day sales for quick-commerce brands", then
 `python -m pipeline.amazon_brand_sales extract` and `build`, then rebuild the dashboard. Splitting capped
 batches is expensive (about one call per brand); budget Helium 10 calls (1,000 a month).

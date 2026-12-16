@@ -160,8 +160,37 @@ def asin_categories():
     return m
 
 
+def blackbox_rows():
+    """Every Black Box export on disk (category and brand pulls, all waves), one row per ASIN (latest file)."""
+    parts = []
+    for f in glob.glob("data/raw/helium10/**/*.csv", recursive=True):
+        try:
+            h = pd.read_csv(f, nrows=0).columns
+        except Exception:
+            continue
+        if not {"ASIN", "Brand", "ASIN Revenue", "ASIN Sales"} <= set(h):
+            continue
+        x = pd.read_csv(f, usecols=[c for c in ("ASIN", "Brand", "ASIN Sales", "ASIN Revenue", "Price", "Seller") if c in h],
+                        low_memory=False)
+        x["mtime"] = os.path.getmtime(f)
+        parts.append(x)
+    if not parts:
+        return pd.DataFrame(columns=["asin", "brand", "units", "revenue_rs", "price_rs", "seller"])
+    b = pd.concat(parts, ignore_index=True).sort_values("mtime").drop_duplicates("ASIN", keep="last")
+    return pd.DataFrame({"asin": b.ASIN, "brand": b.Brand, "units": num(b["ASIN Sales"]), "revenue_rs": num(b["ASIN Revenue"]),
+                         "price_rs": num(b["Price"]) if "Price" in b else None,
+                         "seller": b["Seller"] if "Seller" in b else None}).dropna(subset=["brand"])
+
+
 def build():
-    d = pd.read_csv(f"{RAW}/rows.csv.gz")
+    d = pd.read_csv(f"{RAW}/rows.csv.gz").drop_duplicates("asin")
+    # proper numbers (user, 16 Dec: 'rebuilt with proper numbers'): the 26 Nov brand searches miss listings that our
+    # category and brand exports hold (Shreeji Creations Rs 7.8 lakh in the search vs 104.5 across all pulls), so each
+    # brand = every listing seen in any pull, counted once (brand-search row first, then the latest Black Box export)
+    bb = blackbox_rows()
+    bb = bb[~bb.asin.isin(d.asin)]
+    d["source"], bb["source"] = "brand search (26 Nov)", "Black Box export"
+    d = pd.concat([d, bb.drop(columns="seller")], ignore_index=True)
     dq = os.path.join(os.path.dirname(__file__), "data_quality.json")
     if os.path.exists(dq):  # implausible Helium 10 estimates
         d = d[~d.asin.isin(json.load(open(dq))["exclude_asins"])]
