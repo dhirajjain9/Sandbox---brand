@@ -412,7 +412,7 @@ def _slug(s):
 
 
 VACUUM_TITLE = r"vacuum\s*cleaner|wet\s*(?:&|and|n|/)?\s*dry\s*vac|vacuum\s*blower|shop\s*vac"
-VACUUM_ACCESSORY = r"mop\s*pad|replacement|compatible|filter|dust\s*bag|accessor"
+VACUUM_ACCESSORY = r"mop\s*pad|replacement|compatible\s*(?:with|for)|^\W*\d+\s*pcs|accessor(?:y|ies)\s*(?:kit|set)"  # spare parts, not machines
 
 
 def load_amazon():
