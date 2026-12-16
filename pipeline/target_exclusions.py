@@ -56,7 +56,7 @@ LISTED = {
     "Take-Two Interactive": ["Rockstar Games"],
     "Asahi Kasei": ["Asahi Kasei"],
     "Walton Hi-Tech": ["Walton"],
-    "Prism Johnson": ["Johnson Bathware"],
+    "Prism Johnson": ["Johnson Bathware", "Johnson"],  # Johnson = H&R Johnson (user, 16 Dec: remove)
     "Groupe SEB": ["Maharaja"],
     "Mitsubishi Pencil": ["Uni"],
     "Amazon": ["Amazon"],
@@ -87,4 +87,8 @@ OTHER = {
     "Licence (Disney), like Star Wars / Harry Potter": ["Disney"],
     # user, 15 Dec: 'remove Curaa and Artment' - same companies as CÜRAA / The Artment, held back on 8 Dec as funded
     "Raised outside investment (held back, user 8 / 15 Dec)": ["Curaa", "The Artment Your Artistic Apa"],
+    # user, 16 Dec: 'Its locks - not even a home category'
+    "Not a home category: locks (user, 16 Dec)": ["Harrison"],
+    # user, 16 Dec: 'its more commercials - remove from home'
+    "Not home: mostly commercial / industrial (user, 16 Dec)": ["Robustt"],
 }

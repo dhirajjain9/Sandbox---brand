@@ -396,6 +396,10 @@ def universe(d):
     return u
 
 
+NOT_HOME_MANUAL = {"harrison": "Locks - not a home category (user, 16 Dec)",
+                   "robustt": "Mostly commercial / industrial - not home (user, 16 Dec)"}
+
+
 def non_home_brands(r):
     """Brands with Amazon sales but no home listing (verdict 'No Amazon data'; their rows are API brand-pull rows with no
     category). Their Keepa hero products carry Amazon's main category: a brand goes when under half its hero revenue is in
@@ -510,6 +514,9 @@ def main():
     r = r.sort_values("total_lakh_month", ascending=False)
     # user, 14 Dec: 'remove from bulk screen - the ones which dont have home products'
     gone = non_home_brands(r)
+    # brands the user ruled not home, whatever Amazon files them under (user, 16 Dec: Harrison 'Its locks - not even a home category')
+    man = r[r.key.isin(NOT_HOME_MANUAL)][["key", "brand", "tag", "amazon_lakh_month", "qcom_lakh_month"]]
+    gone = pd.concat([gone, man.assign(hero_categories=man.key.map(NOT_HOME_MANUAL))], ignore_index=True)
     gone.to_csv(f"{OUT}/removed_non_home.csv", index=False)
     r = r[~r.key.isin(gone.key)]
     print(f"{len(gone)} brands with no home products removed (runs/_brand_screen/removed_non_home.csv)")

@@ -789,7 +789,7 @@ happyshield,,,,,happyshield,Quick commerce only,Cleaning Aids,no selling listing
 Happy to Hang,,,,,happytohang,Quick commerce only,Household Utility,found,9.01,,100.0,85.0,Home & Kitchen,,,28.84,28.84,,,True
 Har Ghar Puja,,,,,hargharpuja,Quick commerce only,Festive & Occasion Needs,found,0.03,,92.0,100.0,Home & Kitchen,0.21,,,0.21,,,True
 Harrelz,,,,,harrelz,Quick commerce only,Home Furnishing,no selling listing,,,,,,1.04,,,1.04,,,True
-Harrison,,,,,harrison,Quick commerce only,Household Utility,found,15.72,,94.0,100.0,Home Improvement,,,0.0,0.0,,,True
+Harrison,,,,,harrison,Quick commerce only,Household Utility,found,15.72,,94.0,100.0,Home Improvement,,,0.0,0.0,,"Not a home category: locks (user, 16 Dec)",False
 Harry Potter,,,,,harrypotter,Quick commerce only,Glasses Cups Mugs,found,0.37,,0.0,100.0,Office Products,,0.0,,0.0,,Listed: Warner Bros. Discovery (licence),False
 Hauser,,,,,hauser,Quick commerce only,Stationery Needs,found,66.96,,,0.0,,38.66,,,38.66,,,True
 Havells,,,,,havells,Quick commerce only,Home Appliances,found,6224.28,,90.0,90.0,Home & Kitchen,162.06,35.38,96.56,294.0,,Established (workbook),False
