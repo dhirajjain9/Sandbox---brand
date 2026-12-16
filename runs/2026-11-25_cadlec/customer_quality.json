@@ -10,14 +10,21 @@
  "derived": {
   "9b": 0.0724,
   "9c": -0.149,
-  "9d": 0.167,
-  "category_seller_median": 0.18,
+  "9d": null,
+  "category_seller_median": 0.14,
   "peer_sellers": 11,
-  "benchmark": "runs/_benchmarks/seller_feedback_peers_2026-11-26.csv"
+  "benchmark": "runs/_benchmarks/seller_feedback_peers_keepa.csv"
  },
  "read": {
   "product": "Rated 0.15 below its appliance sub-categories (3.85 vs 4.00), with 23% of ratings at 1-2 stars. About 7% of buyers report a problem: units that fail in days or weeks, missing parts, used units sent.",
-  "fulfilment": "3% negative seller feedback, a sixth of the appliance median of 18%. Delivery is not the problem.",
-  "verdict": "Not met at 41.1. A genuine product problem: ratings trail the category."
+  "fulfilment": "Sold only by resellers (RetailEZ, Dawntech, GEN-ZTECH); no Cadlec-owned seller on Keepa, so seller feedback is not scored (it would measure the reseller, not the brand).",
+  "verdict": "Not met at 30.1. A genuine product problem: ratings trail the category."
+ },
+ "seller_nonpositive_90d": null,
+ "seller_status": "reseller-held",
+ "seller_keepa": {
+  "checked": "16 Dec 2026: Keepa seller_finder brands=Cadlec -> GEN-ZTECH (Cadlec not in its top brands); Amazon sellers of Cadlec listings: RetailEZ Pvt Ltd 32, DAWNTECH ELECTRONICS PRIVATE LIMITED 3 (multi-brand: Samsung, Haier, LG, IFB), GEN-ZTECH 1",
+  "result": "no brand-owned seller; 9d blank (principal rule, user 8 Dec)",
+  "measure": "1-3 star share (Keepa, neutral included)"
  }
 }

@@ -255,7 +255,7 @@ the panel recomputes every check score from the inputs and matches brand_scores.
   seller found on Keepa, still on the old Chrome reading until found. Bulk: `python -m pipeline.keepa_brand_seller nined` ->
   runs/_brand_screen/brand_seller_9d.csv, read by brand_screen_bulk; 9d for 15 of 33 audit brands (brand-owned seller, 5+
   ratings in 90 days; peer group from tree super-category). The 6 once HELD (Havells/Unit99,
-  Nilkamal/Goodservices, DesiDiya/ELAAR, AGARO/'AUTHORISED SELLER', Faber/Oflame, Robustt/AVA) count as brand-owned (user, 14 Dec: 'Yes'; BRAND_OWNED) -> 9d for 21 of 33; no verdict changed (Havells CQ 57 -> 61; Nilkamal, DesiDiya, AGARO, Faber, Robustt down). Still blank: wrong matches Mangaldeep, Solimo.
+  Nilkamal/Goodservices, DesiDiya/ELAAR, AGARO/'AUTHORISED SELLER', Faber/Oflame, Robustt/AVA) count as brand-owned (user, 14 Dec: 'Yes'; BRAND_OWNED) -> 9d for 21 of 33; no verdict changed (Havells CQ 57 -> 61; Nilkamal, DesiDiya, AGARO, Faber, Robustt down). RE-CHECK 16 Dec (user: 'go ahead'): Solimo -> Clicktech Retail Private Ltd (Amazon-affiliated, Solimo its top brand, 30,118 products; BRAND_OWNED), 1-3 star share 44% vs peer 14% -> 9d 3.1 (scores 0); Mangaldeep (ITC) sold only by grocery resellers -> 'only resellers', 9d blank; HELD now empty; 9d for 22 of 33. Cadlec full screen: sellers RetailEZ 32, Dawntech (multi-brand appliance reseller) 3, GEN-ZTECH 1 -> reseller-held, 9d blank (customer_quality.json seller_status; customer_quality.py accepts it); Customer Quality 41.1 -> 30.1, still NO FIT. Pierre Cardin branded search not fetched: brand removed from the bulk screen 14 Dec (non-home).
 
 ## Other conventions
 

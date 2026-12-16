@@ -56,10 +56,13 @@ def main():
     med, n = b.loc[cfg["category_group"], "median"], int(b.loc[cfg["category_group"], "count"])
     # brand-tagged seller(s), 1 - Keepa positive % over 90 days; set by keepa_brand_seller (principal rule, 8 Dec)
     mine = cfg.get("seller_nonpositive_90d")
-    if mine is None:
+    if mine is None and cfg.get("seller_status") == "reseller-held":
+        ratio = float("nan")  # principal rule: sold only by resellers -> 9d blank
+    elif mine is None:
         sys.exit("customer_quality.json needs seller_nonpositive_90d (Keepa, brand-tagged seller) - 9d principal rule")
-    ratio = mine / med
-    cfg["derived"] = {"9b": round(per_buyer, 4), "9c": round(gap, 3), "9d": round(ratio, 3),
+    else:
+        ratio = mine / med
+    cfg["derived"] = {"9b": round(per_buyer, 4), "9c": round(gap, 3), "9d": None if ratio != ratio else round(ratio, 3),
                       "category_seller_median": round(float(med), 3), "peer_sellers": n, "benchmark": src}
     json.dump(cfg, open(f"{run}/customer_quality.json", "w"), indent=1)
     df = pd.read_csv(f"{run}/screen_scoring_inputs.csv")

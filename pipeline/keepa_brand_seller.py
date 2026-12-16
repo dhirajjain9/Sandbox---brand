@@ -169,8 +169,12 @@ BRAND_OWNED = {"aquaguard": "Eureka Forbes (owner)", "partypropz": "Bracheium Br
                # user, 14 Dec: the 6 held sellers count as the brand's own ('Yes')
                "havells": "Unit99", "nilkamal": "Goodservices", "desidiya": "ELAAR Store", "agaro": "'AUTHORISED SELLER'",
                "faber": "Oflame store", "robustt": "AVA International"}
+# 16 Dec re-check (Keepa seller_finder brands=...): Solimo's own seller = Clicktech Retail Private Ltd (Amazon-affiliated
+# retail arm; Solimo is its top brand, 30,118 products). Mangaldeep (ITC) is sold only by grocery resellers (Sri kamadhenu,
+# MORE stores, PARAS FOOD PRODUCTS) -> 'only resellers', 9d blank.
+BRAND_OWNED["amazonbrandsolimo"] = "Clicktech Retail (Amazon-affiliated)"
 # Wrong matches: blank until the brand's own seller is found.
-HELD = {"mangaldeep": "MORE SM Kanchrapara - wrong match", "amazonbrandsolimo": "The Creative Tree - wrong match"}
+HELD = {}
 
 
 def peer_group(super_category, category):
