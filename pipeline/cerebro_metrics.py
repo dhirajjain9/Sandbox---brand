@@ -137,6 +137,8 @@ def main():
         if d and d.get("data"):
             rec.update(branded_search(d["data"]["points"]))
         rec["source"] = "Helium 10 API 8 Dec 2026 (1 hero ASIN)"
+        if not os.path.exists(f"{RAW}/{asin}.csv") and not (d and d.get("data")):
+            continue  # added to the list after the API pull (Solara, 16 Dec): keep its run sheet D reading
         recs.append(rec)
     out = pd.DataFrame(recs)
     ch = chrome_branded()
