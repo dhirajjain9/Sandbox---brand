@@ -46,11 +46,11 @@ Wall Lamps & Sconces,Lighting,1.0
 Electric Heaters,"Fans, Heating & Cooling",1.0
 Rice & Pasta Cookers,Cooking & Beverage Appliances,1.0
 Blankets,Bedding,0.9997133784435217
-Wet-Dry Shop Vacuums,"Hardware, Tools & Electricals",1.0
 Insect Control,Garden Care,1.0
-Canister Vacuums,Floor & Garment Care,0.9989363349975381
+Canister Vacuums,Floor & Garment Care,1.0
 Dustbin Bags,Household Consumables & Waste,1.0
 Cold Press Juicers,Food Prep Appliances,1.0
+Wet-Dry Shop Vacuums,Floor & Garment Care,0.8905345524267313
 Woks,Cookware & Bakeware,1.0
 Storage Boxes,Home Storage,0.9994985367774785
 Fitted Bedsheets,Bedding,1.0
@@ -86,7 +86,7 @@ Table Cloths,Bath & Table Linen,1.0
 Tea Lights,Home Decor,1.0
 Hotel Safes,"Hardware, Tools & Electricals",1.0
 Baking Tools & Accessories,Cookware & Bakeware,0.9792654771218346
-Glassware & Drinkware,Tableware & Drinkware,0.8669528715415652
+Glassware & Drinkware,Tableware & Drinkware,0.8646507763938084
 Tumblers,"Bottles, Flasks & Lunch Boxes",1.0
 Decorative Bowls,Home Decor,1.0
 Bug Zappers,Garden Care,1.0

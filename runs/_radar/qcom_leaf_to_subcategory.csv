@@ -44,13 +44,13 @@ Solo Microwaves,Microwave Ovens,1.0
 Wall Lamps & Sconces,Wall Lamps,1.0
 Home & Décor,"Pooja Lamps, Diyas & Bells",0.4717509127095343
 Electric Heaters,Room Heaters,1.0
-Wet-Dry Shop Vacuums,Power Tools,1.0
 Rice & Pasta Cookers,Rice Cookers,0.9769189970258593
 Blankets,Blankets & Dohars,0.9647538275011619
 Insect Control,Outdoor Pest Control,1.0
-Canister Vacuums,Vacuum Cleaners,0.9989363349975381
+Canister Vacuums,Vacuum Cleaners,1.0
 Dustbin Bags,Garbage Bags,1.0
 Cold Press Juicers,Juicers,1.0
+Wet-Dry Shop Vacuums,Vacuum Cleaners,0.8905345524267313
 Woks,Kadhais & Woks,1.0
 Storage Boxes,Storage Boxes & Baskets,0.9976973188909873
 Fitted Bedsheets,Bedsheets,1.0
@@ -85,7 +85,7 @@ Table Cloths,Table Linen,1.0
 Tea Lights,Candles,1.0
 Hotel Safes,Home Safety & Security,1.0
 Baking Tools & Accessories,Bakeware,0.9792654771218346
-Glassware & Drinkware,Glasses,0.8659614456761052
+Glassware & Drinkware,Glasses,0.8636593505283485
 Tumblers,Flasks & Thermos,1.0
 Decorative Bowls,Decorative Trays & Bowls,1.0
 Bug Zappers,Outdoor Pest Control,1.0

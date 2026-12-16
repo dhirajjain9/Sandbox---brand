@@ -29,25 +29,25 @@ Model: `data/raw/models/Subcategory_Radar_Sandbox.xlsx` (settings, scales, floor
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Bedsheets | Home Furnishing | 93 | 69 | 88 | 35 | 93 | 71 | 5/6 | Priority | 47.5 |
 | 2 | Flasks & Thermos | Kitchen Storage & Bottles | 86 | 65 | 61 | 63 | 50 | 97 | 5/6 | Priority | 40.0 |
-| 3 | Table Linen | Home Furnishing | 68 | 75 | 66 | 26 | 83 | 76 | 5/6 | Priority | 16.2 |
-| 4 | Pillows | Home Furnishing | 75 | 68 | 74 | 30 | 72 | 66 | 5/6 | Priority | 25.4 |
+| 3 | Table Linen | Home Furnishing | 69 | 75 | 66 | 26 | 83 | 76 | 5/6 | Priority | 16.2 |
+| 4 | Pillows | Home Furnishing | 75 | 68 | 74 | 30 | 73 | 66 | 5/6 | Priority | 25.4 |
 | 5 | Outdoor Pest Control | Gardening | 89 | 60 | 21 | 56 | 83 | 91 | 4/6 | Worth a look | 38.0 |
 | 6 | Induction Cooktops | Appliances | 78 | 60 | 64 | 73 | 37 | 89 | 4/6 | Worth a look | 47.2 |
 | 7 | Curtains | Home Furnishing | 78 | 66 | 79 | 50 | 60 | 67 | 4/6 | Worth a look | 23.3 |
 | 8 | Electric Kettles | Appliances | 79 | 56 | 67 | 37 | 76 | 84 | 4/6 | Worth a look | 30.9 |
 | 9 | Serveware | Kitchen & Dining | 85 | 37 | 78 | 52 | 85 | 60 | 4/6 | Worth a look | 31.4 |
 | 10 | Mops & Mopping Supplies | Cleaning & Household | 79 | 28 | 86 | 77 | 54 | 60 | 4/6 | Worth a look | 25.7 |
-| 11 | Mixer Grinders | Appliances | 88 | 31 | 60 | 75 | 58 | 72 | 4/6 | Worth a look | 110.6 |
-| 12 | Water Bottles | Kitchen Storage & Bottles | 86 | 44 | 78 | 33 | 65 | 69 | 4/6 | Worth a look | 29.5 |
-| 13 | Party Decorations | Home Decor & Gifting | 64 | 76 | 83 | 49 | 39 | 61 | 4/6 | Worth a look | 13.7 |
+| 11 | Mixer Grinders | Appliances | 88 | 30 | 60 | 75 | 58 | 72 | 4/6 | Worth a look | 110.6 |
+| 12 | Water Bottles | Kitchen Storage & Bottles | 86 | 43 | 78 | 33 | 65 | 69 | 4/6 | Worth a look | 29.5 |
+| 13 | Party Decorations | Home Decor & Gifting | 65 | 76 | 83 | 49 | 39 | 61 | 4/6 | Worth a look | 13.7 |
 | 14 | Cleaning Cloths & Dusters | Cleaning & Household | 60 | 66 | 86 | 69 | 58 | 34 | 4/6 | Worth a look | 11.2 |
-| 15 | Irons | Appliances | 77 | 34 | 67 | 64 | 34 | 90 | 4/6 | Worth a look | 31.0 |
-| 16 | Clothes Covers & Storage Bags | Storage & Organisation | 67 | 49 | 53 | 62 | 61 | 73 | 4/6 | Worth a look | 16.0 |
-| 17 | Candles | Home Decor & Gifting | 69 | 63 | 82 | 44 | 64 | 34 | 4/6 | Worth a look | 14.8 |
+| 15 | Irons | Appliances | 77 | 33 | 67 | 64 | 34 | 90 | 4/6 | Worth a look | 31.0 |
+| 16 | Clothes Covers & Storage Bags | Storage & Organisation | 67 | 48 | 53 | 62 | 61 | 73 | 4/6 | Worth a look | 16.0 |
+| 17 | Candles | Home Decor & Gifting | 70 | 63 | 82 | 44 | 64 | 34 | 4/6 | Worth a look | 14.8 |
 | 18 | Artificial Flowers | Home Decor & Gifting | 65 | 71 | 60 | 24 | 78 | 57 | 4/6 | Worth a look | 14.1 |
-| 19 | Pooja Lamps, Diyas & Bells | Pooja | 64 | 82 | 24 | 25 | 95 | 64 | 4/6 | Worth a look | 14.1 |
-| 20 | Mugs | Kitchen & Dining | 67 | 34 | 80 | 61 | 78 | 32 | 4/6 | Worth a look | 14.8 |
-| 21 | Showpieces & Figurines | Home Decor & Gifting | 68 | 57 | 57 | 43 | 73 | 94 | 3/6 | Low priority | 18.3 |
+| 19 | Pooja Lamps, Diyas & Bells | Pooja | 64 | 82 | 25 | 25 | 95 | 64 | 4/6 | Worth a look | 14.1 |
+| 20 | Mugs | Kitchen & Dining | 68 | 34 | 80 | 61 | 78 | 32 | 4/6 | Worth a look | 14.8 |
+| 21 | Showpieces & Figurines | Home Decor & Gifting | 69 | 57 | 57 | 43 | 73 | 94 | 3/6 | Low priority | 18.3 |
 | 22 | Kitchen Tools & Utensils | Kitchen & Dining | 95 | 52 | 80 | 24 | 92 | 49 | 3/6 | Low priority | 56.9 |
 | 23 | Lunch Boxes | Kitchen Storage & Bottles | 81 | 36 | 81 | 43 | 53 | 83 | 3/6 | Low priority | 26.6 |
 | 24 | Cushion Covers | Home Furnishing | 45 | 74 | 51 | 39 | 81 | 87 | 3/6 | Low priority | 9.6 |
@@ -103,5 +103,5 @@ Model: `data/raw/models/Subcategory_Radar_Sandbox.xlsx` (settings, scales, floor
 - **Growth aggregation.** 2a is aggregated as revenue now / implied base revenue - 1, where each listing's base is its revenue / (1 + its %): the growth of the listing set, weighted by revenue. A plain revenue-weighted mean of the listing %s (columns *_wmean_raw in radar_inputs.csv) is dominated by a few listings at +1,000% to +400,000% (pooled listing YoY: median +17%, 99th percentile +4,100%) and gives a median sub-category YoY of +150%; the aggregate gives +16%. 2a covers only listings reporting a non-zero YoY (new listings have none); coverage in 2a_coverage.
 - **Not filled (no source yet):** 1c, 2b, 2c, 3c, 3d, 4g, 5c, 5d, 6b, 6d. Their weights drop out of each output's average, so Economics rests on 6a ticket size (44%) and 6c freight burden (56%).
 - **Brands.** Brand names case-folded; Generic / blank / (no brand) count as unbranded and are excluded from 5f, 5g, 5b, 5a.
-- **Revenue check vs runs/_categories/category_market.csv:** 138 sub-categories compared; median difference +0.0%, 138 within 3%, largest Cutlery +1.2%; total Rs 2,387 Cr vs Rs 2,387 Cr.
+- **Revenue check vs runs/_categories/category_market.csv:** 138 sub-categories compared; median difference +0.0%, 136 within 3%, largest Power Tools -41.1%; total Rs 2,387 Cr vs Rs 2,387 Cr.
 - Data-quality ASIN exclusions (pipeline/data_quality.json) applied; wave 2 products seen only on 27 Nov are excluded.

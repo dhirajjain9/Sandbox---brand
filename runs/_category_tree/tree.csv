@@ -7,7 +7,7 @@ Kitchen & Dining,Cookware & Bakeware,Bakeware,covered,Kitchen & Dining,7.93,1.32
 Kitchen & Dining,Tableware & Drinkware,Dinner Sets,covered,Kitchen & Dining,13.8,1.99,0.41,1.42,3.82,17.62,,
 Kitchen & Dining,Tableware & Drinkware,Serveware,covered,Kitchen & Dining,22.57,4.89,1.4,2.52,8.81,31.39,,Ashtrays; Bar Accessories; Cookware; Dinnerware & Serving Pieces
 Kitchen & Dining,Tableware & Drinkware,Cutlery,covered,Kitchen & Dining,1.54,1.71,0.38,0.13,2.22,3.77,,Tableware
-Kitchen & Dining,Tableware & Drinkware,Glasses,covered,Kitchen & Dining,7.12,4.48,1.24,1.5,7.22,14.33,,
+Kitchen & Dining,Tableware & Drinkware,Glasses,covered,Kitchen & Dining,7.1,4.48,1.24,1.5,7.22,14.32,,
 Kitchen & Dining,Tableware & Drinkware,Mugs,covered,Kitchen & Dining,9.53,2.94,0.69,1.65,5.27,14.8,,Glassware & Drinkware
 Kitchen & Dining,Kitchen Tools,Kitchen Tools & Utensils,covered,Kitchen & Dining,41.65,8.7,3.28,3.29,15.26,56.91,,"Digital Kitchen Scales; Kitchen Tools; Cooking Utensils; Cutting Boards, Mats and Sets; Digital Kitchen Scales; Food Strainers; Fruit & Vegetable Preparation Tools; Gas Lighters; Gas Stove Replacement Parts; Ice Crushers; Kitchen Thermometers; Knife Sharpeners; Manual Shaved Ice Machines; Meat, Fish and Poultry Tools; Oil Preparation & Dispensers; Potato Chippers; Seafood Preparation Tools; Skewers; Specialty Tools and Gadgets; Splatter Screens; Tool and Gadget Sets; Toothpick Holders; Toothpicks"
 Kitchen & Dining,Kitchen Tools,Choppers & Graters,covered,Kitchen & Dining,3.86,0.81,0.35,0.08,1.24,5.1,,"Mini Food Processors & Choppers; Peeling, Grating & Slicing Tools"
@@ -39,7 +39,7 @@ Home Appliances,"Fans, Heating & Cooling",Air Coolers,covered,Appliances,1.33,,,
 Home Appliances,Air & Water Purification,Air Purifiers,covered,Appliances,109.44,1.21,0.54,0.58,2.33,111.77,,Air Purifiers
 Home Appliances,Air & Water Purification,Water Purifiers,covered,Appliances,129.97,0.15,0.32,0.07,0.54,130.51,,Water Cartridges; Water Filters & Purifiers
 Home Appliances,Air & Water Purification,Humidifiers & Dehumidifiers,covered,Appliances,5.29,0.23,,0.06,0.29,5.58,,Dehumidifiers; Humidifiers
-Home Appliances,Floor & Garment Care,Vacuum Cleaners,covered,Appliances,146.8,2.14,0.99,0.68,3.81,150.61,,Vacuums & Floor Care
+Home Appliances,Floor & Garment Care,Vacuum Cleaners,covered,Appliances,155.61,2.56,1.09,0.82,4.47,160.08,,Vacuums & Floor Care
 Home Appliances,Floor & Garment Care,Irons,covered,Appliances,24.87,3.45,1.58,1.08,6.11,30.98,,"Irons, Steamers & Accessories"
 Furnishings,Bedding,Bedsheets,covered,Home Furnishing,31.69,8.76,4.32,2.76,15.84,47.54,,Bedding & Linen
 Furnishings,Bedding,Blankets & Dohars,covered,Home Furnishing,12.36,2.18,0.28,0.26,2.72,15.08,,
@@ -110,7 +110,7 @@ Home Improvement & Decor,"Hardware, Tools & Electricals",Door Hardware & Locks,c
 Home Improvement & Decor,"Hardware, Tools & Electricals",Kitchen Fixtures,covered,Home Improvement & Tools,7.72,0.06,0.02,0.06,0.14,7.86,,
 Home Improvement & Decor,"Hardware, Tools & Electricals",Home Safety & Security,covered,Home Improvement & Tools,22.68,0.01,0.12,0.0,0.14,22.82,,Safety & Security
 Home Improvement & Decor,"Hardware, Tools & Electricals",Hand Tools & Tool Kits,covered,Home Improvement & Tools,18.22,0.21,0.21,0.68,1.1,19.32,,
-Home Improvement & Decor,"Hardware, Tools & Electricals",Power Tools,covered,Home Improvement & Tools,21.38,0.47,0.11,0.36,0.94,22.32,,Power & Hand Tools
+Home Improvement & Decor,"Hardware, Tools & Electricals",Power Tools,covered,Home Improvement & Tools,12.59,0.05,0.01,0.22,0.28,12.86,,Power & Hand Tools
 Home Improvement & Decor,"Hardware, Tools & Electricals",Ladders,covered,Home Improvement & Tools,17.26,0.56,0.06,0.03,0.65,17.91,,Hardware
 Home Improvement & Decor,"Hardware, Tools & Electricals",Paint & Painting Tools,covered,Home Improvement & Tools,3.44,0.01,0.05,0.08,0.14,3.57,,
 Home Improvement & Decor,"Hardware, Tools & Electricals",Extension Boards,covered,Lighting & Electricals,6.34,,0.85,0.01,0.86,7.2,,Electrical

@@ -26,30 +26,30 @@ Model: `data/raw/models/Subcategory_Radar_Sandbox.xlsx` (settings, scales, floor
 | # | Sub-category | Group | Demand | Momentum | Qcomm | Price res. | Room | Economics | Cleared | Tier | Rs Cr/mo |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Home Decor | Home Improvement & Decor | 65 | 67 | 59 | 19 | 90 | 69 | 4/6 | Worth a look | 91.8 |
-| 2 | Cooking & Beverage Appliances | Home Appliances | 81 | 54 | 48 | 61 | 53 | 84 | 3/6 | Low priority | 357.8 |
-| 3 | Bottles, Flasks & Lunch Boxes | Kitchen & Dining | 65 | 48 | 70 | 46 | 44 | 96 | 3/6 | Low priority | 97.7 |
-| 4 | Lighting | Home Improvement & Decor | 63 | 58 | 73 | 12 | 50 | 78 | 3/6 | Low priority | 90.4 |
-| 5 | Hardware, Tools & Electricals | Home Improvement & Decor | 72 | 30 | 29 | 55 | 77 | 70 | 3/6 | Low priority | 128.4 |
-| 6 | Pooja | Home Improvement & Decor | 69 | 50 | 93 | 40 | 75 | 4 | 3/6 | Low priority | 91.1 |
-| 7 | Cookware & Bakeware | Kitchen & Dining | 68 | 24 | 49 | 81 | 32 | 74 | 3/6 | Low priority | 134.7 |
+| 2 | Cooking & Beverage Appliances | Home Appliances | 81 | 53 | 46 | 61 | 53 | 84 | 3/6 | Low priority | 357.8 |
+| 3 | Bottles, Flasks & Lunch Boxes | Kitchen & Dining | 65 | 47 | 70 | 46 | 44 | 96 | 3/6 | Low priority | 97.7 |
+| 4 | Hardware, Tools & Electricals | Home Improvement & Decor | 72 | 37 | 31 | 55 | 76 | 70 | 3/6 | Low priority | 118.9 |
+| 5 | Lighting | Home Improvement & Decor | 63 | 58 | 73 | 12 | 50 | 78 | 3/6 | Low priority | 90.4 |
+| 6 | Pooja | Home Improvement & Decor | 69 | 48 | 93 | 40 | 75 | 4 | 3/6 | Low priority | 91.1 |
+| 7 | Cookware & Bakeware | Kitchen & Dining | 68 | 24 | 49 | 82 | 32 | 74 | 3/6 | Low priority | 134.7 |
 | 8 | Bath & Table Linen | Furnishings | 15 | 68 | 72 | 43 | 55 | 64 | 3/6 | Low priority | 35.1 |
 | 9 | Kitchen Storage | Kitchen & Dining | 41 | 25 | 69 | 50 | 69 | 60 | 3/6 | Low priority | 64.1 |
-| 10 | Food Prep Appliances | Home Appliances | 60 | 28 | 35 | 74 | 27 | 87 | 3/6 | Low priority | 142.9 |
-| 11 | Air & Water Purification | Home Appliances | 65 | 74 | 5 | 72 | 24 | 57 | 3/6 | Low priority | 248.1 |
-| 12 | Fans, Heating & Cooling | Home Appliances | 69 | 25 | 12 | 67 | 28 | 74 | 3/6 | Low priority | 229.1 |
-| 13 | Bedding | Furnishings | 81 | 59 | 60 | 52 | 53 | 64 | 2/6 | Low priority | 186.5 |
-| 14 | Curtains, Rugs & Covers | Furnishings | 31 | 80 | 58 | 26 | 59 | 72 | 2/6 | Low priority | 59.1 |
-| 15 | Kitchen Tools | Kitchen & Dining | 51 | 47 | 65 | 31 | 90 | 37 | 2/6 | Low priority | 68.6 |
-| 16 | Tableware & Drinkware | Kitchen & Dining | 56 | 21 | 75 | 54 | 69 | 41 | 2/6 | Low priority | 84.7 |
-| 17 | Bathroom | Home Improvement & Decor | 31 | 43 | 43 | 36 | 66 | 80 | 2/6 | Low priority | 58.8 |
-| 18 | Garden Care | Home Improvement & Decor | 31 | 57 | 24 | 62 | 66 | 53 | 2/6 | Low priority | 56.3 |
-| 19 | Household Consumables & Waste | Home Improvement & Decor | 78 | 36 | 93 | 56 | 26 | 2 | 2/6 | Low priority | 104.3 |
-| 20 | Floor & Garment Care | Home Appliances | 59 | 40 | 26 | 61 | 6 | 87 | 2/6 | Low priority | 183.8 |
+| 10 | Food Prep Appliances | Home Appliances | 60 | 26 | 35 | 74 | 27 | 87 | 3/6 | Low priority | 142.9 |
+| 11 | Air & Water Purification | Home Appliances | 65 | 75 | 5 | 72 | 24 | 57 | 3/6 | Low priority | 248.1 |
+| 12 | Floor & Garment Care | Home Appliances | 64 | 39 | 26 | 62 | 7 | 86 | 3/6 | Low priority | 193.3 |
+| 13 | Fans, Heating & Cooling | Home Appliances | 69 | 25 | 12 | 67 | 28 | 74 | 3/6 | Low priority | 229.1 |
+| 14 | Bedding | Furnishings | 78 | 59 | 60 | 52 | 53 | 64 | 2/6 | Low priority | 186.5 |
+| 15 | Curtains, Rugs & Covers | Furnishings | 31 | 80 | 58 | 26 | 59 | 72 | 2/6 | Low priority | 59.1 |
+| 16 | Kitchen Tools | Kitchen & Dining | 51 | 47 | 65 | 31 | 90 | 37 | 2/6 | Low priority | 68.6 |
+| 17 | Tableware & Drinkware | Kitchen & Dining | 56 | 21 | 75 | 54 | 69 | 41 | 2/6 | Low priority | 84.7 |
+| 18 | Bathroom | Home Improvement & Decor | 31 | 43 | 43 | 36 | 66 | 80 | 2/6 | Low priority | 58.8 |
+| 19 | Garden Care | Home Improvement & Decor | 31 | 57 | 24 | 62 | 66 | 53 | 2/6 | Low priority | 56.3 |
+| 20 | Household Consumables & Waste | Home Improvement & Decor | 78 | 35 | 93 | 56 | 26 | 2 | 2/6 | Low priority | 104.3 |
 | 21 | Festive, Party & Gifting | Home Improvement & Decor | 9 | 79 | 63 | 45 | 11 | 57 | 2/6 | Low priority | 17.1 |
-| 22 | Plants & Planters | Home Improvement & Decor | 6 | 71 | 34 | 61 | 39 | 52 | 2/6 | Low priority | 19.6 |
-| 23 | Cleaning Tools | Home Improvement & Decor | 59 | 37 | 91 | 55 | 48 | 30 | 1/6 | Low priority | 83.4 |
-| 24 | Laundry & Wardrobe | Home Improvement & Decor | 45 | 41 | 34 | 59 | 64 | 57 | 1/6 | Low priority | 70.4 |
-| 25 | Home Storage | Home Improvement & Decor | 22 | 53 | 24 | 38 | 69 | 53 | 1/6 | Low priority | 56.2 |
+| 22 | Cleaning Tools | Home Improvement & Decor | 59 | 37 | 91 | 55 | 48 | 30 | 1/6 | Low priority | 83.4 |
+| 23 | Laundry & Wardrobe | Home Improvement & Decor | 45 | 41 | 34 | 59 | 64 | 57 | 1/6 | Low priority | 70.4 |
+| 24 | Plants & Planters | Home Improvement & Decor | 5 | 71 | 34 | 59 | 39 | 52 | 1/6 | Low priority | 19.6 |
+| 25 | Home Storage | Home Improvement & Decor | 22 | 53 | 24 | 38 | 70 | 53 | 1/6 | Low priority | 56.2 |
 
 ## Data coverage per metric (sub-categories with a value, of 112; ranked ones in brackets)
 
@@ -101,5 +101,5 @@ Model: `data/raw/models/Subcategory_Radar_Sandbox.xlsx` (settings, scales, floor
 - **Growth aggregation.** 2a is aggregated as revenue now / implied base revenue - 1, where each listing's base is its revenue / (1 + its %): the growth of the listing set, weighted by revenue. A plain revenue-weighted mean of the listing %s (columns *_wmean_raw in radar_inputs.csv) is dominated by a few listings at +1,000% to +400,000% (pooled listing YoY: median +17%, 99th percentile +4,100%) and gives a median sub-category YoY of +150%; the aggregate gives +16%. 2a covers only listings reporting a non-zero YoY (new listings have none); coverage in 2a_coverage.
 - **Not filled (no source yet):** 1c, 2b, 2c, 3c, 3d, 4g, 5c, 5d, 6b, 6d. Their weights drop out of each output's average, so Economics rests on 6a ticket size (44%) and 6c freight burden (56%).
 - **Brands.** Brand names case-folded; Generic / blank / (no brand) count as unbranded and are excluded from 5f, 5g, 5b, 5a.
-- **Revenue check vs runs/_categories/category_market.csv:** 27 sub-categories compared; median difference +0.0%, 27 within 3%, largest Tableware & Drinkware +0.0%; total Rs 2,387 Cr vs Rs 2,387 Cr.
+- **Revenue check vs runs/_categories/category_market.csv:** 27 sub-categories compared; median difference +0.0%, 25 within 3%, largest Hardware, Tools & Electricals -7.5%; total Rs 2,387 Cr vs Rs 2,387 Cr.
 - Data-quality ASIN exclusions (pipeline/data_quality.json) applied; wave 2 products seen only on 27 Nov are excluded.
