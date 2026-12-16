@@ -30,7 +30,7 @@ desidiya,Customer Quality Signal,47.4,19.4,False,False
 desidiya,Pricing Power,34.4,25.3,False,False
 desidiya,Concentration Risk,95.8,95.1,True,True
 tekavo,SKU Spikiness,44.8,56.3,False,False
-tekavo,Demand Durability,55.6,51.1,False,False
+tekavo,Demand Durability,55.6,70.0,False,True
 tekavo,Qcomm Traction,0.0,0.0,False,False
 tekavo,Customer Quality Signal,43.8,81.6,False,True
 tekavo,Pricing Power,77.4,77.2,True,True

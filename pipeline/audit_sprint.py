@@ -18,9 +18,14 @@ import pandas as pd
 RAW = "data/raw/audit/sprint"
 # Accounts not confirmed as the brand's own (Chrome notes, 14 Dec): blank, not 0 (0 ads would score as best).
 # 'not shown' page / handle (Solimo) is blank by itself.
-UNCONFIRMED_META = {"A26": "Robustt: page is equipment/car supplies, match uncertain"}
+UNCONFIRMED_META = {"A26": "Robustt: page is equipment/car supplies, match uncertain",
+                    # swing files (16 Dec): matches the Chrome session could not verify
+                    "S14": "Star Work: likely page, not verified", "S19": "Alton Bath Decor: likely, not verified",
+                    "S20": "Prime World page shows PrimeWay logo", "S36": "Bhalaria: likely, not verified"}
 # v2 files (14 Dec): Story@Home (@storyathomeindia) and Aura Decor (@auradecorliving) found from handles the user supplied.
-UNCONFIRMED_IG = {"A26": "Robustt: industrial equipment account, dormant since Jan 2026"}
+UNCONFIRMED_IG = {"A26": "Robustt: industrial equipment account, dormant since Jan 2026",
+                  "S14": "starwork.in: likely, not verified", "S19": "altonbathdecor: likely, not verified",
+                  "S36": "bhalaria_bombay: likely, not verified"}
 OUT = "runs/_brand_screen/audit_sprint_metrics.csv"
 ALL_STARS = "data/raw/audit/stars_all/stars_all.csv"
 VERIFY = "data/raw/audit/stars_all/verify_stars.csv"
@@ -65,8 +70,11 @@ def insta(f):
         p = [x.split("/") for x in str(s).split(";") if "/" in x and "hidden" not in x]
         if len(p) < 3:
             return np.nan
-        likes = np.median([float(a or 0) for a, _ in p])
-        comm = np.median([float(b or 0) for _, b in p])
+        def f(v):  # grid shows big counts rounded: '147k', '48.3k'
+            v = v.strip().lower()
+            return float(v[:-1]) * 1000 if v.endswith("k") else float(v or 0)
+        likes = np.median([f(a) for a, _ in p])
+        comm = np.median([f(b) for _, b in p])
         return likes + comm
 
     eng = d.posts_12.map(med) / fol.replace(0, np.nan)
