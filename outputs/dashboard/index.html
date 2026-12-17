@@ -535,6 +535,7 @@ tr.bdet > td, .freeze tbody tr.bdet > td:first-child { position: static; backgro
   <nav aria-label="Main">
     <a href="#/brands" data-nav="brands">Brands</a>
     <a href="#/benchmarks" data-nav="benchmarks">Benchmarks</a>
+    <a href="#/newmodel" data-nav="newmodel">New model</a>
     <a href="#/categories" data-nav="categories">Categories</a>
     <a href="#/radar" data-nav="radar">Radar</a>
     <a href="#/qcom" data-nav="qcom">Quick commerce</a>
@@ -1852,7 +1853,7 @@ async function scores() {
 /* Flow strip: the dashboard's five steps, with this page's step highlighted */
 const FLOW = [["1", "Market", "#/categories", ["categories", "cat", "category", "qcom"]], ["2", "Where to hunt", "#/radar", ["radar"]],
   ["3", "Who to look at", "#/sourcing", ["sourcing"]], ["4", "Screen every brand", "#/brands", ["brands", "brand", "scores", "compare"]],
-  ["5", "Benchmarks", "#/benchmarks", ["benchmarks"]]];
+  ["5", "Benchmarks", "#/benchmarks", ["benchmarks", "newmodel"]]];
 function flowBar(page) {
   const el = document.getElementById("flow"); if (!el) return;
   el.innerHTML = `<div class="wrap wide"><span class="lbl">The flow:</span>${FLOW.map(([n, t, h, pages], i) => `${i ? '<span class="ar">›</span>' : ""}<a href="${h}" class="${pages.includes(page) ? "on" : ""}">${n} · ${t}</a>`).join("")}<span class="ar" style="margin-left:auto">·</span><a href="#/method" class="${page === "method" ? "on" : ""}">How it is scored</a></div>`;
@@ -1950,6 +1951,128 @@ async function benchmarks() {
   });
 }
 
+/* Proposed new scorecard (newscore.json; variant D, a proposal, not applied): every brand by pillar, score vs its super-category bar */
+let NMJ = null;
+const nmfil = { q: "", sup: "", cat: "", tag: "", above: "", move: "", sort: "score", n: 150 };
+const NMSHORT = ["Hero", "Momentum", "Customer", "Price", "Quick comm.", "Breadth"];
+const NMIN = { "Hero strength": "2a hero families, 2b fast-growing heroes, 4a months in top 100, 4b hero age",
+  "Momentum": "3a hero order growth, 3b sales-rank change, 3d share launched in 12 months, 4c growth vs category, 6a branded search trend",
+  "Customer": "9a 1-2 star share, 9c rating vs category",
+  "Price discipline": "10a discount vs list price, 10e quick-commerce discount, 11a price vs sub-category",
+  "Quick commerce": "7a platforms, 7b dark-store listing, 7c in-stock, 7d products per platform, 8b search rank, 8c category share (0 if not on quick commerce)",
+  "Breadth & defensibility": "12a top listing share, 12b top 3 share, 12c largest channel share, 12e new launches in 90 days, 13a look-alikes" };
+async function newmodel() {
+  app.innerHTML = `<section class="hero wrap"><p class="eyebrow">New model · proposal</p><h1 class="headline">Every brand on the proposed scorecard.</h1></section><div class="wrap"><p class="muted">Loading…</p></div>`;
+  if (!NMJ) { try { const j = await (await fetch("newscore.json", { cache: "no-cache" })).json(); NMJ = j; NMJ.list = j.rows.map(r => Object.fromEntries(j.cols.map((c, i) => [c, r[i]]))); } catch (e) { NMJ = null; } }
+  if (location.hash.replace(/^#\/?/, "").split("/")[0] !== "newmodel") return;
+  if (!NMJ) { app.innerHTML = `<div class="empty wrap"><p class="h3">No new-model scores yet.</p></div>`; return; }
+  const all = NMJ.list, P = NMJ.pillars, S = NMJ.summary || {};
+  const cr = v => v ? "₹" + (v >= 100 ? Math.round(v).toLocaleString("en-IN") : v.toFixed(v < 10 ? 1 : 0)) + " Cr" : '<span class="fine">—</span>';
+  const pv = v => v == null ? '<span class="fine">—</span>' : `<span class="scv ${v >= 60 ? "ok" : "no"}">${Math.round(v)}</span>`;
+  const tagp = t => `<span class="tagp t-${esc(String(t).replace(/ /g, "-"))}">${esc(t)}</span>`;
+  const vp = v => v === "FIT" ? '<span class="pill good verdict">FIT</span>' : v === "NO FIT" ? '<span class="pill bad verdict">NO FIT</span>' : `<span class="fine">${esc(v || "—")}</span>`;
+  const ab = r => r.above === "Yes" ? '<span class="pill good verdict">Above bar</span>' : '<span class="pill bad verdict">Below bar</span>';
+  const sups = ["Home Appliances", "Kitchen & Dining", "Furnishings", "Home Improvement & Decor"].filter(s => all.some(r => r.super === s));
+  const bm = all.filter(r => r.role === "Benchmark");
+  const nAb = all.filter(r => r.above === "Yes");
+  const ord = ["Target", "Established", "Listed", "Roll-up", "Not on our lists", "Amazon private label"];
+  const moves = ["FIT in both", "NO FIT -> above bar", "FIT -> below bar", "Below in both"];
+  const supRows = sups.map(s => { const L = all.filter(r => r.super === s), B = L.filter(r => r.role === "Benchmark");
+    return { s, bar: NMJ.bars[s], n: L.length, ab: L.filter(r => r.above === "Yes").length, t: L.filter(r => r.above === "Yes" && r.tag === "Target").length,
+      b: B.length, bab: B.filter(r => r.above === "Yes").length, names: B.sort((x, y) => y.score - x.score).map(r => `${esc(r.brand)} ${Math.round(r.score)}`).join(" · ") }; });
+  app.innerHTML = `<section class="hero wrap" style="padding-bottom:8px"><p class="eyebrow">New model · proposal, not applied</p><h1 class="headline">Every brand on the proposed scorecard.</h1>
+    <p class="sub">The ${all.length.toLocaleString("en-IN")} brands with Amazon home sales, scored on the proposed model: six pillars, each input ranked against the brand's own category peers, and a bar set by each super-category's benchmark brands. Today's verdicts on <a href="#/scores">Every brand, scored</a> are unchanged until the model is adopted.</p>
+    <div class="stats"><div class="stat"><b>${nAb.length}</b><span>brands above their bar (${nAb.filter(r => r.tag === "Target").length} Target)</span></div>
+      <div class="stat"><b>${bm.filter(r => r.above === "Yes").length} of ${bm.length}</b><span>benchmark brands above their bar</span></div>
+      <div class="stat"><b>${S["NO FIT -> above bar"] || 0}</b><span>NO FIT today, above the bar</span></div>
+      <div class="stat"><b>${S["FIT -> below bar"] || 0}</b><span>FIT today, below the bar</span></div></div></section>
+
+  <section class="section wrap wide" style="padding-top:8px">
+    <p class="eyebrow">How a brand is scored</p><h2 class="h2">Six pillars, ranked against category peers.</h2>
+    <div class="sflow">
+      <div><span class="n">1 · Inputs</span><b>25 signals</b><p>Only inputs we measure for every brand. Each becomes the brand's percentile among its peers: its tree category if that has 25+ scored brands, else its super-category. Flipped where lower is better, so 50 = the median peer, 100 = the best.</p></div>
+      <div><span class="n">2 · Pillars</span><b>6 pillars</b><p>Each pillar = the average of its inputs. Pillars carry equal weight, except quick commerce (step 3).</p></div>
+      <div><span class="n">3 · Category weight</span><b>Quick commerce 0.25-1.5x</b><p>The quick-commerce pillar is weighted by the share of the category's sales on quick commerce, against the median category (14%). Appliances count it little, Pooja and Cleaning a lot. Not on quick commerce = 0.</p></div>
+      <div><span class="n">4 · Score</span><b>0-100</b><p>Weighted average of the six pillars, plus the brand's rank in its peer group.</p></div>
+      <div><span class="n">5 · Bar</span><b>Per super-category</b><p>Above the bar = score at or above the 25th-percentile score of that super-category's benchmark brands, so 3 in 4 of them clear it.</p></div>
+    </div>
+    <div class="tbl-wrap" style="margin-top:22px"><table><thead><tr><th>Pillar</th><th>Inputs</th><th class="num">Benchmark median</th><th class="num">All brands median</th></tr></thead>
+    <tbody>${P.map((p, i) => { const m = a => { a = a.filter(x => x != null).sort((x, y) => x - y); return a.length ? a[Math.floor(a.length / 2)] : null; };
+      return `<tr><td><b>${esc(p)}</b></td><td class="small" style="max-width:560px">${esc(NMIN[p] || "")}</td><td class="num">${pv(m(bm.map(r => r["p_" + p])))}</td><td class="num">${pv(m(all.map(r => r["p_" + p])))}</td></tr>`; }).join("")}</tbody></table></div>
+    <div class="tbl-wrap" style="margin-top:22px"><table><thead><tr><th>Super-category</th><th class="num">Bar</th><th class="num">Brands scored</th><th class="num">Above bar</th><th class="num">of which Target</th><th class="num">Benchmarks above</th><th>Benchmark scores</th></tr></thead>
+    <tbody>${supRows.map(x => `<tr><td><b>${esc(x.s)}</b></td><td class="num"><b>${x.bar}</b></td><td class="num">${x.n}</td><td class="num">${x.ab}</td><td class="num">${x.t}</td><td class="num">${x.bab} of ${x.b}</td><td class="small">${x.names}</td></tr>`).join("")}</tbody></table></div>
+    <p class="fine" style="margin-top:10px">Inputs not scored but shown as notes in the proposal: search rank and paid search share (Cerebro), quick-commerce ad share, Meta ads, Instagram, share of light units, seller feedback, deal days, sale-day lift, Buy Box, sellers per listing. ${NMJ.not_scored.toLocaleString("en-IN")} brands with no Amazon home sales are not scored. Full reasoning: <a href="https://claude.ai/artifact/B5rdxyRv61ATocnR339wF1" target="_blank" rel="noopener">Brand scorecard rebuild: proposal</a>.</p>
+  </section>
+
+  <section class="section alt"><div class="wrap wide">
+    <p class="eyebrow">Old vs new</p><h2 class="h2">How verdicts move.</h2>
+    <div class="tbl-wrap"><table><thead><tr><th>Group</th>${moves.map(m => `<th class="num">${esc(m.replace("->", "→"))}</th>`).join("")}<th class="num">Brands</th></tr></thead>
+    <tbody>${ord.filter(t => all.some(r => r.tag === t)).concat(["All"]).map(t => { const L = t === "All" ? all : all.filter(r => r.tag === t);
+      return `<tr><td>${t === "All" ? "<b>All</b>" : tagp(t)}</td>${moves.map(m => `<td class="num">${L.filter(r => r.move === m).length}</td>`).join("")}<td class="num">${L.length}</td></tr>`; }).join("")}</tbody></table></div>
+    <p class="fine" style="margin-top:10px">Old = today's FIT / NO FIT on the bulk screen. New = above or below the brand's super-category bar.</p>
+  </div></section>
+
+  <section class="section wrap wide">
+    <p class="eyebrow">Every brand</p><h2 class="h2">Find a brand.</h2>
+    <div class="sfilters">
+      <input id="nq" placeholder="Find a brand" value="${esc(nmfil.q)}" aria-label="Find a brand">
+      <select id="nsup" aria-label="Super-category"><option value="">All super-categories</option>${sups.map(c => `<option ${c === nmfil.sup ? "selected" : ""}>${esc(c)}</option>`).join("")}</select>
+      <select id="ncat" aria-label="Category"></select>
+      <select id="ntag" aria-label="Group"><option value="">All groups</option>${ord.filter(t => all.some(r => r.tag === t)).map(t => `<option ${t === nmfil.tag ? "selected" : ""}>${esc(t)}</option>`).join("")}<option value="__bm" ${nmfil.tag === "__bm" ? "selected" : ""}>Benchmark brands</option></select>
+      <select id="nab" aria-label="Bar"><option value="">Above and below bar</option><option value="Yes" ${nmfil.above === "Yes" ? "selected" : ""}>Above bar</option><option value="No" ${nmfil.above === "No" ? "selected" : ""}>Below bar</option></select>
+      <select id="nmv" aria-label="Old vs new"><option value="">Any move</option>${moves.map(m => `<option value="${esc(m)}" ${m === nmfil.move ? "selected" : ""}>${esc(m.replace("->", "→"))}</option>`).join("")}</select>
+      <select id="nsort" aria-label="Sort"><option value="score" ${nmfil.sort === "score" ? "selected" : ""}>Sort: new score</option><option value="rank" ${nmfil.sort === "rank" ? "selected" : ""}>Sort: rank in peer group</option><option value="size" ${nmfil.sort === "size" ? "selected" : ""}>Sort: sales</option><option value="name" ${nmfil.sort === "name" ? "selected" : ""}>Sort: name</option></select>
+    </div>
+    <div id="ntbl"></div>
+    <p class="fine" style="margin-top:14px">Pillars and score 0-100 (50 = median peer; green at 60+). Rank = position in the peer group named under the category. Sales a year = monthly run-rate x 12 (Amazon last 30 days, quick commerce Sep-Oct 2026). Click a brand for its pillars.</p>
+  </section>`;
+  const catOpts = () => { const cs = [...new Set(all.filter(r => !nmfil.sup || r.super === nmfil.sup).map(r => r.cat).filter(Boolean))].sort();
+    if (!cs.includes(nmfil.cat)) nmfil.cat = "";
+    document.getElementById("ncat").innerHTML = `<option value="">All categories</option>` + cs.map(c => `<option ${c === nmfil.cat ? "selected" : ""}>${esc(c)}</option>`).join(""); };
+  const draw = () => {
+    const q = nmfil.q.trim().toLowerCase();
+    let L = all.filter(r => (!q || String(r.brand).toLowerCase().includes(q)) && (!nmfil.sup || r.super === nmfil.sup) && (!nmfil.cat || r.cat === nmfil.cat)
+      && (!nmfil.tag || (nmfil.tag === "__bm" ? r.role === "Benchmark" : r.tag === nmfil.tag)) && (!nmfil.above || r.above === nmfil.above) && (!nmfil.move || r.move === nmfil.move));
+    const sz = r => (r.amz || 0) + (r.qc || 0);
+    L.sort(nmfil.sort === "size" ? (a, b) => sz(b) - sz(a) : nmfil.sort === "name" ? (a, b) => String(a.brand).localeCompare(String(b.brand))
+      : nmfil.sort === "rank" ? (a, b) => (a.rank / a.peers) - (b.rank / b.peers) || b.score - a.score : (a, b) => b.score - a.score);
+    const shown = L.slice(0, nmfil.n);
+    document.getElementById("ntbl").innerHTML = `<p class="small muted" style="margin:10px 0">${L.length.toLocaleString("en-IN")} brands · ${L.filter(r => r.above === "Yes").length} above bar</p>
+      <div class="tbl-wrap"><table class="nmt"><thead><tr><th>Brand</th><th>Category · peer group</th><th class="num">Amazon<br><span class="fine">₹ a year</span></th><th class="num">Quick comm.<br><span class="fine">₹ a year</span></th>${NMSHORT.map(p => `<th class="num">${p}</th>`).join("")}<th class="num">QC<br><span class="fine">weight</span></th><th class="num">New score<br><span class="fine">vs bar</span></th><th class="num">Rank</th><th>New</th><th>Old</th></tr></thead>
+      <tbody>${shown.map(r => `<tr class="brow" data-key="${esc(r.key)}" title="Click for pillars"><td style="min-width:170px"><b>${esc(r.brand)}</b> ${tagp(r.tag)}${r.role === "Benchmark" ? ' <span class="tagp">Benchmark</span>' : ""}</td>
+        <td class="small" style="min-width:160px">${esc(r.cat || "—")}<span class="fine note">peers: ${esc(r.peer || "—")} (${r.peers})</span></td>
+        <td class="num small">${cr(r.amz)}</td><td class="num small">${cr(r.qc)}</td>
+        ${P.map(p => `<td class="num">${pv(r["p_" + p])}</td>`).join("")}
+        <td class="num small">${r.qw == null ? "—" : r.qw.toFixed(2)}</td>
+        <td class="num"><b>${r.score.toFixed(1)}</b><span class="fine note">bar ${r.bar}</span></td>
+        <td class="num small">${r.rank} of ${r.peers}</td><td>${ab(r)}</td><td>${vp(r.old_verdict)}<span class="fine note">${r.old_met == null ? "" : r.old_met + " of 6 checks"}</span></td></tr>`).join("")}</tbody></table></div>
+      ${L.length > shown.length ? `<p style="margin-top:12px"><button class="btn" id="nmore">Show ${Math.min(150, L.length - shown.length)} more</button></p>` : ""}`;
+    const mb = document.getElementById("nmore"); if (mb) mb.onclick = () => { nmfil.n += 150; draw(); };
+    document.querySelector("table.nmt").onclick = e => {
+      const tr = e.target.closest("tr.brow"); if (!tr) return;
+      const nx = tr.nextElementSibling; if (nx && nx.classList.contains("bdet")) { nx.remove(); return; }
+      const r = all.find(x => x.key === tr.dataset.key); if (!r) return;
+      const bar = (lbl, v, note) => `<div class="small">${esc(lbl)}</div><div style="background:var(--line);border-radius:4px;height:8px;position:relative"><span style="position:absolute;left:0;top:0;bottom:0;width:${Math.max(0, Math.min(100, v || 0))}%;background:${(v || 0) >= 60 ? "var(--good)" : "var(--accent)"};border-radius:4px"></span><span style="position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--ink-2)"></span></div><div class="small num">${v == null ? "—" : Math.round(v)}${note ? ` <span class="fine">${note}</span>` : ""}</div>`;
+      const det = document.createElement("tr"); det.className = "bdet";
+      det.innerHTML = `<td colspan="${10 + P.length}"><div class="bd-cols">
+        <div><div class="small" style="font-weight:600;margin-bottom:8px">Pillars <span class="fine">percentile vs ${esc(r.peer)} (${r.peers} brands); line = median peer</span></div>
+          <div class="bd-mix" style="grid-template-columns:150px 1fr 70px">${P.map(p => bar(p, r["p_" + p], p === "Quick commerce" && r.qw != null ? "x" + r.qw.toFixed(2) : "")).join("")}</div></div>
+        <div><div class="small" style="font-weight:600;margin-bottom:8px">Result</div><ul class="bd-list">
+          <li>New score <b>${r.score.toFixed(1)}</b> vs ${esc(r.super)} bar ${r.bar}: ${r.above === "Yes" ? "above" : "below"} by ${Math.abs(r.score - r.bar).toFixed(1)}</li>
+          <li>Rank ${r.rank} of ${r.peers} in ${esc(r.peer)} (top ${Math.max(1, Math.round(r.rank / r.peers * 100))}%)</li>
+          <li>Size-neutral score (no count inputs): ${r.score_c == null ? "—" : r.score_c.toFixed(1)}</li>
+          <li>Today: ${esc(r.old_verdict)}, ${r.old_met} of 6 checks met → ${esc(String(r.move).replace("->", "→"))}</li>
+          <li>Category size: Amazon ${cr(r.cat_amz)}, quick commerce ${cr(r.cat_qc)} a year</li>
+          ${r.mix ? `<li>Category mix: ${esc(r.mix)}</li>` : ""}</ul></div></div></td>`;
+      tr.after(det);
+    };
+  };
+  catOpts(); draw();
+  const on = (id, k, ev = "onchange") => document.getElementById(id)[ev] = e => { nmfil[k] = e.target.value; nmfil.n = 150; draw(); };
+  on("nq", "q", "oninput"); on("ncat", "cat"); on("ntag", "tag"); on("nab", "above"); on("nmv", "move"); on("nsort", "sort");
+  document.getElementById("nsup").onchange = e => { nmfil.sup = e.target.value; nmfil.n = 150; catOpts(); draw(); };
+}
+
 /* Freeze panes: any table with more than 15 rows scrolls inside its box with the header row and first column fixed */
 const FREEZE_ROWS = 15;
 const freezeTables = () => document.querySelectorAll(".tbl-wrap").forEach(w => {
@@ -1975,6 +2098,7 @@ function route() {
   else if (page === "brands") home();
   else if (page === "scores") scores();
   else if (page === "benchmarks") benchmarks();
+  else if (page === "newmodel") newmodel();
   else overview();
   flowBar(page);
   syncTray();

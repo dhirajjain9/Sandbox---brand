@@ -463,6 +463,36 @@ def benchmarks_json():
                                                    "Furniture & Home Storage"]}}
 
 
+def newscore_json():
+    """Proposed new scorecard (variant D, NOT applied; doc 'Brand scorecard rebuild: proposal') for the #/newmodel page:
+    every brand's six pillars, score, super-category bar and rank in its peer group, from pipeline.scorecard_workbook."""
+    try:
+        from pipeline.scorecard_workbook import build as sw_build, PILLARS
+    except Exception:
+        return None
+    if not (ROOT / "runs" / "_brand_screen" / "scorecard_rebuild_variants.csv").exists():
+        return None
+    d, C, S, bm, flat, sbar = sw_build()
+    d = d.reset_index()
+    ren = {"key": "key", "Brand": "brand", "Tag": "tag", "Benchmark role": "role", "Super-category": "super",
+           "Main category": "cat", "Category mix (10%+ of sales)": "mix", "Peer group (new model)": "peer", "Peers (N)": "peers",
+           "Amazon Rs Cr/yr": "amz", "Qcom Rs Cr/yr": "qc", "Category Amazon Rs Cr/yr": "cat_amz", "Category qcom Rs Cr/yr": "cat_qc",
+           "Old: checks met (of 6)": "old_met", "Old: verdict": "old_verdict", "New: qcom weight": "qw", "New: score": "score",
+           "New: super-category bar": "bar", "New: benchmark-class (score >= bar)": "above", "New: rank in peer group": "rank",
+           "New: size-neutral score (variant C)": "score_c", "Old vs new": "move"}
+    for p in PILLARS:
+        ren[f"New: {p}"] = "p_" + p
+    d = d.rename(columns=ren)[list(ren.values())]
+    n_all = len(d)
+    d = d[d.score.notna()]
+    cols = list(d.columns)
+    rows = [[None if (isinstance(v, float) and v != v) else (v.item() if hasattr(v, "item") else v) for v in r]
+            for r in d.itertuples(index=False)]
+    return {"cols": cols, "rows": rows, "pillars": PILLARS, "flat_bar": round(flat, 1),
+            "bars": {k: round(float(v), 1) for k, v in sbar.items()},
+            "summary": {k: int(v) for k, v in d.move.value_counts().items()}, "not_scored": int(n_all - len(d))}
+
+
 def main():
     data = [{**load(b), **customer_quality(b)} for b in BRANDS]
     changes = []
@@ -498,6 +528,10 @@ def main():
     if bj:
         (OUT / "benchmarks.json").write_text(json.dumps(bj, ensure_ascii=False, separators=(",", ":")))
         print(f"wrote benchmarks.json ({sum(r['role'] == 'Benchmark' for r in bj['rows'])} benchmark brands)")
+    nj = newscore_json()
+    if nj:
+        (OUT / "newscore.json").write_text(json.dumps(nj, ensure_ascii=False, separators=(",", ":")))
+        print(f"wrote newscore.json ({len(nj['rows']):,} brands on the proposed new model)")
     tj = tree_json(cats)
     if tj:
         (OUT / "tree.json").write_text(json.dumps(tj, ensure_ascii=False, separators=(",", ":")))
