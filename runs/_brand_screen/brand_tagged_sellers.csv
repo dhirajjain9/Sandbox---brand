@@ -1,19 +1,19 @@
 no,key,brand,status,candidates,other_sellers,seller_id,seller,brand_products,brand_share,top_brand,name_match,buybox_new_pct,ratings_last30Days,ratings_last90Days,ratings_last365Days,ratings_lifetime,positive_last30Days,positive_last90Days,positive_last365Days,positive_lifetime
-A01,philips,Philips,brand-tagged,31.0,Archillect (1602); LIGHTS HUB (1581); Complete Production (545),A289GALUKBQXGY,Atinak Lighting Pvt ltd(Philips Authorised Distr.),56.0,0.98,True,True,56.0,0.0,0.0,24.0,57.0,0.0,0.0,100.0,68.0
+A01,philips,Philips,brand-tagged,41.0,Atinak Lighting Pvt ltd(Philips Authorised Distr.) (56); Archillect (1602); LIGHTS HUB (1581),A1MNVO04ZX2EAH,PHILIPS ORIGINAL STORE,61.0,1.0,True,True,52.0,2.0,6.0,7.0,7.0,0.0,17.0,29.0,29.0
 A02,wakefit,Wakefit,brand-tagged,1.0,,A1LJE4YE17OE1D,Wakefit Innovations Ltd,5664.0,1.0,True,True,100.0,466.0,1332.0,3309.0,32830.0,37.0,34.0,28.0,62.0
 A03,sujata,Sujata,brand-tagged,4.0,Trust Retail (7); ALBERTO INFOTECH (6); V-K-Internationals (2),A2QR0FWQ41TFN5,SUJATA APPLIANCES,110.0,1.0,True,True,90.0,16.0,62.0,165.0,262.0,38.0,58.0,64.0,72.0
 A04,prestige,Prestige,brand-tagged,5.0,"SATHIYAS (118); ""SHOP 24"" (74); Hardik Medi-Tech (38)",A3E3T6TNOPWVZH,TTK Prestige Ltd.,647.0,0.85,True,True,71.0,22.0,56.0,155.0,1455.0,59.0,48.0,75.0,91.0
 A05,havells,Havells,brand-tagged,18.0,Good Life18 (309); GOODLIFE SUTRA PRIVATE LIMITED (307); ElectronicsRetailIndia (265),A2EXL6MA8IE9DU,Unit99,378.0,0.71,True,False,34.0,11.0,35.0,94.0,978.0,64.0,86.0,91.0,87.0
-A06,milton,MILTON,brand-tagged,14.0,Relanta homes (846); MK & COMPANY (632); E-commerce Retail Net (576),A3UVJB0FRWYAMC,Hamilton Housewares,1231.0,0.72,True,True,41.0,15.0,50.0,252.0,8707.0,87.0,88.0,89.0,94.0
+A06,milton,"Milton by Hamilton (incl. Pro cook, Spotzero)",brand-tagged,16.0,Relanta homes (900); MK & COMPANY (690); E-commerce Retail Net (639),A3UVJB0FRWYAMC,Hamilton Housewares,1430.0,0.83,True,True,41.0,15.0,50.0,252.0,8707.0,87.0,88.0,89.0,94.0
 A07,atomberg,atomberg,brand-tagged,1.0,,A12A8BYVIM97YN,Atomberg Technologies Private Limited,196.0,1.0,True,True,40.0,34.0,110.0,341.0,2074.0,47.0,41.0,40.0,77.0
 A08,nilkamal,Nilkamal,brand-tagged,4.0,Vishnoi F (58); BEST DEAL PRICE (49); Home.Mart (1),A1PBT5FE7NVJI4,Goodservices,60.0,0.95,True,False,54.0,5.0,10.0,23.0,479.0,0.0,10.0,4.0,69.0
 A09,laopala,La Opala,no brand-tagged seller in the lookup,,,,,,,,,,,,,,,,,
 A10,desidiya,DesiDiya,brand-tagged,1.0,,A3KTKML0YI0IZ4,ELAAR Store,442.0,0.83,True,False,80.0,49.0,126.0,253.0,8255.0,73.0,80.0,66.0,93.0
-A11,ecovacs,Ecovacs,no brand-tagged seller in the lookup,,,,,,,,,,,,,,,,,
+A11,ecovacs,Frootle,brand-tagged,2.0,Frootle India Pvt Ltd (FIPL) (48),A23NDS7BYKY0XY,Frootle India Pvt. Ltd.,86.0,1.0,True,True,98.0,16.0,36.0,157.0,2275.0,88.0,86.0,92.0,93.0
 A12,aquaguard,Aquaguard,brand-tagged,2.0,Truvon Services pvt ltd (2),A340GOA2820CLO,Eureka Forbes LTD,35.0,0.57,True,False,48.0,29.0,71.0,196.0,1241.0,93.0,93.0,94.0,85.0
-A13,agaro,AGARO,brand-tagged,4.0,Vishnu En (22); HomeGear India (4); DHARAM ELECTRICALS AND ELECTRONICS (4),AN28W9VAW477R,AUTHORISED SELLER,489.0,0.57,True,False,44.0,14.0,34.0,101.0,7010.0,57.0,62.0,84.0,87.0
+A13,agaro,AGARO,brand-tagged,5.0,Vishnu En (22); Eeasy India (8); HomeGear India (4),AN28W9VAW477R,AUTHORISED SELLER,489.0,0.57,True,False,44.0,14.0,34.0,101.0,7010.0,57.0,62.0,84.0,87.0
 A14,crompton,Crompton,only resellers,22.0,GOODLIFE SUTRA PRIVATE LIMITED (160); TheElectricOnline ⭐⭐⭐⭐⭐ (136); DADA GANESH STORE (86),AH2BV6QWKVD69,Good Life18,161.0,0.19,False,False,42.0,4.0,11.0,107.0,3103.0,100.0,100.0,98.0,93.0
-A15,faber,Faber,brand-tagged,6.0,Convex Gadgets (24); LOWPRICE DEALZ (19); Circuitech (13),A3PGRQ4ZN2DSFS,Oflame store,245.0,0.99,True,False,66.0,9.0,25.0,94.0,496.0,67.0,80.0,89.0,82.0
+A15,faber,Faber,brand-tagged,7.0,DAWNTECH ELECTRONICS PRIVATE LIMITED (88); Convex Gadgets (24); LOWPRICE DEALZ (19),A3PGRQ4ZN2DSFS,Oflame store,245.0,0.99,True,False,66.0,9.0,25.0,94.0,496.0,67.0,80.0,89.0,82.0
 A16,origami,Origami,brand-tagged,1.0,,A1HIXF7WLP0VDZ,origami So soft,38.0,0.95,True,True,57.0,0.0,0.0,1.0,2408.0,0.0,0.0,100.0,85.0
 A17,gala,Gala,no brand-tagged seller in the lookup,,,,,,,,,,,,,,,,,
 A18,amazonbrandsolimo,Amazon Brand - Solimo,brand-tagged,8.0,MART Factory (260); DK Trades (78); The Creative Tree (42),AJ6SIZC8YQDZX,Clicktech Retail Private Ltd,30118.0,0.28,True,False,93.0,5097.0,22920.0,79131.0,184792.0,73.0,56.0,63.0,75.0
@@ -32,3 +32,11 @@ A30,lifelong,Lifelong,brand-tagged,1.0,,A3V0WO1Q07WO8Q,Lifelong India,172.0,1.0,
 A31,bergner,BERGNER,brand-tagged,2.0,CloudNine India (106),A311HNQ5HN4NZ9,Bergner India,859.0,0.98,True,True,60.0,14.0,41.0,81.0,437.0,57.0,54.0,65.0,76.0
 A32,nestasia,Nestasia,brand-tagged,1.0,,A14BFA7MH1M9DR,Nestasia Home Decor,851.0,1.0,True,True,100.0,30.0,98.0,348.0,952.0,77.0,84.0,66.0,61.0
 A33,edt,EDT,no brand-tagged seller in the lookup,,,,,,,,,,,,,,,,,
+A34,solara,Solara,brand-tagged,1.0,,A3ABAE1DPQCYGL,SOLARA,16.0,1.0,True,True,50.0,1.0,6.0,346.0,1583.0,100.0,100.0,99.0,93.0
+A35,servdharm,Servdharm,no brand-tagged seller in the lookup,,,,,,,,,,,,,,,,,
+A36,nuuk,NUUK,brand-tagged,1.0,,AVYEIGGY1WATT,NUUK,35.0,1.0,True,True,40.0,22.0,44.0,252.0,1450.0,95.0,89.0,90.0,96.0
+A37,hauskinder,haus & kinder,brand-tagged,1.0,,A1RPR6GS8XYZIA,Samara Retail,851.0,1.0,True,False,97.0,7.0,44.0,105.0,1236.0,86.0,75.0,87.0,94.0
+A38,trident,Trident (incl. myTrident),brand-tagged,3.0,Ecross World (44); NityaSundara Living (5),A123SJ3C346HW4,Trident Global Corp Limited,873.0,0.89,True,True,71.0,2.0,9.0,21.0,159.0,0.0,44.0,52.0,75.0
+A39,borosil,Borosil (incl. Larah),brand-tagged,10.0,Global Decor IN (138); BEST DEALS STORES (56); Samara Ventures (46),A3BVUZQP78BVM5,Borosil Limited,1148.0,0.99,True,True,47.0,12.0,30.0,116.0,680.0,33.0,37.0,39.0,55.0
+A40,signoraware,Signoraware,only resellers,1.0,,A2SVYVUU7J01UG,Parashvanath Retail Ventures,7.0,0.12,False,False,49.0,0.0,1.0,2.0,86.0,0.0,0.0,50.0,76.0
+A41,scotchbrite,Scotch-Brite,only resellers,2.0,Sri kamadhenu (8),A30S8PHRFT7J36,Global Decor IN,78.0,0.2,False,False,39.0,10.0,46.0,179.0,476.0,0.0,9.0,8.0,12.0

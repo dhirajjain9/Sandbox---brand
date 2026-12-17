@@ -95,25 +95,34 @@ def _norm(x):
     return re.sub(r"[^a-z0-9]", "", str(x).lower())
 
 
+# Keepa brand names to match per shortlist key, where the list name is not the Amazon brand (company groups and renamed
+# rows, 17 Dec). The first name is also used for the seller-name check.
+MATCH = {"milton": ["MILTON", "Milton Pro Cook", "Spotzero by Milton"], "borosil": ["Borosil", "Larah by Borosil", "Larah"],
+         "trident": ["Trident", "myTrident"], "hauskinder": ["haus & kinder"], "scotchbrite": ["Scotch-Brite"],
+         "ecovacs": ["Frootle", "ecovacs", "coway", "instant pot", "instant", "nutricook", "kuvings", "tineco", "levoit",
+                     "cosori", "hoover", "thermos"]}
+
+
 def build(brands=None):
     if brands is None:
         brands = pd.read_csv("runs/_brand_screen/audit_shortlist.csv")[["no", "key", "brand"]]
     recs = [json.load(open(f)) for f in glob.glob(DIR + "/*.json")]
     rows = []
     for b in brands.itertuples():
-        nb = _norm(b.brand)
+        names = [_norm(x) for x in MATCH.get(b.key, [b.brand])]
+        nb = names[0]
         cands = []
         for s in recs:
             top = [t for t in s.get("topBrands") or [] if isinstance(t, dict)]
             tot = sum(t.get("productCount") or 0 for t in top) or None
-            hit = [t for t in top if _norm(t.get("brand")) == nb]
+            hit = [t for t in top if _norm(t.get("brand")) in names]
             if not hit or not tot:
                 continue
             rc, pp = s.get("ratingCounts") or {}, s.get("positiveRatingPercent") or {}
             cands.append({"seller_id": s["sellerId"], "seller": s.get("name"),
-                          "brand_products": hit[0].get("productCount"),
-                          "brand_share": round(hit[0].get("productCount", 0) / tot, 2),
-                          "top_brand": _norm(top[0].get("brand")) == nb,
+                          "brand_products": sum(t.get("productCount") or 0 for t in hit),
+                          "brand_share": round(sum(t.get("productCount") or 0 for t in hit) / tot, 2),
+                          "top_brand": _norm(top[0].get("brand")) in names,
                           "name_match": nb[:5] in _norm(s.get("name")),
                           "buybox_new_pct": s.get("buyBoxNewOwnershipRatePercent"),
                           **{f"ratings_{k}": rc.get(k) for k in ("last30Days", "last90Days", "last365Days", "lifetime")},
@@ -173,8 +182,11 @@ BRAND_OWNED = {"aquaguard": "Eureka Forbes (owner)", "partypropz": "Bracheium Br
 # retail arm; Solimo is its top brand, 30,118 products). Mangaldeep (ITC) is sold only by grocery resellers (Sri kamadhenu,
 # MORE stores, PARAS FOOD PRODUCTS) -> 'only resellers', 9d blank.
 BRAND_OWNED["amazonbrandsolimo"] = "Clicktech Retail (Amazon-affiliated)"
+# 17 Dec benchmark additions: haus & kinder's only big seller is Samara Retail (851 listings, haus & kinder its sole top
+# brand). Scotch-Brite: 3M's own seller accounts list no Scotch-Brite (only resellers such as Global Decor) -> blank.
+BRAND_OWNED["hauskinder"] = "Samara Retail (sole brand)"
 # Wrong matches: blank until the brand's own seller is found.
-HELD = {}
+HELD = {"philips": "'PHILIPS ORIGINAL STORE' matches the name but has 7 lifetime ratings and is not Philips/Versuni India (17 Dec)"}
 
 
 def peer_group(super_category, category):

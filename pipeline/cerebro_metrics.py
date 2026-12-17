@@ -31,6 +31,7 @@ import re
 import pandas as pd
 
 RAW = "data/raw/helium10/cerebro_audit"
+COMPANY = json.load(open("pipeline/brand_companies.json"))["groups"]
 OUT = "runs/_brand_screen/h10_api_brand_metrics.csv"
 # keyword actually queried when it differs from the shortlist's
 SV_KEYWORD = {"amazon brand - solimo": "solimo"}
@@ -40,6 +41,10 @@ ALIASES = {
     "green soul": ["greensoul"], "mangaldeep": ["mangal deep"], "party propz": ["partypropz"],
     "story home": ["story@home", "story @ home", "storyhome"], "amazon brand solimo": ["solimo", "amazon brand"],
     "aura decor": ["auradecor"], "atomberg": ["atom berg"], "edt": ["edt "],
+    # benchmark additions 17 Dec
+    "borosil": ["larah"], "trident": ["mytrident", "my trident"], "nuuk": ["nuk"],
+    "haus & kinder": ["haus kinder", "haus and kinder", "hausandkinder", "haus n kinder"],
+    "scotch brite": ["scotch-brite", "scotchbrite", "scotch"],
 }
 
 
@@ -132,7 +137,8 @@ def main():
     for r in a.itertuples():
         asin = r.hero_asins.split()[0]
         kw = SV_KEYWORD.get(r.brand.lower(), r.keyword)
-        rec = {"key": r.key, "no": r.no, "brand": r.brand, "keyword": kw, **cerebro(asin, r.keyword.lower())}
+        rec = {"key": COMPANY.get(r.key, r.key),  # company group key (Frootle row is keyed ecovacs)
+               "list_key": r.key, "no": r.no, "brand": r.brand, "keyword": kw, **cerebro(asin, r.keyword.lower())}
         d = sv.get(kw)
         if d and d.get("data"):
             rec.update(branded_search(d["data"]["points"]))
@@ -146,6 +152,9 @@ def main():
         ch = ch[ch.key.notna() & ~ch.key.isin(out.key)]
         out = pd.concat([out, ch], ignore_index=True)
         print("Chrome branded search:", ch.sv_status.value_counts().to_dict())
+    if os.path.exists(OUT):  # keep earlier rows for keys this run no longer produces (e.g. brands removed from the screen)
+        prev = pd.read_csv(OUT)
+        out = pd.concat([out, prev[~prev.key.isin(out.key)]], ignore_index=True)
     out.to_csv(OUT, index=False)
     print(f"{len(out)} brands: 3c {out['3c'].notna().sum()}, 5a {out['5a'].notna().sum()}, 6a {out['6a'].notna().sum()}")
     print(out[out.no.notna()][["no", "brand", "3c", "5a", "6a", "6a_monthly_mean", "spike_note"]].round(3).to_string(index=False))
