@@ -1,36 +1,37 @@
-no,role,super_category,category,brand,tag,verdict,checks_met,amazon_cr_yr,qcom_cr_yr,why
-A01,Benchmark,Home Appliances,Cooking & Beverage Appliances,Philips,Established,FIT,5,1516.0,267.0,Top 10 overall
-A13,Benchmark,Home Appliances,Cooking & Beverage Appliances,AGARO,Established,NO FIT,2,548.0,145.0,"Top 10 overall; moved from Hardware 16 Dec (user): full Amazon mix Cooking & Beverage 34%, vacuums 22%, food prep 18%"
-A34,Benchmark,Home Appliances,Cooking & Beverage Appliances,Solara,Target,NO FIT,3,327.0,13.0,Added by user (16 Dec)
-A36,Benchmark,Home Appliances,Cooking & Beverage Appliances,NUUK,Not on our lists,NO FIT,3,74.0,4.0,Added by user (16 Dec)
-A07,Benchmark,Home Appliances,"Fans, Heating & Cooling",atomberg,Established,NO FIT,2,547.0,6.0,Top 10 overall
-A11,Benchmark,Home Appliances,Floor & Garment Care,"Frootle (Ecovacs, Coway, Instant Pot, Nutricook, Kuvings, Tineco, Levoit, Cosori, Hoover, Thermos)",Established,NO FIT,3,1120.0,3.0,"Top 10 overall; Ecovacs scored with all Frootle brands as 'Frootle' (user, 16 Dec)"
-A03,Benchmark,Home Appliances,Food Prep Appliances,Sujata,Established,FIT,4,355.0,0.0,Top in category
-A06,Benchmark,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes","Milton by Hamilton (incl. Pro cook, Spotzero)",Established,FIT,4,499.0,48.0,Top 10 overall
-A39,Benchmark,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",Borosil (incl. Larah),Established,FIT,4,200.0,87.0,Added by user (17 Dec)
-A04,Benchmark,Kitchen & Dining,Cookware & Bakeware,Prestige,Established,NO FIT,2,747.0,97.0,Top 10 overall
-A31,Benchmark,Kitchen & Dining,Cookware & Bakeware,BERGNER,Target,NO FIT,4,101.0,32.0,Added by user
-A32,Benchmark,Kitchen & Dining,Kitchen Storage,Nestasia,Established,NO FIT,3,100.0,30.0,Added by user
-A38,Benchmark,Furnishings,Bath & Table Linen,Trident (incl. myTrident),Established,NO FIT,3,27.0,47.0,Added by user (16 Dec): biggest Bath & Table Linen company (Amazon + quick commerce)
-A02,Benchmark,Furnishings,Bedding,Wakefit,Established,NO FIT,3,529.0,5.0,Top 10 overall
-A37,Benchmark,Furnishings,Bedding,haus & kinder,Established,NO FIT,3,48.0,33.0,Added by user (16 Dec)
-A23,Benchmark,Furnishings,"Curtains, Rugs & Covers",Story @ Home,Target,NO FIT,3,109.0,21.0,Top in category
-A19,Benchmark,Home Improvement & Decor,Bathroom,Plantex,Established,FIT,4,209.0,1.0,Top in category
-A17,Benchmark,Home Improvement & Decor,Cleaning Tools,Gala,Established,NO FIT,4,39.0,190.0,Top in category
-A24,Benchmark,Home Improvement & Decor,"Festive, Party & Gifting",Party Propz,Established,NO FIT,2,15.0,91.0,Top in category
-A20,Benchmark,Home Improvement & Decor,Furniture,Green Soul,Established,NO FIT,2,148.0,0.0,Top in category
-A25,Benchmark,Home Improvement & Decor,Garden Care,UGAOO,Established,NO FIT,3,63.0,48.0,Top in category
-A28,Benchmark,Home Improvement & Decor,Home Decor,Aura Decor,Target,NO FIT,3,7.0,52.0,Top in category
-A08,Benchmark,Home Improvement & Decor,Home Storage,Nilkamal,Established,NO FIT,2,155.0,0.0,Top in category
-A16,Benchmark,Home Improvement & Decor,Household Consumables & Waste,Origami,Established,FIT,5,43.0,222.0,Top in category
-A22,Benchmark,Home Improvement & Decor,Laundry & Wardrobe,Homestrap,Target,NO FIT,3,67.0,54.0,Top in category
-A10,Benchmark,Home Improvement & Decor,Lighting,DesiDiya,Target,NO FIT,4,174.0,131.0,Top in category
-A35,Benchmark,Home Improvement & Decor,Pooja,Servdharm,Target,NO FIT,2,6.0,66.0,Added by user (16 Dec)
-A21,Benchmark,Home Improvement & Decor,Pooja,Mangaldeep,Established,NO FIT,4,5.0,119.0,Top in category
-A12,Backup,Home Appliances,Air & Water Purification,Aquaguard,Established,NO FIT,2,525.0,0.0,Top 10 overall
-A30,Backup,Home Appliances,Cooking & Beverage Appliances,Lifelong,Established,NO FIT,3,232.0,227.0,Added by user
-A33,Backup,Home Appliances,Cooking & Beverage Appliances,EDT,Not on our lists,NO FIT,1,18.0,0.0,Added by user
-A05,Backup,Home Appliances,"Fans, Heating & Cooling",Havells,Established,NO FIT,2,657.0,35.0,Top 10 overall
-A14,Backup,Home Appliances,"Fans, Heating & Cooling",Crompton,Established,NO FIT,1,457.0,22.0,Top 10 overall
-A15,Backup,Home Appliances,Large Kitchen Appliances,Faber,Established,NO FIT,2,273.0,1.0,Top in category
-A29,Backup,Furnishings,Bath & Table Linen,Welspun (incl. Spaces),Established,NO FIT,1,10.0,47.0,Top in category
+no,role,super_category,group,category,brand,tag,verdict,checks_met,amazon_cr_yr,qcom_cr_yr,why
+A01,Benchmark,Home Appliances,,Cooking & Beverage Appliances,Philips,Established,FIT,5,1516.0,267.0,Top 10 overall
+A13,Benchmark,Home Appliances,,Cooking & Beverage Appliances,AGARO,Established,NO FIT,2,548.0,145.0,"Top 10 overall; moved from Hardware 16 Dec (user): full Amazon mix Cooking & Beverage 34%, vacuums 22%, food prep 18%"
+A34,Benchmark,Home Appliances,,Cooking & Beverage Appliances,Solara,Target,NO FIT,3,327.0,13.0,Added by user (16 Dec)
+A36,Benchmark,Home Appliances,,Cooking & Beverage Appliances,NUUK,Not on our lists,NO FIT,3,74.0,4.0,Added by user (16 Dec)
+A07,Benchmark,Home Appliances,,"Fans, Heating & Cooling",atomberg,Established,NO FIT,2,547.0,6.0,Top 10 overall
+A11,Benchmark,Home Appliances,,Floor & Garment Care,"Frootle (Ecovacs, Coway, Instant Pot, Nutricook, Kuvings, Tineco, Levoit, Cosori, Hoover, Thermos)",Established,NO FIT,3,1120.0,3.0,"Top 10 overall; Ecovacs scored with all Frootle brands as 'Frootle' (user, 16 Dec)"
+A03,Benchmark,Home Appliances,,Food Prep Appliances,Sujata,Established,FIT,4,355.0,0.0,Top in category
+A06,Benchmark,Kitchen & Dining,,"Bottles, Flasks & Lunch Boxes","Milton by Hamilton (incl. Pro cook, Spotzero)",Established,FIT,4,499.0,48.0,Top 10 overall
+A39,Benchmark,Kitchen & Dining,,"Bottles, Flasks & Lunch Boxes",Borosil (incl. Larah),Established,FIT,4,200.0,87.0,Added by user (17 Dec)
+A04,Benchmark,Kitchen & Dining,,Cookware & Bakeware,Prestige,Established,NO FIT,2,747.0,97.0,Top 10 overall
+A31,Benchmark,Kitchen & Dining,,Cookware & Bakeware,BERGNER,Target,NO FIT,4,101.0,32.0,Added by user
+A32,Benchmark,Kitchen & Dining,,Kitchen Storage,Nestasia,Established,NO FIT,3,100.0,30.0,Added by user
+A38,Benchmark,Furnishings,,Bath & Table Linen,Trident (incl. myTrident),Established,NO FIT,3,27.0,47.0,Added by user (16 Dec): biggest Bath & Table Linen company (Amazon + quick commerce)
+A02,Benchmark,Furnishings,,Bedding,Wakefit,Established,NO FIT,3,529.0,5.0,Top 10 overall
+A37,Benchmark,Furnishings,,Bedding,haus & kinder,Established,NO FIT,3,48.0,33.0,Added by user (16 Dec)
+A23,Benchmark,Furnishings,,"Curtains, Rugs & Covers",Story @ Home,Target,NO FIT,3,109.0,21.0,Top in category
+A41,Benchmark,Home Improvement & Decor,Consumables & Cleaning,Cleaning Tools,Scotch-Brite,Established,FIT,4,75.0,139.0,Added by user (17 Dec): benchmark for Consumables & Cleaning
+A25,Benchmark,Home Improvement & Decor,Garden & Plants,Garden Care,UGAOO,Established,NO FIT,3,63.0,48.0,Top in category
+A19,Benchmark,Home Improvement & Decor,"Hardware, Laundry & Bathroom",Bathroom,Plantex,Established,FIT,4,209.0,1.0,Top in category
+A24,Pending,Home Improvement & Decor,"Furniture, Decor, Pooja, Lighting & Festive","Festive, Party & Gifting",Party Propz,Established,NO FIT,2,15.0,91.0,Top in category
+A20,Pending,Home Improvement & Decor,"Furniture, Decor, Pooja, Lighting & Festive",Furniture,Green Soul,Established,NO FIT,2,148.0,0.0,Top in category
+A28,Pending,Home Improvement & Decor,"Furniture, Decor, Pooja, Lighting & Festive",Home Decor,Aura Decor,Target,NO FIT,3,7.0,52.0,Top in category
+A10,Pending,Home Improvement & Decor,"Furniture, Decor, Pooja, Lighting & Festive",Lighting,DesiDiya,Target,NO FIT,4,174.0,131.0,Top in category
+A35,Pending,Home Improvement & Decor,"Furniture, Decor, Pooja, Lighting & Festive",Pooja,Servdharm,Target,NO FIT,2,6.0,66.0,Added by user (16 Dec)
+A21,Pending,Home Improvement & Decor,"Furniture, Decor, Pooja, Lighting & Festive",Pooja,Mangaldeep,Established,NO FIT,4,5.0,119.0,Top in category
+A08,Pending,Home Improvement & Decor,Home Storage,Home Storage,Nilkamal,Established,NO FIT,2,155.0,0.0,Top in category
+A12,Backup,Home Appliances,,Air & Water Purification,Aquaguard,Established,NO FIT,2,525.0,0.0,Top 10 overall
+A30,Backup,Home Appliances,,Cooking & Beverage Appliances,Lifelong,Established,NO FIT,3,232.0,227.0,Added by user
+A33,Backup,Home Appliances,,Cooking & Beverage Appliances,EDT,Not on our lists,NO FIT,1,18.0,0.0,Added by user
+A05,Backup,Home Appliances,,"Fans, Heating & Cooling",Havells,Established,NO FIT,2,657.0,35.0,Top 10 overall
+A14,Backup,Home Appliances,,"Fans, Heating & Cooling",Crompton,Established,NO FIT,1,457.0,22.0,Top 10 overall
+A15,Backup,Home Appliances,,Large Kitchen Appliances,Faber,Established,NO FIT,2,273.0,1.0,Top in category
+A29,Backup,Furnishings,,Bath & Table Linen,Welspun (incl. Spaces),Established,NO FIT,1,10.0,47.0,Top in category
+A17,Backup,Home Improvement & Decor,Consumables & Cleaning,Cleaning Tools,Gala,Established,NO FIT,4,39.0,190.0,Top in category
+A16,Backup,Home Improvement & Decor,Consumables & Cleaning,Household Consumables & Waste,Origami,Established,FIT,5,43.0,222.0,Top in category
+A22,Backup,Home Improvement & Decor,"Hardware, Laundry & Bathroom",Laundry & Wardrobe,Homestrap,Target,NO FIT,3,67.0,54.0,Top in category
