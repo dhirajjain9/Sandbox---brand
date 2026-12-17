@@ -15,7 +15,7 @@ hokipo,SKU Spikiness,28.6,44.5,False,False
 hokipo,Demand Durability,41.3,40.4,False,False
 hokipo,Qcomm Traction,6.7,33.3,False,False
 hokipo,Customer Quality Signal,69.4,55.8,True,False
-hokipo,Pricing Power,89.1,84.1,True,True
+hokipo,Pricing Power,89.1,84.2,True,True
 hokipo,Concentration Risk,71.3,73.6,True,True
 milton,SKU Spikiness,94.8,42.5,True,False
 milton,Demand Durability,69.7,62.3,True,True
@@ -29,7 +29,7 @@ desidiya,Qcomm Traction,82.1,79.4,True,True
 desidiya,Customer Quality Signal,47.4,19.4,False,False
 desidiya,Pricing Power,34.4,25.3,False,False
 desidiya,Concentration Risk,95.8,95.1,True,True
-tekavo,SKU Spikiness,44.8,54.6,False,False
+tekavo,SKU Spikiness,44.8,44.8,False,False
 tekavo,Demand Durability,55.6,51.4,False,False
 tekavo,Qcomm Traction,0.0,0.0,False,False
 tekavo,Customer Quality Signal,43.8,81.6,False,True

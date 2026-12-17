@@ -21,13 +21,16 @@
   "cosori": "frootle",
   "hoover": "frootle",
   "thermos": "frootle",
-  "mytrident": "trident"
+  "mytrident": "trident",
+  "larah": "borosil"
  },
  "names": {
   "welspun": "Welspun (incl. Spaces)",
   "pidilite": "Pidilite (incl. Fevicol, Fevicryl, Rangeela)",
   "cycle": "Cycle (incl. Karpure, Om Shanthi)",
   "frootle": "Frootle (Ecovacs, Coway, Instant Pot, Nutricook, Kuvings, Tineco, Levoit, Cosori, Hoover, Thermos)",
-  "trident": "Trident (incl. myTrident)"
+  "trident": "Trident (incl. myTrident)",
+  "borosil": "Borosil (incl. Larah)",
+  "milton": "Milton by Hamilton"
  }
 }
