@@ -7,12 +7,10 @@ A07,Benchmark,Home Appliances,"Fans, Heating & Cooling",atomberg,Established,NO 
 A11,Benchmark,Home Appliances,Floor & Garment Care,"Frootle (Ecovacs, Coway, Instant Pot, Nutricook, Kuvings, Tineco, Levoit, Cosori, Hoover, Thermos)",Established,NO FIT,3,1120.0,3.0,"Top 10 overall; Ecovacs scored with all Frootle brands as 'Frootle' (user, 16 Dec)"
 A03,Benchmark,Home Appliances,Food Prep Appliances,Sujata,Established,FIT,4,355.0,0.0,Top in category
 A06,Benchmark,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",MILTON,Established,FIT,4,419.0,48.0,Top 10 overall
+A39,Benchmark,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",Borosil,Established,FIT,4,170.0,58.0,Added by user (17 Dec)
 A04,Benchmark,Kitchen & Dining,Cookware & Bakeware,Prestige,Established,NO FIT,2,747.0,97.0,Top 10 overall
 A31,Benchmark,Kitchen & Dining,Cookware & Bakeware,BERGNER,Target,NO FIT,4,101.0,32.0,Added by user
-A18,Benchmark,Kitchen & Dining,Kitchen Storage,Amazon Brand - Solimo,Amazon private label,NO FIT,1,288.0,0.0,Top in category
 A32,Benchmark,Kitchen & Dining,Kitchen Storage,Nestasia,Established,NO FIT,3,100.0,30.0,Added by user
-A27,Benchmark,Kitchen & Dining,Kitchen Tools,Clazkit,Target,NO FIT,2,33.0,27.0,Top in category
-A09,Benchmark,Kitchen & Dining,Tableware & Drinkware,La Opala,Established,NO FIT,2,50.0,2.0,Top in category
 A38,Benchmark,Furnishings,Bath & Table Linen,Trident (incl. myTrident),Established,NO FIT,3,27.0,47.0,Added by user (16 Dec): biggest Bath & Table Linen company (Amazon + quick commerce)
 A02,Benchmark,Furnishings,Bedding,Wakefit,Established,NO FIT,3,529.0,5.0,Top 10 overall
 A37,Benchmark,Furnishings,Bedding,haus & kinder,Established,NO FIT,3,48.0,33.0,Added by user (16 Dec)
@@ -35,4 +33,8 @@ A33,Backup,Home Appliances,Cooking & Beverage Appliances,EDT,Not on our lists,NO
 A05,Backup,Home Appliances,"Fans, Heating & Cooling",Havells,Established,NO FIT,2,657.0,35.0,Top 10 overall
 A14,Backup,Home Appliances,"Fans, Heating & Cooling",Crompton,Established,NO FIT,1,457.0,22.0,Top 10 overall
 A15,Backup,Home Appliances,Large Kitchen Appliances,Faber,Established,NO FIT,2,273.0,1.0,Top in category
+A18,Backup,Kitchen & Dining,Kitchen Storage,Amazon Brand - Solimo,Amazon private label,NO FIT,1,288.0,0.0,Top in category
+A40,Backup,Kitchen & Dining,Kitchen Storage,Signoraware,Target,NO FIT,3,32.0,9.0,Added by user (17 Dec): Signoraware or MILTON for the 5th Kitchen & Dining slot
+A27,Backup,Kitchen & Dining,Kitchen Tools,Clazkit,Target,NO FIT,2,33.0,27.0,Top in category
+A09,Backup,Kitchen & Dining,Tableware & Drinkware,La Opala,Established,NO FIT,2,50.0,2.0,Top in category
 A29,Backup,Furnishings,Bath & Table Linen,Welspun (incl. Spaces),Established,NO FIT,1,10.0,47.0,Top in category
