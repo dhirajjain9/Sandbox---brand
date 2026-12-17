@@ -440,6 +440,29 @@ def screen_detail_json():
             "brands": brands}
 
 
+def benchmarks_json():
+    """Benchmark brands (runs/_brand_screen/audit_shortlist.csv, role Benchmark / Backup; user, 16-17 Dec): grouped by
+    super-category and category group, keyed to the bulk screen (company groups applied) for the #/benchmarks page."""
+    f = ROOT / "runs" / "_brand_screen" / "audit_shortlist.csv"
+    if not f.exists():
+        return None
+    a = pd.read_csv(f)
+    a = a[a.role.isin(["Benchmark", "Backup"])].copy()
+    grp = json.loads((ROOT / "pipeline" / "brand_companies.json").read_text())["groups"]
+    a["key_screen"] = a.key.map(lambda k: grp.get(k, k))
+    if "group" not in a:
+        a["group"] = None
+    a["group"] = a.group.where(a.group.notna(), a.category)
+    sup = ["Home Appliances", "Kitchen & Dining", "Furnishings", "Home Improvement & Decor"]
+    t = pd.read_csv(ROOT / "pipeline" / "templates" / "screen_scoring_inputs.csv")
+    rows = [{"key": r.key_screen, "no": r.no, "role": r.role, "super": r.super_category, "group": r.group,
+             "category": r.category} for r in a.itertuples()]
+    return {"rows": rows, "supers": sup, "n_inputs": int(len(t)), "n_modules": int(t.mid.nunique()),
+            "groups": {"Home Improvement & Decor": ["Hardware, Laundry & Bathroom", "Consumables & Cleaning",
+                                                   "Home Decor, Pooja, Lighting & Festive", "Garden & Plants",
+                                                   "Furniture & Home Storage"]}}
+
+
 def main():
     data = [{**load(b), **customer_quality(b)} for b in BRANDS]
     changes = []
@@ -471,6 +494,10 @@ def main():
         print(f"wrote screen.json ({len(scj['rows']):,} brands scored)")
         sd = screen_detail_json()
         (OUT / "screen_detail.json").write_text(json.dumps(sd, ensure_ascii=False, separators=(",", ":")))
+    bj = benchmarks_json()
+    if bj:
+        (OUT / "benchmarks.json").write_text(json.dumps(bj, ensure_ascii=False, separators=(",", ":")))
+        print(f"wrote benchmarks.json ({sum(r['role'] == 'Benchmark' for r in bj['rows'])} benchmark brands)")
     tj = tree_json(cats)
     if tj:
         (OUT / "tree.json").write_text(json.dumps(tj, ensure_ascii=False, separators=(",", ":")))

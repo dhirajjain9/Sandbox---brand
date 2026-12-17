@@ -220,7 +220,25 @@ tr.rdet td { background: var(--bg-alt); font-size: 13px; }
 .gchip.w em { color: var(--accent); }
 .gchip[aria-pressed="true"] { border-color: var(--ink); }
 @media (max-width: 900px) { .rglance { grid-template-columns: repeat(2, minmax(0, 1fr)); } .gchip span { white-space: normal; } }
-.ovsteps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 20px; }
+.ovsteps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin-top: 20px; }
+/* flow strip under the nav: where this page sits in market -> radar -> brands -> screen -> benchmarks */
+.flow { border-bottom: 1px solid var(--line); background: var(--bg); }
+.flow .wrap { display: flex; align-items: center; gap: 6px; padding: 8px 0; overflow-x: auto; scrollbar-width: none; font-size: 12px; white-space: nowrap; }
+.flow .wrap::-webkit-scrollbar { display: none; }
+.flow a { color: var(--ink-2); padding: 3px 10px; border-radius: 980px; }
+.flow a:hover { text-decoration: none; background: var(--bg-alt); }
+.flow a.on { background: var(--ink); color: var(--bg); font-weight: 600; }
+.flow .ar { color: var(--ink-3, #aaa); }
+.flow .lbl { color: var(--ink-2); margin-right: 4px; }
+/* benchmarks page: scoring flow */
+.sflow { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+.sflow > div { background: var(--tile); border-radius: 16px; padding: 16px; position: relative; }
+.sflow > div:not(:last-child)::after { content: "›"; position: absolute; right: -10px; top: 50%; transform: translateY(-50%); font-size: 20px; color: var(--ink-2); }
+.sflow .n { font-size: 12px; color: var(--ink-2); }
+.sflow b { display: block; font-size: 18px; margin: 4px 0 6px; }
+.sflow p { margin: 0; font-size: 13px; color: var(--ink-2); }
+.grp td { background: var(--bg-alt); font-weight: 600; font-size: 13px; }
+@media (max-width: 900px) { .sflow { grid-template-columns: 1fr 1fr; } .sflow > div::after { display: none; } }
 .ovstep { display: flex; flex-direction: column; gap: 6px; background: var(--tile); border-radius: 18px; padding: 20px; color: inherit; text-decoration: none; border: 2px solid transparent; }
 .ovstep:hover { border-color: var(--line); }
 .ovstep .ovn { width: 26px; height: 26px; border-radius: 50%; background: var(--ink); color: var(--bg); font-size: 13px; font-weight: 700; display: grid; place-items: center; }
@@ -516,6 +534,7 @@ tr.bdet > td, .freeze tbody tr.bdet > td:first-child { position: static; backgro
   <a class="mark" href="#/">Brand Fit Screen</a>
   <nav aria-label="Main">
     <a href="#/brands" data-nav="brands">Brands</a>
+    <a href="#/benchmarks" data-nav="benchmarks">Benchmarks</a>
     <a href="#/categories" data-nav="categories">Categories</a>
     <a href="#/radar" data-nav="radar">Radar</a>
     <a href="#/qcom" data-nav="qcom">Quick commerce</a>
@@ -524,6 +543,7 @@ tr.bdet > td, .freeze tbody tr.bdet > td:first-child { position: static; backgro
     <a href="#/sourcing" data-nav="sourcing">Sourcing</a>
   </nav>
 </div></header>
+<div class="flow" id="flow"></div>
 <main id="app"></main>
 <div class="tray" id="tray" role="region" aria-label="Compare selection">
   <span class="names" id="trayNames"></span>
@@ -1604,12 +1624,13 @@ async function overview() {
       <a class="stat" href="#/brands" style="color:inherit"><b>${DATA.length}</b><span>brands screened ›</span></a>
     </div></section>
   <section class="section wrap wide" style="padding-top:8px">
-    <p class="eyebrow">How it fits together</p><h2 class="h2">Market, radar, brands, verdict.</h2>
+    <p class="eyebrow">How it fits together</p><h2 class="h2">Market, radar, brands, verdict, yardstick.</h2>
     <div class="ovsteps">
       ${step(1, "#/categories", "Categories", `${crc(amz)} + ${crc(qc)}`, `Amazon + quick commerce a month, on one tree: ${T ? T.supers.length : 4} super-categories, ${T ? T.cats.length : 27} categories, ${nSub} sub-categories.`, "See the tree")}
       ${step(2, "#/radar", "Radar", `${top(cats, "Priority").length + top(cats, "Worth a look").length} categories · ${top(subs, "Priority").length + top(subs, "Worth a look").length} sub-categories`, `worth hunting in (Priority or Worth a look), out of ${cats.length} and ${subs.length} scored on the team's six checks.`, "Where to hunt")}
       ${step(3, "#/sourcing", "Sourcing", `${tgt.toLocaleString("en-IN")} target brands`, `of the team's ${S.length.toLocaleString("en-IN")} above ₹1 Cr ARR (${nNew.toLocaleString("en-IN")} new), with our own Amazon and quick-commerce figures.`, "Who to call")}
       ${step(4, "#/brands", "Brand Fit Screen", `${fit} FIT · ${nofit} NO FIT`, `${DATA.length} brands screened on 49 signals and six checks, each placed on the category tree.`, "See the verdicts")}
+      ${step(5, "#/benchmarks", "Benchmarks", "21 benchmark brands", "The best brand of each category group, read through the same scorecard: the yardstick for every other brand.", "See the yardstick")}
     </div>
   </section>
   <section class="section alt"><div class="wrap wide">
@@ -1828,6 +1849,107 @@ async function scores() {
   document.getElementById("csup").onchange = e => { scfil.sup = e.target.value; scfil.n = 150; catOpts(); draw(); }; on("cver", "verdict"); on("csort", "sort");
 }
 
+/* Flow strip: the dashboard's five steps, with this page's step highlighted */
+const FLOW = [["1", "Market", "#/categories", ["categories", "cat", "category", "qcom"]], ["2", "Where to hunt", "#/radar", ["radar"]],
+  ["3", "Who to look at", "#/sourcing", ["sourcing"]], ["4", "Screen every brand", "#/brands", ["brands", "brand", "scores", "compare"]],
+  ["5", "Benchmarks", "#/benchmarks", ["benchmarks"]]];
+function flowBar(page) {
+  const el = document.getElementById("flow"); if (!el) return;
+  el.innerHTML = `<div class="wrap wide"><span class="lbl">The flow:</span>${FLOW.map(([n, t, h, pages], i) => `${i ? '<span class="ar">›</span>' : ""}<a href="${h}" class="${pages.includes(page) ? "on" : ""}">${n} · ${t}</a>`).join("")}<span class="ar" style="margin-left:auto">·</span><a href="#/method" class="${page === "method" ? "on" : ""}">How it is scored</a></div>`;
+}
+
+/* Benchmark brands (benchmarks.json + screen.json): the yardstick brands per super-category / category group */
+let BJ = null;
+const bmOpen = new Set();
+async function benchmarks() {
+  app.innerHTML = `<section class="hero wrap"><p class="eyebrow">Benchmarks</p><h1 class="headline">The yardstick brands.</h1></section><div class="wrap"><p class="muted">Loading…</p></div>`;
+  if (!BJ) { try { BJ = await (await fetch("benchmarks.json", { cache: "no-cache" })).json(); } catch (e) { BJ = null; } }
+  if (!SCJ) { try { const j = await (await fetch("screen.json", { cache: "no-cache" })).json(); SCJ = j; SCJ.list = j.rows.map(r => Object.fromEntries(j.cols.map((c, i) => [c, r[i]]))); } catch (e) { SCJ = null; } }
+  const D = await scLoad();
+  if (location.hash.replace(/^#\/?/, "").split("/")[0] !== "benchmarks") return;
+  if (!BJ || !SCJ) { app.innerHTML = `<div class="empty wrap"><p class="h3">No benchmark list yet.</p></div>`; return; }
+  const C = SCJ.checks, byKey = Object.fromEntries(SCJ.list.map(r => [r.key, r]));
+  const rows = BJ.rows.map(b => ({ ...b, r: byKey[b.key] })).filter(b => b.r);
+  const bm = rows.filter(b => b.role === "Benchmark"), bk = rows.filter(b => b.role === "Backup");
+  const cr = v => v ? "₹" + (v * 0.12 >= 100 ? Math.round(v * 0.12).toLocaleString("en-IN") : (v * 0.12).toFixed(v * 0.12 < 10 ? 1 : 0)) + " Cr" : '<span class="fine">—</span>';
+  const sv = v => v == null ? '<span class="fine">—</span>' : `<span class="scv ${v >= 60 ? "ok" : "no"}">${Math.round(v)}</span>`;
+  const tagp = t => `<span class="tagp t-${esc(String(t).replace(/ /g, "-"))}">${esc(t)}</span>`;
+  const vp = v => v === "FIT" ? '<span class="pill good verdict">FIT</span>' : v === "NO FIT" ? '<span class="pill bad verdict">NO FIT</span>' : `<span class="fine">${esc(v)}</span>`;
+  const med = a => { a = a.filter(x => x != null).sort((x, y) => x - y); return a.length ? (a.length % 2 ? a[(a.length - 1) / 2] : (a[a.length / 2 - 1] + a[a.length / 2]) / 2) : null; };
+  const nFit = bm.filter(b => b.r.verdict === "FIT").length;
+  // per-check summary for the benchmarks
+  const ckSum = C.map((c, i) => { const ck = D.checks.find(x => x.name === c) || { w: {}, explain: "" };
+    return { c, short: SCSHORT[i], gate: ck.gate, explain: ck.explain, mods: Object.entries(ck.w).map(([m, w]) => `${D.modules[m] || m} ${Math.round(w * 100)}%`).join(" · "),
+      met: bm.filter(b => b.r[c] >= 60).length, med: med(bm.map(b => b.r[c])), cov: med(bm.map(b => b.r[c + " coverage"])), covAll: med(SCJ.list.filter(r => r.amazon_lakh_month > 0).map(r => r[c + " coverage"])) }; });
+  // inputs measured for the benchmarks
+  const tpl = D.tpl || [], idx = Object.fromEntries((D.ids || []).map((id, i) => [id, i]));
+  const have = t => bm.filter(b => { const x = (D.brands[b.r.key] || { v: [] }).v[idx[t.id]]; return x != null; }).length;
+  const inCov = tpl.map(t => ({ ...t, n: idx[t.id] == null ? 0 : have(t) }));
+  const filled = inCov.filter(t => t.n >= bm.length * 0.8), part = inCov.filter(t => t.n > 0 && t.n < bm.length * 0.8), none = inCov.filter(t => t.n === 0);
+  const wsum = a => a.reduce((x, t) => x + t.w, 0), wtot = wsum(tpl) || 1;
+  const head = `<tr><th>Brand</th><th>Category</th><th class="num">Amazon<br><span class="fine">₹ a year</span></th><th class="num">Quick comm.<br><span class="fine">₹ a year</span></th>${C.map((c, i) => `<th class="num">${SCSHORT[i]}${i === 3 || i === 4 ? '<br><span class="fine">gate</span>' : ""}</th>`).join("")}<th class="num">Met</th><th>Verdict</th><th class="num">Measured</th></tr>`;
+  const brow = b => { const r = b.r; return `<tr class="brow" data-key="${esc(r.key)}" title="Click for why"><td style="min-width:170px"><b>${esc(r.brand)}</b> ${tagp(r.tag)}</td>
+      <td class="small" style="min-width:150px">${esc(b.category)}${r.categories_10pct > 1 ? `<span class="fine note">${r.categories_10pct} categories (click for mix)</span>` : ""}</td>
+      <td class="num small">${cr(r.amazon_lakh_month)}</td><td class="num small">${cr(r.qcom_lakh_month)}</td>
+      ${C.map(c => `<td class="num">${sv(r[c])}${r[c] == null ? "" : `<span class="fine note cov ${scTrust(r[c + " coverage"])[0]}">${Math.round((r[c + " coverage"] || 0) * 100)}% measured</span>`}</td>`).join("")}
+      <td class="num">${r.checks_met}/${r.checks_scored}</td><td>${vp(r.verdict)}</td><td class="num small">${r.coverage == null ? "—" : Math.round(r.coverage * 100) + "%"}</td></tr>`; };
+  const supSection = s => { const L = bm.filter(b => b.super === s); if (!L.length) return "";
+    const order = (BJ.groups || {})[s] || [...new Set(L.map(b => b.group))];
+    const groups = order.filter(g => L.some(b => b.group === g)).concat([...new Set(L.map(b => b.group))].filter(g => !order.includes(g)));
+    const tot = L.reduce((x, b) => x + (b.r.amazon_lakh_month || 0) + (b.r.qcom_lakh_month || 0), 0);
+    return `<h3 class="h3" style="margin:34px 0 4px">${esc(s)} <span class="fine">${L.length} brands · ${L.filter(b => b.r.verdict === "FIT").length} FIT · ${cr(tot)} a year combined</span></h3>
+      <div class="tbl-wrap"><table class="bmt">${"<thead>" + head + "</thead>"}<tbody>${groups.map(g => { const G = L.filter(b => b.group === g).sort((x, y) => ((y.r.amazon_lakh_month || 0) + (y.r.qcom_lakh_month || 0)) - ((x.r.amazon_lakh_month || 0) + (x.r.qcom_lakh_month || 0)));
+        return `<tr class="grp"><td colspan="${6 + C.length}">${esc(g)}${G.length > 1 ? ` <span class="fine">· ${G.length} brands</span>` : ""}</td></tr>` + G.map(brow).join(""); }).join("")}</tbody></table></div>`; };
+  app.innerHTML = `<section class="hero wrap" style="padding-bottom:8px"><p class="eyebrow">Benchmarks</p><h1 class="headline">The yardstick brands.</h1>
+    <p class="sub">${bm.length} brands chosen as the standard for their category group: the brand every other brand there is measured against. Each goes through exactly the same scorecard as all ${SCJ.list.length.toLocaleString("en-IN")} screened brands.</p>
+    <div class="stats"><div class="stat"><b>${bm.length}</b><span>benchmark brands, ${bk.length} backups</span></div>
+      <div class="stat"><b>${cr(bm.reduce((x, b) => x + (b.r.amazon_lakh_month || 0), 0))}</b><span>their Amazon sales a year</span></div>
+      <div class="stat"><b>${cr(bm.reduce((x, b) => x + (b.r.qcom_lakh_month || 0), 0))}</b><span>their quick-commerce sales a year</span></div>
+      <div class="stat"><b>${nFit} of ${bm.length}</b><span>FIT on today's scorecard</span></div></div></section>
+
+  <section class="section wrap wide" style="padding-top:8px">
+    <p class="eyebrow">How a brand is scored</p><h2 class="h2">From raw data to a verdict, in five steps.</h2>
+    <div class="sflow">
+      <div><span class="n">1 · Data</span><b>Outside-in pulls</b><p>Amazon listings (Helium 10 Black Box), price and rank history (Keepa), keyword ranks and brand searches (Helium 10 Cerebro), seller feedback (Keepa), quick commerce (GobbleCube), Meta ads and Instagram.</p></div>
+      <div><span class="n">2 · Inputs</span><b>${BJ.n_inputs} signals</b><p>Each signal is scored 0-100 on a fixed scale: 0 at its floor, 100 at its ceiling (lower is better for some, e.g. discount depth). Hover any input in a brand's panel for its scale.</p></div>
+      <div><span class="n">3 · Modules</span><b>${BJ.n_modules} themes</b><p>Signals average (weighted) into themes such as hero products, growth, staying power, brand pull, discounting. Unmeasured signals drop out; they do not count as zero.</p></div>
+      <div><span class="n">4 · Checks</span><b>6 checks</b><p>Themes combine into six checks with fixed weights (table below). A check is <b style="display:inline;font-size:inherit">met at 60</b>.</p></div>
+      <div><span class="n">5 · Verdict</span><b>FIT / NO FIT</b><p>FIT = both gates met (Customer Quality and Pricing Power) and at least 4 of the 6 checks met. Otherwise NO FIT.</p></div>
+    </div>
+    <div class="tbl-wrap" style="margin-top:22px"><table><thead><tr><th>Check</th><th>What it asks</th><th>Built from</th><th class="num">Benchmarks meeting it</th><th class="num">Benchmark median</th><th class="num">Measured<br><span class="fine">benchmarks · all brands</span></th></tr></thead>
+    <tbody>${ckSum.map(k => `<tr><td><b>${esc(k.c)}</b>${k.gate ? '<span class="fine note">must-clear gate</span>' : ""}</td><td class="small" style="max-width:380px">${esc(k.explain)}</td><td class="small">${esc(k.mods)}</td>
+      <td class="num"><b>${k.met}</b> of ${bm.length}</td><td class="num">${sv(k.med)}</td><td class="num small">${k.cov == null ? "—" : Math.round(k.cov * 100) + "%"} · ${k.covAll == null ? "—" : Math.round(k.covAll * 100) + "%"}</td></tr>`).join("")}</tbody></table></div>
+    <p class="fine" style="margin-top:10px">Measured = median share of the check's weight that has data. Full detail of every signal, its scale and weight: <a href="#/method">Method ›</a></p>
+  </section>
+
+  <section class="section alt"><div class="wrap wide">
+    <p class="eyebrow">What we can and cannot measure</p><h2 class="h2">${filled.length} of ${tpl.length} signals measured for the benchmarks.</h2>
+    <p class="muted" style="max-width:820px">For these ${bm.length} brands, ${filled.length} signals (${Math.round(wsum(filled) / wtot * 100)}% of the model's weight) have data for at least 80% of them, ${part.length} more (${Math.round(wsum(part) / wtot * 100)}%) for some, and ${none.length} (${Math.round(wsum(none) / wtot * 100)}%) for none. A check's score uses only what is measured, so a check resting on one or two signals can swing on them.</p>
+    <div class="ovhunt" style="margin-top:16px">
+      <div class="ovh"><div class="small" style="font-weight:600;margin-bottom:8px">Measured <span class="fine">80%+ of benchmarks</span></div><div class="small">${filled.map(t => `<span class="lb" title="${esc(t.explain)}">${esc(t.label)}</span>`).join(" · ")}</div></div>
+      <div class="ovh"><div class="small" style="font-weight:600;margin-bottom:8px">Partly measured</div><div class="small">${part.map(t => `${esc(t.label)} <span class="fine">${t.n}/${bm.length}</span>`).join(" · ") || "—"}</div>
+        <div class="small" style="font-weight:600;margin:14px 0 8px">Not measured</div><div class="small">${none.map(t => `<span title="${esc(t.src || "")}">${esc(t.label)}</span>`).join(" · ") || "—"}</div></div>
+    </div>
+  </div></section>
+
+  <section class="section wrap wide">
+    <p class="eyebrow">The ${bm.length}</p><h2 class="h2">By super-category and category group.</h2>
+    <p class="muted" style="max-width:820px">Click a brand for the full why: each check's score, the signals behind it, what holds it back and where it sells. Home Improvement &amp; Decor is benchmarked by five category groups; the other super-categories by category. Sales a year = latest monthly run-rate x 12 (Amazon last 30 days; quick commerce Sep-Oct), so festive months make them run high.</p>
+    ${BJ.supers.map(supSection).join("")}
+    ${bk.length ? `<details style="margin-top:30px"><summary class="h3" style="cursor:pointer">Backups (${bk.length})</summary>
+      <div class="tbl-wrap" style="margin-top:12px"><table class="bmt"><thead>${head}</thead><tbody>${bk.map(brow).join("")}</tbody></table></div></details>` : ""}
+  </section>`;
+  app.querySelectorAll("table.bmt").forEach(tb => {
+    tb.onclick = async e => {
+      const tr = e.target.closest("tr.brow"); if (!tr) return;
+      const nx = tr.nextElementSibling;
+      if (nx && nx.classList.contains("bdet")) { nx.remove(); tr.classList.remove("open"); bmOpen.delete(tr.dataset.key); return; }
+      bmOpen.add(tr.dataset.key); await scDetail(tr, byKey[tr.dataset.key], C);
+    };
+    tb.querySelectorAll("tr.brow").forEach(tr => { if (bmOpen.has(tr.dataset.key)) scDetail(tr, byKey[tr.dataset.key], C); });
+  });
+}
+
 /* Freeze panes: any table with more than 15 rows scrolls inside its box with the header row and first column fixed */
 const FREEZE_ROWS = 15;
 const freezeTables = () => document.querySelectorAll(".tbl-wrap").forEach(w => {
@@ -1852,7 +1974,9 @@ function route() {
   else if (page === "qcom") (arg ? qcomCat(arg) : qcomIndex());
   else if (page === "brands") home();
   else if (page === "scores") scores();
+  else if (page === "benchmarks") benchmarks();
   else overview();
+  flowBar(page);
   syncTray();
   const cur = document.querySelector('.gnav nav a[aria-current="page"]');
   if (cur) cur.scrollIntoView({ block: "nearest", inline: "center" });
