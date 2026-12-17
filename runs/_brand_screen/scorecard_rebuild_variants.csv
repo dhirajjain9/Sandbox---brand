@@ -1,0 +1,865 @@
+key,brand,tag,super,peer_group,sales_cr_yr,cur_verdict,cur_checks,bench,pillar_Hero strength,pillar_Momentum,pillar_Customer,pillar_Price discipline,pillar_Quick commerce,pillar_Breadth & defensibility,proposed_score,size_neutral_score,benchmark_class,rank_in_peer_group
+hawkins,Hawkins,Established,Kitchen & Dining,Cookware & Bakeware,329.0,FIT,5,False,96.0,61.0,94.0,86.0,70.0,74.0,80.0,78.0,True,1
+scotchbrite,Scotch-Brite,Established,Home Improvement & Decor,Cleaning Tools,214.0,FIT,4,True,83.0,38.0,79.0,72.0,93.0,93.0,77.8,73.7,True,1
+cycle,"Cycle (incl. Karpure, Om Shanthi)",Established,Home Improvement & Decor,Pooja,85.0,FIT,4,False,90.0,62.0,80.0,57.0,88.0,79.0,77.0,74.4,True,1
+sleepycat,SleepyCat,Not on our lists,Furnishings,Bedding,100.0,FIT,5,False,86.0,69.0,82.0,92.0,52.0,65.0,76.2,73.8,True,1
+wakefit,Wakefit,Established,Furnishings,Bedding,534.0,NO FIT,3,True,85.0,53.0,95.0,76.0,78.0,71.0,76.2,76.4,True,1
+fabercastell,Faber-Castell,Established,Home Improvement & Decor,"Hardware, Tools & Electricals",15.0,NO FIT,3,False,81.0,64.0,82.0,74.0,71.0,77.0,75.2,81.1,True,1
+ugaoo,UGAOO,Established,Home Improvement & Decor,Garden Care,111.0,NO FIT,3,True,93.0,55.0,73.0,48.0,90.0,87.0,74.5,73.2,True,1
+cello,Cello,Established,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",274.0,FIT,4,False,95.0,50.0,79.0,56.0,85.0,72.0,73.8,71.6,True,1
+nayasa,Nayasa,Target,Home Improvement & Decor,Home Improvement & Decor,86.0,NO FIT,3,False,78.0,54.0,77.0,66.0,84.0,77.0,73.5,70.0,True,1
+shalimar,Shalimar,Target,Home Improvement & Decor,Home Improvement & Decor,56.0,NO FIT,3,False,80.0,41.0,90.0,86.0,81.0,53.0,72.7,75.5,True,2
+behoma,BEHOMA,Target,Home Improvement & Decor,Home Decor,80.0,FIT,5,False,64.0,79.0,98.0,72.0,53.0,73.0,72.7,71.1,True,1
+signoraware,Signoraware,Target,Kitchen & Dining,Kitchen Storage,41.0,NO FIT,3,False,95.0,52.0,86.0,58.0,62.0,86.0,72.7,70.7,True,1
+tupperware,Tupperware,Established,Kitchen & Dining,Kitchen Storage,30.0,NO FIT,4,False,75.0,46.0,97.0,44.0,83.0,87.0,72.5,70.5,True,2
+sujata,Sujata,Established,Home Appliances,Home Appliances,355.0,FIT,4,True,73.0,73.0,95.0,83.0,0.0,57.0,72.4,61.0,True,1
+gala,Gala,Established,Home Improvement & Decor,Cleaning Tools,229.0,NO FIT,4,False,97.0,48.0,45.0,64.0,97.0,69.0,72.2,71.5,True,2
+nirmalaya,Nirmalaya,Established,Home Improvement & Decor,Pooja,10.0,FIT,5,False,85.0,69.0,76.0,64.0,65.0,77.0,72.1,72.3,True,2
+borosil,Borosil (incl. Larah),Established,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",287.0,NO FIT,2,True,93.0,46.0,65.0,78.0,73.0,79.0,72.1,70.1,True,2
+philips,Philips,Established,Home Appliances,Cooking & Beverage Appliances,1783.0,FIT,5,True,87.0,46.0,70.0,75.0,85.0,79.0,72.1,70.6,True,1
+stanley,Stanley,Established,Home Improvement & Decor,"Hardware, Tools & Electricals",47.0,FIT,4,False,85.0,55.0,80.0,75.0,59.0,73.0,71.9,69.5,True,2
+urbanspace,Urban Space,Target,Furnishings,"Curtains, Rugs & Covers",56.0,FIT,4,False,72.0,55.0,83.0,75.0,69.0,75.0,71.4,67.2,True,1
+tramontina,TRAMONTINA,Established,Kitchen & Dining,Cookware & Bakeware,32.0,FIT,4,False,60.0,65.0,86.0,83.0,53.0,78.0,70.9,67.6,True,2
+irekahomes,Ireka Homes,Target,Kitchen & Dining,Tableware & Drinkware,4.0,NO FIT,2,False,48.0,87.0,90.0,62.0,72.0,67.0,70.8,70.7,True,1
+godrejlocks,Godrej Locks,Established,Home Improvement & Decor,"Hardware, Tools & Electricals",66.0,FIT,5,False,62.0,71.0,85.0,81.0,62.0,59.0,70.6,67.6,True,3
+thesleepcompany,The Sleep Company,Established,Furnishings,Bedding,141.0,NO FIT,3,False,68.0,59.0,66.0,73.0,70.0,82.0,69.6,70.3,True,3
+selpak,SELPAK,Established,Home Improvement & Decor,Home Improvement & Decor,19.0,FIT,4,False,69.0,40.0,96.0,95.0,58.0,64.0,69.5,75.7,True,3
+titan,Titan,Established,Home Improvement & Decor,Home Decor,32.0,NO FIT,3,False,66.0,45.0,92.0,88.0,67.0,58.0,69.2,69.7,True,2
+go24,Go24,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",19.0,NO FIT,3,False,37.0,96.0,99.0,69.0,76.0,33.0,68.9,65.9,True,3
+bosch,Bosch,Established,Home Appliances,Home Appliances,1191.0,FIT,5,False,69.0,62.0,61.0,76.0,60.0,78.0,68.9,61.0,True,2
+vinodcookware,Vinod Cookware,Target,Kitchen & Dining,Cookware & Bakeware,68.0,FIT,4,False,85.0,54.0,84.0,73.0,43.0,73.0,68.9,69.7,True,3
+agaro,AGARO,Established,Home Appliances,Home Appliances,693.0,NO FIT,2,True,87.0,53.0,52.0,64.0,84.0,79.0,68.6,66.1,True,3
+vguard,V-Guard,Established,Home Appliances,Home Appliances,274.0,NO FIT,3,False,79.0,43.0,87.0,73.0,45.0,70.0,68.5,64.4,True,4
+bergner,BERGNER,Target,Kitchen & Dining,Cookware & Bakeware,133.0,NO FIT,4,True,71.0,68.0,69.0,44.0,82.0,75.0,68.3,64.0,True,4
+origami,Origami,Established,Home Improvement & Decor,Home Improvement & Decor,265.0,FIT,5,False,81.0,52.0,59.0,72.0,92.0,42.0,68.2,66.7,True,4
+zocivoci,Zoci Voci,Target,Home Improvement & Decor,Lighting,10.0,NO FIT,2,False,36.0,70.0,98.0,76.0,66.0,64.0,68.2,68.9,True,1
+tynor,Tynor,Established,Furnishings,Bedding,13.0,NO FIT,2,False,81.0,60.0,74.0,79.0,79.0,41.0,68.2,71.1,True,4
+mangaldeep,Mangaldeep,Established,Home Improvement & Decor,Pooja,124.0,NO FIT,4,False,81.0,66.0,61.0,57.0,90.0,41.0,68.0,65.0,True,3
+atomberg,atomberg,Established,Home Appliances,Home Appliances,552.0,NO FIT,2,True,72.0,58.0,64.0,80.0,55.0,70.0,67.9,62.0,True,5
+storyhome,Story @ Home,Target,Furnishings,"Curtains, Rugs & Covers",131.0,NO FIT,3,True,91.0,65.0,54.0,38.0,85.0,72.0,67.5,64.5,True,2
+eveready,Eveready,Established,Home Improvement & Decor,Lighting,83.0,NO FIT,2,False,73.0,85.0,44.0,71.0,74.0,57.0,67.5,65.4,True,2
+freemans,Freemans,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",16.0,FIT,4,False,90.0,41.0,70.0,62.0,70.0,74.0,67.4,72.4,True,4
+corelle,Corelle,Target,Kitchen & Dining,Tableware & Drinkware,7.0,NO FIT,3,False,42.0,85.0,58.0,92.0,50.0,85.0,67.2,67.4,True,2
+decathlon,Decathlon,Established,Furnishings,Furnishings,4.0,NO FIT,3,False,20.0,76.0,98.0,86.0,67.0,58.0,67.2,69.8,True,1
+mangalam,MANGALAM,Not on our lists,Home Improvement & Decor,Pooja,58.0,NO FIT,3,False,75.0,18.0,91.0,72.0,80.0,59.0,67.1,69.6,True,4
+plantex,Plantex,Established,Home Improvement & Decor,Bathroom,209.0,FIT,4,True,96.0,45.0,83.0,34.0,63.0,79.0,66.9,62.4,True,1
+kavithepoetryartproject,Kavi The Poetry-Art Project,Target,Home Improvement & Decor,Lighting,3.0,NO FIT,3,False,50.0,67.0,67.0,90.0,60.0,67.0,66.7,68.1,True,3
+homestrap,Homestrap,Target,Home Improvement & Decor,Laundry & Wardrobe,121.0,NO FIT,3,False,79.0,54.0,28.0,69.0,86.0,84.0,66.7,62.3,True,1
+taparia,Taparia,Established,Home Improvement & Decor,"Hardware, Tools & Electricals",23.0,FIT,5,False,89.0,56.0,79.0,67.0,38.0,60.0,66.7,63.7,True,5
+nuuk,NUUK,Not on our lists,Home Appliances,Home Appliances,78.0,NO FIT,3,True,46.0,48.0,89.0,85.0,47.0,75.0,66.7,64.3,True,6
+solstice,SOLSTICE,Established,Home Improvement & Decor,Laundry & Wardrobe,28.0,NO FIT,2,False,77.0,49.0,97.0,76.0,61.0,40.0,66.6,68.3,True,2
+havells,Havells,Established,Home Appliances,Home Appliances,693.0,NO FIT,2,False,88.0,34.0,63.0,59.0,68.0,88.0,66.4,62.7,True,7
+hauskinder,haus & kinder,Established,Furnishings,Bedding,81.0,NO FIT,3,True,73.0,55.0,66.0,55.0,85.0,73.0,66.4,62.8,True,5
+femora,Femora,Target,Kitchen & Dining,Tableware & Drinkware,28.0,NO FIT,3,False,66.0,48.0,70.0,65.0,81.0,59.0,66.1,66.8,True,3
+beco,Beco,Established,Home Improvement & Decor,Home Improvement & Decor,133.0,NO FIT,5,False,83.0,51.0,71.0,59.0,85.0,36.0,65.9,63.9,True,5
+panasonic,Panasonic,Established,Home Appliances,Cooking & Beverage Appliances,153.0,NO FIT,3,False,88.0,41.0,73.0,74.0,34.0,60.0,65.7,63.2,True,2
+godrejcartini,Godrej Cartini,Established,Kitchen & Dining,Kitchen Tools,6.0,NO FIT,3,False,72.0,40.0,76.0,72.0,67.0,66.0,65.7,69.0,True,1
+pidilite,"Pidilite (incl. Fevicol, Fevicryl, Rangeela)",Listed,Home Improvement & Decor,Garden Care,9.0,NO FIT,2,False,65.0,54.0,63.0,70.0,77.0,64.0,65.5,64.3,True,2
+sipologie,Sipologie,Target,Home Appliances,Cooking & Beverage Appliances,7.0,NO FIT,3,False,27.0,73.0,78.0,82.0,58.0,68.0,65.3,64.0,True,3
+aosmith,A. O. Smith,Established,Home Appliances,Home Appliances,325.0,FIT,4,False,81.0,44.0,79.0,72.0,43.0,58.0,65.3,64.5,True,8
+blackdecker,BLACK+DECKER,Established,Home Appliances,Home Appliances,57.0,NO FIT,3,False,82.0,51.0,61.0,63.0,59.0,72.0,65.2,68.6,True,9
+auradecor,Aura Decor,Target,Home Improvement & Decor,Home Decor,59.0,NO FIT,3,False,71.0,52.0,48.0,42.0,91.0,82.0,65.1,64.2,True,3
+contigo,Contigo,Listed,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",3.0,FIT,4,False,61.0,58.0,82.0,89.0,53.0,52.0,65.0,68.6,True,4
+gardengenie,Garden Genie,Target,Home Improvement & Decor,Garden Care,4.0,NO FIT,2,False,46.0,77.0,59.0,59.0,77.0,73.0,65.0,60.6,True,3
+sparkmate,Sparkmate,Target,Home Improvement & Decor,Cleaning Tools,2.0,NO FIT,3,False,73.0,51.0,68.0,57.0,62.0,79.0,64.9,64.2,True,3
+homecentre,Home Centre,Established,Home Improvement & Decor,Bathroom,76.0,NO FIT,3,False,33.0,43.0,89.0,80.0,70.0,76.0,64.8,60.3,True,2
+solara,Solara,Target,Home Appliances,Cooking & Beverage Appliances,340.0,NO FIT,3,True,75.0,79.0,65.0,51.0,71.0,52.0,64.7,62.1,True,4
+ifb,IFB,Established,Home Appliances,Cooking & Beverage Appliances,790.0,NO FIT,3,False,59.0,54.0,93.0,60.0,0.0,73.0,64.6,51.9,True,5
+laopala,La Opala,Established,Kitchen & Dining,Tableware & Drinkware,52.0,NO FIT,2,False,80.0,81.0,38.0,44.0,88.0,45.0,64.5,61.7,True,4
+lifekrafts,Lifekrafts,Target,Home Improvement & Decor,Garden Care,72.0,FIT,4,False,82.0,58.0,91.0,54.0,35.0,66.0,64.4,65.3,True,4
+gm,GM,Established,Home Improvement & Decor,"Hardware, Tools & Electricals",63.0,NO FIT,2,False,77.0,61.0,72.0,44.0,79.0,59.0,64.3,65.5,True,6
+mush,Mush,Roll-up,Furnishings,Furnishings,11.0,NO FIT,3,False,64.0,37.0,79.0,77.0,58.0,74.0,64.3,70.0,True,2
+mokobara,Mokobara,Established,Home Improvement & Decor,Laundry & Wardrobe,165.0,NO FIT,3,False,43.0,50.0,83.0,77.0,57.0,76.0,64.3,72.7,True,3
+theattic,The Attic,Target,Home Improvement & Decor,Furniture,50.0,NO FIT,3,False,50.0,87.0,73.0,90.0,0.0,56.0,64.2,58.9,True,1
+claycraft,Clay Craft,Established,Kitchen & Dining,Tableware & Drinkware,9.0,FIT,5,False,92.0,82.0,70.0,58.0,40.0,54.0,64.1,64.1,True,5
+flair,Flair,Established,Kitchen & Dining,Kitchen Storage,30.0,NO FIT,2,False,76.0,52.0,63.0,51.0,79.0,61.0,64.1,65.8,True,3
+satyamkraft,SATYAM KRAFT,Not on our lists,Home Improvement & Decor,Home Decor,50.0,NO FIT,4,False,79.0,70.0,46.0,44.0,79.0,65.0,64.1,59.2,True,4
+command,Command,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,47.0,NO FIT,4,False,85.0,74.0,37.0,82.0,60.0,44.0,64.1,64.3,True,6
+flo,Flo,Target,Furnishings,Bedding,47.0,NO FIT,4,False,41.0,87.0,57.0,78.0,25.0,78.0,64.1,58.9,True,6
+kohler,Kohler,Established,Home Improvement & Decor,"Hardware, Tools & Electricals",74.0,FIT,4,False,68.0,36.0,69.0,79.0,65.0,67.0,63.9,63.7,True,7
+eha,EHA,Target,Home Improvement & Decor,Home Improvement & Decor,25.0,NO FIT,2,False,60.0,54.0,47.0,59.0,78.0,84.0,63.9,59.1,True,7
+milton,"Milton by Hamilton (incl. Pro cook, Spotzero)",Established,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",547.0,FIT,4,True,93.0,34.0,58.0,64.0,62.0,72.0,63.8,60.2,True,5
+hazelkitchenware,Hazel Kitchenware,Target,Kitchen & Dining,Kitchen Storage,41.0,NO FIT,3,False,74.0,67.0,46.0,41.0,76.0,77.0,63.8,63.0,True,4
+servdharm,Servdharm,Target,Home Improvement & Decor,Pooja,72.0,NO FIT,2,False,62.0,43.0,82.0,52.0,73.0,67.0,63.8,58.1,True,5
+homemonde,Homemonde,Target,Furnishings,"Curtains, Rugs & Covers",38.0,NO FIT,2,False,71.0,50.0,51.0,89.0,62.0,59.0,63.7,63.2,True,3
+tiedribbons,Tied Ribbons,Target,Home Improvement & Decor,Home Decor,52.0,NO FIT,1,False,77.0,39.0,55.0,34.0,79.0,95.0,63.7,59.7,True,5
+sleepyhead,Sleepyhead,Established,Furnishings,Bedding,120.0,NO FIT,3,False,66.0,38.0,80.0,73.0,36.0,74.0,63.6,68.5,True,7
+vayakitchenware,Vaya Kitchenware,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",11.0,NO FIT,2,False,61.0,79.0,11.0,88.0,68.0,72.0,63.6,64.1,True,6
+trancehomelinen,Trance Home Linen,Target,Furnishings,Bedding,52.0,NO FIT,3,False,95.0,42.0,76.0,59.0,64.0,44.0,63.4,66.1,True,8
+folkulture,Folkulture,Roll-up,Furnishings,"Curtains, Rugs & Covers",1.0,FIT,4,False,36.0,77.0,100.0,70.0,44.0,52.0,63.1,64.5,True,4
+scotch,Scotch,Listed,Kitchen & Dining,Kitchen Tools,3.0,NO FIT,3,False,21.0,58.0,91.0,84.0,65.0,57.0,62.8,62.4,True,2
+nestasia,Nestasia,Established,Kitchen & Dining,Kitchen Storage,130.0,NO FIT,3,True,71.0,61.0,46.0,46.0,76.0,76.0,62.8,56.5,True,5
+trendyhome,Trendy Home,Target,Furnishings,Furnishings,16.0,FIT,4,False,36.0,82.0,90.0,37.0,66.0,64.0,62.7,58.8,False,3
+amogha,Amogha,Target,Home Improvement & Decor,Pooja,1.0,NO FIT,2,False,66.0,48.0,80.0,84.0,64.0,34.0,62.6,65.2,False,6
+silaii,Silaii,Target,Home Improvement & Decor,Home Decor,6.0,NO FIT,3,False,26.0,46.0,79.0,91.0,56.0,80.0,62.6,63.8,False,6
+hem,HEM,Target,Home Improvement & Decor,Pooja,10.0,NO FIT,3,False,92.0,65.0,32.0,64.0,55.0,70.0,62.6,63.5,False,6
+nova,Nova,Target,Home Improvement & Decor,Bathroom,14.0,NO FIT,4,False,40.0,88.0,93.0,44.0,63.0,48.0,62.5,59.5,False,3
+prestige,Prestige,Established,Kitchen & Dining,Cookware & Bakeware,844.0,NO FIT,2,True,93.0,29.0,50.0,60.0,64.0,76.0,62.1,60.1,False,5
+venus,VENUS,Target,Home Appliances,Home Appliances,28.0,FIT,4,False,50.0,79.0,89.0,66.0,0.0,52.0,62.1,56.9,False,10
+ezee,Ezee,Established,Home Improvement & Decor,Home Improvement & Decor,79.0,NO FIT,2,False,89.0,45.0,45.0,64.0,85.0,32.0,62.0,61.3,False,8
+delonghi,DeLonghi,Not on our lists,Home Appliances,Cooking & Beverage Appliances,91.0,FIT,4,False,74.0,69.0,86.0,61.0,0.0,35.0,61.9,55.5,False,6
+trustbasket,TrustBasket,Not on our lists,Home Improvement & Decor,Garden Care,50.0,NO FIT,2,False,88.0,43.0,63.0,27.0,88.0,62.0,61.8,63.3,False,5
+bajaj,Bajaj,Established,Home Appliances,Home Appliances,334.0,NO FIT,2,False,83.0,50.0,45.0,45.0,73.0,81.0,61.7,59.4,False,11
+victorinox,Victorinox,Established,Kitchen & Dining,Kitchen Tools,16.0,FIT,4,False,82.0,60.0,94.0,98.0,0.0,62.0,61.7,69.5,False,3
+homecloud,HomeCloud,Target,Home Improvement & Decor,Laundry & Wardrobe,19.0,NO FIT,3,False,62.0,61.0,71.0,38.0,59.0,79.0,61.6,57.8,False,4
+frido,Frido,Not on our lists,Furnishings,Bedding,227.0,NO FIT,2,False,67.0,45.0,48.0,56.0,81.0,82.0,61.5,62.7,False,9
+goodscity,Goodscity,Target,Home Appliances,Cooking & Beverage Appliances,21.0,NO FIT,3,False,43.0,65.0,92.0,66.0,38.0,49.0,61.5,58.7,False,7
+desidiya,DesiDiya,Target,Home Improvement & Decor,Lighting,306.0,NO FIT,4,True,75.0,72.0,26.0,22.0,84.0,85.0,61.4,57.2,False,4
+everflame,Everflame,Target,Home Appliances,Cooking & Beverage Appliances,34.0,NO FIT,3,False,51.0,82.0,91.0,63.0,0.0,35.0,61.4,53.8,False,8
+braun,Braun,Established,Home Appliances,Home Appliances,8.0,NO FIT,2,False,35.0,63.0,93.0,69.0,41.0,51.0,61.1,61.3,False,12
+tekcool,TEKCOOL,Target,Home Improvement & Decor,Home Decor,71.0,NO FIT,3,False,58.0,54.0,69.0,52.0,77.0,54.0,61.0,54.2,False,7
+seznik,SEZNIK,Target,Home Appliances,Home Appliances,171.0,FIT,4,False,49.0,89.0,92.0,62.0,0.0,38.0,60.9,53.4,False,13
+hoobro,HOOBRO,Target,Home Improvement & Decor,Home Improvement & Decor,16.0,NO FIT,4,False,31.0,96.0,98.0,57.0,0.0,52.0,60.8,50.3,False,9
+kritilife,Kritilife,Target,Home Improvement & Decor,Home Decor,1.0,NO FIT,2,False,41.0,82.0,51.0,89.0,59.0,43.0,60.7,62.0,False,8
+preethi,Preethi,Established,Home Appliances,Home Appliances,199.0,NO FIT,3,False,85.0,50.0,48.0,68.0,57.0,54.0,60.7,61.1,False,14
+monkey555,Monkey 555,Target,Home Improvement & Decor,Cleaning Tools,9.0,NO FIT,2,False,34.0,18.0,70.0,80.0,81.0,71.0,60.6,62.6,False,4
+wonderchef,Wonderchef,Established,Home Appliances,Cooking & Beverage Appliances,181.0,NO FIT,2,False,87.0,51.0,19.0,43.0,89.0,95.0,60.5,63.1,False,9
+ruhe,Ruhe,Target,Home Improvement & Decor,Bathroom,17.0,NO FIT,2,False,53.0,40.0,62.0,82.0,65.0,64.0,60.4,63.5,False,4
+ninja,Ninja,Not on our lists,Home Appliances,Cooking & Beverage Appliances,177.0,NO FIT,3,False,50.0,69.0,74.0,83.0,0.0,41.0,60.4,48.2,False,10
+roseate,Roseate,Target,Furnishings,"Curtains, Rugs & Covers",28.0,NO FIT,2,False,25.0,73.0,75.0,75.0,64.0,50.0,60.3,59.9,False,5
+hindware,Hindware,Established,Home Improvement & Decor,Bathroom,37.0,NO FIT,2,False,74.0,40.0,38.0,82.0,65.0,64.0,60.3,60.4,False,5
+glen,Glen,Established,Home Appliances,Cooking & Beverage Appliances,133.0,NO FIT,3,False,84.0,46.0,38.0,53.0,75.0,77.0,60.2,61.1,False,11
+stashpro,Stash Pro,Target,Kitchen & Dining,Kitchen Storage,1.0,NO FIT,2,False,32.0,60.0,67.0,82.0,57.0,62.0,60.1,63.2,False,6
+heelium,HEELIUM,Not on our lists,Furnishings,Furnishings,10.0,NO FIT,3,False,84.0,43.0,66.0,83.0,33.0,66.0,60.0,64.4,False,4
+cuttingedge,Cutting Edge,Target,Kitchen & Dining,Kitchen Storage,16.0,NO FIT,2,False,51.0,66.0,62.0,43.0,65.0,72.0,59.9,61.9,False,7
+theartmentyourartisticapa,The Artment your artistic apartment,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,40.0,NO FIT,3,False,47.0,60.0,72.0,89.0,0.0,61.0,59.9,52.1,False,10
+yeti,YETI,Not on our lists,Home Improvement & Decor,Bathroom,8.0,NO FIT,2,False,45.0,73.0,98.0,81.0,0.0,40.0,59.8,54.3,False,6
+goldmedal,Goldmedal,Established,Home Improvement & Decor,"Hardware, Tools & Electricals",27.0,NO FIT,4,False,66.0,57.0,57.0,46.0,80.0,60.0,59.8,60.4,False,8
+fovera,FOVERA,Target,Furnishings,Bedding,75.0,NO FIT,3,False,68.0,58.0,65.0,48.0,68.0,55.0,59.7,57.9,False,10
+locklock,Lock & Lock,Listed,Kitchen & Dining,Kitchen Storage,3.0,NO FIT,2,False,47.0,72.0,89.0,73.0,40.0,40.0,59.7,57.8,False,8
+shinexpro,ShineXPro,Not on our lists,Home Improvement & Decor,Cleaning Tools,16.0,NO FIT,3,False,62.0,64.0,86.0,67.0,50.0,33.0,59.6,58.4,False,5
+svasti,Svasti,Target,Home Improvement & Decor,Home Decor,14.0,NO FIT,2,False,16.0,99.0,57.0,62.0,74.0,48.0,59.5,54.2,False,9
+zollyss,Zollyss,Target,Home Improvement & Decor,Bathroom,27.0,NO FIT,3,False,70.0,57.0,85.0,53.0,0.0,69.0,59.4,50.7,False,7
+waterscience,waterscience,Target,Home Improvement & Decor,Bathroom,76.0,NO FIT,2,False,75.0,52.0,33.0,77.0,84.0,43.0,59.3,60.3,False,8
+jdfresh,Jd Fresh,Target,Home Improvement & Decor,Home Improvement & Decor,101.0,FIT,4,False,62.0,78.0,54.0,46.0,30.0,71.0,59.3,52.7,False,11
+bathla,Bathla,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",55.0,NO FIT,2,False,49.0,28.0,90.0,50.0,69.0,74.0,59.3,59.7,False,9
+everest,Everest,Target,Home Appliances,Cooking & Beverage Appliances,45.0,NO FIT,3,False,18.0,53.0,96.0,50.0,87.0,72.0,59.2,62.3,False,12
+katbite,katbite,Not on our lists,Kitchen & Dining,Cookware & Bakeware,3.0,NO FIT,3,False,49.0,96.0,100.0,84.0,0.0,26.0,59.2,54.1,False,6
+drogo,DROGO,Target,Home Improvement & Decor,Furniture,58.0,NO FIT,3,False,66.0,74.0,49.0,81.0,0.0,57.0,59.2,54.3,False,2
+classicmosquitonet,Classic Mosquito Net,Target,Home Improvement & Decor,Garden Care,40.0,NO FIT,4,False,93.0,53.0,62.0,48.0,40.0,59.0,59.2,57.1,False,6
+patanjali,Patanjali,Established,Home Improvement & Decor,Pooja,5.0,NO FIT,0,False,51.0,70.0,32.0,57.0,73.0,65.0,59.1,57.8,False,8
+nike,Nike,Listed,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",1.0,NO FIT,2,False,39.0,39.0,95.0,98.0,44.0,47.0,59.1,65.4,False,7
+usha,USHA,Established,Home Appliances,Home Appliances,144.0,NO FIT,2,False,81.0,38.0,36.0,68.0,71.0,67.0,59.0,57.5,False,15
+anjali,Anjali,Target,Kitchen & Dining,Kitchen Tools,15.0,NO FIT,3,False,73.0,58.0,23.0,62.0,68.0,67.0,59.0,51.8,False,4
+kent,KENT,Established,Home Appliances,Home Appliances,276.0,NO FIT,3,False,60.0,39.0,63.0,57.0,77.0,70.0,58.9,55.4,False,16
+trident,Trident (incl. myTrident),Established,Furnishings,Furnishings,74.0,NO FIT,3,True,65.0,56.0,49.0,44.0,69.0,65.0,58.9,51.8,False,5
+faber,Faber,Established,Home Appliances,Home Appliances,274.0,NO FIT,2,False,53.0,48.0,87.0,41.0,36.0,72.0,58.9,52.9,False,16
+texro,TEX-RO,Target,Home Improvement & Decor,Furniture,76.0,NO FIT,4,False,81.0,74.0,38.0,31.0,53.0,73.0,58.9,54.6,False,3
+toyshine,Toyshine,Target,Home Improvement & Decor,Home Improvement & Decor,15.0,NO FIT,3,False,16.0,76.0,85.0,38.0,60.0,78.0,58.8,58.9,False,12
+shark,Shark,Not on our lists,Home Appliances,Home Appliances,62.0,NO FIT,2,False,23.0,82.0,67.0,98.0,0.0,40.0,58.8,48.5,False,18
+huesland,Huesland,Target,Furnishings,Bedding,28.0,NO FIT,2,False,69.0,48.0,63.0,37.0,69.0,70.0,58.7,57.8,False,11
+jinoffice,JIN OFFICE,Target,Home Improvement & Decor,Furniture,13.0,NO FIT,2,False,43.0,52.0,100.0,83.0,0.0,47.0,58.6,58.5,False,4
+ecosoul,Eco Soul,Target,Home Improvement & Decor,Home Improvement & Decor,42.0,NO FIT,1,False,37.0,64.0,33.0,65.0,87.0,51.0,58.5,55.0,False,13
+stahl,Stahl,Target,Kitchen & Dining,Cookware & Bakeware,45.0,FIT,5,False,81.0,57.0,70.0,90.0,0.0,53.0,58.5,59.5,False,7
+one94store,One94Store,Not on our lists,Home Improvement & Decor,Lighting,187.0,NO FIT,2,False,68.0,67.0,31.0,39.0,68.0,76.0,58.4,50.7,False,5
+comfyhomekitchen,Comfyhome Kitchen,Target,Home Improvement & Decor,Bathroom,21.0,NO FIT,3,False,53.0,80.0,58.0,89.0,0.0,48.0,58.4,53.3,False,9
+kroslo,Kroslo,Target,Kitchen & Dining,Cookware & Bakeware,4.0,NO FIT,3,False,42.0,94.0,80.0,89.0,0.0,46.0,58.4,58.5,False,8
+propsicle,Propsicle,Target,Kitchen & Dining,Cookware & Bakeware,3.0,NO FIT,2,False,56.0,59.0,76.0,20.0,59.0,79.0,58.1,60.4,False,9
+costar,COSTAR,Target,Home Appliances,Cooking & Beverage Appliances,31.0,FIT,4,False,80.0,60.0,74.0,56.0,0.0,35.0,58.1,51.2,False,13
+encasaxo,Encasa XO,Target,Furnishings,Furnishings,20.0,FIT,5,False,60.0,56.0,69.0,69.0,42.0,61.0,57.9,57.1,False,6
+aristoplast,Aristoplast,Target,Kitchen & Dining,Kitchen Storage,23.0,NO FIT,3,False,80.0,26.0,64.0,64.0,64.0,48.0,57.9,58.3,False,9
+ibellhomeappliances,Ibell Home Appliances,Target,Home Appliances,Cooking & Beverage Appliances,195.0,NO FIT,3,False,80.0,44.0,62.0,45.0,0.0,73.0,57.8,46.9,False,14
+oytra,Oytra,Target,Kitchen & Dining,Cookware & Bakeware,2.0,NO FIT,2,False,63.0,53.0,55.0,73.0,43.0,60.0,57.8,59.2,False,10
+clothfusion,Cloth Fusion,Target,Furnishings,Bedding,37.0,NO FIT,3,False,50.0,47.0,75.0,90.0,0.0,56.0,57.8,47.9,False,12
+devoko,DEVOKO,Target,Home Improvement & Decor,Furniture,17.0,FIT,4,False,61.0,44.0,72.0,76.0,0.0,66.0,57.7,58.7,False,5
+homefoil,HOMEFOIL,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,6.0,FIT,4,False,64.0,80.0,71.0,50.0,47.0,40.0,57.7,61.8,False,14
+halonix,Halonix,Established,Home Improvement & Decor,Lighting,66.0,NO FIT,2,False,88.0,39.0,26.0,58.0,77.0,55.0,57.7,57.6,False,6
+clazkit,Clazkit,Target,Kitchen & Dining,Kitchen Tools,61.0,NO FIT,2,False,73.0,39.0,45.0,25.0,81.0,74.0,57.6,50.3,False,5
+beargrips,Bear Grips,Target,Furnishings,"Curtains, Rugs & Covers",1.0,NO FIT,3,False,48.0,41.0,94.0,88.0,34.0,40.0,57.6,64.2,False,6
+ariete,Ariete,Listed,Home Appliances,Cooking & Beverage Appliances,1.0,NO FIT,2,False,31.0,42.0,84.0,81.0,27.0,58.0,57.5,57.6,False,15
+buildskill,Buildskill,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",59.0,NO FIT,3,False,72.0,42.0,59.0,66.0,47.0,53.0,57.4,53.4,False,10
+orientelectric,Orient Electric,Established,Home Appliances,Home Appliances,356.0,NO FIT,2,False,79.0,56.0,29.0,53.0,60.0,69.0,57.3,53.2,False,19
+basil,Basil,Not on our lists,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",26.0,FIT,4,False,62.0,65.0,67.0,62.0,41.0,53.0,57.3,56.4,False,8
+ikea,IKEA,Established,Kitchen & Dining,Kitchen Storage,21.0,NO FIT,2,False,63.0,25.0,81.0,53.0,48.0,75.0,57.2,59.3,False,10
+kitchenette,Kitchenette,Target,Kitchen & Dining,Cookware & Bakeware,1.0,NO FIT,2,False,70.0,69.0,92.0,65.0,25.0,23.0,57.2,59.2,False,11
+orpat,Orpat,Established,Home Appliances,Home Appliances,22.0,NO FIT,2,False,68.0,51.0,54.0,70.0,61.0,42.0,57.2,64.5,False,20
+gkd,Gkd,Target,Home Improvement & Decor,Pooja,3.0,NO FIT,3,False,37.0,68.0,72.0,21.0,62.0,80.0,57.2,58.3,False,9
+kai,KAI,Established,Kitchen & Dining,Kitchen Tools,6.0,FIT,4,False,71.0,59.0,63.0,80.0,25.0,59.0,57.2,57.8,False,6
+fns,Fns,Target,Kitchen & Dining,Tableware & Drinkware,5.0,NO FIT,3,False,44.0,57.0,77.0,86.0,33.0,57.0,57.1,60.7,False,6
+theindusvalley,The Indus Valley,Established,Kitchen & Dining,Cookware & Bakeware,126.0,NO FIT,3,False,81.0,46.0,35.0,44.0,64.0,73.0,57.1,56.1,False,12
+boss,Boss,Target,Home Appliances,Home Appliances,13.0,NO FIT,3,False,40.0,41.0,64.0,83.0,33.0,64.0,57.1,59.0,False,21
+famyo,Famyo,Target,Furnishings,Bedding,11.0,NO FIT,2,False,34.0,69.0,58.0,53.0,68.0,66.0,57.0,56.0,False,13
+winix,Winix,Not on our lists,Home Appliances,Home Appliances,19.0,NO FIT,2,False,63.0,55.0,94.0,61.0,0.0,26.0,57.0,54.0,False,22
+wipro,Wipro,Established,Home Appliances,Home Appliances,102.0,NO FIT,1,False,77.0,34.0,49.0,49.0,76.0,68.0,57.0,57.2,False,22
+sumeet,Sumeet,Target,Kitchen & Dining,Kitchen Storage,88.0,NO FIT,3,False,92.0,50.0,27.0,37.0,71.0,63.0,57.0,55.6,False,11
+cablet,CABLET,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",9.0,NO FIT,3,False,65.0,63.0,96.0,72.0,0.0,22.0,56.9,53.6,False,11
+ganesh,Ganesh,Target,Kitchen & Dining,Kitchen Tools,35.0,NO FIT,1,False,87.0,49.0,32.0,41.0,71.0,54.0,56.9,55.7,False,7
+kyari,KYARI,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,10.0,NO FIT,3,False,57.0,39.0,48.0,60.0,68.0,67.0,56.9,59.1,False,15
+lg,LG,Established,Home Appliances,Cooking & Beverage Appliances,1692.0,NO FIT,2,False,79.0,40.0,50.0,62.0,0.0,67.0,56.8,47.2,False,16
+tplink,TP-Link,Established,Home Improvement & Decor,"Hardware, Tools & Electricals",182.0,NO FIT,2,False,36.0,52.0,100.0,33.0,63.0,60.0,56.8,67.0,False,12
+curaa,CÜRAA,Not on our lists,Kitchen & Dining,Kitchen Storage,42.0,FIT,4,False,61.0,81.0,74.0,48.0,41.0,38.0,56.8,56.1,False,12
+kolorr,KOLORR,Established,Home Improvement & Decor,Home Improvement & Decor,22.0,FIT,5,False,78.0,62.0,55.0,53.0,38.0,64.0,56.8,57.3,False,16
+slovic,Slovic,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",131.0,NO FIT,2,False,52.0,79.0,35.0,29.0,79.0,55.0,56.7,57.4,False,9
+duracell,Duracell,Established,Home Improvement & Decor,"Hardware, Tools & Electricals",3.0,NO FIT,3,False,39.0,55.0,96.0,52.0,61.0,38.0,56.7,62.6,False,13
+enchanthome,Enchant Home,Target,Furnishings,Bedding,4.0,NO FIT,2,False,48.0,50.0,54.0,67.0,54.0,66.0,56.7,61.3,False,14
+absorbia,Absorbia,Roll-up,Home Appliances,Home Appliances,2.0,NO FIT,2,False,61.0,63.0,68.0,54.0,30.0,44.0,56.7,56.1,False,24
+kitchenaid,KitchenAid,Established,Kitchen & Dining,Kitchen Tools,2.0,NO FIT,2,False,16.0,78.0,95.0,92.0,21.0,54.0,56.7,60.0,False,8
+healthsense,HealthSense,Target,Kitchen & Dining,Kitchen Tools,58.0,FIT,5,False,79.0,62.0,65.0,54.0,38.0,51.0,56.7,60.6,False,8
+daluci,Daluci,Target,Home Improvement & Decor,Home Improvement & Decor,54.0,NO FIT,1,False,65.0,87.0,33.0,23.0,83.0,62.0,56.5,55.8,False,17
+welspun,Welspun (incl. Spaces),Established,Furnishings,Furnishings,57.0,NO FIT,1,False,44.0,95.0,13.0,57.0,76.0,45.0,56.5,50.1,False,7
+greensoul,Green Soul,Established,Home Improvement & Decor,Furniture,148.0,NO FIT,2,False,89.0,28.0,54.0,54.0,51.0,61.0,56.5,60.1,False,6
+oddy,Oddy,Target,Kitchen & Dining,Cookware & Bakeware,3.0,NO FIT,2,False,42.0,44.0,79.0,69.0,57.0,48.0,56.5,62.3,False,13
+exalt,EXALT,Target,Home Improvement & Decor,Home Improvement & Decor,2.0,NO FIT,2,False,54.0,56.0,88.0,68.0,34.0,41.0,56.5,59.7,False,17
+thebetterhome,The Better Home,Roll-up,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",41.0,NO FIT,2,False,65.0,58.0,45.0,33.0,68.0,64.0,56.4,53.0,False,10
+iffcourbangardens,IFFCO URBAN GARDENS,Not on our lists,Home Improvement & Decor,Garden Care,14.0,FIT,4,False,80.0,53.0,75.0,59.0,0.0,69.0,56.4,53.6,False,7
+twomoustaches,Two Moustaches,Target,Home Improvement & Decor,Home Decor,12.0,NO FIT,3,False,45.0,17.0,89.0,80.0,39.0,71.0,56.4,57.2,False,10
+ayka,AYKA,Target,Furnishings,Bedding,47.0,NO FIT,2,False,68.0,51.0,60.0,73.0,0.0,60.0,56.4,48.4,False,15
+frootle,"Frootle (Ecovacs, Coway, Instant Pot, Nutricook, Kuvings, Tineco, Levoit, Cosori, Hoover, Thermos)",Established,Home Appliances,Home Appliances,1123.0,NO FIT,2,True,64.0,45.0,90.0,36.0,39.0,54.0,56.3,51.7,False,25
+newtone,Newtone,Target,Home Improvement & Decor,Home Improvement & Decor,9.0,NO FIT,2,False,60.0,13.0,70.0,63.0,73.0,51.0,56.3,60.6,False,19
+unify,Unify,Target,Kitchen & Dining,Tableware & Drinkware,8.0,NO FIT,1,False,63.0,57.0,48.0,36.0,61.0,70.0,56.3,52.9,False,7
+ekhasa,Ekhasa,Target,Home Improvement & Decor,Pooja,20.0,NO FIT,3,False,71.0,36.0,65.0,35.0,65.0,60.0,56.3,56.5,False,10
+activa,ACTIVA,Target,Home Appliances,Home Appliances,80.0,NO FIT,2,False,91.0,59.0,37.0,27.0,55.0,67.0,56.2,56.9,False,26
+granotone,GRANOTONE,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",9.0,FIT,4,False,71.0,47.0,63.0,77.0,0.0,56.0,56.2,50.6,False,14
+jaquar,Jaquar,Established,Home Improvement & Decor,Bathroom,11.0,NO FIT,2,False,40.0,40.0,37.0,93.0,40.0,83.0,56.2,55.8,False,10
+studiokook,Studio Kook,Target,Home Improvement & Decor,Furniture,20.0,NO FIT,3,False,31.0,39.0,78.0,83.0,0.0,80.0,56.2,53.3,False,7
+saralhomeeasyliving,SARAL HOME EASY LIVING,Target,Furnishings,"Curtains, Rugs & Covers",11.0,FIT,4,False,72.0,63.0,73.0,69.0,0.0,59.0,56.1,54.2,False,7
+yourfoodlab,Your Food Lab,Target,Home Appliances,Home Appliances,8.0,NO FIT,2,False,43.0,33.0,95.0,78.0,45.0,34.0,56.0,61.2,False,27
+dyson,Dyson,Established,Home Appliances,Home Appliances,258.0,NO FIT,2,False,26.0,28.0,79.0,98.0,44.0,51.0,56.0,56.6,False,27
+nespresso,Nespresso,Not on our lists,Home Appliances,Cooking & Beverage Appliances,14.0,NO FIT,2,False,32.0,40.0,88.0,93.0,0.0,40.0,55.9,51.0,False,17
+sleepezee,Sleepezee,Target,Furnishings,Bedding,8.0,NO FIT,3,False,71.0,53.0,99.0,57.0,0.0,29.0,55.9,53.8,False,16
+jaypee,Jaypee,Established,Kitchen & Dining,Tableware & Drinkware,7.0,NO FIT,2,False,66.0,31.0,38.0,52.0,74.0,65.0,55.8,54.9,False,8
+brickbrown,Brick Brown,Target,Kitchen & Dining,Tableware & Drinkware,5.0,NO FIT,3,False,40.0,39.0,96.0,71.0,36.0,64.0,55.8,57.2,False,8
+nester,Nester,Not on our lists,Home Appliances,Cooking & Beverage Appliances,19.0,NO FIT,1,False,29.0,81.0,50.0,86.0,0.0,45.0,55.7,46.0,False,18
+nativebyuc,Native by UC,Not on our lists,Home Appliances,Home Appliances,393.0,NO FIT,3,False,41.0,47.0,89.0,88.0,0.0,28.0,55.7,47.0,False,29
+flyngo,FLYNGO,Target,Home Improvement & Decor,Home Improvement & Decor,77.0,NO FIT,3,False,54.0,63.0,54.0,29.0,60.0,72.0,55.7,47.7,False,20
+twohands,Twohands,Target,Home Improvement & Decor,Pooja,0.0,NO FIT,3,False,24.0,78.0,63.0,55.0,45.0,73.0,55.6,55.4,False,11
+qubo,Qubo,Established,Home Appliances,Home Appliances,252.0,NO FIT,2,False,70.0,57.0,35.0,58.0,53.0,58.0,55.6,55.8,False,30
+adidas,Adidas,Established,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",91.0,NO FIT,2,False,20.0,41.0,100.0,49.0,51.0,74.0,55.5,56.3,False,11
+instacuppa,Instacuppa,Target,Home Appliances,Cooking & Beverage Appliances,40.0,NO FIT,1,False,52.0,47.0,43.0,91.0,0.0,58.0,55.5,49.0,False,19
+homesake,Homesake,Target,Home Improvement & Decor,Lighting,35.0,NO FIT,3,False,90.0,53.0,38.0,16.0,60.0,75.0,55.4,57.6,False,7
+xiaomi,Xiaomi,Established,Home Appliances,Home Appliances,1660.0,NO FIT,1,False,58.0,71.0,26.0,60.0,50.0,62.0,55.3,58.9,False,31
+happytohang,Happy to Hang,Target,Home Improvement & Decor,Laundry & Wardrobe,4.0,NO FIT,2,False,53.0,51.0,63.0,64.0,61.0,39.0,55.3,57.9,False,5
+clearline,Clearline,Target,Home Appliances,Cooking & Beverage Appliances,5.0,NO FIT,2,False,19.0,49.0,100.0,81.0,23.0,34.0,55.2,52.0,False,20
+softouch,Softouch,Established,Home Improvement & Decor,Home Improvement & Decor,12.0,NO FIT,2,False,76.0,66.0,44.0,50.0,55.0,39.0,55.2,54.1,False,21
+wewel,Wewel,Target,Home Improvement & Decor,Laundry & Wardrobe,12.0,NO FIT,3,False,67.0,33.0,63.0,37.0,67.0,63.0,55.2,55.6,False,6
+shinezap,Shinezap,Target,Home Improvement & Decor,Cleaning Tools,2.0,NO FIT,1,False,34.0,80.0,48.0,54.0,69.0,39.0,55.1,55.6,False,6
+rousrie,Rousrie,Target,Home Improvement & Decor,Home Decor,5.0,NO FIT,3,False,52.0,62.0,54.0,29.0,61.0,72.0,55.1,55.1,False,11
+klassic,Klassic,Target,Home Improvement & Decor,Pooja,4.0,NO FIT,3,False,65.0,63.0,67.0,16.0,52.0,69.0,55.1,56.3,False,12
+sun,Sun,Target,Home Appliances,Home Appliances,6.0,NO FIT,2,False,54.0,36.0,82.0,71.0,73.0,24.0,55.0,61.3,False,32
+ritualistic,RITUALISTIC,Target,Home Improvement & Decor,Home Decor,3.0,NO FIT,2,False,30.0,29.0,79.0,80.0,59.0,52.0,55.0,57.5,False,12
+bameos,Bameos,Target,Home Improvement & Decor,Laundry & Wardrobe,13.0,NO FIT,2,False,20.0,95.0,96.0,74.0,0.0,46.0,54.9,52.0,False,7
+themisto,THEMISTO,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",31.0,NO FIT,3,False,70.0,58.0,70.0,36.0,25.0,59.0,54.9,54.5,False,15
+poppotato,Poppotato,Target,Home Improvement & Decor,Home Decor,1.0,NO FIT,2,False,23.0,61.0,96.0,67.0,41.0,44.0,54.9,56.5,False,13
+floryndecor,Floryn Decor,Target,Home Improvement & Decor,Home Decor,9.0,NO FIT,3,False,66.0,66.0,28.0,58.0,50.0,62.0,54.8,57.0,False,14
+steellock,Steellock,Target,Kitchen & Dining,Kitchen Storage,2.0,NO FIT,2,False,56.0,56.0,54.0,69.0,48.0,47.0,54.8,57.8,False,13
+islandrangoli,Island Rangoli,Target,Home Improvement & Decor,Pooja,5.0,NO FIT,2,False,39.0,70.0,43.0,69.0,46.0,66.0,54.7,53.0,False,13
+gloxyenterprises,Gloxy Enterprises,Target,Home Improvement & Decor,Bathroom,8.0,NO FIT,3,False,62.0,70.0,62.0,45.0,34.0,47.0,54.7,49.2,False,11
+tekavo,Tekavo,Target,Home Improvement & Decor,Furniture,21.0,NO FIT,3,False,55.0,57.0,69.0,53.0,0.0,67.0,54.6,50.2,False,8
+specialyou,Special You,Target,Home Improvement & Decor,Home Improvement & Decor,5.0,NO FIT,3,False,42.0,60.0,44.0,46.0,59.0,74.0,54.6,53.6,False,22
+zedblack,Zed Black,Target,Home Improvement & Decor,Pooja,1.0,NO FIT,3,False,71.0,33.0,49.0,60.0,55.0,60.0,54.6,55.4,False,14
+synergy,Synergy,Target,Home Improvement & Decor,Laundry & Wardrobe,24.0,NO FIT,3,False,76.0,62.0,96.0,60.0,0.0,34.0,54.5,55.9,False,8
+ellementry,Ellementry,Target,Kitchen & Dining,Tableware & Drinkware,3.0,NO FIT,2,False,49.0,54.0,22.0,79.0,54.0,68.0,54.4,55.7,False,10
+decoworld,Deco World,Target,Home Improvement & Decor,Furniture,15.0,NO FIT,3,False,72.0,45.0,85.0,64.0,0.0,35.0,54.4,51.6,False,9
+gaddaco,Gadda Co,Target,Furnishings,Bedding,21.0,NO FIT,2,False,59.0,65.0,74.0,38.0,43.0,41.0,54.4,53.6,False,17
+hamiltonbeach,Hamilton Beach,Established,Home Appliances,Home Appliances,44.0,NO FIT,1,False,38.0,49.0,54.0,70.0,58.0,59.0,54.3,54.3,False,33
+3m,3M,Listed,Home Improvement & Decor,Garden Care,11.0,NO FIT,1,False,59.0,65.0,43.0,54.0,50.0,54.0,54.3,60.0,False,8
+sassoon,Sassoon,Target,Furnishings,Furnishings,2.0,NO FIT,2,False,32.0,59.0,45.0,74.0,51.0,66.0,54.3,55.0,False,8
+rabitat,rabitat,Not on our lists,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",20.0,NO FIT,2,False,54.0,46.0,16.0,69.0,70.0,63.0,54.2,50.9,False,12
+americanmicronic,American Micronic,Target,Home Appliances,Cooking & Beverage Appliances,23.0,NO FIT,3,False,67.0,47.0,79.0,66.0,0.0,26.0,54.2,51.8,False,21
+q1beads,Q1 Beads,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,4.0,FIT,4,False,67.0,57.0,81.0,40.0,0.0,54.0,54.2,50.6,False,23
+prettykrafts,PrettyKrafts,Established,Home Improvement & Decor,Laundry & Wardrobe,54.0,NO FIT,2,False,86.0,60.0,6.0,26.0,87.0,59.0,54.2,53.5,False,9
+astroyogi,Astroyogi,Established,Home Improvement & Decor,Home Decor,16.0,NO FIT,2,False,17.0,50.0,97.0,30.0,83.0,45.0,54.2,54.2,False,15
+xergy,Xergy,Target,Home Improvement & Decor,Lighting,41.0,NO FIT,1,False,70.0,39.0,66.0,59.0,34.0,61.0,54.1,53.7,False,8
+igp,IGP,Established,Kitchen & Dining,Tableware & Drinkware,19.0,NO FIT,3,False,28.0,94.0,19.0,59.0,72.0,44.0,54.1,51.2,False,11
+parage,Parage,Target,Kitchen & Dining,Kitchen Tools,23.0,NO FIT,1,False,62.0,41.0,29.0,46.0,65.0,77.0,54.1,49.7,False,10
+nilkamal,Nilkamal,Established,Home Improvement & Decor,Home Improvement & Decor,155.0,NO FIT,2,True,74.0,31.0,37.0,72.0,29.0,69.0,54.0,51.0,False,24
+edt,EDT,Not on our lists,Home Appliances,Cooking & Beverage Appliances,18.0,NO FIT,1,False,24.0,88.0,44.0,83.0,0.0,44.0,54.0,45.9,False,22
+crompton,Crompton,Established,Home Appliances,Home Appliances,479.0,NO FIT,1,False,75.0,48.0,24.0,41.0,79.0,72.0,54.0,51.5,False,34
+portronics,Portronics,Established,Home Improvement & Decor,"Hardware, Tools & Electricals",95.0,NO FIT,2,False,48.0,60.0,50.0,29.0,72.0,72.0,54.0,47.6,False,16
+chandsuraj,Chand Suraj,Target,Home Improvement & Decor,Cleaning Tools,1.0,NO FIT,2,False,73.0,72.0,29.0,52.0,39.0,66.0,53.9,58.0,False,7
+theearthstore,The Earth Store,Target,Kitchen & Dining,Tableware & Drinkware,21.0,NO FIT,2,False,78.0,52.0,23.0,33.0,62.0,71.0,53.9,49.6,False,12
+pigeon,Pigeon,Established,Kitchen & Dining,Cookware & Bakeware,486.0,NO FIT,3,False,96.0,38.0,29.0,22.0,63.0,74.0,53.8,51.7,False,14
+internationalgift,International Gift,Target,Home Improvement & Decor,Home Decor,4.0,NO FIT,3,False,56.0,37.0,79.0,54.0,39.0,60.0,53.8,59.0,False,16
+upc,UPC,Target,Home Improvement & Decor,Cleaning Tools,9.0,NO FIT,2,False,60.0,67.0,29.0,42.0,56.0,68.0,53.8,50.5,False,8
+ratanplastics,Ratan Plastics,Target,Home Improvement & Decor,Home Improvement & Decor,10.0,NO FIT,3,False,52.0,83.0,44.0,61.0,45.0,41.0,53.8,50.8,False,25
+trutrtl,TruTrtl,Target,Home Appliances,Cooking & Beverage Appliances,16.0,NO FIT,2,False,63.0,49.0,77.0,41.0,72.0,34.0,53.7,57.7,False,23
+pranah,Pranah,Established,Home Improvement & Decor,Home Decor,2.0,NO FIT,2,False,24.0,38.0,55.0,91.0,64.0,49.0,53.7,55.3,False,17
+amazonbasics,amazon basics,Amazon private label,Home Improvement & Decor,"Hardware, Tools & Electricals",304.0,NO FIT,3,False,71.0,53.0,53.0,45.0,0.0,78.0,53.7,44.3,False,17
+funblast,FunBlast,Target,Kitchen & Dining,Tableware & Drinkware,20.0,NO FIT,2,False,57.0,49.0,62.0,26.0,55.0,71.0,53.6,51.8,False,13
+timemore,TIMEMORE,Target,Home Appliances,Cooking & Beverage Appliances,9.0,NO FIT,2,False,24.0,56.0,84.0,81.0,0.0,36.0,53.6,47.4,False,24
+liberty,Liberty,Established,Home Improvement & Decor,Pooja,8.0,NO FIT,2,False,42.0,62.0,82.0,28.0,60.0,44.0,53.6,52.1,False,15
+tapo,Tapo,Established,Home Improvement & Decor,"Hardware, Tools & Electricals",15.0,NO FIT,1,False,33.0,52.0,96.0,37.0,66.0,42.0,53.6,54.9,False,18
+rollyware,ROLLYWARE,Not on our lists,Home Improvement & Decor,Laundry & Wardrobe,5.0,NO FIT,3,False,65.0,52.0,51.0,90.0,0.0,64.0,53.5,55.9,False,10
+craftel,CRAFTEL,Target,Home Improvement & Decor,Home Decor,12.0,FIT,4,False,85.0,53.0,84.0,46.0,0.0,60.0,53.5,58.3,False,18
+alton,ALTON,Target,Home Improvement & Decor,Bathroom,17.0,NO FIT,3,False,70.0,35.0,82.0,51.0,0.0,62.0,53.4,53.1,False,12
+airwick,Air Wick,Established,Home Improvement & Decor,Home Decor,0.0,NO FIT,2,False,36.0,52.0,91.0,66.0,29.0,49.0,53.4,58.4,False,19
+homeshastra,HomeShastra,Target,Kitchen & Dining,Tableware & Drinkware,5.0,NO FIT,2,False,52.0,50.0,53.0,32.0,64.0,65.0,53.4,53.0,False,14
+brewine,Brewine,Target,Home Appliances,Home Appliances,5.0,NO FIT,2,False,43.0,53.0,71.0,89.0,0.0,25.0,53.4,50.2,False,35
+longway,LONGWAY,Target,Home Appliances,Home Appliances,188.0,NO FIT,3,False,61.0,64.0,26.0,21.0,86.0,82.0,53.4,49.7,False,35
+konquertimes,Konquer Times,Target,Kitchen & Dining,Kitchen Tools,10.0,NO FIT,2,False,58.0,43.0,70.0,32.0,62.0,53.0,53.4,51.9,False,11
+perch,Perch,Established,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",12.0,NO FIT,3,False,68.0,84.0,58.0,27.0,36.0,54.0,53.2,49.3,False,13
+deckup,DeckUp,Target,Home Improvement & Decor,Home Improvement & Decor,26.0,NO FIT,3,False,44.0,13.0,94.0,80.0,0.0,61.0,53.2,51.5,False,26
+homesizzler,Home Sizzler,Target,Furnishings,"Curtains, Rugs & Covers",39.0,NO FIT,2,False,68.0,17.0,62.0,35.0,73.0,63.0,53.1,54.9,False,8
+xech,XECH,Target,Home Appliances,Cooking & Beverage Appliances,37.0,NO FIT,3,False,48.0,74.0,60.0,19.0,52.0,65.0,53.1,50.3,False,25
+glasafe,Glasafe,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",1.0,NO FIT,3,False,31.0,42.0,93.0,62.0,44.0,50.0,53.0,57.2,False,14
+bodhihouse,Bodhi House,Target,Kitchen & Dining,Tableware & Drinkware,11.0,NO FIT,3,False,64.0,83.0,89.0,67.0,0.0,40.0,53.0,59.3,False,15
+doctorextrasoft,DOCTOR EXTRA SOFT,Target,Furnishings,Bedding,53.0,NO FIT,3,False,20.0,26.0,100.0,32.0,69.0,79.0,53.0,59.4,False,18
+paperplanedesign,Paper Plane Design,Target,Home Improvement & Decor,Home Decor,8.0,NO FIT,3,False,39.0,46.0,43.0,53.0,58.0,79.0,53.0,53.9,False,20
+drfixit,Dr. Fixit,Listed,Home Improvement & Decor,"Hardware, Tools & Electricals",5.0,NO FIT,2,False,45.0,57.0,58.0,61.0,50.0,46.0,53.0,59.2,False,19
+godrej,Godrej,Established,Home Appliances,Cooking & Beverage Appliances,94.0,NO FIT,3,False,67.0,61.0,32.0,51.0,0.0,67.0,52.9,44.0,False,26
+sharpex,Sharpex,Not on our lists,Home Improvement & Decor,Garden Care,4.0,NO FIT,3,False,50.0,46.0,89.0,79.0,0.0,51.0,52.9,55.6,False,9
+starfrit,STARFRIT,Not on our lists,Kitchen & Dining,Kitchen Tools,1.0,NO FIT,3,False,54.0,82.0,94.0,70.0,0.0,40.0,52.9,59.0,False,12
+alloinnoware,Allo innoware,Target,Kitchen & Dining,Kitchen Storage,9.0,NO FIT,3,False,66.0,55.0,93.0,62.0,0.0,51.0,52.9,53.3,False,14
+stitchnest,Stitchnest,Target,Furnishings,"Curtains, Rugs & Covers",34.0,NO FIT,3,False,72.0,60.0,47.0,36.0,30.0,71.0,52.9,49.5,False,9
+avias,Avias,Target,Kitchen & Dining,Kitchen Storage,6.0,NO FIT,2,False,49.0,31.0,81.0,58.0,52.0,46.0,52.9,56.6,False,14
+jaipurweaves,Jaipur weaves,Target,Furnishings,Bedding,15.0,NO FIT,2,False,60.0,65.0,56.0,60.0,0.0,50.0,52.9,46.2,False,19
+doctortowels,DoctorTowels,Target,Furnishings,Furnishings,2.0,NO FIT,2,False,48.0,63.0,34.0,75.0,50.0,50.0,52.9,57.3,False,9
+hindcraft,Hindcraft,Target,Home Improvement & Decor,Home Decor,2.0,NO FIT,2,False,31.0,44.0,73.0,23.0,70.0,73.0,52.7,55.9,False,21
+akway,Akway,Target,Home Improvement & Decor,Lighting,11.0,NO FIT,3,False,52.0,42.0,95.0,82.0,0.0,55.0,52.5,60.3,False,9
+murphy,Murphy,Established,Home Improvement & Decor,Lighting,88.0,NO FIT,4,False,83.0,71.0,67.0,40.0,0.0,65.0,52.5,52.6,False,9
+partypropz,Party Propz,Established,Home Improvement & Decor,Home Improvement & Decor,106.0,NO FIT,2,False,57.0,32.0,24.0,20.0,84.0,82.0,52.5,46.9,False,27
+montecarlo,Monte Carlo,Listed,Furnishings,Bedding,3.0,NO FIT,1,False,26.0,75.0,40.0,79.0,47.0,45.0,52.4,49.7,False,20
+classicessentials,Classic Essentials,Target,Kitchen & Dining,Tableware & Drinkware,10.0,NO FIT,1,False,65.0,56.0,25.0,20.0,71.0,69.0,52.4,51.7,False,16
+amazelocart,amazelo cart,Not on our lists,Furnishings,"Curtains, Rugs & Covers",5.0,FIT,4,False,62.0,56.0,87.0,69.0,0.0,40.0,52.4,51.8,False,10
+attro,Attro,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",10.0,NO FIT,2,False,69.0,35.0,57.0,49.0,40.0,69.0,52.4,50.6,False,15
+clyton,Clyton,Not on our lists,Home Improvement & Decor,Bathroom,3.0,NO FIT,3,False,39.0,75.0,68.0,67.0,0.0,46.0,52.4,49.9,False,13
+enem,enem,Target,Home Improvement & Decor,Laundry & Wardrobe,23.0,NO FIT,3,False,45.0,69.0,69.0,79.0,0.0,52.0,52.4,52.6,False,11
+sinco,Sinco,Target,Home Improvement & Decor,Laundry & Wardrobe,0.0,NO FIT,2,False,34.0,52.0,51.0,70.0,42.0,65.0,52.4,51.5,False,11
+livpure,Livpure,Established,Home Appliances,Home Appliances,84.0,NO FIT,3,False,63.0,74.0,39.0,41.0,67.0,41.0,52.3,53.3,False,37
+tiara,Tiara,Target,Kitchen & Dining,Kitchen Tools,1.0,NO FIT,2,False,57.0,36.0,62.0,56.0,56.0,44.0,52.3,55.4,False,13
+thespiritualliving,The Spiritual Living,Target,Home Improvement & Decor,Home Decor,7.0,FIT,4,False,41.0,68.0,90.0,61.0,0.0,61.0,52.3,50.8,False,22
+godrejsecuritysolutions,Godrej Security Solutions,Established,Home Improvement & Decor,"Hardware, Tools & Electricals",67.0,NO FIT,2,False,43.0,42.0,60.0,82.0,27.0,48.0,52.2,51.8,False,20
+raymond,Raymond,Established,Furnishings,Bedding,6.0,NO FIT,2,False,32.0,46.0,87.0,53.0,63.0,37.0,52.1,55.2,False,21
+lexton,Lexton,Target,Home Improvement & Decor,Lighting,13.0,NO FIT,3,False,64.0,65.0,50.0,27.0,58.0,48.0,52.1,51.2,False,11
+netany,NETANY,Not on our lists,Home Improvement & Decor,Cleaning Tools,3.0,NO FIT,3,False,28.0,95.0,90.0,83.0,0.0,43.0,52.0,51.0,False,9
+jockey,Jockey,Established,Furnishings,Furnishings,184.0,NO FIT,2,False,19.0,36.0,20.0,85.0,71.0,71.0,52.0,51.1,False,10
+elica,ELICA,Not on our lists,Home Appliances,Home Appliances,239.0,NO FIT,2,False,70.0,36.0,74.0,47.0,0.0,46.0,52.0,44.5,False,38
+divinetrends,Divine Trends,Target,Home Improvement & Decor,Lighting,13.0,NO FIT,3,False,40.0,36.0,100.0,92.0,0.0,56.0,52.0,57.7,False,12
+casadeamor,Casa De Amor,Not on our lists,Home Improvement & Decor,Garden Care,5.0,NO FIT,4,False,74.0,55.0,40.0,58.0,0.0,82.0,51.9,48.9,False,10
+homerz,Homerz,Target,Furnishings,Furnishings,31.0,NO FIT,2,False,73.0,57.0,26.0,23.0,60.0,68.0,51.9,46.4,False,11
+joyo,Joyo,Target,Home Improvement & Decor,Furniture,78.0,NO FIT,1,False,43.0,39.0,21.0,77.0,94.0,58.0,51.9,59.4,False,10
+mrright,MrRight,Target,Home Improvement & Decor,Garden Care,2.0,NO FIT,3,False,48.0,26.0,61.0,82.0,48.0,47.0,51.9,55.4,False,10
+exclusivelane,ExclusiveLane,Target,Kitchen & Dining,Kitchen Storage,19.0,NO FIT,2,False,59.0,43.0,32.0,49.0,45.0,85.0,51.9,52.2,False,16
+artofpuja,Art of Puja,Target,Home Improvement & Decor,Pooja,0.0,NO FIT,2,False,29.0,51.0,80.0,76.0,34.0,50.0,51.8,52.7,False,16
+vivatra,Vivatra,Target,Home Improvement & Decor,Bathroom,3.0,NO FIT,3,False,28.0,63.0,67.0,42.0,42.0,64.0,51.8,50.6,False,14
+houseofquirk,House of Quirk,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",80.0,NO FIT,2,False,76.0,28.0,30.0,53.0,44.0,83.0,51.8,48.9,False,16
+ergothrone,Ergo throne,Target,Home Improvement & Decor,Furniture,19.0,NO FIT,2,False,20.0,93.0,93.0,33.0,0.0,48.0,51.8,48.5,False,11
+habereindiaalltheculturesfabricatingindia,Habere India-All the Cultures Fabricating India,Target,Furnishings,"Curtains, Rugs & Covers",9.0,NO FIT,3,False,49.0,33.0,48.0,50.0,58.0,74.0,51.7,54.5,False,11
+cristaldarques,Cristal D'Arques,Target,Kitchen & Dining,Tableware & Drinkware,0.0,NO FIT,3,False,52.0,21.0,92.0,70.0,47.0,31.0,51.7,56.2,False,17
+travellikesme,Travel Likes Me,Target,Furnishings,Furnishings,0.0,NO FIT,2,False,41.0,68.0,28.0,96.0,41.0,42.0,51.7,56.9,False,12
+gohooked,Go Hooked,Target,Home Improvement & Decor,Home Improvement & Decor,11.0,NO FIT,2,False,66.0,57.0,42.0,28.0,27.0,78.0,51.6,49.4,False,28
+ricoappliances,Rico Appliances,Target,Home Appliances,Home Appliances,31.0,NO FIT,3,False,63.0,38.0,76.0,56.0,29.0,32.0,51.6,48.6,False,39
+vidiem,Vidiem,Target,Home Appliances,Cooking & Beverage Appliances,9.0,NO FIT,2,False,42.0,34.0,81.0,72.0,0.0,42.0,51.5,48.8,False,27
+lukzer,Lukzer,Target,Home Improvement & Decor,Furniture,92.0,NO FIT,3,False,75.0,62.0,37.0,41.0,0.0,70.0,51.5,42.4,False,12
+elaris,elaris,Target,Furnishings,Bedding,13.0,NO FIT,2,False,13.0,98.0,52.0,58.0,0.0,63.0,51.5,44.7,False,22
+maharaja,Maharaja,Listed,Home Improvement & Decor,Furniture,4.0,NO FIT,3,False,48.0,48.0,22.0,63.0,73.0,64.0,51.5,60.5,False,12
+starwork,STAR WORK,Target,Home Improvement & Decor,Laundry & Wardrobe,27.0,NO FIT,3,False,73.0,44.0,61.0,69.0,0.0,62.0,51.4,49.9,False,13
+morphyrichards,Morphy Richards,Established,Home Appliances,Cooking & Beverage Appliances,80.0,NO FIT,2,False,82.0,30.0,20.0,54.0,56.0,70.0,51.4,54.3,False,28
+aksharveda,Aksharveda,Target,Home Improvement & Decor,Pooja,6.0,NO FIT,3,False,23.0,95.0,7.0,61.0,49.0,74.0,51.4,46.8,False,17
+racold,Racold,Established,Home Appliances,Home Appliances,88.0,NO FIT,3,False,62.0,44.0,71.0,52.0,0.0,48.0,51.4,50.7,False,40
+homeecstasy,Home Ecstasy,Target,Furnishings,Bedding,3.0,NO FIT,2,False,39.0,46.0,75.0,51.0,35.0,55.0,51.4,49.8,False,23
+muscleblaze,MuscleBlaze,Established,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",316.0,NO FIT,2,False,27.0,22.0,88.0,60.0,58.0,50.0,51.4,56.3,False,17
+urbanborn,Urban Born,Target,Home Improvement & Decor,Home Decor,4.0,NO FIT,3,False,55.0,33.0,79.0,52.0,51.0,38.0,51.3,52.9,False,23
+florance,Florance,Target,Furnishings,Bedding,24.0,NO FIT,3,False,49.0,68.0,88.0,27.0,0.0,51.0,51.3,49.2,False,24
+furlay,FURLAY,Target,Home Improvement & Decor,Furniture,13.0,NO FIT,3,False,52.0,51.0,87.0,38.0,0.0,57.0,51.3,47.6,False,14
+ishrohome,ishro home,Target,Furnishings,"Curtains, Rugs & Covers",46.0,NO FIT,4,False,74.0,57.0,63.0,52.0,0.0,61.0,51.3,50.8,False,12
+lifelong,Lifelong,Established,Home Appliances,Cooking & Beverage Appliances,459.0,NO FIT,3,False,73.0,62.0,21.0,15.0,87.0,75.0,51.3,50.5,False,29
+java,Java,Target,Kitchen & Dining,Kitchen Tools,5.0,NO FIT,2,False,35.0,33.0,95.0,53.0,60.0,28.0,51.3,48.9,False,14
+porticonewyork,Portico New York,Established,Furnishings,Bedding,1.0,NO FIT,2,False,13.0,65.0,51.0,66.0,50.0,62.0,51.2,50.2,False,25
+beyondbymukundafoods,BEYOND BY MUKUNDA FOODS,Established,Home Appliances,Home Appliances,108.0,NO FIT,2,False,43.0,69.0,55.0,68.0,0.0,34.0,51.2,41.8,False,41
+neelamstainlesssteel,Neelam Stainless Steel,Target,Kitchen & Dining,Tableware & Drinkware,14.0,NO FIT,3,False,94.0,51.0,40.0,51.0,45.0,29.0,51.2,49.7,False,18
+theuniquedesigns,THE UNIQUE DESIGNS,Not on our lists,Home Improvement & Decor,Home Decor,2.0,NO FIT,3,False,27.0,87.0,83.0,90.0,0.0,26.0,51.1,49.5,False,24
+myarmor,MY ARMOR,Not on our lists,Furnishings,Bedding,56.0,NO FIT,2,False,78.0,49.0,59.0,45.0,0.0,50.0,51.0,43.6,False,26
+vantro,VANTRO,Target,Home Appliances,Cooking & Beverage Appliances,33.0,NO FIT,3,False,48.0,78.0,88.0,22.0,0.0,33.0,51.0,44.0,False,30
+cloudsell,Cloudsell,Target,Home Improvement & Decor,Cleaning Tools,1.0,NO FIT,2,False,32.0,28.0,91.0,34.0,59.0,57.0,50.9,53.0,False,10
+anchor,Anchor,Established,Home Improvement & Decor,"Hardware, Tools & Electricals",9.0,FIT,4,False,75.0,28.0,65.0,59.0,31.0,41.0,50.9,51.7,False,21
+bhalariametalcraft,Bhalaria Metal Craft,Target,Kitchen & Dining,Cookware & Bakeware,0.0,NO FIT,3,False,39.0,71.0,86.0,51.0,0.0,58.0,50.9,53.9,False,15
+exclusivish,EXCLUSIVISH,Target,Kitchen & Dining,Tableware & Drinkware,0.0,NO FIT,2,False,30.0,75.0,81.0,18.0,56.0,42.0,50.8,53.7,False,19
+hasthip,HASTHIP,Target,Home Improvement & Decor,Garden Care,120.0,NO FIT,3,False,59.0,64.0,34.0,69.0,0.0,78.0,50.8,45.5,False,12
+hokipo,Hokipo,Target,Furnishings,"Curtains, Rugs & Covers",60.0,NO FIT,2,False,49.0,40.0,65.0,83.0,0.0,67.0,50.7,43.9,False,13
+bonkaso,BonKaso,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",136.0,FIT,4,False,80.0,60.0,51.0,35.0,0.0,57.0,50.7,42.7,False,22
+miltonhydrovalves,Milton (Hydro Valves),Target,Home Appliances,Cooking & Beverage Appliances,180.0,NO FIT,4,False,81.0,66.0,46.0,31.0,0.0,42.0,50.7,43.2,False,31
+linenwala,Linenwala,Target,Furnishings,"Curtains, Rugs & Covers",35.0,NO FIT,3,False,51.0,38.0,72.0,78.0,0.0,65.0,50.7,47.6,False,13
+nutripro,NUTRIPRO,Established,Home Appliances,Home Appliances,178.0,NO FIT,1,False,38.0,58.0,83.0,13.0,73.0,55.0,50.7,53.1,False,42
+fizzytech,Fizzytech,Target,Home Improvement & Decor,Home Improvement & Decor,13.0,NO FIT,4,False,65.0,43.0,41.0,50.0,45.0,63.0,50.7,48.1,False,29
+wakeupindia,Wakeup India,Target,Furnishings,Bedding,35.0,NO FIT,3,False,76.0,65.0,66.0,30.0,0.0,42.0,50.6,51.0,False,27
+thewhitewillow,The White Willow,Target,Furnishings,Bedding,13.0,NO FIT,2,False,67.0,53.0,46.0,49.0,46.0,40.0,50.5,54.9,False,28
+bmado,Bmado,Not on our lists,Kitchen & Dining,Kitchen Tools,4.0,NO FIT,3,False,47.0,75.0,87.0,66.0,0.0,50.0,50.4,51.3,False,15
+antaryuga,AntarYuga,Not on our lists,Home Improvement & Decor,Home Decor,2.0,NO FIT,2,False,31.0,91.0,70.0,72.0,0.0,45.0,50.4,51.3,False,25
+drtrust,Dr Trust,Established,Home Appliances,Home Appliances,90.0,NO FIT,1,False,57.0,40.0,41.0,38.0,60.0,72.0,50.3,55.7,False,43
+toyimagine,Toy Imagine,Not on our lists,Home Improvement & Decor,Lighting,17.0,NO FIT,1,False,43.0,53.0,44.0,70.0,48.0,44.0,50.3,50.7,False,13
+sharp,Sharp,Established,Home Appliances,Home Appliances,23.0,NO FIT,1,False,44.0,30.0,48.0,78.0,27.0,57.0,50.2,52.8,False,44
+yellowweaves,Yellow Weaves,Not on our lists,Furnishings,"Curtains, Rugs & Covers",33.0,NO FIT,3,False,62.0,44.0,75.0,56.0,0.0,64.0,50.2,45.5,False,15
+hemito,Hemito,Target,Home Improvement & Decor,Home Improvement & Decor,7.0,NO FIT,1,False,50.0,32.0,96.0,22.0,60.0,37.0,50.2,55.0,False,30
+nutribullet,NutriBullet,Established,Home Appliances,Home Appliances,22.0,NO FIT,2,False,22.0,36.0,100.0,48.0,49.0,44.0,50.1,53.1,False,45
+festivora,Festivora,Target,Home Improvement & Decor,Lighting,7.0,NO FIT,2,False,14.0,99.0,90.0,7.0,54.0,36.0,50.0,48.5,False,14
+lit,Lit,Target,Home Improvement & Decor,Pooja,0.0,NO FIT,1,False,40.0,41.0,46.0,45.0,60.0,64.0,50.0,54.5,False,18
+embox,EMBOX,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",12.0,FIT,4,False,67.0,56.0,65.0,52.0,0.0,38.0,49.9,46.4,False,23
+fig,FIG,Not on our lists,Home Improvement & Decor,Lighting,4.0,NO FIT,3,False,43.0,64.0,71.0,95.0,0.0,37.0,49.9,55.2,False,15
+wowcraft,Wow craft,Target,Home Improvement & Decor,Home Improvement & Decor,9.0,NO FIT,2,False,41.0,27.0,89.0,70.0,0.0,47.0,49.9,45.5,False,31
+weirdwolf,WEIRD WOLF,Not on our lists,Home Improvement & Decor,Garden Care,19.0,NO FIT,1,False,35.0,54.0,71.0,30.0,55.0,54.0,49.9,46.6,False,13
+artstreet,Art Street,Target,Home Improvement & Decor,Home Decor,12.0,NO FIT,2,False,93.0,42.0,42.0,30.0,36.0,59.0,49.9,51.7,False,26
+craftvatika,CraftVatika,Target,Home Improvement & Decor,Pooja,89.0,NO FIT,3,False,83.0,59.0,40.0,23.0,31.0,71.0,49.8,49.5,False,19
+glimpsehomes,Glimpse Homes,Target,Home Improvement & Decor,Home Decor,0.0,NO FIT,2,False,20.0,28.0,64.0,90.0,45.0,52.0,49.7,50.7,False,27
+colorbot,Colorbot,Target,Home Appliances,Home Appliances,27.0,NO FIT,3,False,50.0,94.0,48.0,28.0,0.0,48.0,49.7,43.7,False,46
+dreamscape,Dreamscape,Target,Furnishings,Bedding,4.0,NO FIT,2,False,34.0,56.0,67.0,58.0,40.0,40.0,49.6,47.4,False,29
+sleepwell,Sleepwell,Not on our lists,Furnishings,Bedding,42.0,NO FIT,2,False,43.0,69.0,48.0,71.0,0.0,44.0,49.6,42.6,False,29
+veigo,Veigo,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",1.0,NO FIT,3,False,55.0,40.0,80.0,80.0,19.0,40.0,49.6,53.1,False,18
+signature,Signature,Target,Furnishings,Bedding,13.0,NO FIT,2,False,21.0,58.0,42.0,69.0,29.0,69.0,49.6,48.6,False,29
+devaastha,Dev Aastha,Target,Home Improvement & Decor,Home Decor,50.0,FIT,4,False,43.0,78.0,63.0,79.0,0.0,41.0,49.5,48.3,False,28
+ritu,Ritu,Target,Kitchen & Dining,Kitchen Tools,1.0,NO FIT,2,False,65.0,47.0,46.0,53.0,46.0,42.0,49.5,54.5,False,16
+asahikasei,Asahi Kasei,Listed,Home Improvement & Decor,Home Improvement & Decor,0.0,NO FIT,3,False,43.0,38.0,87.0,68.0,32.0,37.0,49.5,56.2,False,32
+aquaguard,Aquaguard,Established,Home Appliances,Home Appliances,525.0,NO FIT,2,False,44.0,61.0,53.0,51.0,13.0,48.0,49.5,42.0,False,47
+cookwell,Cookwell,Established,Home Appliances,Home Appliances,79.0,NO FIT,1,False,60.0,49.0,83.0,14.0,60.0,38.0,49.4,54.4,False,48
+minutetocleanit,MinuteToCleanIt,Target,Home Improvement & Decor,Cleaning Tools,2.0,NO FIT,2,False,42.0,39.0,88.0,68.0,25.0,46.0,49.3,54.8,False,11
+go24pexpo,Go24 pexpo,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",53.0,FIT,5,False,88.0,47.0,73.0,59.0,0.0,53.0,49.3,54.1,False,19
+cuckoo,CUCKOO,Established,Home Appliances,Home Appliances,130.0,NO FIT,3,False,48.0,69.0,61.0,49.0,0.0,30.0,49.0,42.1,False,49
+mortein,Mortein,Not on our lists,Home Improvement & Decor,Garden Care,18.0,NO FIT,3,False,78.0,68.0,65.0,46.0,0.0,37.0,49.0,48.5,False,14
+balwaankrishi,Balwaan Krishi,Not on our lists,Home Improvement & Decor,Garden Care,9.0,NO FIT,2,False,47.0,39.0,73.0,88.0,0.0,45.0,49.0,48.1,False,14
+kacool,Kacool,Target,Home Improvement & Decor,Laundry & Wardrobe,0.0,NO FIT,1,False,24.0,77.0,25.0,66.0,53.0,50.0,49.0,52.0,False,14
+brustro,Brustro,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",29.0,NO FIT,2,False,14.0,79.0,4.0,65.0,60.0,77.0,49.0,51.8,False,24
+collectibleindia,Collectible India,Target,Home Improvement & Decor,Home Decor,31.0,NO FIT,3,False,71.0,52.0,53.0,65.0,0.0,58.0,48.9,49.0,False,29
+centralit,CentraLit,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,5.0,NO FIT,2,False,58.0,48.0,93.0,35.0,0.0,36.0,48.8,43.5,False,33
+boldfit,Boldfit,Established,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",126.0,NO FIT,1,False,68.0,41.0,26.0,26.0,76.0,42.0,48.8,44.2,False,20
+butterfly,Butterfly,Established,Kitchen & Dining,Cookware & Bakeware,231.0,NO FIT,2,False,86.0,37.0,43.0,35.0,49.0,43.0,48.8,51.0,False,16
+hafele,Hafele,Established,Home Appliances,Cooking & Beverage Appliances,15.0,NO FIT,1,False,47.0,27.0,43.0,75.0,70.0,48.0,48.8,57.6,False,32
+livpuresmart,Livpure Smart,Not on our lists,Furnishings,Bedding,41.0,NO FIT,3,False,60.0,79.0,45.0,39.0,0.0,46.0,48.7,43.3,False,32
+luxehomeinternational,Luxe Home International,Target,Furnishings,Furnishings,13.0,NO FIT,2,False,63.0,37.0,31.0,29.0,53.0,78.0,48.7,46.5,False,13
+cortina,Cortina,Target,Furnishings,"Curtains, Rugs & Covers",14.0,NO FIT,3,False,60.0,52.0,32.0,33.0,52.0,63.0,48.7,45.7,False,16
+macclite,Macclite,Target,Kitchen & Dining,Cookware & Bakeware,3.0,NO FIT,2,False,21.0,82.0,9.0,66.0,53.0,61.0,48.7,45.6,False,17
+panaromas,Pan Aromas,Target,Home Improvement & Decor,Home Decor,1.0,NO FIT,2,False,41.0,43.0,37.0,60.0,59.0,50.0,48.6,53.9,False,30
+cpensus,Cpensus,Target,Kitchen & Dining,Tableware & Drinkware,5.0,NO FIT,2,False,56.0,21.0,73.0,37.0,66.0,31.0,48.6,49.6,False,20
+ingco,Ingco,Not on our lists,Home Improvement & Decor,"Hardware, Tools & Electricals",32.0,NO FIT,3,False,35.0,60.0,61.0,69.0,0.0,47.0,48.6,41.9,False,25
+airomatic,AIR O MATIC,Not on our lists,Home Improvement & Decor,Cleaning Tools,3.0,NO FIT,3,False,43.0,62.0,71.0,76.0,0.0,63.0,48.6,55.2,False,12
+itsybitsy,Itsy Bitsy,Target,Home Improvement & Decor,Home Decor,1.0,NO FIT,2,False,39.0,52.0,50.0,71.0,22.0,60.0,48.6,49.8,False,30
+pitambari,Pitambari,Established,Home Improvement & Decor,Pooja,2.0,NO FIT,2,False,45.0,76.0,24.0,51.0,52.0,43.0,48.5,50.4,False,20
+vega,Vega,Established,Kitchen & Dining,Kitchen Tools,22.0,NO FIT,1,False,34.0,61.0,33.0,55.0,67.0,32.0,48.5,50.0,False,17
+thenacia,The Nacia,Target,Home Improvement & Decor,Furniture,3.0,NO FIT,2,False,26.0,59.0,77.0,67.0,0.0,38.0,48.3,45.8,False,15
+generic,Generic,Not on our lists,Kitchen & Dining,Kitchen Tools,211.0,NO FIT,2,False,64.0,71.0,27.0,29.0,34.0,71.0,48.2,46.1,False,18
+kotart,kotart,Target,Home Improvement & Decor,Home Decor,10.0,NO FIT,3,False,32.0,65.0,57.0,71.0,0.0,70.0,48.2,47.2,False,32
+kleeno,Kleeno,Not on our lists,Home Improvement & Decor,Bathroom,3.0,NO FIT,3,False,75.0,29.0,82.0,48.0,0.0,37.0,48.2,47.8,False,15
+yera,Yera,Target,Kitchen & Dining,Kitchen Storage,2.0,NO FIT,1,False,51.0,43.0,20.0,65.0,58.0,51.0,48.2,48.6,False,17
+sunderlook,Sunderlook,Target,Home Improvement & Decor,Furniture,19.0,NO FIT,3,False,38.0,85.0,51.0,19.0,0.0,73.0,48.2,38.1,False,16
+inalsa,Inalsa,Established,Home Appliances,Cooking & Beverage Appliances,225.0,NO FIT,2,False,80.0,29.0,41.0,38.0,61.0,49.0,48.2,49.5,False,33
+storite,Storite,Not on our lists,Home Improvement & Decor,Laundry & Wardrobe,76.0,NO FIT,2,False,58.0,39.0,31.0,50.0,41.0,70.0,48.1,50.4,False,15
+xtore,Xtore,Not on our lists,Home Improvement & Decor,Home Decor,10.0,FIT,4,False,77.0,48.0,57.0,68.0,0.0,45.0,48.1,51.1,False,33
+leafly,Leafly,Not on our lists,Home Improvement & Decor,Garden Care,4.0,NO FIT,3,False,25.0,68.0,81.0,82.0,0.0,32.0,48.1,45.7,False,16
+ambrane,Ambrane,Established,Home Improvement & Decor,"Hardware, Tools & Electricals",326.0,NO FIT,2,False,27.0,13.0,62.0,49.0,74.0,73.0,48.1,50.9,False,26
+nipponpaint,Nippon Paint,Established,Home Improvement & Decor,"Hardware, Tools & Electricals",11.0,NO FIT,2,False,51.0,62.0,23.0,50.0,54.0,51.0,48.1,42.8,False,26
+un1que,UN1QUE,Not on our lists,Home Improvement & Decor,"Hardware, Tools & Electricals",10.0,NO FIT,3,False,40.0,48.0,79.0,66.0,0.0,37.0,48.1,42.0,False,26
+artx,ArtX,Target,Home Improvement & Decor,Home Decor,7.0,FIT,4,False,68.0,47.0,67.0,45.0,0.0,67.0,48.0,48.9,False,34
+fashionclouds,Fashion clouds,Target,Furnishings,Furnishings,3.0,NO FIT,1,False,14.0,52.0,100.0,40.0,57.0,20.0,48.0,47.1,False,14
+softspun,SOFTSPUN,Not on our lists,Home Improvement & Decor,Cleaning Tools,24.0,NO FIT,0,False,62.0,42.0,24.0,31.0,66.0,53.0,48.0,46.6,False,13
+sunvibe,sunvibe,Target,Home Improvement & Decor,Bathroom,2.0,NO FIT,2,False,70.0,76.0,26.0,64.0,23.0,20.0,47.9,48.5,False,16
+eurekaforbes,Eureka Forbes,Established,Home Appliances,Home Appliances,118.0,NO FIT,1,False,54.0,23.0,22.0,64.0,59.0,72.0,47.9,49.5,False,50
+shadowsecuritronics,Shadow Securitronics,Target,Home Improvement & Decor,Garden Care,16.0,NO FIT,2,False,45.0,48.0,74.0,64.0,0.0,56.0,47.9,45.8,False,17
+nyrwana,NYRWANA,Target,Kitchen & Dining,Tableware & Drinkware,19.0,NO FIT,3,False,86.0,49.0,83.0,45.0,0.0,48.0,47.9,49.2,False,21
+tarkan,TARKAN,Target,Home Improvement & Decor,Furniture,35.0,NO FIT,3,False,36.0,68.0,17.0,55.0,51.0,62.0,47.9,53.1,False,17
+anciently,anciently,Not on our lists,Home Improvement & Decor,Pooja,6.0,NO FIT,3,False,45.0,57.0,100.0,56.0,0.0,53.0,47.8,50.3,False,21
+vascollections,VAS COLLECTIONS,Target,Furnishings,Bedding,35.0,NO FIT,3,False,77.0,62.0,39.0,17.0,0.0,68.0,47.8,40.1,False,33
+amazonbrandsolimo,Amazon Brand - Solimo,Amazon private label,Kitchen & Dining,Kitchen Storage,288.0,NO FIT,1,False,96.0,24.0,60.0,47.0,0.0,67.0,47.7,47.2,False,18
+shay,Shay,Target,Kitchen & Dining,Tableware & Drinkware,8.0,NO FIT,3,False,69.0,50.0,90.0,53.0,0.0,46.0,47.7,51.4,False,22
+organicbazar,ORGANIC BAZAR,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,3.0,NO FIT,3,False,53.0,34.0,80.0,81.0,0.0,44.0,47.7,53.4,False,34
+elton,ELTON,Target,Home Improvement & Decor,Home Decor,14.0,NO FIT,3,False,88.0,55.0,48.0,43.0,0.0,59.0,47.6,49.2,False,35
+atovio,atovio,Target,Home Appliances,Home Appliances,15.0,NO FIT,2,False,43.0,54.0,52.0,28.0,49.0,60.0,47.6,51.0,False,51
+justparty,Just Party,Target,Home Improvement & Decor,Home Improvement & Decor,0.0,NO FIT,1,False,26.0,66.0,57.0,59.0,32.0,54.0,47.6,51.9,False,35
+homestan,Homestan,Target,Furnishings,Bedding,9.0,NO FIT,2,False,34.0,35.0,89.0,77.0,0.0,26.0,47.6,44.0,False,34
+barebeauty,Barebeauty,Target,Home Improvement & Decor,Home Decor,19.0,NO FIT,4,False,81.0,70.0,24.0,63.0,0.0,53.0,47.5,47.3,False,36
+metallurehome,Metallure Home,Target,Kitchen & Dining,Kitchen Storage,2.0,NO FIT,2,False,29.0,25.0,87.0,38.0,52.0,54.0,47.5,51.7,False,19
+pureit,Pureit,Established,Home Appliances,Home Appliances,98.0,NO FIT,2,False,47.0,52.0,63.0,40.0,0.0,47.0,47.4,40.4,False,52
+samsung,Samsung,Established,Home Appliances,Cooking & Beverage Appliances,16125.0,NO FIT,2,False,48.0,15.0,22.0,72.0,65.0,76.0,47.4,56.2,False,34
+freshee,Freshee,Target,Kitchen & Dining,Kitchen Storage,1.0,NO FIT,2,False,44.0,44.0,46.0,62.0,44.0,44.0,47.4,53.7,False,20
+f8wares,F8WARES,Not on our lists,Home Improvement & Decor,Cleaning Tools,3.0,NO FIT,4,False,71.0,51.0,47.0,64.0,0.0,75.0,47.4,49.1,False,14
+rosha,Rosha,Target,Home Improvement & Decor,Lighting,0.0,NO FIT,1,False,22.0,63.0,66.0,68.0,26.0,45.0,47.4,49.3,False,16
+judge,Judge,Established,Home Appliances,Cooking & Beverage Appliances,18.0,NO FIT,0,False,47.0,24.0,58.0,56.0,72.0,45.0,47.3,52.5,False,35
+oliveware,Oliveware,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",6.0,NO FIT,1,False,56.0,11.0,77.0,39.0,57.0,39.0,47.3,50.3,False,21
+jarsome,Jarsome,Target,Kitchen & Dining,Kitchen Storage,0.0,NO FIT,2,False,24.0,41.0,50.0,76.0,38.0,56.0,47.3,50.2,False,21
+festel,FESTEL,Not on our lists,Home Improvement & Decor,Garden Care,4.0,NO FIT,2,False,54.0,54.0,41.0,88.0,0.0,45.0,47.2,50.0,False,18
+cynvexa,Cynvexa,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",7.0,NO FIT,3,False,68.0,51.0,40.0,37.0,41.0,49.0,47.1,54.0,False,22
+lampmaster,Lamp master,Target,Home Improvement & Decor,Lighting,6.0,NO FIT,1,False,43.0,70.0,69.0,73.0,0.0,37.0,47.1,49.8,False,17
+dylect,Dylect,Target,Home Appliances,Home Appliances,66.0,NO FIT,2,False,49.0,63.0,51.0,39.0,0.0,46.0,47.0,38.9,False,53
+balajiincense,Balaji Incense,Target,Home Improvement & Decor,Pooja,1.0,NO FIT,2,False,43.0,51.0,77.0,82.0,0.0,52.0,47.0,51.7,False,22
+cult,Cult,Established,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",5.0,NO FIT,1,False,24.0,69.0,36.0,39.0,60.0,48.0,47.0,45.9,False,23
+hearthome,Heart Home,Target,Home Improvement & Decor,Home Decor,5.0,NO FIT,2,False,50.0,20.0,42.0,53.0,54.0,62.0,47.0,44.7,False,37
+cinagro,Cinagro,Target,Home Improvement & Decor,Garden Care,11.0,NO FIT,2,False,73.0,36.0,12.0,26.0,62.0,73.0,47.0,44.9,False,19
+wiselife,Wiselife,Target,Home Improvement & Decor,Furniture,20.0,NO FIT,2,False,20.0,25.0,7.0,86.0,75.0,81.0,46.9,51.3,False,18
+asianaura,Asian Aura,Target,Home Improvement & Decor,Home Decor,6.0,NO FIT,1,False,70.0,43.0,8.0,19.0,86.0,50.0,46.9,50.6,False,38
+kuber,Kuber,Target,Home Improvement & Decor,Home Improvement & Decor,90.0,NO FIT,1,False,79.0,31.0,33.0,19.0,63.0,63.0,46.9,45.3,False,36
+loretoaqualitylinenbrand,LORETO - A QUALITY LINEN BRAND,Target,Furnishings,Bedding,14.0,NO FIT,3,False,65.0,33.0,63.0,31.0,0.0,66.0,46.9,43.8,False,35
+zouk,Zouk,Established,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",13.0,NO FIT,1,False,32.0,41.0,95.0,7.0,65.0,33.0,46.9,47.0,False,24
+bombaygreens,Bombay Greens,Target,Home Improvement & Decor,Garden Care,2.0,NO FIT,1,False,45.0,59.0,33.0,59.0,28.0,56.0,46.8,46.6,False,20
+fluortronixluminanceofimagination,Fluortronix Luminance of Imagination,Not on our lists,Home Improvement & Decor,Garden Care,1.0,NO FIT,2,False,29.0,43.0,79.0,88.0,0.0,41.0,46.8,49.0,False,20
+onlymat,Only Mat,Target,Furnishings,"Curtains, Rugs & Covers",3.0,NO FIT,3,False,64.0,18.0,83.0,80.0,0.0,36.0,46.8,51.5,False,17
+plantogallery,plantogallery,Not on our lists,Home Improvement & Decor,Garden Care,1.0,NO FIT,2,False,48.0,80.0,62.0,48.0,0.0,42.0,46.8,45.9,False,20
+dekorly,Dekorly,Target,Home Improvement & Decor,Home Decor,14.0,NO FIT,4,False,83.0,55.0,64.0,26.0,0.0,59.0,46.7,45.9,False,39
+mevigo,Mevigo,Target,Home Improvement & Decor,Laundry & Wardrobe,17.0,NO FIT,2,False,30.0,64.0,49.0,90.0,0.0,49.0,46.7,45.7,False,16
+duroflex,Duroflex,Not on our lists,Furnishings,Bedding,16.0,NO FIT,2,False,49.0,46.0,51.0,80.0,0.0,32.0,46.7,48.4,False,36
+homies,Homies,Target,Home Improvement & Decor,Home Improvement & Decor,0.0,NO FIT,2,False,17.0,55.0,29.0,78.0,43.0,56.0,46.6,50.1,False,37
+atlasware,Atlasware,Target,Kitchen & Dining,Tableware & Drinkware,0.0,NO FIT,2,False,45.0,71.0,63.0,81.0,0.0,42.0,46.6,51.5,False,23
+swanart,swanart,Target,Home Improvement & Decor,Lighting,12.0,NO FIT,1,False,33.0,53.0,82.0,72.0,0.0,49.0,46.6,49.2,False,18
+boxjoy,BOXJOY,Target,Home Improvement & Decor,Home Improvement & Decor,35.0,NO FIT,2,False,39.0,61.0,31.0,70.0,0.0,55.0,46.5,39.2,False,38
+homehop,Homehop,Target,Home Improvement & Decor,Home Improvement & Decor,24.0,NO FIT,2,False,56.0,48.0,48.0,61.0,0.0,71.0,46.5,46.4,False,38
+corvids,Corvids,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",12.0,NO FIT,3,False,31.0,31.0,71.0,69.0,0.0,57.0,46.4,42.7,False,29
+awell,A-WELL,Target,Home Improvement & Decor,Bathroom,0.0,NO FIT,2,False,14.0,56.0,100.0,44.0,35.0,24.0,46.4,46.4,False,17
+dreame,dreame,Established,Home Appliances,Home Appliances,351.0,NO FIT,1,False,39.0,65.0,51.0,59.0,0.0,38.0,46.3,37.6,False,54
+freshfromloom,FRESH FROM LOOM,Target,Furnishings,"Curtains, Rugs & Covers",13.0,NO FIT,3,False,53.0,60.0,35.0,72.0,0.0,57.0,46.2,44.0,False,18
+volo,VOLO,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",14.0,NO FIT,3,False,78.0,50.0,19.0,69.0,0.0,41.0,46.0,41.8,False,30
+jensons,Jensons,Target,Kitchen & Dining,Cookware & Bakeware,21.0,NO FIT,2,False,27.0,72.0,12.0,24.0,74.0,67.0,46.0,43.3,False,18
+honeywell,Honeywell,Established,Home Appliances,Home Appliances,266.0,NO FIT,0,False,80.0,50.0,17.0,46.0,67.0,32.0,46.0,49.8,False,55
+wonderstand,WonderStand,Target,Home Improvement & Decor,Home Improvement & Decor,10.0,NO FIT,1,False,49.0,9.0,66.0,60.0,56.0,42.0,46.0,50.2,False,40
+floweraura,Flower Aura,Target,Home Improvement & Decor,Home Decor,17.0,NO FIT,1,False,48.0,32.0,54.0,31.0,70.0,38.0,45.9,47.2,False,40
+svastika,svastika,Target,Home Improvement & Decor,Home Decor,1.0,NO FIT,2,False,21.0,22.0,90.0,82.0,27.0,35.0,45.8,46.7,False,41
+treo,Treo,Established,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",26.0,NO FIT,3,False,68.0,55.0,79.0,38.0,0.0,57.0,45.8,48.2,False,25
+warmeo,WARMEO,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",36.0,NO FIT,4,False,75.0,72.0,32.0,56.0,0.0,63.0,45.8,46.8,False,25
+zelkey,ZELKEY,Target,Kitchen & Dining,Cookware & Bakeware,7.0,FIT,4,False,71.0,84.0,74.0,23.0,0.0,23.0,45.7,42.6,False,19
+kamal,Kamal,Target,Home Improvement & Decor,Bathroom,1.0,NO FIT,3,False,42.0,58.0,28.0,41.0,38.0,65.0,45.7,49.7,False,18
+vigneto,Vigneto,Target,Kitchen & Dining,Tableware & Drinkware,2.0,NO FIT,2,False,41.0,50.0,44.0,100.0,0.0,60.0,45.7,51.9,False,24
+timalfi,Timalfi,Target,Home Improvement & Decor,Lighting,1.0,NO FIT,0,False,19.0,57.0,72.0,38.0,34.0,57.0,45.6,46.3,False,19
+furnofy,Furnofy,Target,Furnishings,Furnishings,43.0,NO FIT,1,False,60.0,55.0,24.0,24.0,70.0,28.0,45.6,41.7,False,15
+sittella,SITTELLA,Target,Home Improvement & Decor,Bathroom,17.0,NO FIT,1,False,54.0,51.0,63.0,43.0,0.0,44.0,45.5,41.3,False,19
+lapo,LAPO,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",13.0,NO FIT,3,False,44.0,49.0,54.0,44.0,0.0,62.0,45.5,40.4,False,31
+nataraj,Nataraj,Established,Home Improvement & Decor,"Hardware, Tools & Electricals",3.0,NO FIT,0,False,46.0,46.0,31.0,69.0,49.0,35.0,45.5,51.2,False,31
+shrisam,Shri & Sam,Target,Kitchen & Dining,Tableware & Drinkware,14.0,NO FIT,1,False,91.0,22.0,40.0,51.0,33.0,42.0,45.4,47.4,False,25
+serplex,Serplex,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",15.0,NO FIT,3,False,15.0,67.0,32.0,73.0,0.0,67.0,45.4,41.4,False,33
+dshcraftingyourcuriosity,DSH CRAFTING YOUR CURIOSITY,Target,Home Improvement & Decor,Pooja,10.0,FIT,4,False,80.0,62.0,60.0,46.0,0.0,47.0,45.4,49.0,False,23
+tota,Tota,Target,Home Improvement & Decor,Home Decor,7.0,NO FIT,0,False,24.0,70.0,13.0,55.0,49.0,62.0,45.4,44.9,False,42
+supvox,Supvox,Target,Kitchen & Dining,Kitchen Tools,19.0,NO FIT,3,False,56.0,64.0,37.0,71.0,0.0,64.0,45.4,49.3,False,19
+torche,Torche,Target,Home Improvement & Decor,Furniture,23.0,NO FIT,2,False,35.0,46.0,86.0,38.0,0.0,45.0,45.3,38.5,False,19
+masonhome,Mason Home,Target,Kitchen & Dining,Tableware & Drinkware,2.0,NO FIT,3,False,31.0,48.0,61.0,82.0,0.0,71.0,45.3,47.2,False,26
+homero,Homero,Target,Kitchen & Dining,Kitchen Storage,14.0,NO FIT,3,False,31.0,91.0,17.0,75.0,0.0,64.0,45.2,43.2,False,22
+bloombuddy,BLOOMBUDDY,Target,Home Improvement & Decor,Garden Care,7.0,NO FIT,3,False,72.0,67.0,41.0,40.0,0.0,49.0,45.2,45.1,False,23
+nakhrahub,NAKHRAHUB,Not on our lists,Home Improvement & Decor,Home Decor,2.0,NO FIT,2,False,33.0,86.0,50.0,81.0,0.0,27.0,45.2,44.4,False,43
+amazonbrandpresto,Amazon Brand – Presto!,Amazon private label,Home Improvement & Decor,Home Improvement & Decor,110.0,NO FIT,3,False,90.0,31.0,76.0,60.0,0.0,35.0,45.2,47.9,False,41
+ecolink,EcoLink,Target,Home Appliances,Home Appliances,3.0,NO FIT,2,False,11.0,51.0,10.0,79.0,66.0,68.0,45.2,48.4,False,56
+theadvitya,The Advitya,Target,Home Improvement & Decor,Home Decor,1.0,NO FIT,1,False,27.0,49.0,31.0,65.0,56.0,42.0,45.1,47.6,False,44
+thepurpletree,The Purple Tree,Target,Home Improvement & Decor,Lighting,33.0,NO FIT,2,False,65.0,57.0,70.0,37.0,0.0,52.0,45.0,45.8,False,20
+obsessions,Obsessions,Target,Home Improvement & Decor,Home Improvement & Decor,3.0,NO FIT,3,False,16.0,50.0,59.0,96.0,0.0,71.0,45.0,47.5,False,42
+centuarymattresses,Centuary Mattresses,Established,Furnishings,Bedding,69.0,NO FIT,1,False,65.0,49.0,44.0,64.0,0.0,26.0,45.0,43.3,False,37
+urbanplant,Urban Plant,Target,Home Improvement & Decor,Home Improvement & Decor,8.0,FIT,4,False,57.0,42.0,60.0,46.0,24.0,43.0,45.0,47.1,False,42
+padminiappliances,Padmini Appliances,Target,Home Improvement & Decor,Pooja,0.0,NO FIT,1,False,26.0,58.0,58.0,85.0,0.0,65.0,44.9,47.1,False,24
+kcl,KCL,Target,Kitchen & Dining,Kitchen Tools,1.0,NO FIT,3,False,46.0,54.0,60.0,83.0,0.0,46.0,44.9,51.7,False,20
+mekit,MEKIT,Not on our lists,Kitchen & Dining,Kitchen Storage,3.0,NO FIT,2,False,39.0,96.0,100.0,19.0,0.0,22.0,44.8,45.1,False,23
+blowhotkitchenappliances,Blow Hot Kitchen Appliances,Target,Home Appliances,Cooking & Beverage Appliances,11.0,NO FIT,1,False,54.0,37.0,44.0,69.0,0.0,31.0,44.8,39.5,False,36
+primepick,Prime Pick,Target,Home Improvement & Decor,Laundry & Wardrobe,5.0,NO FIT,2,False,33.0,42.0,22.0,59.0,42.0,69.0,44.6,48.2,False,17
+fancymart,fancymart,Not on our lists,Home Improvement & Decor,Home Decor,7.0,NO FIT,4,False,74.0,78.0,64.0,26.0,0.0,31.0,44.6,44.0,False,45
+homethreads,HOMETHREADS,Target,Furnishings,"Curtains, Rugs & Covers",13.0,NO FIT,3,False,21.0,56.0,66.0,56.0,0.0,67.0,44.6,42.9,False,19
+royalkart,Royalkart,Target,Home Improvement & Decor,Garden Care,2.0,NO FIT,1,False,20.0,39.0,28.0,37.0,66.0,78.0,44.6,47.6,False,24
+elan,Elan,Target,Kitchen & Dining,Tableware & Drinkware,3.0,NO FIT,3,False,47.0,51.0,61.0,68.0,0.0,61.0,44.5,49.3,False,27
+navagraha,Navagraha,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,1.0,NO FIT,3,False,23.0,65.0,83.0,41.0,0.0,59.0,44.4,43.3,False,44
+oicia,Oicia,Target,Kitchen & Dining,Tableware & Drinkware,0.0,NO FIT,1,False,27.0,50.0,20.0,66.0,53.0,47.0,44.4,44.4,False,28
+fnp,FNP,Established,Furnishings,"Curtains, Rugs & Covers",11.0,NO FIT,1,False,16.0,69.0,5.0,56.0,62.0,59.0,44.4,44.5,False,20
+forus,Forus,Target,Home Improvement & Decor,Lighting,6.0,NO FIT,0,False,38.0,37.0,50.0,60.0,45.0,37.0,44.4,49.9,False,21
+purezento,PUREZENTO,Target,Home Improvement & Decor,Home Decor,9.0,NO FIT,4,False,60.0,89.0,47.0,32.0,0.0,44.0,44.3,43.4,False,46
+limetrosteel,Limetro Steel,Target,Home Improvement & Decor,Laundry & Wardrobe,50.0,NO FIT,2,False,73.0,45.0,87.0,33.0,0.0,29.0,44.2,43.4,False,18
+leafytales,Leafy tales,Target,Home Improvement & Decor,Home Improvement & Decor,2.0,NO FIT,2,False,49.0,28.0,51.0,21.0,56.0,59.0,44.2,46.8,False,45
+sizzle,Sizzle,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",0.0,NO FIT,2,False,34.0,17.0,23.0,79.0,40.0,72.0,44.1,49.7,False,27
+rudrakitchenworldpvtltd,Rudra Kitchen World Pvt Ltd,Target,Kitchen & Dining,Kitchen Storage,1.0,NO FIT,1,False,26.0,88.0,31.0,88.0,0.0,39.0,44.1,44.6,False,24
+houza,HOUZA,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",30.0,NO FIT,4,False,51.0,80.0,36.0,33.0,0.0,46.0,44.1,37.5,False,34
+ambica,Ambica,Target,Home Improvement & Decor,Pooja,0.0,NO FIT,1,False,32.0,62.0,35.0,70.0,26.0,49.0,44.0,46.3,False,25
+kilig,KILIG,Target,Home Appliances,Cooking & Beverage Appliances,14.0,NO FIT,1,False,28.0,53.0,37.0,36.0,52.0,63.0,43.9,48.1,False,37
+spreadspain,Spread - Spain,Target,Furnishings,Bedding,3.0,NO FIT,2,False,38.0,32.0,19.0,99.0,0.0,54.0,43.9,44.8,False,38
+dodgenwolves,DODGE 'N WOLVES,Target,Home Improvement & Decor,Cleaning Tools,9.0,NO FIT,3,False,70.0,73.0,60.0,55.0,0.0,27.0,43.8,45.7,False,15
+riversoft,RiverSoft,Target,Home Improvement & Decor,Bathroom,21.0,NO FIT,0,False,64.0,37.0,41.0,13.0,75.0,45.0,43.8,48.4,False,20
+rusabl,Rusabl,Target,Kitchen & Dining,Kitchen Tools,4.0,NO FIT,0,False,44.0,57.0,33.0,19.0,53.0,53.0,43.8,44.3,False,21
+sanjeevkapoor,Sanjeev Kapoor,Established,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",4.0,NO FIT,0,False,20.0,77.0,2.0,24.0,82.0,39.0,43.8,39.3,False,28
+dsvstandard,DSV Standard,Not on our lists,Home Improvement & Decor,Cleaning Tools,1.0,NO FIT,3,False,51.0,26.0,86.0,84.0,0.0,36.0,43.7,53.6,False,16
+livinluxe,Livin'luxe,Not on our lists,Home Improvement & Decor,Home Decor,4.0,NO FIT,1,False,27.0,73.0,54.0,60.0,0.0,55.0,43.7,41.4,False,47
+nurturinggreen,Nurturing Green,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,16.0,NO FIT,0,False,57.0,30.0,15.0,41.0,70.0,45.0,43.6,44.6,False,46
+suryaflame,SURYA FLAME,Target,Home Appliances,Cooking & Beverage Appliances,17.0,NO FIT,1,False,70.0,63.0,39.0,22.0,0.0,35.0,43.5,39.1,False,38
+furnistitchs,Furnistitchs,Not on our lists,Furnishings,"Curtains, Rugs & Covers",5.0,NO FIT,3,False,36.0,55.0,78.0,56.0,0.0,36.0,43.5,43.7,False,21
+istar,iSTAR,Target,Home Improvement & Decor,Bathroom,10.0,NO FIT,3,False,70.0,46.0,48.0,21.0,0.0,60.0,43.5,37.5,False,21
+livzing,Livzing,Target,Home Improvement & Decor,Furniture,13.0,NO FIT,2,False,49.0,30.0,55.0,62.0,0.0,44.0,43.5,41.3,False,20
+poshio,Poshio,Target,Kitchen & Dining,Tableware & Drinkware,1.0,NO FIT,1,False,34.0,77.0,13.0,42.0,48.0,44.0,43.5,45.5,False,29
+ayus,Ayus,Target,Furnishings,"Curtains, Rugs & Covers",3.0,NO FIT,0,False,51.0,30.0,29.0,52.0,58.0,42.0,43.5,51.1,False,21
+soulflower,Soulflower,Target,Home Improvement & Decor,Pooja,3.0,NO FIT,0,False,47.0,34.0,25.0,30.0,76.0,32.0,43.5,43.4,False,26
+antesports,Ant Esports,Not on our lists,Kitchen & Dining,Kitchen Tools,87.0,NO FIT,1,False,44.0,47.0,6.0,20.0,61.0,75.0,43.4,51.1,False,22
+hardoll,hardoll,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,5.0,NO FIT,1,False,39.0,45.0,43.0,89.0,0.0,50.0,43.4,44.3,False,47
+goeka,GOEKA,Target,Home Improvement & Decor,Bathroom,0.0,NO FIT,1,False,40.0,57.0,19.0,46.0,55.0,48.0,43.4,49.7,False,22
+mummaslife,Mumma's Life,Target,Home Improvement & Decor,Home Improvement & Decor,14.0,NO FIT,2,False,67.0,61.0,8.0,36.0,29.0,67.0,43.3,44.1,False,48
+indianartvilla,INDIAN ART VILLA,Target,Kitchen & Dining,Tableware & Drinkware,13.0,NO FIT,2,False,76.0,32.0,51.0,68.0,0.0,55.0,43.3,45.7,False,30
+swayam,Swayam,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",1.0,NO FIT,2,False,40.0,24.0,49.0,50.0,30.0,74.0,43.3,48.8,False,29
+midea,Midea,Established,Home Appliances,Cooking & Beverage Appliances,63.0,NO FIT,1,False,39.0,65.0,27.0,25.0,48.0,59.0,43.3,40.3,False,39
+lavna,LAVNA,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",28.0,NO FIT,2,False,35.0,59.0,97.0,24.0,0.0,28.0,43.3,39.2,False,35
+urbanleaf,UrbanLeaf,Not on our lists,Furnishings,Furnishings,5.0,NO FIT,3,False,56.0,49.0,89.0,36.0,0.0,50.0,43.2,49.3,False,16
+smartshelter,Smart Shelter,Target,Home Improvement & Decor,Laundry & Wardrobe,4.0,NO FIT,0,False,34.0,46.0,34.0,38.0,53.0,52.0,43.1,40.7,False,19
+omichefcookwarellp,OmiChef Cookware LLP,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",1.0,NO FIT,2,False,41.0,60.0,79.0,65.0,0.0,35.0,43.1,47.8,False,30
+astrotalk,Astrotalk,Established,Home Improvement & Decor,Pooja,9.0,NO FIT,1,False,36.0,30.0,39.0,30.0,65.0,47.0,43.1,38.9,False,27
+rengvo,Rengvo,Target,Kitchen & Dining,Kitchen Tools,0.0,NO FIT,1,False,32.0,43.0,39.0,36.0,47.0,61.0,43.1,48.6,False,23
+kleenest,Kleenest,Not on our lists,Home Improvement & Decor,Cleaning Tools,9.0,NO FIT,2,False,66.0,47.0,62.0,83.0,0.0,24.0,43.1,51.7,False,17
+maharajawhiteline,Maharaja Whiteline,Established,Home Appliances,Home Appliances,27.0,NO FIT,0,False,61.0,43.0,23.0,41.0,62.0,42.0,43.0,45.8,False,57
+pankhudiyan,Pankhudiyan,Target,Home Improvement & Decor,Pooja,0.0,NO FIT,1,False,41.0,44.0,54.0,58.0,34.0,31.0,43.0,47.0,False,28
+polycab,Polycab,Established,Home Appliances,Home Appliances,44.0,NO FIT,0,False,54.0,46.0,30.0,34.0,34.0,54.0,43.0,36.9,False,57
+fybros,Fybros,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",1.0,NO FIT,2,False,46.0,76.0,33.0,20.0,46.0,38.0,43.0,47.1,False,36
+oddyuniwraps,Oddy Uniwraps,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,4.0,NO FIT,1,False,58.0,44.0,94.0,49.0,0.0,34.0,42.9,46.8,False,49
+earthchakra,Earth Chakra,Target,Kitchen & Dining,Tableware & Drinkware,1.0,NO FIT,1,False,28.0,39.0,20.0,77.0,54.0,34.0,42.9,42.5,False,31
+garbnoire,garbnoire,Not on our lists,Home Improvement & Decor,Garden Care,3.0,NO FIT,3,False,59.0,49.0,69.0,29.0,0.0,51.0,42.9,44.6,False,25
+pddfalcon,PDD Falcon,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",3.0,NO FIT,2,False,62.0,52.0,54.0,51.0,0.0,59.0,42.8,49.2,False,31
+untumble,Untumble,Target,Home Improvement & Decor,Home Improvement & Decor,0.0,NO FIT,3,False,25.0,73.0,54.0,51.0,21.0,43.0,42.8,46.2,False,50
+playstation,PlayStation,Established,Kitchen & Dining,Kitchen Tools,21.0,NO FIT,3,False,15.0,64.0,9.0,65.0,42.0,62.0,42.7,41.3,False,24
+aboutspace,About Space,Target,Home Improvement & Decor,Furniture,53.0,NO FIT,1,False,71.0,44.0,41.0,31.0,0.0,50.0,42.7,38.5,False,21
+snappleappliances,Snapple Appliances,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",2.0,NO FIT,2,False,29.0,87.0,6.0,44.0,42.0,50.0,42.7,40.8,False,32
+travalate,Travalate,Target,Home Improvement & Decor,Bathroom,22.0,NO FIT,2,False,14.0,66.0,15.0,44.0,76.0,54.0,42.7,44.0,False,23
+divyakosh,Divyakosh,Not on our lists,Home Improvement & Decor,Home Decor,75.0,NO FIT,4,False,64.0,59.0,22.0,61.0,0.0,55.0,42.6,41.4,False,48
+zureni,Zureni,Target,Home Improvement & Decor,Cleaning Tools,11.0,NO FIT,2,False,80.0,52.0,15.0,83.0,0.0,48.0,42.6,46.4,False,18
+homwell,homWell,Target,Home Improvement & Decor,Laundry & Wardrobe,13.0,NO FIT,3,False,71.0,30.0,72.0,57.0,0.0,26.0,42.6,47.1,False,20
+oyehappy,Oye Happy,Target,Kitchen & Dining,Tableware & Drinkware,4.0,NO FIT,1,False,29.0,62.0,3.0,22.0,73.0,52.0,42.6,38.2,False,32
+dartle,DARTLE,Target,Home Appliances,Home Appliances,17.0,NO FIT,2,False,11.0,97.0,75.0,4.0,0.0,37.0,42.5,34.7,False,59
+stylexstore,StyleX Store,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,3.0,NO FIT,2,False,39.0,75.0,73.0,23.0,0.0,48.0,42.4,42.5,False,51
+groovydudz,Groovydudz,Target,Home Improvement & Decor,Home Improvement & Decor,1.0,NO FIT,2,False,37.0,75.0,17.0,17.0,50.0,55.0,42.4,48.2,False,51
+asianpaints,Asian Paints,Listed,Home Improvement & Decor,"Hardware, Tools & Electricals",9.0,NO FIT,1,False,58.0,37.0,27.0,47.0,52.0,38.0,42.4,40.3,False,37
+vrbdec,VRB Dec,Target,Home Improvement & Decor,Home Decor,31.0,NO FIT,3,False,86.0,67.0,25.0,28.0,0.0,55.0,42.4,40.6,False,49
+happyshield,happyshield,Target,Home Improvement & Decor,Home Improvement & Decor,1.0,NO FIT,1,False,31.0,67.0,23.0,65.0,43.0,25.0,42.3,44.8,False,53
+kenstar,Kenstar,Established,Home Appliances,Home Appliances,17.0,NO FIT,1,False,18.0,74.0,9.0,22.0,69.0,79.0,42.3,45.1,False,60
+nbcrafted,NB Crafted,Target,Home Improvement & Decor,Home Decor,1.0,NO FIT,1,False,26.0,54.0,16.0,42.0,54.0,61.0,42.3,43.9,False,50
+ecofynd,Ecofynd,Target,Home Improvement & Decor,Home Improvement & Decor,27.0,NO FIT,3,False,80.0,50.0,34.0,46.0,0.0,50.0,42.3,40.3,False,53
+carefoam,CareFoam,Target,Furnishings,Bedding,26.0,NO FIT,3,False,68.0,69.0,22.0,21.0,0.0,54.0,42.2,34.6,False,39
+stacpro,Stac Pro,Target,Kitchen & Dining,Kitchen Storage,4.0,NO FIT,1,False,32.0,72.0,10.0,71.0,21.0,51.0,42.2,42.8,False,25
+springtek,Springtek,Target,Furnishings,Bedding,20.0,NO FIT,2,False,40.0,26.0,76.0,64.0,0.0,26.0,42.1,42.5,False,40
+spartan,Spartan,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",5.0,NO FIT,2,False,60.0,63.0,29.0,19.0,40.0,40.0,42.1,42.1,False,38
+jyotiappliances,Jyoti Appliances,Target,Home Appliances,Cooking & Beverage Appliances,3.0,NO FIT,1,False,23.0,52.0,36.0,60.0,0.0,49.0,42.0,35.1,False,40
+greenchef,GREENCHEF,Established,Home Appliances,Cooking & Beverage Appliances,15.0,NO FIT,2,False,53.0,51.0,10.0,33.0,42.0,64.0,42.0,44.1,False,40
+2mech,2mech,Target,Kitchen & Dining,Kitchen Storage,2.0,NO FIT,1,False,14.0,96.0,19.0,19.0,70.0,30.0,42.0,41.4,False,26
+ecraftindia,eCraftIndia,Target,Home Improvement & Decor,Home Decor,15.0,NO FIT,1,False,75.0,48.0,34.0,28.0,0.0,73.0,41.9,41.2,False,51
+vervenix,VERVENIX,Target,Home Improvement & Decor,Home Decor,48.0,NO FIT,3,False,62.0,57.0,41.0,44.0,0.0,53.0,41.8,39.0,False,52
+panca,PANCA,Target,Kitchen & Dining,Kitchen Tools,42.0,NO FIT,3,False,69.0,53.0,46.0,41.0,0.0,60.0,41.8,39.4,False,25
+hicare,Hicare,Not on our lists,Home Improvement & Decor,Garden Care,13.0,NO FIT,2,False,48.0,62.0,17.0,68.0,0.0,54.0,41.8,38.7,False,26
+quiclean,QUICLEAN,Target,Home Improvement & Decor,Cleaning Tools,0.0,NO FIT,3,False,13.0,98.0,100.0,26.0,0.0,34.0,41.8,41.6,False,19
+ultra,Ultra,Target,Kitchen & Dining,Cookware & Bakeware,33.0,NO FIT,1,False,40.0,30.0,51.0,91.0,0.0,38.0,41.8,42.6,False,20
+sahyogwellness,Sahyog Wellness,Target,Kitchen & Dining,Tableware & Drinkware,7.0,NO FIT,0,False,39.0,43.0,25.0,3.0,74.0,52.0,41.8,41.3,False,33
+bosileaf,BOSI Leaf,Not on our lists,Home Improvement & Decor,Garden Care,0.0,NO FIT,2,False,42.0,57.0,56.0,60.0,0.0,34.0,41.7,45.8,False,27
+restofit,Restofit,Target,Furnishings,Bedding,2.0,NO FIT,2,False,40.0,64.0,75.0,24.0,0.0,27.0,41.6,42.0,False,41
+smartsaver,Smart Saver,Target,Home Improvement & Decor,Laundry & Wardrobe,12.0,NO FIT,2,False,76.0,41.0,36.0,34.0,0.0,62.0,41.6,38.7,False,21
+dreamweaverz,Dream Weaverz,Target,Furnishings,Bedding,8.0,NO FIT,1,False,39.0,40.0,63.0,15.0,73.0,34.0,41.5,43.0,False,42
+malabargolddiamonds,Malabar Gold & Diamonds,Not on our lists,Home Improvement & Decor,Pooja,5.0,NO FIT,2,False,34.0,32.0,98.0,79.0,0.0,26.0,41.4,44.8,False,29
+homelane,HomeLane,Target,Home Improvement & Decor,Laundry & Wardrobe,1.0,NO FIT,0,False,46.0,69.0,14.0,41.0,42.0,37.0,41.4,44.4,False,22
+andca,Andca,Target,Home Improvement & Decor,Furniture,13.0,NO FIT,2,False,31.0,96.0,44.0,14.0,0.0,45.0,41.4,32.8,False,22
+loomlyfe,LOOMLYFE,Target,Furnishings,Bedding,15.0,NO FIT,1,False,62.0,45.0,50.0,29.0,0.0,43.0,41.4,37.7,False,43
+pulgos,PulGos,Target,Home Improvement & Decor,Home Improvement & Decor,19.0,NO FIT,4,False,67.0,73.0,18.0,27.0,0.0,43.0,41.3,34.9,False,55
+homefabindia,Homefab India,Target,Furnishings,"Curtains, Rugs & Covers",10.0,NO FIT,3,False,67.0,43.0,68.0,27.0,0.0,42.0,41.3,44.2,False,23
+hit,HIT,Not on our lists,Home Improvement & Decor,Garden Care,22.0,NO FIT,0,False,62.0,49.0,50.0,54.0,0.0,33.0,41.3,43.2,False,28
+homefresh,Homefresh,Target,Kitchen & Dining,Cookware & Bakeware,14.0,NO FIT,0,False,29.0,46.0,49.0,29.0,61.0,34.0,41.2,43.2,False,21
+prosperrolumo,PROSPERRO LUMO,Not on our lists,Home Improvement & Decor,Home Decor,5.0,NO FIT,2,False,66.0,10.0,45.0,53.0,40.0,33.0,41.2,42.4,False,53
+curatedcart,CURATED CART,Not on our lists,Home Improvement & Decor,Home Decor,9.0,NO FIT,3,False,66.0,50.0,51.0,30.0,0.0,54.0,41.1,38.5,False,54
+orange,Orange,Target,Kitchen & Dining,Cookware & Bakeware,2.0,NO FIT,3,False,55.0,43.0,49.0,50.0,0.0,51.0,41.1,41.1,False,22
+gubb,Gubb,Target,Kitchen & Dining,Kitchen Tools,11.0,NO FIT,1,False,15.0,11.0,15.0,56.0,66.0,72.0,41.1,36.8,False,26
+mplmango,MPL MANGO,Target,Home Improvement & Decor,Home Improvement & Decor,15.0,NO FIT,2,False,24.0,76.0,44.0,59.0,0.0,64.0,41.0,42.9,False,56
+oreva,Oreva,Target,Home Improvement & Decor,Home Decor,2.0,NO FIT,2,False,55.0,22.0,40.0,61.0,25.0,45.0,41.0,44.8,False,55
+bosco,Bosco,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",1.0,NO FIT,3,False,28.0,55.0,5.0,46.0,40.0,71.0,40.9,41.2,False,39
+globomotive,GLOBOMOTIVE,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",6.0,NO FIT,2,False,56.0,32.0,31.0,84.0,0.0,26.0,40.9,41.8,False,39
+digitek,Digitek,Not on our lists,Home Appliances,Home Appliances,184.0,NO FIT,1,False,10.0,69.0,1.0,43.0,74.0,68.0,40.9,42.4,False,61
+amrobeautilityneeds,AMRO Beautility Needs,Target,Furnishings,"Curtains, Rugs & Covers",2.0,NO FIT,0,False,33.0,22.0,35.0,61.0,59.0,36.0,40.8,47.7,False,24
+elastpro,ElastPro,Target,Furnishings,Furnishings,10.0,NO FIT,1,False,67.0,36.0,69.0,24.0,27.0,29.0,40.8,41.2,False,17
+lorazzo,Lorazzo,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",8.0,NO FIT,2,False,16.0,43.0,46.0,32.0,75.0,46.0,40.8,44.4,False,41
+ionix,IONIX,Target,Home Appliances,Home Appliances,32.0,NO FIT,1,False,58.0,39.0,35.0,46.0,0.0,36.0,40.7,36.5,False,62
+starspangled,STAR-SPANGLED,Not on our lists,Home Improvement & Decor,Lighting,5.0,NO FIT,1,False,60.0,33.0,57.0,70.0,0.0,34.0,40.7,45.3,False,22
+pi,Pi,Target,Kitchen & Dining,Tableware & Drinkware,0.0,NO FIT,2,False,43.0,25.0,63.0,41.0,33.0,43.0,40.7,45.7,False,34
+amrutam,AMRUTAM,Not on our lists,Home Improvement & Decor,Pooja,1.0,NO FIT,1,False,62.0,37.0,44.0,95.0,0.0,26.0,40.6,45.4,False,30
+pexpo,Pexpo,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",0.0,NO FIT,2,False,57.0,44.0,77.0,73.0,0.0,13.0,40.6,49.3,False,33
+ownair,OWNAIR,Target,Home Appliances,Home Appliances,68.0,NO FIT,1,False,13.0,23.0,96.0,48.0,0.0,32.0,40.5,35.5,False,63
+ivas,IVAS,Target,Home Appliances,Cooking & Beverage Appliances,0.0,NO FIT,1,False,25.0,26.0,98.0,26.0,45.0,25.0,40.4,42.9,False,42
+bhimoneedecor,Bhimonee Decor,Not on our lists,Home Improvement & Decor,Pooja,1.0,NO FIT,2,False,48.0,20.0,69.0,68.0,0.0,58.0,40.4,47.3,False,31
+aysis,AYSIS,Target,Home Improvement & Decor,Laundry & Wardrobe,23.0,NO FIT,2,False,30.0,36.0,57.0,71.0,0.0,49.0,40.2,36.3,False,23
+standard,Standard,Target,Home Appliances,Home Appliances,2.0,NO FIT,2,False,40.0,41.0,20.0,77.0,34.0,25.0,40.2,43.0,False,64
+sashaaworld,Sashaa World,Target,Furnishings,Bedding,2.0,NO FIT,2,False,41.0,25.0,47.0,20.0,42.0,67.0,40.2,44.6,False,44
+clasiko,Clasiko,Target,Furnishings,"Curtains, Rugs & Covers",8.0,NO FIT,3,False,44.0,45.0,65.0,48.0,0.0,37.0,40.2,41.6,False,25
+virasit,Virasit,Not on our lists,Home Improvement & Decor,Pooja,0.0,NO FIT,2,False,49.0,70.0,60.0,54.0,0.0,27.0,40.2,42.7,False,32
+gesto,Gesto,Target,Home Improvement & Decor,Lighting,158.0,NO FIT,1,False,75.0,43.0,14.0,45.0,0.0,72.0,40.1,37.8,False,23
+moksh,Moksh,Target,Home Improvement & Decor,Pooja,0.0,NO FIT,3,False,46.0,81.0,2.0,52.0,29.0,36.0,40.0,45.0,False,33
+cadlec,CADLEC,Target,Home Appliances,Cooking & Beverage Appliances,63.0,NO FIT,3,False,69.0,56.0,22.0,10.0,0.0,53.0,40.0,32.1,False,43
+saipraseeda,SAI PRASEEDA,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,2.0,NO FIT,3,False,48.0,51.0,19.0,63.0,0.0,64.0,40.0,43.4,False,57
+filliska,Filliska,Target,Home Improvement & Decor,Lighting,9.0,NO FIT,2,False,51.0,20.0,76.0,47.0,0.0,54.0,39.9,44.8,False,24
+decomizer,DECOMIZER,Target,Furnishings,Bedding,23.0,NO FIT,1,False,48.0,46.0,42.0,37.0,0.0,47.0,39.9,34.7,False,45
+rioware,Rioware,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",6.0,NO FIT,2,False,23.0,41.0,58.0,60.0,0.0,77.0,39.9,42.6,False,34
+primeworld,PrimeWorld,Target,Kitchen & Dining,Tableware & Drinkware,14.0,FIT,4,False,90.0,47.0,51.0,21.0,0.0,48.0,39.8,43.3,False,35
+ptron,pTron,Listed,Furnishings,Bedding,1.0,NO FIT,0,False,17.0,53.0,51.0,32.0,47.0,42.0,39.8,38.4,False,46
+maxforce,Maxforce,Not on our lists,Home Improvement & Decor,Garden Care,28.0,NO FIT,2,False,29.0,82.0,24.0,69.0,0.0,33.0,39.6,37.0,False,29
+sunblaze,Sunblaze,Target,Kitchen & Dining,Kitchen Tools,1.0,NO FIT,3,False,44.0,38.0,71.0,74.0,0.0,27.0,39.5,43.3,False,27
+saf,SAF,Not on our lists,Home Improvement & Decor,Home Decor,5.0,NO FIT,1,False,54.0,45.0,34.0,3.0,31.0,71.0,39.5,39.5,False,56
+libraappliances,Libra Appliances,Target,Home Appliances,Cooking & Beverage Appliances,16.0,NO FIT,2,False,48.0,16.0,44.0,51.0,0.0,48.0,39.5,37.9,False,44
+montavo,Montavo,Not on our lists,Kitchen & Dining,Tableware & Drinkware,1.0,NO FIT,2,False,32.0,58.0,67.0,66.0,0.0,34.0,39.5,40.7,False,36
+romapuf,Roma Puf,Target,Furnishings,Bedding,1.0,NO FIT,1,False,36.0,50.0,19.0,36.0,51.0,50.0,39.4,46.0,False,47
+zishta,Zishta,Target,Kitchen & Dining,Tableware & Drinkware,1.0,NO FIT,2,False,48.0,66.0,8.0,75.0,0.0,59.0,39.4,46.3,False,37
+purebake,PureBake,Not on our lists,Kitchen & Dining,Cookware & Bakeware,4.0,NO FIT,2,False,60.0,55.0,50.0,29.0,0.0,43.0,39.4,38.2,False,23
+perfy,Perfy,Target,Home Improvement & Decor,Laundry & Wardrobe,0.0,NO FIT,1,False,23.0,47.0,82.0,18.0,34.0,30.0,39.2,41.0,False,24
+greenkin,Greenkin,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,0.0,NO FIT,2,False,29.0,52.0,62.0,68.0,0.0,29.0,39.2,41.9,False,58
+eleenova,Eleenova,Target,Kitchen & Dining,Cookware & Bakeware,1.0,NO FIT,1,False,28.0,52.0,24.0,56.0,33.0,41.0,39.1,38.6,False,24
+outlayhome,Outlay Home,Target,Furnishings,"Curtains, Rugs & Covers",18.0,NO FIT,3,False,37.0,77.0,21.0,61.0,0.0,39.0,39.1,32.2,False,26
+lazygardener,Lazy Gardener,Target,Home Improvement & Decor,Garden Care,1.0,NO FIT,1,False,40.0,18.0,10.0,59.0,64.0,45.0,39.1,43.9,False,30
+fulminare,Fulminare,Target,Home Improvement & Decor,Cleaning Tools,14.0,NO FIT,1,False,41.0,46.0,65.0,55.0,0.0,47.0,39.0,41.5,False,20
+miahdecor,Miah Decor,Target,Kitchen & Dining,Tableware & Drinkware,2.0,NO FIT,3,False,67.0,18.0,75.0,45.0,0.0,47.0,39.0,45.4,False,38
+quickclickgoods,Quick Click Goods,Target,Kitchen & Dining,Cookware & Bakeware,0.0,NO FIT,0,False,23.0,60.0,18.0,36.0,45.0,53.0,39.0,42.0,False,25
+eopzo,Eopzo,Not on our lists,Home Improvement & Decor,Cleaning Tools,2.0,NO FIT,2,False,70.0,62.0,32.0,40.0,0.0,50.0,38.9,42.5,False,21
+elephantshield,Elephant Shield,Not on our lists,Home Improvement & Decor,"Hardware, Tools & Electricals",3.0,NO FIT,1,False,38.0,22.0,34.0,96.0,0.0,27.0,38.9,40.3,False,42
+aerys,AERYS,Target,Home Improvement & Decor,Home Decor,15.0,NO FIT,1,False,69.0,38.0,52.0,48.0,0.0,31.0,38.9,41.9,False,57
+ajantaquartz,Ajanta Quartz,Not on our lists,Home Improvement & Decor,Home Decor,15.0,NO FIT,2,False,69.0,29.0,40.0,77.0,0.0,24.0,38.9,43.6,False,57
+forestfragrance,Forest Fragrance,Target,Home Improvement & Decor,Pooja,0.0,NO FIT,2,False,44.0,27.0,62.0,66.0,0.0,53.0,38.8,44.6,False,34
+rasvesh,Rasvesh,Target,Home Improvement & Decor,Furniture,10.0,NO FIT,1,False,65.0,52.0,45.0,33.0,0.0,20.0,38.8,36.1,False,23
+openbeauty,OPENBEAUTY,Not on our lists,Home Improvement & Decor,Garden Care,0.0,NO FIT,1,False,13.0,67.0,95.0,25.0,0.0,31.0,38.7,37.9,False,31
+maxoshine,MAXOSHINE,Target,Furnishings,Furnishings,14.0,NO FIT,2,False,77.0,40.0,71.0,28.0,0.0,36.0,38.7,40.4,False,18
+kurlon,Kurl-On,Not on our lists,Furnishings,Bedding,44.0,NO FIT,2,False,58.0,25.0,32.0,59.0,0.0,40.0,38.7,40.3,False,48
+webelkart,Webelkart,Not on our lists,Home Improvement & Decor,Pooja,9.0,NO FIT,2,False,82.0,46.0,34.0,32.0,0.0,57.0,38.7,39.0,False,35
+homewiz,Homewiz,Target,Kitchen & Dining,Kitchen Storage,14.0,NO FIT,3,False,67.0,58.0,39.0,35.0,0.0,39.0,38.6,37.5,False,27
+esquire,Esquire,Target,Home Improvement & Decor,Cleaning Tools,4.0,NO FIT,0,False,55.0,35.0,19.0,24.0,43.0,52.0,38.6,41.3,False,22
+luxeoasis,LUXEOASIS,Target,Home Improvement & Decor,Home Decor,11.0,NO FIT,2,False,57.0,84.0,41.0,43.0,0.0,11.0,38.5,41.2,False,59
+casanest,Casa-nest,Target,Furnishings,Furnishings,8.0,NO FIT,2,False,83.0,45.0,20.0,23.0,23.0,44.0,38.4,40.2,False,19
+giftonetree,giftonetree,Target,Home Improvement & Decor,Garden Care,0.0,NO FIT,2,False,19.0,49.0,71.0,39.0,0.0,51.0,38.4,39.3,False,32
+hindson,Hindson,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",1.0,NO FIT,2,False,20.0,84.0,12.0,13.0,59.0,51.0,38.4,45.1,False,43
+groeien,Groeien,Target,Home Improvement & Decor,Lighting,12.0,NO FIT,3,False,60.0,30.0,32.0,57.0,0.0,59.0,38.3,40.8,False,25
+zebronics,Zebronics,Established,Home Improvement & Decor,"Hardware, Tools & Electricals",5.0,NO FIT,0,False,51.0,44.0,22.0,32.0,48.0,38.0,38.3,36.5,False,44
+cellbell,Cellbell,Target,Home Improvement & Decor,Furniture,86.0,NO FIT,1,False,87.0,53.0,29.0,12.0,0.0,31.0,38.3,34.6,False,24
+nyra,Nyra,Target,Kitchen & Dining,Cookware & Bakeware,1.0,NO FIT,2,False,34.0,33.0,27.0,61.0,0.0,74.0,38.2,38.9,False,26
+happyhomes,HAPPY HOMES,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",8.0,NO FIT,3,False,40.0,76.0,17.0,28.0,0.0,51.0,38.1,34.6,False,45
+kuhl,KUHL,Established,Home Appliances,Home Appliances,14.0,NO FIT,3,False,16.0,61.0,10.0,47.0,25.0,61.0,38.1,36.5,False,65
+callas,Callas,Target,Home Improvement & Decor,Furniture,38.0,NO FIT,2,False,66.0,34.0,14.0,50.0,0.0,47.0,38.0,31.4,False,25
+nayra,Nayra,Target,Home Improvement & Decor,Home Improvement & Decor,2.0,NO FIT,0,False,51.0,25.0,41.0,26.0,40.0,45.0,38.0,37.3,False,59
+nexlev,nexlev,Established,Home Improvement & Decor,"Hardware, Tools & Electricals",36.0,NO FIT,1,False,19.0,52.0,30.0,67.0,0.0,44.0,37.9,31.6,False,46
+campure,CamPure,Not on our lists,Home Improvement & Decor,Pooja,8.0,NO FIT,1,False,74.0,37.0,45.0,57.0,0.0,33.0,37.9,43.8,False,36
+akaar,akaar,Target,Home Improvement & Decor,Home Decor,0.0,NO FIT,0,False,37.0,51.0,8.0,29.0,51.0,50.0,37.9,41.5,False,60
+fa6,FA6,Target,Home Improvement & Decor,Bathroom,1.0,NO FIT,1,False,15.0,57.0,6.0,48.0,40.0,61.0,37.9,39.1,False,24
+bohofy,Bohofy,Target,Home Improvement & Decor,Home Decor,1.0,NO FIT,0,False,21.0,66.0,1.0,59.0,47.0,30.0,37.6,35.4,False,61
+bsbhome,BSB HOME,Target,Furnishings,Bedding,91.0,NO FIT,2,False,81.0,37.0,9.0,12.0,0.0,68.0,37.5,31.1,False,49
+beaatho,beAAtho,Target,Home Improvement & Decor,Furniture,27.0,NO FIT,0,False,59.0,59.0,38.0,21.0,0.0,31.0,37.5,32.4,False,26
+mikara,Mikara,Target,Kitchen & Dining,Tableware & Drinkware,2.0,NO FIT,2,False,45.0,58.0,60.0,44.0,0.0,35.0,37.5,38.3,False,39
+abanahomes,Abana Homes,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,0.0,NO FIT,2,False,51.0,33.0,36.0,80.0,0.0,29.0,37.3,43.6,False,60
+bhaktileharpremiumrangeofpoojaaccessories,BHAKTI LEHAR - Premium Range Of Pooja Accessories,Not on our lists,Home Improvement & Decor,Pooja,0.0,NO FIT,1,False,76.0,26.0,83.0,17.0,0.0,41.0,37.3,41.4,False,37
+kolar,Kolar,Target,Home Improvement & Decor,Garden Care,4.0,NO FIT,1,False,51.0,33.0,14.0,14.0,63.0,49.0,37.3,43.5,False,33
+unica,Unica,Target,Kitchen & Dining,Kitchen Storage,0.0,NO FIT,1,False,52.0,65.0,45.0,40.0,0.0,27.0,37.2,41.0,False,28
+nilkamalsleep,Nilkamal SLEEP,Not on our lists,Furnishings,Bedding,23.0,NO FIT,1,False,61.0,49.0,22.0,50.0,0.0,24.0,37.2,39.7,False,50
+trueware,True Ware,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",3.0,NO FIT,3,False,50.0,64.0,16.0,57.0,0.0,54.0,37.1,39.1,False,35
+kmjsa,KMJSA,Target,Home Improvement & Decor,Pooja,1.0,NO FIT,0,False,35.0,42.0,33.0,19.0,41.0,51.0,37.1,36.3,False,38
+jialto,Jialto,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",35.0,NO FIT,3,False,70.0,42.0,56.0,14.0,0.0,25.0,37.1,35.1,False,47
+whirlpool,Whirlpool,Not on our lists,Home Appliances,Home Appliances,14.0,NO FIT,1,False,27.0,52.0,34.0,56.0,0.0,26.0,37.1,32.1,False,66
+umd,UMD,Not on our lists,Home Improvement & Decor,Cleaning Tools,1.0,NO FIT,2,False,37.0,59.0,54.0,31.0,0.0,58.0,36.9,37.5,False,23
+bengalen,BENGALEN,Target,Kitchen & Dining,Tableware & Drinkware,0.0,NO FIT,2,False,36.0,26.0,62.0,41.0,28.0,33.0,36.9,38.9,False,40
+cynflees,Cynflees,Target,Furnishings,Furnishings,1.0,NO FIT,0,False,37.0,14.0,40.0,42.0,47.0,36.0,36.9,41.1,False,20
+rr,RR,Not on our lists,Home Appliances,Home Appliances,15.0,NO FIT,2,False,27.0,51.0,16.0,40.0,32.0,52.0,36.9,34.7,False,67
+trilonium,Trilonium,Target,Kitchen & Dining,Cookware & Bakeware,0.0,NO FIT,1,False,26.0,40.0,28.0,70.0,0.0,57.0,36.8,35.9,False,27
+zaicus,Zaicus,Target,Home Improvement & Decor,Home Decor,0.0,NO FIT,1,False,39.0,19.0,17.0,26.0,56.0,61.0,36.8,41.1,False,62
+triactiv,Tri-Activ,Target,Home Improvement & Decor,Garden Care,2.0,NO FIT,1,False,55.0,17.0,26.0,56.0,38.0,28.0,36.7,38.9,False,34
+rarejoy,Rarejoy,Not on our lists,Kitchen & Dining,Tableware & Drinkware,1.0,NO FIT,2,False,25.0,38.0,96.0,41.0,0.0,38.0,36.7,36.7,False,41
+balzano,Balzano,Established,Home Appliances,Home Appliances,1.0,NO FIT,1,False,22.0,22.0,62.0,22.0,46.0,53.0,36.6,40.7,False,68
+lazer,Lazer,Established,Home Improvement & Decor,Laundry & Wardrobe,5.0,NO FIT,0,False,16.0,66.0,17.0,19.0,70.0,30.0,36.5,35.8,False,25
+happer,Happer,Target,Home Improvement & Decor,Laundry & Wardrobe,60.0,NO FIT,1,False,80.0,38.0,27.0,33.0,0.0,42.0,36.5,37.1,False,25
+alby,ALBY,Not on our lists,Home Improvement & Decor,Laundry & Wardrobe,3.0,NO FIT,2,False,64.0,54.0,51.0,9.0,0.0,42.0,36.5,38.5,False,25
+alpinewillow,Alpine Willow,Target,Home Improvement & Decor,Pooja,8.0,NO FIT,1,False,38.0,49.0,34.0,52.0,0.0,63.0,36.4,39.5,False,39
+dreamliving,Dream living,Target,Furnishings,Bedding,66.0,NO FIT,1,False,15.0,53.0,4.0,25.0,87.0,59.0,36.3,38.9,False,51
+sphinx,SPHINX,Target,Home Improvement & Decor,Home Decor,9.0,NO FIT,2,False,83.0,20.0,64.0,11.0,0.0,44.0,36.3,36.5,False,63
+chiselchant,CHISELCHANT,Not on our lists,Home Improvement & Decor,Pooja,3.0,NO FIT,1,False,38.0,69.0,24.0,68.0,0.0,37.0,36.3,40.5,False,40
+ayodhyabhakti,Ayodhya Bhakti,Target,Kitchen & Dining,Kitchen Tools,0.0,NO FIT,2,False,33.0,47.0,76.0,45.0,0.0,32.0,36.2,43.6,False,28
+ramila,Ramila,Target,Kitchen & Dining,Cookware & Bakeware,1.0,NO FIT,0,False,39.0,43.0,25.0,22.0,53.0,35.0,36.1,41.5,False,28
+helpusgreen,Help Us Green,Target,Home Improvement & Decor,Pooja,0.0,NO FIT,1,False,36.0,70.0,18.0,58.0,0.0,52.0,36.0,38.7,False,41
+bombaykookware,Bombay Kookware,Target,Kitchen & Dining,Cookware & Bakeware,23.0,NO FIT,1,False,20.0,51.0,3.0,12.0,84.0,45.0,36.0,34.7,False,29
+exvito,EXVITO,Not on our lists,Home Improvement & Decor,Laundry & Wardrobe,28.0,NO FIT,2,False,34.0,70.0,6.0,43.0,0.0,64.0,36.0,31.7,False,28
+happiplanet,Happi Planet,Not on our lists,Home Improvement & Decor,Cleaning Tools,33.0,NO FIT,2,False,40.0,66.0,28.0,71.0,0.0,29.0,35.9,36.0,False,24
+inditrust,Inditrust,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",12.0,NO FIT,2,False,57.0,26.0,21.0,25.0,0.0,71.0,35.8,33.3,False,48
+quace,Quace,Target,Home Improvement & Decor,Lighting,16.0,NO FIT,1,False,40.0,14.0,37.0,20.0,71.0,25.0,35.7,31.9,False,26
+furshine,FurShine,Target,Furnishings,"Curtains, Rugs & Covers",0.0,NO FIT,0,False,20.0,83.0,17.0,18.0,42.0,33.0,35.7,37.4,False,27
+flipzon,FLIPZON,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",21.0,NO FIT,2,False,65.0,55.0,20.0,15.0,0.0,44.0,35.6,32.4,False,49
+feroall,Feroall,Target,Kitchen & Dining,Cookware & Bakeware,0.0,NO FIT,1,False,35.0,32.0,44.0,74.0,0.0,28.0,35.6,36.7,False,30
+homekart,HOMEKART,Not on our lists,Furnishings,Bedding,11.0,NO FIT,1,False,34.0,29.0,31.0,46.0,0.0,56.0,35.6,30.5,False,52
+narwal,NARWAL,Established,Home Appliances,Home Appliances,20.0,NO FIT,1,False,19.0,53.0,59.0,34.0,0.0,29.0,35.6,33.1,False,69
+arhatorganizers,Arhat Organizers,Target,Kitchen & Dining,Tableware & Drinkware,2.0,NO FIT,3,False,37.0,39.0,60.0,39.0,0.0,56.0,35.6,37.1,False,42
+sleepyhug,SleepyHug,Target,Furnishings,Bedding,17.0,NO FIT,1,False,59.0,42.0,11.0,38.0,0.0,46.0,35.4,34.6,False,53
+kelvee,Kelvee,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",5.0,NO FIT,1,False,57.0,64.0,38.0,30.0,0.0,39.0,35.2,36.5,False,36
+avro,Avro,Target,Home Improvement & Decor,Furniture,6.0,NO FIT,1,False,22.0,45.0,9.0,67.0,0.0,50.0,35.1,32.1,False,27
+homebasic,Homebasic,Target,Home Appliances,Cooking & Beverage Appliances,3.0,NO FIT,1,False,24.0,65.0,19.0,10.0,55.0,53.0,35.1,37.6,False,45
+korrelseeds,KORREL SEEDS,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,2.0,NO FIT,1,False,26.0,58.0,28.0,59.0,0.0,42.0,34.9,35.4,False,61
+praylady,Praylady,Target,Kitchen & Dining,Cookware & Bakeware,6.0,NO FIT,2,False,33.0,66.0,17.0,46.0,0.0,47.0,34.8,36.8,False,31
+johnson,Johnson,Listed,Home Improvement & Decor,"Hardware, Tools & Electricals",1.0,NO FIT,2,False,24.0,39.0,48.0,57.0,0.0,26.0,34.7,34.0,False,50
+esspy,Esspy,Target,Kitchen & Dining,Cookware & Bakeware,1.0,NO FIT,1,False,32.0,27.0,53.0,61.0,0.0,34.0,34.6,33.2,False,32
+voltasbeko,Voltas Beko,Established,Home Appliances,Cooking & Beverage Appliances,86.0,NO FIT,1,False,27.0,41.0,4.0,31.0,71.0,61.0,34.6,44.4,False,46
+miradh,MIRADH,Target,Home Improvement & Decor,Lighting,19.0,NO FIT,2,False,60.0,52.0,7.0,57.0,0.0,40.0,34.6,34.5,False,27
+globalgrabbers,Global Grabbers,Target,Home Improvement & Decor,Home Decor,7.0,NO FIT,2,False,59.0,63.0,60.0,12.0,0.0,17.0,34.5,34.8,False,64
+kremecookware,Kreme Cookware,Target,Kitchen & Dining,Cookware & Bakeware,3.0,NO FIT,1,False,39.0,47.0,25.0,60.0,0.0,35.0,34.4,36.4,False,33
+ozone,Ozone,Established,Home Improvement & Decor,"Hardware, Tools & Electricals",13.0,NO FIT,1,False,29.0,30.0,11.0,62.0,33.0,40.0,34.4,37.7,False,51
+woscher,WOSCHER,Target,Home Appliances,Home Appliances,26.0,NO FIT,0,False,62.0,43.0,16.0,36.0,0.0,29.0,34.3,35.0,False,70
+zipify,Zipify,Target,Kitchen & Dining,Kitchen Storage,1.0,NO FIT,1,False,43.0,66.0,27.0,38.0,0.0,38.0,34.3,31.5,False,29
+greenwarrior,Green warrior,Not on our lists,Home Improvement & Decor,Garden Care,1.0,No Amazon data,1,False,42.0,36.0,,90.0,0.0,36.0,34.2,46.0,False,35
+moonlitdreams,Moonlitdreams,Target,Home Improvement & Decor,Lighting,30.0,NO FIT,1,False,42.0,40.0,17.0,65.0,0.0,49.0,34.2,30.7,False,28
+pencil,Pencil,Target,Home Appliances,Cooking & Beverage Appliances,0.0,NO FIT,1,False,25.0,40.0,22.0,60.0,26.0,25.0,34.2,35.0,False,47
+selvelgivingshapetolife,SELVEL Giving shape to life!,Target,Kitchen & Dining,Tableware & Drinkware,12.0,NO FIT,1,False,62.0,33.0,44.0,43.0,0.0,40.0,34.1,38.1,False,43
+digismart,Digismart,Target,Home Appliances,Home Appliances,10.0,NO FIT,2,False,40.0,24.0,11.0,32.0,59.0,54.0,34.0,40.2,False,71
+oslen,Oslen,Target,Home Improvement & Decor,Bathroom,8.0,NO FIT,1,False,59.0,46.0,27.0,25.0,0.0,34.0,34.0,26.0,False,25
+sadhnaco,Sadhna.co,Not on our lists,Home Improvement & Decor,Pooja,4.0,NO FIT,1,False,42.0,63.0,20.0,51.0,0.0,44.0,33.9,34.3,False,42
+ilife,ILIFE,Established,Home Appliances,Home Appliances,50.0,NO FIT,2,False,45.0,72.0,38.0,8.0,0.0,21.0,33.8,31.5,False,72
+docat,Docat,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",15.0,NO FIT,0,False,53.0,38.0,58.0,31.0,0.0,39.0,33.8,33.5,False,37
+urbangardens,Urban Gardens,Not on our lists,Home Improvement & Decor,Garden Care,0.0,NO FIT,1,False,46.0,33.0,45.0,52.0,0.0,25.0,33.8,33.7,False,36
+aloxe,ALOXE,Target,Home Improvement & Decor,Home Improvement & Decor,18.0,NO FIT,1,False,43.0,50.0,30.0,28.0,0.0,35.0,33.7,28.5,False,62
+heartily,Heartily,Target,Home Improvement & Decor,Pooja,4.0,NO FIT,2,False,66.0,31.0,78.0,14.0,0.0,30.0,33.7,37.4,False,43
+weavinghomes,Weaving Homes,Target,Kitchen & Dining,Tableware & Drinkware,1.0,NO FIT,2,False,37.0,38.0,37.0,31.0,0.0,73.0,33.6,36.1,False,44
+aquadpure,AQUA D PURE,Not on our lists,Home Appliances,Home Appliances,41.0,NO FIT,0,False,51.0,56.0,38.0,4.0,0.0,27.0,33.5,30.5,False,73
+shahfragrance,Shah Fragrance,Target,Home Improvement & Decor,Pooja,0.0,NO FIT,2,False,44.0,23.0,60.0,52.0,0.0,38.0,33.4,38.3,False,44
+puravlights,Purav Lights,Target,Furnishings,"Curtains, Rugs & Covers",4.0,NO FIT,3,False,71.0,70.0,16.0,14.0,0.0,29.0,33.3,34.4,False,28
+spiderjuice,Spiderjuice,Target,Kitchen & Dining,Kitchen Tools,1.0,NO FIT,3,False,50.0,76.0,20.0,20.0,0.0,47.0,33.1,35.6,False,29
+incensehubco,Incense Hub Co,Target,Home Improvement & Decor,Pooja,0.0,NO FIT,1,False,30.0,66.0,12.0,75.0,0.0,32.0,33.0,35.3,False,45
+urbanchef,Urban Chef,Target,Home Appliances,Cooking & Beverage Appliances,3.0,NO FIT,0,False,30.0,54.0,10.0,25.0,19.0,51.0,33.0,32.8,False,48
+emma,Emma,Not on our lists,Furnishings,Bedding,18.0,NO FIT,1,False,17.0,43.0,21.0,77.0,0.0,23.0,32.9,30.1,False,54
+zulaxy,Zulaxy,Target,Home Improvement & Decor,Home Improvement & Decor,22.0,NO FIT,1,False,36.0,49.0,11.0,21.0,64.0,33.0,32.9,39.0,False,63
+homeleedekor,Homelee Dekor,Target,Home Improvement & Decor,Bathroom,0.0,NO FIT,1,False,39.0,18.0,25.0,22.0,59.0,44.0,32.9,39.6,False,26
+smarttex,SMARTTEX,Target,Home Improvement & Decor,Home Improvement & Decor,11.0,NO FIT,1,False,41.0,54.0,9.0,37.0,0.0,39.0,32.7,29.1,False,64
+laverne,La Verne,Target,Furnishings,Bedding,4.0,NO FIT,1,False,32.0,81.0,18.0,12.0,0.0,37.0,32.7,29.9,False,55
+blluex,Blluex,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",3.0,NO FIT,1,False,48.0,61.0,27.0,34.0,0.0,43.0,32.6,32.8,False,38
+vareesha,VarEesha,Target,Kitchen & Dining,Kitchen Storage,0.0,NO FIT,2,False,21.0,31.0,9.0,85.0,0.0,56.0,32.6,33.6,False,30
+tomuncle,Tom Uncle,Target,Home Improvement & Decor,Pooja,1.0,NO FIT,1,False,23.0,95.0,4.0,11.0,23.0,45.0,32.6,31.0,False,46
+flyloons,Flyloons,Target,Furnishings,"Curtains, Rugs & Covers",2.0,NO FIT,1,False,34.0,32.0,8.0,10.0,70.0,43.0,32.6,38.9,False,29
+servewell,Servewell,Target,Kitchen & Dining,Tableware & Drinkware,0.0,NO FIT,1,False,30.0,45.0,20.0,77.0,0.0,39.0,32.5,35.0,False,45
+beloxy,Beloxy,Target,Kitchen & Dining,Kitchen Tools,1.0,NO FIT,0,False,23.0,27.0,8.0,36.0,58.0,33.0,32.5,33.1,False,30
+misamoenterprise,Misamo Enterprise,Not on our lists,Kitchen & Dining,Kitchen Tools,16.0,NO FIT,1,False,68.0,48.0,37.0,22.0,0.0,34.0,32.3,30.4,False,31
+aazeem,Aazeem,Target,Furnishings,"Curtains, Rugs & Covers",3.0,NO FIT,2,False,70.0,66.0,13.0,9.0,0.0,35.0,32.3,36.1,False,30
+rilion,Rilion,Target,Kitchen & Dining,Kitchen Storage,3.0,NO FIT,2,False,57.0,39.0,80.0,7.0,0.0,17.0,32.3,35.4,False,31
+wellgiver,WELLGIVER,Target,Furnishings,Bedding,13.0,NO FIT,1,False,21.0,51.0,27.0,50.0,0.0,29.0,32.2,30.3,False,56
+kitchantique,KitchAntique,Not on our lists,Kitchen & Dining,Tableware & Drinkware,1.0,NO FIT,1,False,43.0,49.0,51.0,30.0,0.0,35.0,32.2,30.8,False,46
+morivahomes,MorivaHomes,Target,Home Improvement & Decor,Bathroom,2.0,NO FIT,1,False,45.0,28.0,16.0,27.0,57.0,30.0,32.2,37.9,False,27
+daurban,Da Urban,Target,Home Improvement & Decor,Furniture,88.0,NO FIT,0,False,78.0,35.0,25.0,16.0,0.0,22.0,31.9,31.3,False,28
+xoiped,Xoiped,Target,Furnishings,"Curtains, Rugs & Covers",2.0,NO FIT,1,False,15.0,69.0,29.0,31.0,0.0,47.0,31.8,30.4,False,31
+crockwitty,Crockwitty,Target,Kitchen & Dining,Kitchen Storage,0.0,NO FIT,1,False,15.0,59.0,9.0,58.0,0.0,54.0,31.7,30.7,False,32
+dukaan,DUKAAN,Not on our lists,Home Improvement & Decor,Cleaning Tools,1.0,NO FIT,2,False,30.0,40.0,65.0,41.0,0.0,30.0,31.7,35.9,False,25
+hallstatt,Hallstatt,Target,Home Improvement & Decor,Cleaning Tools,16.0,NO FIT,1,False,52.0,45.0,39.0,31.0,0.0,38.0,31.6,32.8,False,26
+sjorganics,S.J ORGANICS,Not on our lists,Home Improvement & Decor,Garden Care,3.0,NO FIT,2,False,41.0,71.0,5.0,10.0,0.0,61.0,31.6,26.6,False,37
+gostore,GO STORE,Not on our lists,Kitchen & Dining,Kitchen Tools,4.0,NO FIT,0,False,54.0,54.0,43.0,23.0,0.0,29.0,31.5,31.0,False,32
+sunbird,SUNBIRD,Not on our lists,Home Improvement & Decor,Home Decor,3.0,NO FIT,1,False,48.0,60.0,40.0,16.0,0.0,29.0,31.5,33.4,False,65
+luteti,Luteti,Target,Furnishings,Bedding,0.0,NO FIT,1,False,17.0,24.0,5.0,59.0,31.0,53.0,31.4,31.9,False,57
+volturi,Volturi,Target,Kitchen & Dining,Kitchen Storage,10.0,NO FIT,1,False,50.0,43.0,41.0,29.0,0.0,31.0,31.4,31.1,False,33
+thehomestyle,The Home Style,Target,Furnishings,Bedding,16.0,NO FIT,2,False,58.0,18.0,22.0,22.0,0.0,53.0,31.4,30.0,False,57
+estailo,ESTAILO,Not on our lists,Home Improvement & Decor,Pooja,0.0,NO FIT,2,False,23.0,95.0,4.0,49.0,0.0,32.0,31.4,29.3,False,47
+siridecore,SIRI DECORE,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,0.0,NO FIT,1,False,15.0,45.0,36.0,73.0,0.0,34.0,31.3,33.8,False,65
+ella,ELLA,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,3.0,NO FIT,2,False,74.0,76.0,12.0,16.0,0.0,25.0,31.2,33.4,False,66
+pranayskleanup,Pranay's Kleanup,Target,Home Improvement & Decor,Cleaning Tools,0.0,NO FIT,0,False,22.0,37.0,4.0,17.0,42.0,59.0,31.1,31.7,False,27
+erraihomes,Errai Homes,Target,Kitchen & Dining,Tableware & Drinkware,0.0,NO FIT,2,False,24.0,66.0,25.0,31.0,0.0,55.0,31.1,32.0,False,47
+hindwaresmartappliances,HINDWARE SMART APPLIANCES,Not on our lists,Home Appliances,Home Appliances,13.0,NO FIT,2,False,47.0,19.0,15.0,35.0,0.0,50.0,30.8,32.6,False,74
+mrmop,Mr Mop,Target,Home Improvement & Decor,Cleaning Tools,0.0,NO FIT,0,False,17.0,36.0,12.0,21.0,33.0,65.0,30.7,32.7,False,28
+udyanika,Udyanika,Not on our lists,Home Improvement & Decor,Garden Care,2.0,NO FIT,1,False,26.0,54.0,64.0,3.0,0.0,37.0,30.6,27.0,False,38
+uninox,Uninox,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",0.0,NO FIT,0,False,22.0,80.0,48.0,12.0,0.0,37.0,30.5,32.0,False,39
+btag,Btag,Target,Home Improvement & Decor,Home Improvement & Decor,10.0,NO FIT,0,False,58.0,45.0,5.0,5.0,22.0,48.0,30.4,29.4,False,67
+navarasacookware,Navarasa Cookware,Target,Home Appliances,Cooking & Beverage Appliances,0.0,NO FIT,0,False,28.0,35.0,25.0,41.0,0.0,29.0,30.2,27.4,False,49
+aquench,Aquench,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",1.0,NO FIT,0,False,29.0,70.0,51.0,15.0,0.0,31.0,30.2,31.5,False,40
+decorum,Decorum,Target,Furnishings,Bedding,11.0,NO FIT,0,False,58.0,52.0,7.0,10.0,0.0,40.0,30.2,22.6,False,59
+golwyn,Golwyn,Target,Kitchen & Dining,Kitchen Storage,13.0,NO FIT,2,False,58.0,25.0,51.0,32.0,0.0,19.0,29.9,31.8,False,34
+shreejicreations,Shreeji Creations,Target,Home Improvement & Decor,Pooja,13.0,NO FIT,1,False,25.0,95.0,11.0,19.0,0.0,45.0,29.9,27.1,False,48
+headway,Headway,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",0.0,NO FIT,1,False,33.0,38.0,14.0,54.0,18.0,28.0,29.8,33.4,False,41
+nirlon,Nirlon,Target,Kitchen & Dining,Cookware & Bakeware,0.0,NO FIT,1,False,42.0,30.0,14.0,29.0,0.0,63.0,29.7,33.4,False,34
+zolmix,ZOLMIX,Target,Home Improvement & Decor,Laundry & Wardrobe,17.0,NO FIT,1,False,26.0,58.0,24.0,33.0,0.0,37.0,29.5,31.2,False,29
+kian,Kian,Target,Home Improvement & Decor,Home Improvement & Decor,1.0,NO FIT,1,False,12.0,60.0,58.0,6.0,0.0,26.0,29.5,26.0,False,68
+starq,STARQ,Target,Home Improvement & Decor,"Hardware, Tools & Electricals",31.0,NO FIT,1,False,11.0,33.0,28.0,47.0,0.0,45.0,29.4,27.1,False,52
+kaameribazaar,Kaameri Bazaar,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,1.0,NO FIT,1,False,18.0,27.0,35.0,59.0,0.0,53.0,29.4,30.5,False,69
+asianplastoware,Asian Plastoware,Target,Kitchen & Dining,Tableware & Drinkware,0.0,NO FIT,1,False,25.0,37.0,8.0,50.0,25.0,34.0,29.4,29.7,False,48
+greetwood,Greetwood,Target,Kitchen & Dining,Kitchen Storage,0.0,NO FIT,2,False,28.0,12.0,46.0,47.0,0.0,48.0,29.3,32.2,False,35
+rushwak,Rushwak,Target,Home Improvement & Decor,Cleaning Tools,9.0,NO FIT,1,False,54.0,49.0,11.0,28.0,0.0,48.0,29.2,28.9,False,29
+shreedelight,Shree Delight,Target,Kitchen & Dining,Kitchen Storage,0.0,NO FIT,1,False,25.0,98.0,10.0,18.0,0.0,29.0,29.2,28.4,False,36
+misrek,Misrek,Target,Kitchen & Dining,Cookware & Bakeware,0.0,NO FIT,1,False,30.0,38.0,80.0,14.0,0.0,12.0,29.1,28.6,False,35
+innowin,INNOWIN,Target,Home Improvement & Decor,Furniture,33.0,NO FIT,1,False,25.0,27.0,31.0,57.0,0.0,21.0,29.0,24.7,False,29
+wolpin,wolpin,Not on our lists,Home Improvement & Decor,Home Decor,4.0,NO FIT,1,False,63.0,7.0,45.0,20.0,0.0,43.0,28.9,32.1,False,66
+stuthiarts,Stuthi Arts,Not on our lists,Home Improvement & Decor,Home Decor,2.0,NO FIT,1,False,32.0,53.0,11.0,46.0,0.0,35.0,28.8,29.1,False,67
+jentoka,JENTOKA,Not on our lists,Home Improvement & Decor,Home Decor,4.0,NO FIT,0,False,24.0,75.0,28.0,21.0,0.0,27.0,28.6,27.6,False,68
+hmcity,Hmcity,Not on our lists,Home Improvement & Decor,Home Improvement & Decor,3.0,NO FIT,1,False,13.0,98.0,7.0,29.0,0.0,28.0,28.6,26.5,False,70
+ulom,ULOM,Not on our lists,Furnishings,Bedding,5.0,NO FIT,0,False,48.0,35.0,22.0,15.0,0.0,37.0,28.6,22.0,False,60
+crocodile,CROCODILE,Not on our lists,Home Improvement & Decor,"Hardware, Tools & Electricals",5.0,NO FIT,0,False,37.0,47.0,25.0,7.0,0.0,44.0,28.5,26.8,False,53
+soul,Soul,Target,Home Improvement & Decor,Home Decor,0.0,NO FIT,0,False,25.0,55.0,45.0,21.0,0.0,27.0,28.2,29.2,False,69
+fashionstring,Fashion String,Target,Furnishings,"Curtains, Rugs & Covers",3.0,NO FIT,2,False,54.0,50.0,16.0,12.0,0.0,36.0,28.1,26.8,False,32
+konvioneer,KONVIO NEER,Target,Home Appliances,Home Appliances,18.0,NO FIT,0,False,22.0,54.0,18.0,16.0,0.0,35.0,27.7,22.0,False,75
+kinsco,Kinsco,Target,Home Appliances,Home Appliances,24.0,NO FIT,0,False,51.0,60.0,14.0,4.0,0.0,15.0,27.3,24.2,False,76
+mprow,MPROW,Target,Home Improvement & Decor,Home Decor,1.0,NO FIT,0,False,26.0,36.0,4.0,10.0,48.0,36.0,27.1,26.7,False,70
+bissell,BISSELL,Established,Home Appliances,Home Appliances,20.0,NO FIT,1,False,29.0,27.0,18.0,38.0,0.0,34.0,26.8,23.4,False,77
+antson,Antson,Target,Home Improvement & Decor,Garden Care,0.0,NO FIT,1,False,18.0,33.0,3.0,33.0,44.0,28.0,26.3,28.8,False,39
+qlect,QLECT,Not on our lists,Home Appliances,Home Appliances,25.0,NO FIT,1,False,27.0,32.0,11.0,10.0,0.0,55.0,25.8,20.9,False,78
+lightflame,Lightflame,Target,Home Appliances,Cooking & Beverage Appliances,0.0,NO FIT,0,False,30.0,61.0,2.0,21.0,0.0,19.0,25.2,22.9,False,50
+nanobot,Nanobot,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",0.0,NO FIT,1,False,30.0,41.0,13.0,53.0,0.0,24.0,24.9,28.2,False,42
+artzfolio,ArtzFolio,Not on our lists,Home Improvement & Decor,Home Decor,2.0,NO FIT,0,False,57.0,34.0,4.0,18.0,0.0,38.0,24.5,28.9,False,71
+nelconindustries,Nelcon Industries,Target,Kitchen & Dining,"Bottles, Flasks & Lunch Boxes",0.0,NO FIT,0,False,23.0,77.0,19.0,17.0,0.0,19.0,23.9,25.8,False,43
+thermador,Thermador,Target,Home Appliances,Cooking & Beverage Appliances,0.0,NO FIT,0,False,24.0,29.0,7.0,9.0,32.0,41.0,22.5,24.4,False,51
+morovik,Morovik,Target,Home Appliances,Home Appliances,1.0,NO FIT,0,False,10.0,29.0,5.0,10.0,50.0,44.0,21.9,24.6,False,79
+figment,Figment,Target,Home Improvement & Decor,Home Improvement & Decor,0.0,NO FIT,0,False,10.0,34.0,6.0,16.0,35.0,36.0,21.8,20.4,False,71
+kinis,Kinis,Target,Home Improvement & Decor,Lighting,1.0,NO FIT,1,False,31.0,23.0,7.0,32.0,0.0,41.0,21.5,23.9,False,29
+mccoy,McCoy,Target,Home Appliances,Home Appliances,0.0,NO FIT,0,False,26.0,11.0,4.0,28.0,20.0,34.0,20.5,24.0,False,80
+darkpyro,Darkpyro,Target,Kitchen & Dining,Kitchen Tools,1.0,NO FIT,1,False,37.0,19.0,28.0,24.0,0.0,23.0,20.5,21.4,False,33
+crae,CRAE,Target,Home Improvement & Decor,Lighting,0.0,NO FIT,0,False,22.0,38.0,29.0,10.0,0.0,19.0,19.0,19.0,False,30
