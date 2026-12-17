@@ -22,7 +22,9 @@
   "hoover": "frootle",
   "thermos": "frootle",
   "mytrident": "trident",
-  "larah": "borosil"
+  "larah": "borosil",
+  "miltonprocook": "milton",
+  "spotzerobymilton": "milton"
  },
  "names": {
   "welspun": "Welspun (incl. Spaces)",
@@ -31,6 +33,6 @@
   "frootle": "Frootle (Ecovacs, Coway, Instant Pot, Nutricook, Kuvings, Tineco, Levoit, Cosori, Hoover, Thermos)",
   "trident": "Trident (incl. myTrident)",
   "borosil": "Borosil (incl. Larah)",
-  "milton": "Milton by Hamilton"
+  "milton": "Milton by Hamilton (incl. Pro cook, Spotzero)"
  }
 }
