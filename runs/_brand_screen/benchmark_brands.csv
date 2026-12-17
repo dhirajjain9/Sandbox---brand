@@ -16,11 +16,10 @@ A02,Benchmark,Furnishings,,Bedding,Wakefit,Established,NO FIT,3,529.0,5.0,Top 10
 A37,Benchmark,Furnishings,,Bedding,haus & kinder,Established,NO FIT,3,48.0,33.0,Added by user (16 Dec)
 A23,Benchmark,Furnishings,,"Curtains, Rugs & Covers",Story @ Home,Target,NO FIT,3,109.0,21.0,Top in category
 A41,Benchmark,Home Improvement & Decor,Consumables & Cleaning,Cleaning Tools,Scotch-Brite,Established,FIT,4,75.0,139.0,Added by user (17 Dec): benchmark for Consumables & Cleaning
+A08,Benchmark,Home Improvement & Decor,Furniture & Home Storage,Home Storage,Nilkamal,Established,NO FIT,2,155.0,0.0,Top in category
 A25,Benchmark,Home Improvement & Decor,Garden & Plants,Garden Care,UGAOO,Established,NO FIT,3,63.0,48.0,Top in category
 A19,Benchmark,Home Improvement & Decor,"Hardware, Laundry & Bathroom",Bathroom,Plantex,Established,FIT,4,209.0,1.0,Top in category
 A10,Benchmark,Home Improvement & Decor,"Home Decor, Pooja, Lighting & Festive",Lighting,DesiDiya,Target,NO FIT,4,174.0,131.0,Top in category
-A20,Pending,Home Improvement & Decor,Furniture & Home Storage,Furniture,Green Soul,Established,NO FIT,2,148.0,0.0,Top in category
-A08,Pending,Home Improvement & Decor,Furniture & Home Storage,Home Storage,Nilkamal,Established,NO FIT,2,155.0,0.0,Top in category
 A12,Backup,Home Appliances,,Air & Water Purification,Aquaguard,Established,NO FIT,2,525.0,0.0,Top 10 overall
 A30,Backup,Home Appliances,,Cooking & Beverage Appliances,Lifelong,Established,NO FIT,3,232.0,227.0,Added by user
 A33,Backup,Home Appliances,,Cooking & Beverage Appliances,EDT,Not on our lists,NO FIT,1,18.0,0.0,Added by user
@@ -30,6 +29,7 @@ A15,Backup,Home Appliances,,Large Kitchen Appliances,Faber,Established,NO FIT,2,
 A29,Backup,Furnishings,,Bath & Table Linen,Welspun (incl. Spaces),Established,NO FIT,1,10.0,47.0,Top in category
 A17,Backup,Home Improvement & Decor,Consumables & Cleaning,Cleaning Tools,Gala,Established,NO FIT,4,39.0,190.0,Top in category
 A16,Backup,Home Improvement & Decor,Consumables & Cleaning,Household Consumables & Waste,Origami,Established,FIT,5,43.0,222.0,Top in category
+A20,Backup,Home Improvement & Decor,Furniture & Home Storage,Furniture,Green Soul,Established,NO FIT,2,148.0,0.0,Top in category
 A22,Backup,Home Improvement & Decor,"Hardware, Laundry & Bathroom",Laundry & Wardrobe,Homestrap,Target,NO FIT,3,67.0,54.0,Top in category
 A24,Backup,Home Improvement & Decor,"Home Decor, Pooja, Lighting & Festive","Festive, Party & Gifting",Party Propz,Established,NO FIT,2,15.0,91.0,Top in category
 A28,Backup,Home Improvement & Decor,"Home Decor, Pooja, Lighting & Festive",Home Decor,Aura Decor,Target,NO FIT,3,7.0,52.0,Top in category
