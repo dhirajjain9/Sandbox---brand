@@ -31,12 +31,11 @@ def build():
     role = {grp.get(k, k): rl for k, rl in zip(a.key, a.role)}
     bench_keys = {grp.get(k, k) for k in a[a.role == "Benchmark"].key}
     bar = float(v[v.index.isin(bench_keys)].proposed_score.quantile(.25))
-    # category bar (user, 17 Dec): the same standard expressed as a rank in the brand's own peer group.
-    # P = 25th percentile of the benchmarks' peer percentiles (~top 10%); bar = that quantile of the peer group's scores.
-    sv = v[v.proposed_score.notna()]
-    pct = sv.groupby("peer_group").proposed_score.rank(pct=True)
-    P = float(pct[sv.index.isin(bench_keys)].quantile(.25))
-    cbar = sv.groupby("peer_group").proposed_score.quantile(P)
+    # super-category bar (user, 17 Dec: 'it should be at a super category level vs overall'):
+    # bar = 25th-percentile score of that super-category's own benchmark brands (4-7 each).
+    bsc = r.set_index("key").super_category
+    bv = v[v.index.isin(bench_keys)]
+    sbar = bv.proposed_score.groupby(bsc.reindex(bv.index)).quantile(.25)
 
     # quick-commerce weight per category (same rule as the proposal)
     am = r[(r.amazon_lakh_month > 0) & r.super_category.notna()]
@@ -70,9 +69,9 @@ def build():
         d[f"New: {p}"] = vv[f"pillar_{p}"].values
     d["New: qcom weight"] = r.category.map(qw).round(2).where(vv.proposed_score.notna().values).values
     d["New: score"] = vv.proposed_score.round(1).values
-    d["New: category bar"] = vv.peer_group.map(cbar).round(1).where(vv.proposed_score.notna()).values
+    d["New: super-category bar"] = r.super_category.map(sbar).round(1).where(vv.proposed_score.notna().values).values
     d["New: benchmark-class (score >= bar)"] = np.where(vv.proposed_score.isna(), "",
-                                                        np.where(vv.proposed_score.values >= d["New: category bar"].values, "Yes", "No"))
+                                                        np.where(vv.proposed_score.values >= d["New: super-category bar"].values, "Yes", "No"))
     d["New: above flat bar (reference)"] = np.where(vv.proposed_score.isna(), "", np.where(vv.proposed_score >= bar, "Yes", "No"))
     d["New: rank in peer group"] = vv.rank_in_peer_group.values
     d["New: top % of peers"] = (vv.rank_in_peer_group / vv.peer_group.map(peer_n)).round(3).values
@@ -102,7 +101,7 @@ def build():
                      "Qcom share used for weight (scored brands)": round(float(qs.get(c.category, np.nan)), 3) if c.category in qs else None,
                      "Qcom weight in new model": round(float(qw.get(c.category, np.nan)), 2) if c.category in qw else None,
                      "Peer group used": b["Peer group (new model)"].mode().iat[0] if len(b) else "",
-                     "New: category bar": float(cbar.get(b["Peer group (new model)"].mode().iat[0])) if len(b) else None,
+                     "New: super-category bar": round(float(sbar.get(c.super_category, np.nan)), 1),
                      "Brands scored": len(b),
                      "Old: FIT brands": int((b["Old: verdict"] == "FIT").sum()),
                      "New: benchmark-class brands": int((b["New: benchmark-class (score >= bar)"] == "Yes").sum()),
@@ -113,7 +112,7 @@ def build():
     S = pd.crosstab(sc["Tag"], sc["Old vs new"], margins=True, margins_name="All")
 
     bm = d[d["Benchmark role"] == "Benchmark"].sort_values("New: score", ascending=False)
-    return d, C, S, bm, bar, P
+    return d, C, S, bm, bar, sbar
 
 
 HEAD = PatternFill("solid", fgColor="1F3A5F")
@@ -161,7 +160,7 @@ def sheet(ws, df, widths=None, index=False):
 
 
 def write():
-    d, C, S, bm, bar, P = build()
+    d, C, S, bm, bar, sbar = build()
     wb = Workbook()
     ws = wb.active
     ws.title = "Read me"
@@ -186,8 +185,8 @@ def write():
         ("Six pillars from 25 inputs every brand has. Each input = the brand's percentile among its peers (tree category if it has 25+ brands, else super-category); 50 = median brand.", False),
         ("Hero strength 2a, 2b, 4a, 4b | Momentum 3a, 3b, 3d, 4c, 6a | Customer 9a, 9c | Price discipline 10a, 10e, 11a | Quick commerce 7a, 7b, 7c, 7d, 8b, 8c (0 if not on quick commerce) | Breadth 12a, 12b, 12c, 12e, 13a.", False),
         ("Score = average of the pillars, quick commerce weighted by its category's quick-commerce share / median category share (14%), kept between 0.25 and 1.5.", False),
-        (f"Bar is set per category (user, 17 Dec): three in four benchmark brands rank in the top {100 - P * 100:.0f}% of their own peer group, so a brand is benchmark-class when it is in the top {100 - P * 100:.0f}% of its peer group. 'New: category bar' = the score that takes in that peer group (about 59 to 66).", False),
-        (f"For reference, 'New: above flat bar' uses one bar of {bar:.1f} for all categories (the 25th-percentile benchmark score). The 'Old vs new' column and the summary use the category bar.", False),
+        ("Bar is set per super-category (user, 17 Dec): the 25th-percentile score of that super-category's own benchmark brands, so three in four of its benchmarks clear it. " + ", ".join(f"{k} {x:.1f}" for k, x in sbar.items()) + ". Benchmark-class = score at or above the brand's super-category bar.", False),
+        (f"For reference, 'New: above flat bar' uses one bar of {bar:.1f} for all categories (the 25th-percentile benchmark score). The 'Old vs new' column and the summary use the super-category bar.", False),
         ("Size-neutral score (variant C) = the same without the count inputs 2a, 2b, 7d, 8c, 12e, for comparison.", False),
         ("Brands with no Amazon home sales are not scored in the new model (shown blank).", False),
         ("", False),
@@ -214,7 +213,7 @@ def write():
             w.conditional_formatting.add(f"{j}2:{j}{n}", CellIsRule(operator="greaterThanOrEqual", formula=["60"], fill=GREEN))
             w.conditional_formatting.add(f"{j}2:{j}{n}", CellIsRule(operator="lessThan", formula=["60"], fill=RED))
         sj = get_column_letter(cols.index("New: score") + 1)
-        cj = get_column_letter(cols.index("New: category bar") + 1)
+        cj = get_column_letter(cols.index("New: super-category bar") + 1)
         w.conditional_formatting.add(f"{sj}2:{sj}{n}", FormulaRule(formula=[f'AND(ISNUMBER({sj}2),{sj}2>={cj}2)'], fill=GREEN))
     w = wb.create_sheet("Categories")
     sheet(w, C, {"Category": 30, "Benchmark brand(s)": 40, "Peer group used": 28})
