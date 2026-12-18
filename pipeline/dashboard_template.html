@@ -238,6 +238,7 @@ tr.rdet td { background: var(--bg-alt); font-size: 13px; }
 .sflow b { display: block; font-size: 18px; margin: 4px 0 6px; }
 .sflow p { margin: 0; font-size: 13px; color: var(--ink-2); }
 .grp td { background: var(--bg-alt); font-weight: 600; font-size: 13px; }
+.tot td { border-top: 2px solid var(--ink-2); background: var(--bg-alt); }
 @media (max-width: 900px) { .sflow { grid-template-columns: 1fr 1fr; } .sflow > div::after { display: none; } }
 .ovstep { display: flex; flex-direction: column; gap: 6px; background: var(--tile); border-radius: 18px; padding: 20px; color: inherit; text-decoration: none; border: 2px solid transparent; }
 .ovstep:hover { border-color: var(--line); }
@@ -517,6 +518,7 @@ tr.bdet > td, .freeze tbody tr.bdet > td:first-child { position: static; backgro
 .bd-bar u { position: absolute; left: 60%; top: -3px; bottom: -3px; width: 2px; background: var(--ink); text-decoration: none; }
 .bd-in { display: grid; grid-template-columns: 1fr auto 64px; gap: 3px 10px; align-items: center; font-size: 12.5px; padding: 4px 0; border-top: 1px solid var(--hair); }
 .bd-in .lb { cursor: help; } .bd-in .vl { font-variant-numeric: tabular-nums; text-align: right; color: var(--ink); }
+.bd-in.nm4 { grid-template-columns: 1fr auto 56px 62px; }
 .bd-in .mb { height: 6px; background: var(--hair); border-radius: 3px; position: relative; }
 .bd-in .mb i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; background: var(--bad); } .bd-in .mb i.ok { background: var(--good); }
 .bd-miss { order: 9; color: var(--ink-3); font-size: 12px; line-height: 1.4; padding: 4px 0; border-top: 1px solid var(--hair); } .bd-miss .lb { cursor: help; text-decoration: underline dotted var(--ink-3); text-underline-offset: 2px; }
@@ -1955,12 +1957,118 @@ async function benchmarks() {
 let NMJ = null;
 const nmfil = { q: "", sup: "", cat: "", tag: "", above: "", move: "", sort: "score", n: 150 };
 const NMSHORT = ["Hero", "Momentum", "Customer", "Price", "Quick comm.", "Breadth"];
+const NMEX = { "Hero strength": "Does the brand have proven winners? Hero families that sell 300+ a month with 500+ ratings, how many are growing fast, how long its heroes stay in the top 100 and how established they are.",
+  "Momentum": "Is the brand growing faster than its peers? Order growth of its heroes, their rank trend, new families taking off, revenue growth and branded search growth.",
+  "Customer": "Do customers like it? Share of 1-2 star ratings on its heroes and its average rating, against category peers.",
+  "Price discipline": "Can it hold price? How deep and how often it discounts, and its price position against the category.",
+  "Quick commerce": "Does it sell on Blinkit, Zepto and Instamart? Platforms, dark-store reach, share of shelf, sales, search rank and sell-through. Weighted by how much of the category sells on quick commerce.",
+  "Breadth & defensibility": "Is the business spread and hard to copy? Spread across products and channels, new launches and how few look-alike listings undercut its heroes." };
 const NMIN = { "Hero strength": "2a hero families, 2b fast-growing heroes, 4a months in top 100, 4b hero age",
   "Momentum": "3a hero order growth, 3b sales-rank change, 3d share launched in 12 months, 4c growth vs category, 6a branded search trend",
   "Customer": "9a 1-2 star share, 9c rating vs category",
   "Price discipline": "10a discount vs list price, 10e quick-commerce discount, 11a price vs sub-category",
   "Quick commerce": "7a platforms, 7b dark-store listing, 7c in-stock, 7d products per platform, 8b search rank, 8c category share (0 if not on quick commerce)",
   "Breadth & defensibility": "12a top listing share, 12b top 3 share, 12c largest channel share, 12e new launches in 90 days, 13a look-alikes" };
+function nmShareNew(pillar, qw) { const n = NMJ.inputs.filter(x => x.pillar === pillar).length, W = 5 + (qw == null ? 1 : qw); return (pillar === "Quick commerce" ? (qw == null ? 1 : qw) : 1) / W / n; }
+function nmBottomUp() {
+  const P = NMJ.pillars, IN = NMJ.inputs, OC = NMJ.old_checks.map(c => c.name);
+  const pc = v => (v * 100).toFixed(1) + "%";
+  const oldTxt = o => o.length ? o.map(x => `${esc(x.check)} <b>${pc(x.share)}</b>`).join("<br>") : '<span class="fine">not in old model</span>';
+  const hb = (v, mx, cls) => `<span class="mb" style="display:inline-block;width:90px;vertical-align:middle"><i class="${cls || ""}" style="width:${Math.min(100, v / mx * 100)}%"></i></span>`;
+  const rows = P.map(p => { const L = IN.filter(x => x.pillar === p), sh = nmShareNew(p, 1);
+    return `<tr class="grp"><td colspan="5"><b>${esc(p)}</b> <span class="fine">· pillar = ${pc(1 / 6)} of the score${p === "Quick commerce" ? " at weight 1.0 (4.8% at 0.25, 23.1% at 1.5); 0 if not on quick commerce" : ""} · ${L.length} inputs</span></td></tr>` +
+      L.map(x => `<tr><td><span class="lb" title="${esc(x.explain)}">${esc(x.label)}</span> <span class="fine">${esc(x.id)}</span></td><td class="small">${esc(x.module)}</td>
+        <td class="num"><b>${pc(sh)}</b></td><td class="small">${oldTxt(x.old)}</td>
+        <td class="small">${x.dir === "H" ? "Higher is better" : "Lower is better"}</td></tr>`).join(""); }).join("");
+  const drop = NMJ.dropped.map(x => `<tr><td><span class="lb">${esc(x.label)}</span> <span class="fine">${esc(x.id)}</span></td><td class="small">${esc(x.module)}</td><td class="num"><span class="fine">0% (${x.measured ? "note only" : "not measured"})</span></td><td class="small">${oldTxt(x.old)}</td><td class="small">${x.measured ? "Measured for some brands only, or it penalises scale: shown as a note, not scored" : "Never measured for the bulk screen: drops out of its old check too"}</td></tr>`).join("");
+  // composition: how much of each new pillar's inputs carried which old check
+  const comp = P.map(p => { const L = IN.filter(x => x.pillar === p);
+    return `<tr><td><b>${esc(p)}</b></td>${OC.map(c => { const v = L.reduce((a, x) => a + (x.old.find(o => o.check === c) || { share: 0 }).share, 0); return `<td class="num">${v ? pc(v) : '<span class="fine">—</span>'}</td>`; }).join("")}</tr>`; }).join("");
+  const oldTot = OC.map(c => { const v = IN.reduce((a, x) => a + (x.old.find(o => o.check === c) || { share: 0 }).share, 0); return `<td class="num"><b>${pc(v)}</b></td>`; }).join("");
+  return `<div class="tbl-wrap"><table><thead><tr><th>Input</th><th>Old module</th><th class="num">New: share of score</th><th>Old: check · share of that check</th><th>Better when / why dropped</th></tr></thead>
+    <tbody>${rows}<tr class="grp"><td colspan="5"><b>Old-model inputs the new score drops</b> <span class="fine">· kept as notes in the proposal</span></td></tr>${drop}</tbody></table></div>
+    <p class="eyebrow" style="margin-top:26px">Where the old checks went</p>
+    <div class="tbl-wrap"><table><thead><tr><th>New pillar ← old check</th>${OC.map(c => `<th class="num">${esc(c)}</th>`).join("")}</tr></thead>
+    <tbody>${comp}<tr><td><b>Old check weight kept in the new score</b></td>${oldTot}</tr></tbody></table></div>
+    <p class="fine" style="margin-top:10px">Each cell = the share of that old check carried by inputs now in that pillar. The last row is how much of each old check survives; the rest came from inputs the new score drops (ads, social, seller feedback, look-alikes not scored as such, and so on).</p>`;
+}
+async function nmDetail(tr, r) {
+  const D = await scLoad(), J = NMJ, P = J.pillars, IN = J.inputs, b = J.det[r.key];
+  const old = tr.nextElementSibling; if (old && old.classList.contains("bdet")) old.remove();
+  if (!b) return;
+  const qw = r.qw == null ? 1 : r.qw, W = 5 + qw;
+  const pt = (v, k) => v == null ? "—" : v.toFixed(k == null ? 1 : k);
+  const X = IN.map((x, i) => ({ ...x, v: b.v[i], p: b.nq && x.pillar === "Quick commerce" ? null : b.p[i] }));
+  const pw = p => (p === "Quick commerce" ? qw : 1) / W;
+  // per-pillar value and per-input share and points (pillar = mean of measured inputs)
+  const PV = {}, rowsAll = [];
+  P.forEach(p => { const L = X.filter(x => x.pillar === p), m = L.filter(x => x.p != null);
+    const val = p === "Quick commerce" && b.nq ? 0 : m.length ? m.reduce((a, x) => a + x.p, 0) / m.length : 0;
+    PV[p] = { val, n: L.length, m: m.length, w: pw(p), pts: val * pw(p) };
+    m.forEach(x => { x.sh = pw(p) / m.length; x.pts = x.p * x.sh; rowsAll.push(x); }); });
+  const score = P.reduce((a, p) => a + PV[p].pts, 0);
+  // old-model bottom-up from screen_detail (same maths as the #/scores panel)
+  const ob = D.brands[r.key] || { v: [] }, oval = Object.fromEntries(D.ids.map((id, i) => [id, ob.v[i]]));
+  const osc = t => { const v = oval[t.id]; if (v == null) return null; const x = t.dir === "H" ? (v - t.lo) / (t.hi - t.lo) : (t.hi - v) / (t.hi - t.lo); return Math.max(0, Math.min(100, x * 100)); };
+  const OT = D.tpl.map(t => ({ ...t, v: oval[t.id], s: osc(t) }));
+  const oshare = {}; // id -> [{check, share}] actual share among measured
+  D.checks.forEach(ck => { const ms = Object.keys(ck.w), mod = m => OT.filter(t => t.mid === m && t.s != null), avail = ms.filter(m => mod(m).length), cw = avail.reduce((x, m) => x + ck.w[m], 0);
+    avail.forEach(m => { const a = mod(m), w = a.reduce((x, t) => x + t.w, 0); a.forEach(t => (oshare[t.id] = oshare[t.id] || []).push({ check: ck.name, share: ck.w[m] / cw * t.w / w })); }); });
+  const OS = Object.fromEntries(OT.map(t => [t.id, t]));
+  const oc = J.old_checks.map((c, i) => ({ ...c, s: b.o[i], cov: b.oc[i] }));
+  const metN = oc.filter(c => c.s != null && c.s >= 60).length;
+  // verdict sentence
+  const strong = P.filter(p => PV[p].val >= 60), weak = P.filter(p => PV[p].val < 40);
+  const why = `<b class="${r.above === "Yes" ? "ok" : "no"}">${r.above === "Yes" ? "Above the bar." : "Below the bar."}</b> New score <b>${r.score.toFixed(1)}</b> against the ${esc(r.super)} bar of ${r.bar} (${r.above === "Yes" ? "+" : "−"}${Math.abs(r.score - r.bar).toFixed(1)}); rank ${r.rank} of ${r.peers} in ${esc(r.peer)}. `
+    + (strong.length ? `Strong on ${strong.map(esc).join(", ")}. ` : "") + (weak.length ? `Weak on ${weak.map(esc).join(", ")}. ` : "")
+    + `<br><span class="fine">Old model: <b>${esc(r.old_verdict)}</b>, ${metN} of 6 checks met${oc.filter(c => c.gate && c.s != null && c.s < 60).length ? ", fails the " + oc.filter(c => c.gate && c.s != null && c.s < 60).map(c => esc(c.name)).join(" and ") + " gate" : ""} → ${esc(String(r.move).replace("->", "→"))}.</span>`;
+  const nm = x => `${esc(x.label.toLowerCase())} (${scFmt(x.v, x.fmt)})`;
+  const cards = P.map(p => { const L = X.filter(x => x.pillar === p), v = PV[p], good = L.filter(x => x.p != null && x.p >= 60).sort((a, c) => c.p - a.p).slice(0, 2), bad = L.filter(x => x.p != null && x.p < 40).sort((a, c) => a.p - c.p).slice(0, 2);
+    const line = p === "Quick commerce" && b.nq ? `<b class="no">Not on quick commerce:</b> the pillar counts 0.`
+      : (good.length ? `<b class="ok">Working:</b> ${good.map(nm).join(", ")}. ` : `<b class="ok">Working:</b> nothing in the top 40% of peers. `) + (bad.length ? `<b class="no">Not working:</b> ${bad.map(nm).join(", ")}.` : `<b class="no">Not working:</b> nothing in the bottom 40%.`);
+    const rows = L.filter(x => x.p != null).map(x => `<div class="bd-in nm4"><span class="lb" data-ex="${esc(x.label + "\n" + x.explain + "\nThis brand: " + scFmt(x.v, x.fmt) + ", better than " + Math.round(x.p) + "% of its " + r.peers + " peers in " + r.peer + (x.dir === "L" ? " (lower is better)" : "") + ".\nCounts " + (x.sh * 100).toFixed(1) + "% of the score → " + x.pts.toFixed(1) + " points.")}">${esc(x.label)}</span><span class="vl">${scFmt(x.v, x.fmt)}</span><span class="mb" title="percentile ${Math.round(x.p)}"><i class="${x.p >= 60 ? "ok" : ""}" style="width:${Math.max(3, x.p)}%"></i></span><span class="vl fine">${Math.round(x.p)} · ${x.pts.toFixed(1)}pt</span></div>`).join("");
+    const miss = L.filter(x => x.p == null);
+    return `<div class="bd-card ${v.val >= 60 ? "pass" : v.val < 40 ? "fail" : ""}"><div class="bd-head"><span class="nm">${esc(p)}</span><span class="sc ${v.val >= 60 ? "ok" : "no"}">${Math.round(v.val)}</span></div>
+      <div class="bd-bar"><i class="${v.val >= 60 ? "ok" : ""}" style="width:${Math.max(2, v.val)}%"></i><u title="50 = median peer" style="left:50%"></u></div>
+      <p class="bd-line">${line}</p>
+      <p class="bd-trust ${v.m / v.n >= .7 ? "hi" : v.m / v.n >= .4 ? "md" : "lo"}"><span class="dot"></span>Weight ${(v.w * 100).toFixed(1)}% of the score${p === "Quick commerce" ? ` (category weight ${qw.toFixed(2)})` : ""} · adds <b>${v.pts.toFixed(1)}</b> points · ${v.m} of ${v.n} inputs measured</p>
+      <p class="bd-ex">${esc(NMEX[p] || "")}</p>
+      <div class="bd-mod">Input · value · percentile among peers · points</div>${rows}
+      ${miss.length && !(p === "Quick commerce" && b.nq) ? `<div class="bd-miss">Not measured (pillar averages the rest): ${miss.map(x => esc(x.label)).join(", ")}</div>` : ""}</div>`; }).join("");
+  const lost = rowsAll.filter(x => x.p < 50).map(x => ({ ...x, d: x.sh * (50 - x.p) })).sort((a, c) => c.d - a.d).slice(0, 5);
+  const gain = rowsAll.filter(x => x.p >= 50).map(x => ({ ...x, d: x.sh * (x.p - 50) })).sort((a, c) => c.d - a.d).slice(0, 5);
+  const li = (x, s) => `<li><b>${esc(x.label)}</b>: ${scFmt(x.v, x.fmt)} <span class="fine">(${esc(x.pillar)}, percentile ${Math.round(x.p)}, ${s}${x.d.toFixed(1)} pts vs a median peer)</span> — ${esc(x.explain)}</li>`;
+  // bottom-up table: new vs old for every input of this brand
+  const ids = new Set(IN.map(x => x.id));
+  const oldCell = id => { const t = OS[id], sh = oshare[id]; if (!t || t.s == null) return `<td class="num fine">—</td><td class="small fine">not measured</td>`;
+    return `<td class="num">${Math.round(t.s)}</td><td class="small">${sh.map(o => `${esc(o.check)} ${(o.share * 100).toFixed(0)}%`).join("<br>")}</td>`; };
+  const bu = P.map(p => `<tr class="grp"><td colspan="7"><b>${esc(p)}</b> <span class="fine">· pillar ${Math.round(PV[p].val)} × weight ${(PV[p].w * 100).toFixed(1)}% = <b>${PV[p].pts.toFixed(1)}</b> points</span></td></tr>` +
+      X.filter(x => x.pillar === p).map(x => `<tr><td>${esc(x.label)}</td><td class="num small">${scFmt(x.v, x.fmt)}</td><td class="num">${x.p == null ? '<span class="fine">—</span>' : Math.round(x.p)}</td><td class="num small">${x.sh ? (x.sh * 100).toFixed(1) + "%" : '<span class="fine">0%</span>'}</td><td class="num"><b>${x.pts != null && x.p != null ? x.pts.toFixed(1) : "—"}</b></td>${oldCell(x.id)}</tr>`).join("")).join("")
+    + `<tr class="grp"><td colspan="7"><b>Old-model inputs not in the new score</b> <span class="fine">· measured for this brand</span></td></tr>`
+    + OT.filter(t => !ids.has(t.id) && t.s != null).map(t => `<tr><td>${esc(t.label)}</td><td class="num small">${scFmt(t.v, t.fmt)}</td><td class="num fine">—</td><td class="num fine">0%</td><td class="num fine">—</td>${oldCell(t.id)}</tr>`).join("")
+    + `<tr class="tot"><td><b>Result</b></td><td></td><td></td><td class="num"><b>100%</b></td><td class="num"><b>${score.toFixed(1)}</b><span class="fine note">bar ${r.bar}</span></td><td colspan="2" class="small">${oc.map(c => `${esc(c.name)} <b class="${c.s >= 60 ? "ok" : "no"}">${c.s == null ? "—" : c.s.toFixed(1)}</b>${c.gate ? " (gate)" : ""}`).join(" · ")} → <b>${esc(r.old_verdict)}</b> (${metN} of 6 met)</td></tr>`;
+  const mix = String(r.mix || "").split("; ").filter(Boolean).map(x => { const m = x.match(/^(.*) (\d+)%$/); return m ? [m[1], +m[2]] : null; }).filter(Boolean);
+  const det = document.createElement("tr"); det.className = "bdet";
+  det.innerHTML = `<td colspan="${tr.children.length}"><div class="bd-wrap" style="width:${Math.max(300, tr.closest(".tbl-wrap").clientWidth - 40)}px">
+    <p class="bd-why">${why}</p>
+    <div class="bd-grid">${cards}</div>
+    <div class="bd-cols">
+      <div class="bd-card"><div class="nm"><b>What holds it back</b></div>${lost.length ? `<ul class="bd-list">${lost.map(x => li(x, "−")).join("")}</ul>` : '<p class="bd-ex">Every measured input is at or above the median peer.</p>'}</div>
+      <div class="bd-card"><div class="nm"><b>What works for it</b></div>${gain.length ? `<ul class="bd-list">${gain.map(x => li(x, "+")).join("")}</ul>` : '<p class="bd-ex">No measured input is above the median peer.</p>'}</div>
+      <div class="bd-card"><div class="nm"><b>Where it sells</b></div>${mix.length ? `<div class="bd-mix" style="margin-top:8px">${mix.map(([c, x]) => `<span>${esc(c)}</span><span class="b" style="width:${x}%"></span><span class="fine">${x}%</span>`).join("")}</div>` : `<p class="bd-ex">${esc(r.cat || "")}</p>`}
+        <p class="bd-ex" style="margin-top:10px">Peers: ${esc(r.peer)} (${r.peers} brands) — its tree category if that has 25+ scored brands, else the super-category. Category size: Amazon ${r.cat_amz ? "₹" + Math.round(r.cat_amz).toLocaleString("en-IN") + " Cr" : "—"}, quick commerce ${r.cat_qc ? "₹" + Math.round(r.cat_qc).toLocaleString("en-IN") + " Cr" : "—"} a year, so quick commerce counts ${qw.toFixed(2)}x a normal pillar. Size-neutral score (no count inputs): ${r.score_c == null ? "—" : r.score_c.toFixed(1)}.</p></div>
+    </div>
+    <div class="bd-card" style="margin-top:14px"><div class="nm"><b>Bottom-up: new vs old for this brand</b></div>
+      <p class="bd-ex">New: percentile among peers × share of score = points; the points add up to the score. Old: band score 0-100 × share of the check it feeds (shares only among what is measured for this brand); checks are met at 60.</p>
+      <div class="tbl-wrap" style="margin-top:8px"><table class="small"><thead><tr><th>Input</th><th class="num">Value</th><th class="num">New: percentile</th><th class="num">New: share of score</th><th class="num">New: points</th><th class="num">Old: band score</th><th>Old: share of check</th></tr></thead><tbody>${bu}</tbody></table></div></div>
+    </div></td>`;
+  tr.after(det);
+  det.querySelectorAll("[data-ex]").forEach(el => {
+    el.onmouseenter = () => { if (!TOUCH()) rtipShow(el, el.dataset.ex); };
+    el.onmouseleave = () => { if (!TOUCH()) rtipHide(); };
+    el.onclick = e => { e.stopPropagation(); if (TOUCH()) rtipShow(el, el.dataset.ex); };
+  });
+}
 async function newmodel() {
   app.innerHTML = `<section class="hero wrap"><p class="eyebrow">New model · proposal</p><h1 class="headline">Every brand on the proposed scorecard.</h1></section><div class="wrap"><p class="muted">Loading…</p></div>`;
   if (!NMJ) { try { const j = await (await fetch("newscore.json", { cache: "no-cache" })).json(); NMJ = j; NMJ.list = j.rows.map(r => Object.fromEntries(j.cols.map((c, i) => [c, r[i]]))); } catch (e) { NMJ = null; } }
@@ -2004,6 +2112,12 @@ async function newmodel() {
     <p class="fine" style="margin-top:10px">Inputs not scored but shown as notes in the proposal: search rank and paid search share (Cerebro), quick-commerce ad share, Meta ads, Instagram, share of light units, seller feedback, deal days, sale-day lift, Buy Box, sellers per listing. ${NMJ.not_scored.toLocaleString("en-IN")} brands with no Amazon home sales are not scored. Full reasoning: <a href="https://claude.ai/artifact/B5rdxyRv61ATocnR339wF1" target="_blank" rel="noopener">Brand scorecard rebuild: proposal</a>.</p>
   </section>
 
+  <section class="section wrap wide" style="padding-top:8px">
+    <p class="eyebrow">Bottom-up weights</p><h2 class="h2">What each input counts for, old vs new.</h2>
+    <p class="muted" style="max-width:860px">New: every input is a percentile among peers; its share of the final score = its pillar's weight (1 of 6, quick commerce 0.25-1.5x by category) split evenly across the pillar's inputs. Old: every input is a 0-100 band score; its share is of one check (a check = modules x inputs), and the verdict counts checks met at 60, with Customer Quality and Pricing Power as gates. So an old share is of one check, a new share is of the whole score.</p>
+    ${nmBottomUp()}
+  </section>
+
   <section class="section alt"><div class="wrap wide">
     <p class="eyebrow">Old vs new</p><h2 class="h2">How verdicts move.</h2>
     <div class="tbl-wrap"><table><thead><tr><th>Group</th>${moves.map(m => `<th class="num">${esc(m.replace("->", "→"))}</th>`).join("")}<th class="num">Brands</th></tr></thead>
@@ -2024,7 +2138,7 @@ async function newmodel() {
       <select id="nsort" aria-label="Sort"><option value="score" ${nmfil.sort === "score" ? "selected" : ""}>Sort: new score</option><option value="rank" ${nmfil.sort === "rank" ? "selected" : ""}>Sort: rank in peer group</option><option value="size" ${nmfil.sort === "size" ? "selected" : ""}>Sort: sales</option><option value="name" ${nmfil.sort === "name" ? "selected" : ""}>Sort: name</option></select>
     </div>
     <div id="ntbl"></div>
-    <p class="fine" style="margin-top:14px">Pillars and score 0-100 (50 = median peer; green at 60+). Rank = position in the peer group named under the category. Sales a year = monthly run-rate x 12 (Amazon last 30 days, quick commerce Sep-Oct 2026). Click a brand for its pillars.</p>
+    <p class="fine" style="margin-top:14px">Pillars and score 0-100 (50 = median peer; green at 60+). Rank = position in the peer group named under the category. Sales a year = monthly run-rate x 12 (Amazon last 30 days, quick commerce Sep-Oct 2026). Click a brand for the full why: each pillar, the inputs behind it with value, percentile and points, what holds it back, and a bottom-up of new vs old.</p>
   </section>`;
   const catOpts = () => { const cs = [...new Set(all.filter(r => !nmfil.sup || r.super === nmfil.sup).map(r => r.cat).filter(Boolean))].sort();
     if (!cs.includes(nmfil.cat)) nmfil.cat = "";
@@ -2052,19 +2166,7 @@ async function newmodel() {
       const tr = e.target.closest("tr.brow"); if (!tr) return;
       const nx = tr.nextElementSibling; if (nx && nx.classList.contains("bdet")) { nx.remove(); return; }
       const r = all.find(x => x.key === tr.dataset.key); if (!r) return;
-      const bar = (lbl, v, note) => `<div class="small">${esc(lbl)}</div><div style="background:var(--line);border-radius:4px;height:8px;position:relative"><span style="position:absolute;left:0;top:0;bottom:0;width:${Math.max(0, Math.min(100, v || 0))}%;background:${(v || 0) >= 60 ? "var(--good)" : "var(--accent)"};border-radius:4px"></span><span style="position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--ink-2)"></span></div><div class="small num">${v == null ? "—" : Math.round(v)}${note ? ` <span class="fine">${note}</span>` : ""}</div>`;
-      const det = document.createElement("tr"); det.className = "bdet";
-      det.innerHTML = `<td colspan="${10 + P.length}"><div class="bd-cols">
-        <div><div class="small" style="font-weight:600;margin-bottom:8px">Pillars <span class="fine">percentile vs ${esc(r.peer)} (${r.peers} brands); line = median peer</span></div>
-          <div class="bd-mix" style="grid-template-columns:150px 1fr 70px">${P.map(p => bar(p, r["p_" + p], p === "Quick commerce" && r.qw != null ? "x" + r.qw.toFixed(2) : "")).join("")}</div></div>
-        <div><div class="small" style="font-weight:600;margin-bottom:8px">Result</div><ul class="bd-list">
-          <li>New score <b>${r.score.toFixed(1)}</b> vs ${esc(r.super)} bar ${r.bar}: ${r.above === "Yes" ? "above" : "below"} by ${Math.abs(r.score - r.bar).toFixed(1)}</li>
-          <li>Rank ${r.rank} of ${r.peers} in ${esc(r.peer)} (top ${Math.max(1, Math.round(r.rank / r.peers * 100))}%)</li>
-          <li>Size-neutral score (no count inputs): ${r.score_c == null ? "—" : r.score_c.toFixed(1)}</li>
-          <li>Today: ${esc(r.old_verdict)}, ${r.old_met} of 6 checks met → ${esc(String(r.move).replace("->", "→"))}</li>
-          <li>Category size: Amazon ${cr(r.cat_amz)}, quick commerce ${cr(r.cat_qc)} a year</li>
-          ${r.mix ? `<li>Category mix: ${esc(r.mix)}</li>` : ""}</ul></div></div></td>`;
-      tr.after(det);
+      nmDetail(tr, r);
     };
   };
   catOpts(); draw();

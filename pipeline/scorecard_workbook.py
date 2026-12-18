@@ -115,6 +115,32 @@ def build():
     return d, C, S, bm, bar, sbar
 
 
+# Pillar inputs of the proposed model (variant D; same lists as the 17 Dec analysis that wrote the variants file).
+PILLAR_INPUTS = {"Hero strength": ["2a", "2b", "4a", "4b"], "Momentum": ["3a", "3b", "3d", "4c", "6a"],
+                 "Customer": ["9a", "9c"], "Price discipline": ["10a", "10e", "11a"],
+                 "Quick commerce": ["7a", "7b", "7c", "7d", "8b", "8c"],
+                 "Breadth & defensibility": ["12a", "12b", "12c", "12e", "13a"]}
+
+
+def input_percentiles():
+    """Bottom-up of the proposed model: each input's percentile among the brand's peers (tree category with 25+ scored
+    brands, else super-category; 'lower is better' inputs flipped), the pillar = mean of the measured inputs, quick
+    commerce = 0 for brands with no quick-commerce sales. Returns (raw values, percentiles, peer group), indexed by key."""
+    r = pd.read_csv("runs/_brand_screen/brand_scores.csv")
+    t = pd.read_csv("pipeline/templates/screen_scoring_inputs.csv").set_index("id")
+    am = r[(r.amazon_lakh_month > 0) & r.super_category.notna()].copy().set_index("key")
+    cnt = am.category.map(am.category.value_counts())
+    am["peer"] = np.where(cnt >= 25, am.category, am.super_category)
+    ids = [i for p in PILLAR_INPUTS.values() for i in p]
+    raw = am[["in_" + i for i in ids]].copy()
+    raw.columns = ids
+    pct = pd.DataFrame(index=am.index)
+    for i in ids:
+        g = raw[i] if t.loc[i, "dir"] == "H" else -raw[i]
+        pct[i] = g.groupby(am.peer).rank(pct=True) * 100
+    noqc = ~(am.in_7a > 0)
+    return raw, pct, am.peer, noqc
+
 HEAD = PatternFill("solid", fgColor="1F3A5F")
 OLDF = PatternFill("solid", fgColor="F3E9DC")
 NEWF = PatternFill("solid", fgColor="E3EEF9")

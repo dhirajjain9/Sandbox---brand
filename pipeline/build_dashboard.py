@@ -488,7 +488,42 @@ def newscore_json():
     cols = list(d.columns)
     rows = [[None if (isinstance(v, float) and v != v) else (v.item() if hasattr(v, "item") else v) for v in r]
             for r in d.itertuples(index=False)]
+    # bottom-up (user, 18 Dec: 'weighted bottom up of new model and proper comparison of bottom up vs old model'):
+    # every input's raw value and percentile among peers per brand; old-model side comes from screen_detail.json
+    from pipeline.scorecard_workbook import input_percentiles, PILLAR_INPUTS
+    from pipeline import screen_explain as X
+    from pipeline.rescore import CHECKS as OLDC
+    raw, pct, peer, noqc = input_percentiles()
+    t = pd.read_csv(ROOT / "pipeline" / "templates" / "screen_scoring_inputs.csv").set_index("id")
+    ids = [i for ins in PILLAR_INPUTS.values() for i in ins]
+    pil_of = {i: p for p, ins in PILLAR_INPUTS.items() for i in ins}
+    inputs = []
+    for i in ids:
+        m = t.loc[i, "mid"]
+        oc = [(n, w[m]) for n, w, _ in OLDC if m in w]
+        inputs.append({"id": i, "pillar": pil_of[i], "label": X.INPUTS[i][0], "explain": X.INPUTS[i][1], "fmt": X.INPUTS[i][2],
+                       "dir": t.loc[i, "dir"], "module": X.MODULES.get(m, m),
+                       "old": [{"check": n, "share": round(mw * float(t.loc[i, "weight"]), 4)} for n, mw in oc]})
+    # old-model inputs the new model does not score (shown as notes / gaps)
+    dropped = []
+    for i, x in t.iterrows():
+        if i in pil_of:
+            continue
+        oc = [(n, w[x.mid]) for n, w, _ in OLDC if x.mid in w]
+        dropped.append({"id": i, "label": X.INPUTS[i][0], "module": X.MODULES.get(x.mid, x.mid),
+                        "old": [{"check": n, "share": round(mw * float(x.weight), 4)} for n, mw in oc],
+                        "measured": bool(("in_" + i) in pd.read_csv(ROOT / "runs" / "_brand_screen" / "brand_scores.csv", nrows=1).columns)})
+    rd = lambda v, k: None if pd.isna(v) else round(float(v), k)
+    det = {k: {"v": [rd(raw.at[k, i], 6) for i in ids], "p": [rd(pct.at[k, i], 1) for i in ids], "nq": bool(noqc.at[k])}
+           for k in d.key if k in raw.index}
+    bs = pd.read_csv(ROOT / "runs" / "_brand_screen" / "brand_scores.csv").set_index("key")
+    oldc = [n for n, _, _ in OLDC]
+    for k in det:
+        det[k]["o"] = [rd(bs.at[k, n], 1) for n in oldc]
+        det[k]["oc"] = [rd(bs.at[k, n + " coverage"], 2) if (n + " coverage") in bs.columns else None for n in oldc]
     return {"cols": cols, "rows": rows, "pillars": PILLARS, "flat_bar": round(flat, 1),
+            "inputs": inputs, "dropped": dropped, "det": det,
+            "old_checks": [{"name": n, "gate": g == "Yes", "explain": X.CHECKS[n]} for n, _, g in OLDC],
             "bars": {k: round(float(v), 1) for k, v in sbar.items()},
             "summary": {k: int(v) for k, v in d.move.value_counts().items()}, "not_scored": int(n_all - len(d))}
 
